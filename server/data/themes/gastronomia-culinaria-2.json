@@ -1,0 +1,1442 @@
+[
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual é o principal ingrediente e base proteica utilizada na preparação de um bife à milanesa clássico?",
+    "options": [
+      "Carne bovina",
+      "Peito de frango",
+      "Lombo de porco",
+      "Tofu"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "De qual país asiático é originário o famoso prato de rolinhos primavera e pato laqueado?",
+    "options": [
+      "Japão",
+      "China",
+      "Coreia do Sul",
+      "Tailândia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual queijo amarelo e cremoso, originário do estado de Minas Gerais, é famoso por sua casca amarelada e sabor suave?",
+    "options": [
+      "Parmesão",
+      "Gorgonzola",
+      "Queijo Minas Padrão",
+      "Brie"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual destes condimentos líquidos escuros e salgados, feito de soja fermentada, é essencial na culinária japonesa?",
+    "options": [
+      "Vinagre balsâmico",
+      "Molho inglês",
+      "Azeite de oliva",
+      "Molho shoyu"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual sobremesa tradicional italiana é feita com camadas de biscoitos embebidos em café, queijo mascarpone e cacau em pó?",
+    "options": [
+      "Tiramisù",
+      "Panna cotta",
+      "Cannoli",
+      "Gelato"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual tubérculo nativo da América do Sul é a base para a produção do polvilho doce e azedo usado no pão de queijo brasileiro?",
+    "options": [
+      "Batata-doce",
+      "Mandioca (aipim)",
+      "Inhame",
+      "Cará"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual bebida quente e aromática, preparada por infusão de folhas da planta Camellia sinensis, é a mais consumida no mundo depois da água?",
+    "options": [
+      "Café",
+      "Mate",
+      "Chá",
+      "Cacau quente"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual fruta tropical de casca espinhosa e polpa amarela e doce é o ingrediente principal da sobremesa abacaxi com raspas de limão?",
+    "options": [
+      "Manga",
+      "Maracujá",
+      "Mamão",
+      "Abacaxi"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual prato clássico da cozinha mexicana consiste em uma tortilha de milho ou trigo dobrada ou enrolada com recheio de carne, feijão e queijo?",
+    "options": [
+      "Taco",
+      "Ceviche",
+      "Paella",
+      "Guacamole"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual famoso doce português de massa folhada recheada com creme de gemas e polvilhado com canela nasceu em Belém, Lisboa?",
+    "options": [
+      "Quindim",
+      "Pastel de Nata (Pastel de Belém)",
+      "Travesseiro de Sintra",
+      "Toucinho do Céu"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual cereal é a base para a preparação da tradicional pipoca de cinema?",
+    "options": [
+      "Trigo",
+      "Arroz",
+      "Milho",
+      "Aveia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual é o óleo vegetal comestível extraído prensando azeitonas frescas, essencial na dieta mediterrânea?",
+    "options": [
+      "Óleo de girassol",
+      "Óleo de milho",
+      "Óleo de canola",
+      "Azeite de oliva"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual corte nobre da carne bovina brasileira, de formato triangular e com generosa capa de gordura, é a estrela absoluta do churrasco nacional?",
+    "options": [
+      "Picanha",
+      "Maminha",
+      "Fraldinha",
+      "Alcatra"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual ingrediente lácteo batido é a base necessária para a confecção da manteiga tradicional?",
+    "options": [
+      "Iogurte",
+      "Creme de leite (nata)",
+      "Soro de leite",
+      "Leite condensado"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual sopa fria refrescante à base de tomate cru, pepino, pimentão, alho e azeite é clássica da região da Andaluzia na Espanha?",
+    "options": [
+      "Borscht",
+      "Minestrone",
+      "Gazpacho",
+      "Vichyssoise"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual especiaria aromática em pó ou em pau, extraída da casca interna de uma árvore, é indispensável em sobremesas como arroz-doce e canjica?",
+    "options": [
+      "Cravo-da-índia",
+      "Noz-moscada",
+      "Cardamomo",
+      "Canela"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual é o nome do prato típico francês composto por fatias finas de legumes cozidos como berinjela, abobrinha, pimentão e tomate?",
+    "options": [
+      "Ratatouille",
+      "Bouillabaisse",
+      "Cassoulet",
+      "Quiche Lorraine"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "De qual país é originário o famoso sanduíche de pão com hambúrguer de carne bovina moída que se popularizou globalmente?",
+    "options": [
+      "Alemanha",
+      "Estados Unidos",
+      "Inglaterra",
+      "Austrália"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual fruta vermelha carnuda e de formato cônico com pequenas sementes superficiais é clássica com chantilly e em tortas doces?",
+    "options": [
+      "Cereja",
+      "Framboesa",
+      "Morango",
+      "Amora"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual ingrediente fermentador biológico é fundamental para fazer a massa do pão crescer e ficar fofa antes de assar?",
+    "options": [
+      "Bicarbonato de sódio",
+      "Goma xantana",
+      "Amido de milho",
+      "Fermento biológico (levedura)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual prato típico suíço consiste em uma panela comunitária de queijos fundidos aquecidos onde se mergulham cubos de pão com espetos longos?",
+    "options": [
+      "Fondue",
+      "Raclette",
+      "Rösti",
+      "Tartiflette"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual vegetal bulboso de cheiro forte, composto por dentes cobertos por casca fina, é um dos temperos mais usados na culinária brasileira?",
+    "options": [
+      "Cebolinha",
+      "Alho",
+      "Gengibre",
+      "Coentro"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual sobremesa brasileira aerada e refrescante é preparada tipicamente batendo a polpa azeda de maracujá com leite condensado e creme de leite?",
+    "options": [
+      "Pudim de leite",
+      "Pavê",
+      "Mousse de maracujá",
+      "Manjar branco"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 1,
+    "question": "Qual tipo de massa italiana tem formato cilíndrico longo e oco, semelhante a tubos cortados em diagonal?",
+    "options": [
+      "Espaguete",
+      "Fettuccine",
+      "Fusilli",
+      "Penne"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual peixe marinho de águas frias, com carne de cor rosa-alaranjada rica em ômega-3, é muito apreciado grelhado ou cru na culinária japonesa?",
+    "options": [
+      "Salmão",
+      "Atum",
+      "Bacalhau",
+      "Sardinha"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual pasta cremosa e verde da culinária mexicana tem o abacate amassado como ingrediente principal, acompanhado de cebola, tomate, coentro e limão?",
+    "options": [
+      "Salsa roja",
+      "Guacamole",
+      "Pico de gallo",
+      "Mole"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual massa folhada salgada tradicional da culinária francesa é recheada com creme de leite fresco, ovos e pedaços de bacon?",
+    "options": [
+      "Croissant",
+      "Gougère",
+      "Quiche Lorraine",
+      "Vol-au-vent"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual bebida alcoólica destilada russa e polonesa é transparente e produzida tradicionalmente pela fermentação de cereais ou batatas?",
+    "options": [
+      "Gim",
+      "Rum",
+      "Tequila",
+      "Vodca"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual pasta vegetal espessa e aromática, originária do Oriente Médio, é feita triturando grão-de-bico cozido com tahine, azeite, alho e limão?",
+    "options": [
+      "Húmus",
+      "Babaganuche",
+      "Tabule",
+      "Falafel"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual queijo italiano de massa filada e formato redondo e esbranquiçado é tradicionalmente produzido com leite de búfala na região da Campânia?",
+    "options": [
+      "Ricota",
+      "Mozarela de búfala",
+      "Gorgonzola",
+      "Provolone"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual técnica de conservação consiste em imergir vegetais em uma solução ácida de vinagre e salmoura com especiarias aromáticas?",
+    "options": [
+      "Confit",
+      "Desidratação",
+      "Picles (conserva em vinagre)",
+      "Defumação"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual bebida alcoólica destilada mexicana é elaborada a partir da fermentação e destilação do sumo da planta agave-azul?",
+    "options": [
+      "Mezcal",
+      "Pisco",
+      "Cachaça",
+      "Tequila"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual prato clássico francês de carne de panela é cozido lentamente em fogo brando com vinho tinto da Borgonha, cogumelos, cebolas e bacon?",
+    "options": [
+      "Bœuf Bourguignon",
+      "Coq au Vin",
+      "Steak Tartare",
+      "Blanquette de Veau"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual doce tradicional do Oriente Médio e dos Bálcãs é feito com finíssimas folhas de massa filo, nozes picadas e banhado em calda de mel?",
+    "options": [
+      "Halva",
+      "Baklava",
+      "Knafeh",
+      "Manjericão"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual especiaria aromática e digestiva indiana, obtida das vagens secas com pequenas sementes pretas, é um dos pilares do chai indiano?",
+    "options": [
+      "Cominho",
+      "Gengibre",
+      "Cardamomo",
+      "Pimenta-preta"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual queijo azul francês cremoso e de sabor intenso é maturado nas cavernas naturais úmidas de calcário de Cambalou, feito com leite cru de ovelha?",
+    "options": [
+      "Brie de Meaux",
+      "Camembert",
+      "Gorgonzola",
+      "Roquefort"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual corte fino de carne crua ou peixe cru fatiado em lâminas quase transparentes e regado com azeite, alcaparras e limão foi criado no Harry's Bar de Veneza?",
+    "options": [
+      "Carpaccio",
+      "Tartare",
+      "Tataki",
+      "Ceviche"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual sobremesa espanhola tradicional da Catalunha assemelha-se ao crème brûlée francês, aromatizada com casca de limão e canela e com topo de açúcar queimado?",
+    "options": [
+      "Flan",
+      "Crema catalana",
+      "Polvorón",
+      "Churros con chocolate"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual vegetal crucífero arredondado, de folhas verdes e sabor ligeiramente amargo, é o ingrediente indispensável do caldo verde tradicional português?",
+    "options": [
+      "Espinafre",
+      "Rúcula",
+      "Couve-galega (ou couve-manteiga)",
+      "Acelga"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual molho clássico da cozinha italiana tem origem em Gênova e é preparado pilando folhas de manjericão fresco, pinoli, queijo parmesão, alho e azeite?",
+    "options": [
+      "Molho Bolonhesa",
+      "Molho Carbonara",
+      "Molho Puttanesca",
+      "Molho Pesto alla Genovese"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual clássica sobremesa francesa fofa e assada pode ser doce ou salgada e tem a clara em neve batida em castelo como segredo para sua expansão?",
+    "options": [
+      "Soufflé",
+      "Mille-feuille",
+      "Profiterole",
+      "Éclair"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual especiaria em pó amarela-alaranjada, extraída da raiz da Curcuma longa, é essencial no pó de curry indiano e tem potente ação anti-inflamatória?",
+    "options": [
+      "Páprica",
+      "Cúrcuma (açafrão-da-terra)",
+      "Cominho",
+      "Urucum"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual corte da carne bovina retirado da parte interna das costelas é extremamente macio e não possui gordura entremeada, muito usado em medalhões?",
+    "options": [
+      "Costela",
+      "Contrafilé",
+      "Filé-mignon",
+      "Cupim"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual bebida e drinque caribenho clássico de Porto Rico é preparado batendo rum branco, leite de coco e suco fresco de abacaxi?",
+    "options": [
+      "Mojito",
+      "Daiquiri",
+      "Cuba Libre",
+      "Piña Colada"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual técnica culinária francesa consiste em cozinhar um ingrediente lentamente em sua própria gordura ou em azeite em temperatura baixa e controlada?",
+    "options": [
+      "Confitar",
+      "Saltear",
+      "Branquear",
+      "Flambar"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual fruto seco de casca verde e interior roxo-esverdeado é a base para o famoso sabor de sorvete e sobremesas da Sicília (Bronte)?",
+    "options": [
+      "Noz-pecã",
+      "Pistache",
+      "Amêndoa",
+      "Castanha-de-caju"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual clássica torta britânica salgada é recheada com carne moída de cordeiro coberta por uma camada gratinada de purê de batatas?",
+    "options": [
+      "Beef Wellington",
+      "Pork Pie",
+      "Shepherd's Pie",
+      "Cornish Pasty"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 2,
+    "question": "Qual tipo de café expresso diluído com água quente é conhecido pela alcunha inspirada nas tropas militares americanas na Itália durante a Segunda Guerra?",
+    "options": [
+      "Ristretto",
+      "Macchiato",
+      "Cappuccino",
+      "Americano"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual técnica culinária consiste em cozinhar alimentos a vácuo em sacos plásticos selados imersos em banho-maria em temperatura rigorosamente precisa?",
+    "options": [
+      "Sous-vide",
+      "Pochê",
+      "Braise",
+      "Escalfar"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual dos cinco 'molhos mãe' da culinária clássica francesa descritos por Auguste Escoffier é uma emulsão quente de manteiga clarificada e gemas com suco de limão?",
+    "options": [
+      "Béchamel",
+      "Molho Holandês",
+      "Velouté",
+      "Espagnole"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual prato típico do norte da Itália é preparado cozinhando lentamente arroz especial (como Carnaroli ou Arborio) com caldo adicionado aos poucos até ficar cremoso?",
+    "options": [
+      "Polenta",
+      "Gnocchi",
+      "Risoto",
+      "Couscous"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual cogumelo nobre subterrâneo italiano, encontrado principalmente na região de Piemonte com ajuda de cães farejadores, atinge cotações astronômicas?",
+    "options": [
+      "Champignon de Paris",
+      "Porcini",
+      "Shiitake",
+      "Trufa branca de Alba"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual reação química entre aminoácidos e açúcares redutores é responsável pela cor dourada-castanha e pelos aromas complexos de alimentos grelhados e pães assados?",
+    "options": [
+      "Reação de Maillard",
+      "Caramelização",
+      "Fermentação lática",
+      "Saponificação"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual prato nacional da Coreia consiste em vegetais fermentados (principalmente acelga chinesa e rabanete) temperados com pasta de pimenta coreana (gochujang) e alho?",
+    "options": [
+      "Bulgogi",
+      "Kimchi",
+      "Bibimbap",
+      "Tteokbokki"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual tipo de conhaque ou destilado francês de vinho de denominação protegida é produzido na região da Gasconha por destilação contínua em alambique de coluna?",
+    "options": [
+      "Cognac",
+      "Calvados",
+      "Armagnac",
+      "Grappa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual variedade italiana de café expresso é 'cortada' ou manchada apenas com uma pequena colherada de espuma de leite vaporizado no topo?",
+    "options": [
+      "Latte",
+      "Affogato",
+      "Cortado",
+      "Espresso Macchiato"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual queijo italiano de leite de vaca com consistência muito cremosa e sabor adocicado, típico da Lombardia, é o componente essencial do tiramisù?",
+    "options": [
+      "Mascarpone",
+      "Burrata",
+      "Taleggio",
+      "Fontina"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual especiaria vegetal, a mais cara do mundo por grama, é composta exclusivamente pelos estigmas vermelhos desidratados da flor Crocus sativus?",
+    "options": [
+      "Baunilha de Bourbon",
+      "Açafrão verdadeiro",
+      "Fava-tonka",
+      "Pimenta-da-jamaica"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual método de esterilização térmica rápida de líquidos (como leite e cerveja), criado por um cientista francês no século XIX, destrói microrganismos patogênicos sem alterar o sabor?",
+    "options": [
+      "Uperização",
+      "Liofilização",
+      "Pasteurização",
+      "Tindalização"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual clássica preparação francesa de aves consiste em marinar e assar um galo velho castrado em vinho tinto com lardons de bacon e cogumelos champignon?",
+    "options": [
+      "Canard à l'orange",
+      "Poule au pot",
+      "Poule de Bresse",
+      "Coq au Vin"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual vinho fortificado espanhol de Denominação de Origem protegida é envelhecido pelo dinâmico sistema tradicional de soleras e criaderas em Jerez de la Frontera?",
+    "options": [
+      "Jerez (Sherry)",
+      "Porto",
+      "Madeira",
+      "Marsala"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual técnica de cozinha fria consiste em mergulhar vegetais frescos em água fervente por breves instantes e resfriá-los imediatamente em água com gelo?",
+    "options": [
+      "Confitar",
+      "Branquear",
+      "Flambar",
+      "Emulsionar"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual queijo fresco italiano feito com massa filada de mozarela envolvendo um recheio extremamente cremoso de stracciatella e creme de leite?",
+    "options": [
+      "Caciocavallo",
+      "Provolone del Monaco",
+      "Burrata",
+      "Gorgonzola Dolce"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual famoso prato espanhol à base de arroz surgiu na região de Valência, tradicionalmente cozido ao ar livre em frigideira larga e rasa com frutos do mar ou coelho?",
+    "options": [
+      "Fideuà",
+      "Tortilla de patatas",
+      "Cocido madrileño",
+      "Paella"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual corte de carne suína curada e salgada, retirado da bochecha do porco e temperado com pimenta-do-reino, é o ingrediente autêntico do espaguete alla Carbonara?",
+    "options": [
+      "Guanciale",
+      "Pancetta",
+      "Prosciutto di Parma",
+      "Lardo di Colonnata"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual é o nome do licor digestivo italiano doce e aromático de cor amarela viva, feito pela maceração de cascas de limão-siciliano em álcool e xarope de açúcar?",
+    "options": [
+      "Amaretto",
+      "Limoncello",
+      "Campari",
+      "Sambuca"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual termo da gastronomia japonesa descreve a arte e o conjunto formal de alta gastronomia sazonal tradicional servida em múltiplos pequenos pratos harmonizados?",
+    "options": [
+      "Izakaya",
+      "Teppanyaki",
+      "Kaiseki",
+      "Omakase"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual pão achatado indiano sem fermento é assado tradicionalmente nas paredes internas incandescentes de um forno cilíndrico de argila chamado tandoor?",
+    "options": [
+      "Chapati",
+      "Puri",
+      "Dosa",
+      "Naan"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual molho emulsionado frio e aveludado da cozinha francesa é feito batendo gemas de ovo com azeite ou óleo e vinagre ou limão?",
+    "options": [
+      "Maionese",
+      "Molho Aioli",
+      "Molho Béarnaise",
+      "Molho Tártaro"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual prato emblemático da gastronomia peruana moderna é preparado com cubos de peixe branco fresco marinados brevemente em suco de limão com pimenta e cebola roxa?",
+    "options": [
+      "Causa Limeña",
+      "Ceviche",
+      "Lomo Saltado",
+      "Anticuchos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual clássica sopa francesa feita com caldo concentrado de carne caramelizado com muita cebola fatiada é servida com fatia de pão e queijo Gruyère gratinado?",
+    "options": [
+      "Bisque de Lagosta",
+      "Consommé",
+      "Soupe à l'oignon (Sopa de cebola)",
+      "Bouillabaisse"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 3,
+    "question": "Qual tipo de farinha de trigo italiana finamente moída (grau 00) e com alto teor de glúten é considerada a ideal para a autêntica pizza napolitana?",
+    "options": [
+      "Farinha Integral",
+      "Semolina de grano duro",
+      "Farinha de centeio",
+      "Farinha Tipo 00"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual corte nobre bovino clássico francês é extraído do centro mais espesso da cabeça do filé-mignon, geralmente servido com molho béarnaise?",
+    "options": [
+      "Chateaubriand",
+      "Tournedos",
+      "Entrecôte",
+      "Côte de bœuf"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual processo de envelhecimento natural a seco da carne bovina em câmara refrigerada com umidade controlada concentra sabores e quebra fibras pelo uso de enzimas endógenas?",
+    "options": [
+      "Wet aging",
+      "Dry aging",
+      "Salmoura seca",
+      "Sous-vide"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual famoso prato festivo da culinária mexicana da cidade de Puebla leva mais de vinte ingredientes, incluindo chocolate amargo, chiles secos, castanhas e especiarias?",
+    "options": [
+      "Birria",
+      "Pozole",
+      "Mole Poblano",
+      "Cochinita Pibil"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual substância natural gelatinosa extraída da casca e sementes de frutas cítricas e maçãs é o agente gelificante essencial para a consistência firme de geleias?",
+    "options": [
+      "Agar-ágar",
+      "Carragenina",
+      "Ácido cítrico",
+      "Pectina"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual vinagre italiano de consistência licorosa e escura possui Denominação de Origem Protegida (DOP) e deve ser envelhecido por no mínimo 12 anos em barris de diferentes madeiras em Módena?",
+    "options": [
+      "Aceto Balsamico Tradizionale di Modena",
+      "Aceto di Vino Rosso",
+      "Vinagre de Jerez",
+      "Verjus"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual sopa de peixes e frutos do mar com açafrão, erva-doce e raspas de laranja é o prato gastronômico mais emblemático do porto de Marselha, servido com molho rouille?",
+    "options": [
+      "Bisque",
+      "Bouillabaisse",
+      "Gumbo",
+      "Chowder"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual molho clássico derivado do molho holandês é enriquecido com redução de vinagre de vinho branco, chalotas picadas, estragão fresco picado e pimenta-do-reino?",
+    "options": [
+      "Molho Maltês",
+      "Molho Mousseline",
+      "Molho Béarnaise",
+      "Molho Choron"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual famoso corte clássico da culinária francesa de corte de vegetais consiste em cortar em pequenos bastonetes de aproximadamente 5 a 6 cm de comprimento por 2 mm de espessura?",
+    "options": [
+      "Brunoise",
+      "Mirepoix",
+      "Chiffonade",
+      "Julienne"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual queijo italiano de pasta dura e granulada, feito exclusivamente nas províncias de Parma, Reggio Emilia, Módena, Bolonha e Mântua, exige maturação mínima obrigatória de 12 meses?",
+    "options": [
+      "Parmigiano Reggiano",
+      "Grana Padano",
+      "Pecorino Romano",
+      "Asiago"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual pasta fermentada japonesa tradicional à base de grãos de soja e arroz com o fungo Aspergillus oryzae (koji) é a base de sopas aromáticas e marinadas ricas em umami?",
+    "options": [
+      "Natto",
+      "Missô",
+      "Mirin",
+      "Tempeh"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual bebida mexicana tradicional fermentada (não destilada), de coloração esbranquiçada e textura viscosa, é extraída da seiva (aguamiel) do maguey desde a época pré-hispânica?",
+    "options": [
+      "Mezcal",
+      "Tequila",
+      "Pulque",
+      "Tepache"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual técnica da confeitaria clássica francesa consiste em temperar o chocolate nobre derretido para estabilizar os cristais de manteiga de cacau na forma polimórfica Beta V?",
+    "options": [
+      "Caramelização",
+      "Ganache",
+      "Pralinê",
+      "Temperagem (ou cristalização)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual clássica preparação da culinária francesa consiste em um filé-mignon envolvido em patê de fígado de ganso (foie gras) e duxelles de cogumelos, assado envolvido em massa folhada crocante?",
+    "options": [
+      "Bife Wellington",
+      "Pithivier",
+      "Tournedos Rossini",
+      "Bife Bourguignon"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual clássico embutido espanhol curado com Denominação de Origem Protegida (como Jabugo) é obtido exclusivamente de porcos da raça ibérica alimentados com bolotas de carvalho (bellotas)?",
+    "options": [
+      "Jamón Serrano",
+      "Jamón Ibérico de Bellota (Pata Negra)",
+      "Cecina de León",
+      "Lomo Embuchado"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual corte nobre da vitela italiana com osso, retirado da canela e cortado transversalmente de modo a expor o tutano central, é o ingrediente principal do 'Ossobuco alla Milanese'?",
+    "options": [
+      "Carré",
+      "Costeleta",
+      "Chambão (ou jarret com osso)",
+      "Picanha de vitela"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual estilo de cerveja de alta fermentação (Ale) originado na Alemanha é elaborado com grande proporção de trigo maltado e apresenta notas aromáticas de banana e cravo produzidas por leveduras específicas?",
+    "options": [
+      "Pilsner",
+      "Kölsch",
+      "Bock",
+      "Weissbier (Hefeweizen)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual preparação aromática básica da cozinha francesa consiste em uma mistura clássica de vegetais cortados em cubos composta por 50% de cebola, 25% de cenoura e 25% de salsão (aipo)?",
+    "options": [
+      "Mirepoix",
+      "Bouquet garni",
+      "Soffritto",
+      "Duxelles"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual confeito francês delicado e colorido é feito com duas tampas circulares à base de farinha de amêndoas, açúcar de confeiteiro e claras merengadas unidas por um ganache?",
+    "options": [
+      "Canelé",
+      "Macaron",
+      "Madeleine",
+      "Financier"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual prato tradicional russo e do leste europeu consiste em uma sopa de beterraba de coloração vermelha intensa, servida com uma colher de creme azedo (smetana)?",
+    "options": [
+      "Solianka",
+      "Okroshka",
+      "Borscht",
+      "Shchi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual é o nome do espumante italiano com denominação de origem protegida produzido exclusivamente na região da Lombardia pelo método tradicional (champenoise)?",
+    "options": [
+      "Prosecco",
+      "Asti Spumante",
+      "Lambrusco",
+      "Franciacorta"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual composto químico volátil aromático sulfurado é o principal responsável pelo aroma pungente característico do alho quando seus dentes são esmagados ou cortados?",
+    "options": [
+      "Alicina",
+      "Sinigrina",
+      "Capsaicina",
+      "Piperina"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual clássico prato da cozinha austríaca consiste em uma fatia fina de carne de vitela empanada e frita em manteiga clarificada até a crosta ficar dourada e ondulada?",
+    "options": [
+      "Tafelspitz",
+      "Wiener Schnitzel",
+      "Goulash",
+      "Kaiserschmarrn"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual clássico molho tártaro ou emulsionado frio da Catalunha é feito com tomates assados, alho assado, pimentões secos nyora, avelãs e amêndoas torradas piladas com azeite?",
+    "options": [
+      "Salsa verde",
+      "Allioli",
+      "Molho Romesco",
+      "Chimichurri"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 4,
+    "question": "Qual bebida alcoólica fermentada tradicional japonesa de arroz atinge teor alcoólico de cerca de 15% a 17% por fermentação paralela múltipla catalisada por koji-kin?",
+    "options": [
+      "Shochu",
+      "Umeshu",
+      "Awamori",
+      "Saquê (Nihonshu)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual célebre chef francês, considerado o pai da 'Nouvelle Cuisine' e proprietário do restaurante L'Auberge du Pont de Collonges, manteve três estrelas Michelin por mais de 50 anos consecutivos?",
+    "options": [
+      "Paul Bocuse",
+      "Alain Ducasse",
+      "Joël Robuchon",
+      "Fernand Point"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Na classificação dos cafés especiais da Specialty Coffee Association (SCA), qual é a pontuação mínima na escala de 100 pontos para que um lote de café seja classificado formalmente como 'Café Especial'?",
+    "options": [
+      "75 pontos",
+      "80 pontos",
+      "85 pontos",
+      "90 pontos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual fungo microscópico filamentoso nobre (Botrytis cinerea), sob condições climáticas de umidade matinal e calor vespertino, perfura a casca das uvas concentrando açúcares para criar vinhos como o Château d'Yquem?",
+    "options": [
+      "Penicillium roqueforti",
+      "Aspergillus oryzae",
+      "Podridão nobre (Botrytis cinerea)",
+      "Saccharomyces pastorianus"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual renomado chef espanhol pioneiro da gastronomia molecular liderou o lendário e revolucionário restaurante elBulli em Roses, na Catalunha?",
+    "options": [
+      "Joan Roca",
+      "Martin Berasategui",
+      "Quique Dacosta",
+      "Ferran Adrià"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual tipo nobre e raríssimo de arroz japonês com polimento de grão acima de 50% é classificado no topo da pirâmide de qualidade dos saquês artesanais?",
+    "options": [
+      "Junmai Daiginjo",
+      "Honjozo",
+      "Junmai Ginjo",
+      "Futsushu"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual ácido orgânico volátil volátil e indesejado é o principal constituinte que confere o odor avinagrado pungente a um vinho que sofreu contaminação bacteriana acética excessiva?",
+    "options": [
+      "Ácido tartárico",
+      "Ácido acético",
+      "Ácido málico",
+      "Ácido lático"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual prato clássico da alta cozinha francesa, criado no restaurante La Tour d'Argent de Paris, utiliza uma prensa manual de prata maciça para extrair o sangue e a medula da carcaça da ave para o molho?",
+    "options": [
+      "Poularde demi-deuil",
+      "Faisan à la royale",
+      "Canard à la presse (Pato prensado)",
+      "Lièvre à la royale"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual variedade de uva branca aromática, originária do vale do rio Reno na Alemanha, é célebre por sua altíssima acidez natural e capacidade de produzir grandes vinhos com notas minerais de petróleo envelhecido?",
+    "options": [
+      "Gewürztraminer",
+      "Grüner Veltliner",
+      "Sauvignon Blanc",
+      "Riesling"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual queijo francês de massa mole com casca lavada e odor penetrante de fazenda, originário da Borgonha, teve sua venda teoricamente banida do transporte público francês devido ao aroma avassalador?",
+    "options": [
+      "Époisses de Bourgogne",
+      "Münster",
+      "Pont-l'Évêque",
+      "Maroilles"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual corte e método histórico de preservação da carne na gastronomia da Roma Antiga foi amplamente registrado no livro de receitas atribuído a Marco Gávio Apício ('De Re Coquinaria')?",
+    "options": [
+      "Pemmican",
+      "Garum (ou Liquamen)",
+      "Pastrami",
+      "Biltong"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual renomado chef francês do século XIX, reverenciado como o 'Imperador dos Chefs', codificou o sistema de brigada de cozinha militarizada e escreveu o seminal 'Le Guide Culinaire' (1903)?",
+    "options": [
+      "Marie-Antoine Carême",
+      "François Vatel",
+      "Auguste Escoffier",
+      "Fernand Point"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual tempero aromático da culinária do norte da África e do Magrebe consiste em uma pasta picante e vermelha elaborada com chiles vermelhos defumados, sementes de coentro, alcaravia e alho?",
+    "options": [
+      "Chermoula",
+      "Ras el hanout",
+      "Za'atar",
+      "Harissa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual processo bioquímico secundário na vinificação transforma o ácido málico áspero em ácido lático mais suave e amanteigado através da ação de bactérias Oenococcus oeni?",
+    "options": [
+      "Fermentação malolática",
+      "Fermentação alcoólica",
+      "Maceração carbônica",
+      "Chaptalização"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual famosa sobremesa clássica russa de merengue crocante por fora e macio por dentro, coberta com chantilly e frutas frescas, foi criada na Australásia em homenagem à bailarina Anna Pavlova?",
+    "options": [
+      "Charlotte Russe",
+      "Pavlova",
+      "Kissel",
+      "Paskha"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual queijo suíço de montanha de massa cozida e prensada, elaborado com leite cru de vaca no cantão de Friburgo, é ingrediente essencial da autêntica fondue moitié-moitié ao lado do Gruyère?",
+    "options": [
+      "Emmental",
+      "Appenzeller",
+      "Vacherin Fribourgeois",
+      "Tête de Moine"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual região vinícola da França no vale do rio Ródano Setentrional é célebre por produzir alguns dos vinhos tintos mais longevos e tânicos do mundo exclusivamente a partir da uva Syrah em encostas de granito íngremes?",
+    "options": [
+      "Châteauneuf-du-Pape",
+      "Gigondas",
+      "Côte-Rôtie",
+      "Hermitage"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual emulsificante hidrocoloide natural, obtido por fermentação da bactéria Xanthomonas campestris, é amplamente utilizado na gastronomia modernista para conferir viscosidade e estabilizar emulsões a frio?",
+    "options": [
+      "Goma xantana",
+      "Alginato de sódio",
+      "Lecitina de soja",
+      "Metilcelulose"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual estilo de vinho doce húngaro é elaborado na região de Tokaj utilizando a adição controlada de cestos ('puttonyos') de uvas desidratadas por podridão nobre à base de vinho seco?",
+    "options": [
+      "Egri Bikavér",
+      "Tokaji Aszú",
+      "Somló Juhfark",
+      "Villányi Franc"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual corte nobre da culinária tradicional francesa consiste em um ensopado de lebre selvagem desossada, recheada com foie gras e trufas, com molho emulsionado com o próprio sangue e vinho tinto?",
+    "options": [
+      "Bœuf à la mode",
+      "Navarin d'agneau",
+      "Lièvre à la Royale",
+      "Civet de sanglier"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual composto orgânico responsável pela adstringência que 'amarra a boca' ao degustar um vinho tinto jovem ou uma fruta verde está presente nas cascas, sementes e engaços das uvas?",
+    "options": [
+      "Antocianinas",
+      "Polifenóis flavonoides",
+      "Resveratrol",
+      "Taninos"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual sobremesa imperial austríaca do século XIX é composta por um bolo denso de chocolate escuro recheado com fina camada de geleia de damasco e coberto com ganache brilhante de chocolate?",
+    "options": [
+      "Sacher-Torte",
+      "Linzer Torte",
+      "Esterházy Torte",
+      "Gugelhupf"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual clássico coquetel short drink oficial da IBA (International Bartenders Association) leva gim, vermute tinto doce e Campari em proporções rigorosamente iguais (1:1:1), decorado com meia rodela de laranja?",
+    "options": [
+      "Americano",
+      "Negroni",
+      "Manhattan",
+      "Boulevardier"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual peixe marinho venenoso da família Tetraodontidae exige anos de treinamento rigoroso e licença governamental concedida a mestres de Tóquio para ser servido cru com segurança sem a letal tetrodotoxina?",
+    "options": [
+      "Unagi",
+      "Tai",
+      "Fugu",
+      "Anago"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Gastronomia & Culinária",
+    "difficulty": 5,
+    "question": "Qual técnica de conservação artesanal consiste na salga a seco e prensagem prolongada das ovas inteiras de tainha fêmea (ou atum), secas ao sol até adquirir consistência firme e cor âmbar na Sardenha e Sicília?",
+    "options": [
+      "Mojama",
+      "Garum",
+      "Katsuobushi",
+      "Bottarga"
+    ],
+    "correctIndex": 3
+  }
+]

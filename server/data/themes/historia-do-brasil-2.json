@@ -1,0 +1,1442 @@
+[
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual moeda nacional foi introduzida em 1994 para controlar a hiperinflação no Brasil?",
+    "options": [
+      "Cruzeiro",
+      "Cruzado",
+      "Cruzado Novo",
+      "Real"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Em qual dia e mês é comemorada a Proclamação da Independência do Brasil?",
+    "options": [
+      "7 de setembro",
+      "15 de novembro",
+      "21 de abril",
+      "12 de outubro"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual aviador brasileiro é considerado o 'Pai da Aviação' após voar com o 14-Bis em Paris?",
+    "options": [
+      "Bartolomeu de Gusmão",
+      "Alberto Santos Dumont",
+      "Eduardo Gomes",
+      "Augusto Severo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual feriado nacional brasileiro em 21 de abril homenageia o mártir Tiradentes?",
+    "options": [
+      "Dia do Fico",
+      "Dia da Consciência Negra",
+      "Dia de Tiradentes",
+      "Dia da Bandeira"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual cidade brasileira foi planejada e inaugurada como a nova capital federal em 1960?",
+    "options": [
+      "Belo Horizonte",
+      "Goiânia",
+      "Palmas",
+      "Brasília"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual era a principal atividade econômica no litoral nordestino nos séculos XVI e XVII?",
+    "options": [
+      "Cultivo da cana-de-açúcar",
+      "Mineração de ouro",
+      "Plantação de café",
+      "Extração de látex"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual líder quilombola é o grande símbolo da resistência negra contra a escravidão no Quilombo dos Palmares?",
+    "options": [
+      "Aleijadinho",
+      "Zumbi dos Palmares",
+      "Chico Rei",
+      "Henrique Dias"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Em qual dia do mês de novembro é comemorada a Proclamação da República no Brasil?",
+    "options": [
+      "7 de novembro",
+      "1º de novembro",
+      "15 de novembro",
+      "20 de novembro"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual foi o imperador que governou o Brasil durante o Segundo Reinado por quase cinco décadas?",
+    "options": [
+      "Dom João VI",
+      "Dom Pedro I",
+      "Dom Miguel",
+      "Dom Pedro II"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual país colonizou as terras que hoje formam o Brasil a partir de 1500?",
+    "options": [
+      "Portugal",
+      "Espanha",
+      "Holanda",
+      "França"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual nome inicial foi dado pelos portugueses às terras brasileiras antes de chamarem de Terra de Santa Cruz?",
+    "options": [
+      "Ilha de Vera Cruz",
+      "Terra dos Papagaios",
+      "Terra Brasilis",
+      "Novo Mundo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual líder político chefiou o Brasil no período da 'Era Vargas' e suicidou-se em 1954?",
+    "options": [
+      "Juscelino Kubitschek",
+      "Getúlio Vargas",
+      "João Goulart",
+      "Jânio Quadros"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual estado brasileiro foi palco da Guerra dos Farrapos no século XIX?",
+    "options": [
+      "Santa Catarina",
+      "Paraná",
+      "Rio Grande do Sul",
+      "São Paulo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual presidente do Brasil sofreu impeachment em 1992 em meio a grandes manifestações dos caras-pintadas?",
+    "options": [
+      "Itamar Franco",
+      "José Sarney",
+      "Michel Temer",
+      "Fernando Collor de Mello"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual monumento histórico e religioso no alto do Corcovado foi inaugurado no Rio de Janeiro em 1931?",
+    "options": [
+      "Cristo Redentor",
+      "Catedral Metropolitana",
+      "Mosteiro de São Bento",
+      "Arcos da Lapa"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual grande evento cultural realizado em São Paulo em 1922 renovou a literatura e as artes plásticas brasileiras?",
+    "options": [
+      "Bienal de Arte",
+      "Semana de Arte Moderna",
+      "Feira Internacional",
+      "Festival da Canção"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual lei promulgada em 1871 libertou os filhos de mulheres escravizadas nascidos a partir daquela data?",
+    "options": [
+      "Lei Eusébio de Queirós",
+      "Lei dos Sexagenários",
+      "Lei do Ventre Livre",
+      "Lei Áurea"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual cidade brasileira foi a primeira capital do país até ser substituída pelo Rio de Janeiro em 1763?",
+    "options": [
+      "Recife",
+      "Olinda",
+      "Ouro Preto",
+      "Salvador"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual era o principal produto agrícola de exportação do Brasil durante o Vale do Paraíba e o Oeste Paulista no século XIX?",
+    "options": [
+      "Café",
+      "Borracha",
+      "Algodão",
+      "Cacau"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual marechal proclamou a República brasileira em 15 de novembro de 1889 e foi o primeiro presidente da República?",
+    "options": [
+      "Floriano Peixoto",
+      "Deodoro da Fonseca",
+      "Hermes da Fonseca",
+      "Castelo Branco"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual movimento liderado por estudantes e intelectuais em Minas Gerais no ano de 1789 conspirou contra a Coroa portuguesa?",
+    "options": [
+      "Conjuração Baiana",
+      "Revolução Pernambucana",
+      "Inconfidência Mineira",
+      "Guerra dos Emboabas"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Quem assumiu a presidência da República no Brasil em 1990 sendo o primeiro presidente eleito por voto direto após a Ditadura Militar?",
+    "options": [
+      "Ulysses Guimarães",
+      "Luiz Inácio Lula da Silva",
+      "Leonel Brizola",
+      "Fernando Collor de Mello"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual naturalista e padre espanhol atuou como catequista e é um dos fundadores da cidade de São Paulo em 1554?",
+    "options": [
+      "José de Anchieta",
+      "Manuel da Nóbrega",
+      "Antônio Vieira",
+      "Pero Vaz de Caminha"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 1,
+    "question": "Qual é o nome do hino oficial que homenageia a libertação e soberania do Brasil, composto por Francisco Manuel da Silva?",
+    "options": [
+      "Hino da Independência",
+      "Hino Nacional Brasileiro",
+      "Hino da Bandeira",
+      "Hino da Proclamação da República"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual tratado firmado entre Portugal e Espanha em 1494 dividiu o mundo a 370 léguas a oeste de Cabo Verde?",
+    "options": [
+      "Tratado de Utrecht",
+      "Tratado de Tordesilhas",
+      "Tratado de Madrid",
+      "Tratado de Badajós"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual foi o segundo presidente da República do Brasil, conhecido pela alcunha de 'Marechal de Ferro'?",
+    "options": [
+      "Deodoro da Fonseca",
+      "Prudente de Morais",
+      "Floriano Peixoto",
+      "Campos Sales"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual ciclo econômico da Amazônia viveu seu apogeu entre o final do século XIX e início do século XX gerando a riqueza de Manaus e Belém?",
+    "options": [
+      "Ciclo da Soja",
+      "Ciclo do Ouro",
+      "Ciclo da Pimenta",
+      "Ciclo da Borracha"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual grande conflito bélico na América do Sul opôs a Tríplice Aliança (Brasil, Argentina e Uruguai) ao governo de Solano López entre 1864 e 1870?",
+    "options": [
+      "Guerra do Paraguai",
+      "Guerra da Cisplatina",
+      "Guerra do Chaco",
+      "Guerra Grande"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual importante diplomata brasileiro chefiou o Ministério das Relações Exteriores e negociou pacificamente a definição dos limites territoriais do Brasil?",
+    "options": [
+      "Barão de Mauá",
+      "Barão do Rio Branco",
+      "Visconde do Rio Branco",
+      "Duque de Caxias"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Em que ano ocorreu o retorno formal de Dom João VI para Portugal, deixando seu filho Dom Pedro como príncipe regente no Brasil?",
+    "options": [
+      "1808",
+      "1815",
+      "1821",
+      "1822"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual lei promulgada em 1885 concedeu liberdade condicional aos escravizados com mais de 60 anos no Brasil?",
+    "options": [
+      "Lei Eusébio de Queirós",
+      "Lei do Ventre Livre",
+      "Lei Áurea",
+      "Lei dos Sexagenários (Saraiva-Cotegipe)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual cidade imperial da região serrana do Rio de Janeiro foi a residência de verão favorita da família de Dom Pedro II?",
+    "options": [
+      "Petrópolis",
+      "Teresópolis",
+      "Nova Friburgo",
+      "Paraty"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual líder revolucionário republicano pernambucano de 1817 e 1824 foi condenado e fuzilado no Recife?",
+    "options": [
+      "Joaquim Nabuco",
+      "Frei Caneca",
+      "Cipriano Barata",
+      "Manuel de Carvalho"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual foi o famoso episódio em que Dom Pedro declarou que permaneceria no Brasil em 9 de janeiro de 1822?",
+    "options": [
+      "Grito do Ipiranga",
+      "Golpe da Maioridade",
+      "Dia do Fico",
+      "Noite das Garrafadas"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual general e marechal brasileiro comandou o Exército na Guerra do Paraguai e é o patrono do Exército Brasileiro?",
+    "options": [
+      "General Osório",
+      "Marquês de Tamandaré",
+      "Marechal Deodoro",
+      "Duque de Caxias"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual revolta sertaneja no Ceará na década de 1910 foi fortemente influenciada pelo Padre Cícero Romão Batista?",
+    "options": [
+      "Sedição de Juazeiro",
+      "Guerra de Canudos",
+      "Guerra do Contestado",
+      "Cangaço"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual importante industrial e banqueiro do século XIX foi pioneiro na construção de ferrovias, estaleiros e iluminação a gás no Brasil?",
+    "options": [
+      "Barão de Penedo",
+      "Barão de Mauá (Irineu Evangelista de Sousa)",
+      "Conde d'Eu",
+      "Barão de Cotegipe"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual presidente civil do Brasil governou entre 1956 e 1961 sob o lema 'Cinquenta anos de progresso em cinco de governo'?",
+    "options": [
+      "Jânio Quadros",
+      "Eurico Gaspar Dutra",
+      "Juscelino Kubitschek",
+      "Castelo Branco"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual presidente do Brasil adotou uma vassoura como símbolo de campanha eleitoral em 1960 prometendo varrer a corrupção?",
+    "options": [
+      "Getúlio Vargas",
+      "Juscelino Kubitschek",
+      "Carlos Lacerda",
+      "Jânio Quadros"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual imperatriz consorte do Brasil, esposa austríaca de Dom Pedro I, desempenhou papel fundamental na decisão pela Independência em 1822?",
+    "options": [
+      "Maria Leopoldina da Áustria",
+      "Teresa Cristina de Bourbon-Duas Sicílias",
+      "Amélia de Leuchtenberg",
+      "Carlota Joaquina"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual foi o primeiro estado brasileiro a abolir formalmente a escravidão em seu território em 1884, quatro anos antes da Lei Áurea?",
+    "options": [
+      "Bahia",
+      "Ceará",
+      "Amazonas",
+      "Rio Grande do Sul"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual importante expedição fluvial e terrestre dos séculos XVII e XVIII desbravou o interior brasileiro em busca de índios e ouro?",
+    "options": [
+      "Entradas",
+      "Monções",
+      "Bandeiras",
+      "Sesmarías"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual política cambial e de valorização do café foi acordada entre os governadores de São Paulo, Minas Gerais e Rio de Janeiro em 1906?",
+    "options": [
+      "Plano Trienal",
+      "Funding Loan",
+      "Encilhamento",
+      "Convênio de Taubaté"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual líder tenentista paulista liderou a Revolta Paulista de 1924 ocupando a capital por mais de vinte dias?",
+    "options": [
+      "General Isidoro Dias Lopes",
+      "Juarez Távora",
+      "Eduardo Gomes",
+      "Siqueira Campos"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual conflito diplomático entre Brasil e França no início da década de 1960 girou em torno dos direitos de pesca na plataforma continental?",
+    "options": [
+      "Guerra da Sardinha",
+      "Guerra da Lagosta",
+      "Crise do Bacalhau",
+      "Questão do Amapá"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual constituinte republicana instituiu o voto feminino no Brasil em âmbito nacional no ano de 1934?",
+    "options": [
+      "Constituição de 1891",
+      "Constituição de 1937",
+      "Constituição de 1934",
+      "Constituição de 1946"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual foi o partido político de caráter integralista e inspiração fascista fundado por Plínio Salgado em 1932?",
+    "options": [
+      "Aliança Nacional Libertadora",
+      "União Democrática Nacional",
+      "Partido Comunista Brasileiro",
+      "Ação Integralista Brasileira"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 2,
+    "question": "Qual marechal foi o primeiro presidente da ditadura militar brasileira instalado pelo golpe de 1964?",
+    "options": [
+      "Humberto de Alencar Castelo Branco",
+      "Arthur da Costa e Silva",
+      "Emílio Garrastazu Médici",
+      "Ernesto Geisel"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual revolta militar e popular de 1837 em Salvador tinha caráter separatista republicano e foi liderada por Francisco Sabino?",
+    "options": [
+      "Sabinada",
+      "Balaiada",
+      "Cabanagem",
+      "Revolta dos Malês"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual grande revolta popular ocorrida na província do Grão-Pará (1835-1840) tomou Belém e teve como líderes Eduardo Angelim e os irmãos Vinagre?",
+    "options": [
+      "Balaiada",
+      "Cabanagem",
+      "Sabinada",
+      "Farroupilha"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual revolta popular e de vaqueiros no Maranhão (1838-1841) foi liderada pelo fabricante de cestos Manuel dos Anjos Ferreira e pelo vaqueiro Cara Preta?",
+    "options": [
+      "Cabanagem",
+      "Praieira",
+      "Balaiada",
+      "Sabinada"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual documento legal assinado pela princesa Isabel em 1888 extinguiu definitivamente a escravidão no território brasileiro?",
+    "options": [
+      "Lei do Ventre Livre",
+      "Lei dos Sexagenários",
+      "Lei Eusébio de Queirós",
+      "Lei Áurea"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual foi o levante de escravizados africanos muçulmanos ocorrido em Salvador no ano de 1835 durante o Ramadã?",
+    "options": [
+      "Revolta dos Malês",
+      "Conjuração Baiana",
+      "Quilombo do Buraco do Tatu",
+      "Revolta dos Búzios"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual conde e nobre europeu foi casado com a princesa Isabel e atuou como comandante das forças brasileiras na fase final da Guerra do Paraguai?",
+    "options": [
+      "Príncipe de Joinville",
+      "Conde d'Eu (Gastão de Orléans)",
+      "Duque de Saxe",
+      "Príncipe de Ligne"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual era o nome do imposto de 20% cobrado pela Coroa portuguesa sobre todo o ouro extraído no Brasil colonial?",
+    "options": [
+      "Derrama",
+      "Finta",
+      "Quinto",
+      "Capitação"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual medida fiscal extrema da Coroa portuguesa para cobrar os atrasos do imposto do ouro causou a revolta dos inconfidentes em 1789?",
+    "options": [
+      "Quinto",
+      "Capitação",
+      "Finta",
+      "Derrama"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual presidente da República do Brasil implementou o plano de metas econômicas '50 anos em 5' e atraiu a indústria automobilística multinacional?",
+    "options": [
+      "Juscelino Kubitschek",
+      "Getúlio Vargas",
+      "Eurico Gaspar Dutra",
+      "João Goulart"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual ministro da Fazenda da República Velha executou a política financeira expansionista conhecida como 'Encilhamento' que causou grande especulação?",
+    "options": [
+      "Joaquim Murtinho",
+      "Rui Barbosa",
+      "Campos Sales",
+      "Rodrigues Alves"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual foi a guerra de resistência camponesa no sul do Brasil (1912-1916) motivada pela desapropriação de terras pela ferrovia Brazil Railway Company?",
+    "options": [
+      "Guerra de Canudos",
+      "Coluna Prestes",
+      "Guerra do Contestado",
+      "Revolta de Princesa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual movimento guerrilheiro no sertão nordestino foi liderado por Virgulino Ferreira da Silva entre as décadas de 1920 e 1930?",
+    "options": [
+      "Coronelismo",
+      "Messianismo",
+      "Tenentismo",
+      "Cangaço"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual conferência diplomática e tratado de 1825 estabeleceu o reconhecimento formal da independência do Brasil por Portugal mediante indenização financeira?",
+    "options": [
+      "Tratado do Rio de Janeiro",
+      "Tratado de Lisboa",
+      "Tratado de Paz e Aliança",
+      "Pacto de Londres"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual jurista e político paulista presidiu a Assembleia Nacional Constituinte de 1987-1988 e era conhecido popularmente como o 'Senhor Diretas'?",
+    "options": [
+      "Tancredo Neves",
+      "Ulysses Guimarães",
+      "Mário Covas",
+      "Franco Montoro"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual almirante negro liderou a Revolta da Chibata em 1910 contra os castigos corporais na Marinha do Brasil?",
+    "options": [
+      "Francisco José do Nascimento",
+      "Henrique Dias",
+      "João Cândido Felisberto",
+      "Marcílio Dias"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual foi a primeira colônia militar francesa estabelecida no atual estado do Maranhão entre 1612 e 1615?",
+    "options": [
+      "França Antártica",
+      "França Oriental",
+      "França Guianense",
+      "França Equinocial"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual célebre orador abolicionista e diplomata pernambucano fundou a Sociedade Brasileira Contra a Escravidão e escreveu 'O Abolicionismo' em 1883?",
+    "options": [
+      "Joaquim Nabuco",
+      "José do Patrocínio",
+      "André Rebouças",
+      "Luís Gama"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual jornalista e advogado negro foi pioneiro no abolicionismo em São Paulo, conseguindo a alforria jurídica de mais de 500 escravizados?",
+    "options": [
+      "André Rebouças",
+      "Luís Gama",
+      "José do Patrocínio",
+      "Cruz e Sousa"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual tratado internacional assinado em 1903 entre Brasil e Bolívia anexou o território do Acre ao domínio brasileiro?",
+    "options": [
+      "Tratado de Ayacucho",
+      "Tratado de Roboré",
+      "Tratado de Petrópolis",
+      "Tratado de Limites"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual constituinte republicana estabeleceu o voto obrigatório e secreto, o salário mínimo e a Justiça do Trabalho no Brasil?",
+    "options": [
+      "Constituição de 1891",
+      "Constituição de 1937",
+      "Constituição de 1946",
+      "Constituição de 1934"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual era o nome da empresa pública criada por Getúlio Vargas em 1953 com a aprovação da campanha 'O Petróleo é Nosso'?",
+    "options": [
+      "Petrobras",
+      "Vale do Rio Doce",
+      "Eletrobras",
+      "CSN"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual presidente brasileiro enfrentou a grave crise política decorrente do atentado da Rua Tonelero contra Carlos Lacerda em 1954, que culminou em seu suicídio?",
+    "options": [
+      "Juscelino Kubitschek",
+      "Getúlio Vargas",
+      "Carlos Lacerda",
+      "Café Filho"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual revolta militar ocorrida em 1922 na praia de Copacabana marcou o nascimento oficial do movimento tenentista?",
+    "options": [
+      "Revolta Paulista",
+      "Revolta da Armada",
+      "Os 18 do Forte de Copacabana",
+      "Revolta da Chibata"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 3,
+    "question": "Qual importante líder da Confederação do Equador e jornalista redigia o jornal radical 'Sentinela da Liberdade'?",
+    "options": [
+      "Bento Gonçalves",
+      "Frei Caneca",
+      "Gomes Freire",
+      "Cipriano Barata"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual foi o tratado assinado em 1777 que anulou grande parte do Tratado de Madrid e devolveu a Colônia do Sacramento à Espanha em troca de Santa Catarina?",
+    "options": [
+      "Tratado de Santo Ildefonso",
+      "Tratado de El Pardo",
+      "Tratado de Badajoz",
+      "Tratado de Utrecht"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual importante líder sertanejo e místico fundou o arraial de Belo Monte às margens do rio Vaza-Barris na Bahia no fim do século XIX?",
+    "options": [
+      "Padre Cícero",
+      "Antônio Conselheiro",
+      "Beato Lourenço",
+      "Monge José Maria"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual general e marechal chefiou a Força Expedicionária Brasileira (FEB) nos combates da Segunda Guerra Mundial na Itália?",
+    "options": [
+      "Eurico Gaspar Dutra",
+      "Mascarenhas de Morais",
+      "Cordeiro de Farias",
+      "Zenóbio da Costa"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual foi o estopim da crise que gerou a abdicação de Dom Pedro I, marcada por confrontos entre portugueses e brasileiros no Rio de Janeiro em março de 1831?",
+    "options": [
+      "Golpe da Maioridade",
+      "Noite da Agonia",
+      "Noite das Garrafadas",
+      "Revolução Liberal"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual foi a importante expedição científica e artística francesa que chegou ao Brasil em 1816 incluindo Jean-Baptiste Debret e Grandjean de Montigny?",
+    "options": [
+      "Missão Cruls",
+      "Missão Langsdorff",
+      "Missão Rondon",
+      "Missão Artística Francesa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual marechal do exército brasileiro liderou a pacificação de várias revoltas regenciais como a Balaiada e a Farroupilha antes de chefiar as forças no Paraguai?",
+    "options": [
+      "Duque de Caxias",
+      "General Osório",
+      "Conde de Porto Alegre",
+      "Barão de Cerro Largo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual guerreiro indígena potiguara chefiou as forças nativas na expulsão dos holandeses nas Batalhas dos Guararapes?",
+    "options": [
+      "Arariboia",
+      "Filipe Camarão",
+      "Tibiriçá",
+      "Cunhambebe"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual primeiro-ministro do Império e diplomata liderou a aprovação da Lei do Ventre Livre no Parlamento brasileiro em 1871?",
+    "options": [
+      "Marquês de Paraná",
+      "Visconde de Itaboraí",
+      "Visconde do Rio Branco (José Maria da Silva Paranhos)",
+      "Duque de Caxias"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual militar é considerado o patrono da Cavalaria do Exército Brasileiro por sua bravura na Guerra do Paraguai?",
+    "options": [
+      "Marquês de Tamandaré",
+      "Almirante Barroso",
+      "Duque de Caxias",
+      "Manuel Luís Osório (Marquês do Herval)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual lei promulgada em 1850 no Segundo Reinado estabeleceu que as terras públicas só poderiam ser adquiridas por compra e não mais por posse ou doação de sesmarias?",
+    "options": [
+      "Lei de Terras (Lei nº 601)",
+      "Lei de Sesmarias",
+      "Lei dos Posseiros",
+      "Lei Agrária Imperial"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual foi o grupo de quatro jovens mortos em São Paulo em maio de 1932 cujas iniciais batizaram o movimento civil revolucionário paulista?",
+    "options": [
+      "ALN",
+      "MMDC",
+      "CPOR",
+      "MR-8"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual importante líder comunista brasileiro liderou a Intentona Comunista de 1935 pela Aliança Nacional Libertadora (ANL)?",
+    "options": [
+      "Carlos Marighella",
+      "Aparício Torelly",
+      "Luís Carlos Prestes",
+      "Maurício Grabois"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual foi o arranjo institucional de exceção outorgado em 1937 que inaugurou o regime autoritário do Estado Novo de Vargas?",
+    "options": [
+      "Constituição da Mandioca",
+      "Carta Cidadã",
+      "Ato Institucional nº 1",
+      "Constituição Polaca de 1937"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual líder político da UDN e jornalista promoveu ferrenha oposição golpista a Getúlio Vargas e Juscelino Kubitschek pelo jornal 'Tribuna da Imprensa'?",
+    "options": [
+      "Carlos Lacerda",
+      "Tenório Cavalcanti",
+      "Gustavo Capanema",
+      "Armando de Sales Oliveira"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual foi a emenda constitucional rejeitada pela Câmara dos Deputados em 1984 que propunha a volta imediata das eleições diretas para a presidência?",
+    "options": [
+      "Emenda Afonso Arinos",
+      "Emenda Dante de Oliveira",
+      "Emenda Calmon",
+      "Emenda Passos Porto"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual general-presidente da ditadura militar governou durante o auge do chamado 'Milagre Econômico' e da repressão aos movimentos de esquerda armada?",
+    "options": [
+      "Castelo Branco",
+      "Costa e Silva",
+      "Emílio Garrastazu Médici",
+      "Ernesto Geisel"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual líder seringueiro e ambientalista acreano de projeção mundial foi assassinado em Xapuri em dezembro de 1988 por fazendeiros locais?",
+    "options": [
+      "Wilson Pinheiro",
+      "Dorcelina Folador",
+      "Margarida Maria Alves",
+      "Chico Mendes"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual foi a crise política de novembro de 1955 em que o general Henrique Lott deflagrou um 'contragolpe preventivo' para garantir a posse de qual presidente eleito?",
+    "options": [
+      "Juscelino Kubitschek",
+      "Jânio Quadros",
+      "Getúlio Vargas",
+      "João Goulart"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual político gaúcho e cunhado de João Goulart liderou a histórica 'Campanha da Legalidade' em 1961 para assegurar a posse presidencial?",
+    "options": [
+      "Tancredo Neves",
+      "Leonel Brizola",
+      "Paulo Brossard",
+      "Pedro Simon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual ato institucional baixado em dezembro de 1968 suspendeu o habeas corpus para crimes políticos e fechou o Congresso por tempo indeterminado?",
+    "options": [
+      "AI-1",
+      "AI-2",
+      "AI-5",
+      "AI-4"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual ministro da Economia do governo Fernando Collor aplicou o confisco de cadernetas de poupança em março de 1990?",
+    "options": [
+      "Marcílio Marques Moreira",
+      "Dilson Funaro",
+      "Bresser-Pereira",
+      "Zélia Cardoso de Mello"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual historiador e sociólogo brasileiro publicou a célebre obra 'Raízes do Brasil' em 1936 introduzindo o conceito de 'homem cordial'?",
+    "options": [
+      "Sérgio Buarque de Holanda",
+      "Gilberto Freyre",
+      "Caio Prado Júnior",
+      "Raymundo Faoro"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual bispo do Rio de Janeiro presidiu o Tribunal da Inconfidência e foi o principal confessor dos conjurados mineiros?",
+    "options": [
+      "Dom Frei José da Santíssima Trindade",
+      "Dom José Joaquim Justiniano Mascarenhas Castello Branco",
+      "Dom Viçoso",
+      "Dom Azeredo Coutinho"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 4,
+    "question": "Qual jurista brasileiro redigiu a primeira lei contra a discriminação racial no Brasil em 1951?",
+    "options": [
+      "Luís Gama",
+      "Joaquim Nabuco",
+      "Afonso Arinos de Melo Franco",
+      "Rui Barbosa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual foi a primeira tentativa de invasão holandesa no Brasil colonial, ocorrida em 1624 antes da conquista de Pernambuco, com a tomada provisória de qual capital?",
+    "options": [
+      "Salvador",
+      "Olinda",
+      "Recife",
+      "Rio de Janeiro"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual governador-geral do Brasil instituiu as câmaras municipais e foi sucedido por Duarte da Costa em 1553?",
+    "options": [
+      "Mem de Sá",
+      "Tomé de Sousa",
+      "Estácio de Sá",
+      "Lourenço da Veiga"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual importante chefe temiminó aliou-se aos portugueses liderados por Estácio de Sá para expulsar os franceses da Guanabara e fundou a vila de Niterói?",
+    "options": [
+      "Tibiriçá",
+      "Cunhambebe",
+      "Arariboia (Martim Afonso)",
+      "Aimberê"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual bandeirante paulista destruiu o célebre Quilombo dos Palmares e a cidadela do Macaco em 1694 a serviço do governo colonial de Pernambuco?",
+    "options": [
+      "Bartolomeu Bueno da Silva",
+      "Borba Gato",
+      "Manuel Preto",
+      "Domingos Jorge Velho"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual capitania hereditária colonial foi a única a prosperar intensamente no século XVI ao lado de Pernambuco graças à cana-de-açúcar?",
+    "options": [
+      "São Vicente",
+      "Ilhéus",
+      "Porto Seguro",
+      "Espírito Santo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual importante diplomata luso-brasileiro atuou na corte de Dom João VI e foi o principal redator do Tratado de Madrid de 1750 baseando-se no 'uti possidetis'?",
+    "options": [
+      "Marquês de Pombal",
+      "Alexandre de Gusmão",
+      "Rodrigo de Sousa Coutinho",
+      "Conde de Galveias"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual poeta e magistrado inconfidente mineiro escreveu as famosas 'Cartas Chilenas' satirizando o governador Luís da Cunha Meneses sob o pseudônimo Critilo?",
+    "options": [
+      "Cláudio Manuel da Costa",
+      "Alvarenga Peixoto",
+      "Tomás Antônio Gonzaga",
+      "Silva Alvarenga"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual jurista e filósofo baiano liderou a fundação do Instituto da Ordem dos Advogados do Brasil (IOAB) no século XIX e foi um dos arquitetos institucionais do Segundo Reinado?",
+    "options": [
+      "Nabuco de Araújo",
+      "Zacarias de Góis",
+      "José Bonifácio de Andrada",
+      "Francisco Gê Acaiaba de Montezuma (Visconde de Jequitinhonha)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual foi a violenta revolta colonial ocorrida no Maranhão em 1684 contra o monopólio mercantil da Companhia de Comércio e a atuação dos jesuítas?",
+    "options": [
+      "Revolta de Beckman",
+      "Guerra dos Emboabas",
+      "Revolta de Filipe dos Santos",
+      "Guerra dos Mascates"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual célebre capitão e cartógrafo português fundou a cidade do Rio de Janeiro em 1565 e morreu em combate contra os tamoios e franceses?",
+    "options": [
+      "Mem de Sá",
+      "Estácio de Sá",
+      "Nicolau Durand",
+      "Salvador Correia de Sá"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual filósofo, cientista e patriarca da Independência do Brasil chefiou o ministério inicial de Dom Pedro I e foi tutor de Dom Pedro II?",
+    "options": [
+      "Diogo Feijó",
+      "Evaristo da Veiga",
+      "José Bonifácio de Andrada e Silva",
+      "Hipólito da Costa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual coronel baiano e líder da Guarda Nacional liderou a insurreição armada contra o governo estadual na célebre Revolta de Princesa na Paraíba em 1930?",
+    "options": [
+      "Horácio de Matos",
+      "Chico Heráclio",
+      "Franklin Sampaio",
+      "José Pereira Lima"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual importante levante militar tenentista ocorreu no Rio Grande do Sul e Paraná em 1924 dando origem à famosa Coluna Prestes?",
+    "options": [
+      "Levante de Santo Ângelo (liderado por Prestes)",
+      "Revolta da Chibata",
+      "Revolta dos 18 do Forte",
+      "Insurreição de Porto Alegre"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual general e político imperial foi o mentor da criação da Guarda Nacional em 1831 durante a Regência Trina Provisória?",
+    "options": [
+      "Duque de Caxias",
+      "Padre Diogo Antônio Feijó",
+      "Marquês de Paraná",
+      "Evaristo da Veiga"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual militar português comandou a esquadra da Companhia Geral de Comércio que bloqueou navalmente o Recife em 1653-1654, forçando a rendição holandesa?",
+    "options": [
+      "Francisco Barreto de Meneses",
+      "João Fernandes Vieira",
+      "Pedro Jacques de Magalhães",
+      "Antônio Dias Cardoso"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual foi a confederação de tribos tupis do litoral paulista e fluminense formada no século XVI para combater a escravização imposta pelos colonizadores de São Vicente?",
+    "options": [
+      "Confederação dos Cariris",
+      "Confederação dos Goitacás",
+      "Guerra dos Timbiras",
+      "Confederação dos Tamoios"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual documento econômico da ditadura militar em 1974 estabeleceu grandes projetos de substituição de importações e energia nuclear sob Geisel?",
+    "options": [
+      "II Plano Nacional de Desenvolvimento (II PND)",
+      "PAEG",
+      "Plano Trienal",
+      "I PND"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual bispo católico e arcebispo de Olinda e Recife foi figura de destaque mundial na defesa dos direitos humanos durante a ditadura militar e indicado várias vezes ao Nobel da Paz?",
+    "options": [
+      "Dom Paulo Evaristo Arns",
+      "Dom Hélder Câmara",
+      "Dom Pedro Casaldáliga",
+      "Dom Waldir Calheiros"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual célebre antropólogo, educador e ensaísta brasileiro foi chefe da Casa Civil de João Goulart e idealizou a Universidade de Brasília (UnB)?",
+    "options": [
+      "Celso Furtado",
+      "Florestan Fernandes",
+      "Darcy Ribeiro",
+      "Gilberto Freyre"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual militar comandou vitoriosamente a esquadra brasileira na Batalha Naval do Riachuelo em 1865 a bordo da fragata Amazonas?",
+    "options": [
+      "Marquês de Tamandaré",
+      "Marcílio Dias",
+      "Almirante Cochrane",
+      "Almirante Barroso (Francisco Manuel Barroso da Silva)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual padre jesuíta escreveu o tratado 'Cultura e Opulência do Brasil por suas Drogas e Minas' em 1711, apreendido pela Coroa?",
+    "options": [
+      "Antonil (João Antônio Andreoni)",
+      "Antônio Vieira",
+      "José de Anchieta",
+      "Manuel da Nóbrega"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual médico sanitarista realizou a erradicação da febre amarela e da varíola no Rio de Janeiro na reforma urbana de Pereira Passos?",
+    "options": [
+      "Adolfo Lutz",
+      "Oswaldo Cruz",
+      "Carlos Chagas",
+      "Vital Brazil"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual diplomata brasileiro presidiu a sessão especial inaugural da Assembleia Geral da ONU em 1947 que aprovou a Partilha da Palestina?",
+    "options": [
+      "Raul Fernandes",
+      "Afonso Arinos",
+      "Oswaldo Aranha",
+      "San Tiago Dantas"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História do Brasil",
+    "difficulty": 5,
+    "question": "Qual importante líder da resistência armada e fundador da Ação Libertadora Nacional (ALN) foi emboscado e morto na Alameda Casa Branca em São Paulo em 1969?",
+    "options": [
+      "Carlos Lamarca",
+      "Joaquim Câmara Ferreira",
+      "Mário Alves",
+      "Carlos Marighella"
+    ],
+    "correctIndex": 3
+  }
+]

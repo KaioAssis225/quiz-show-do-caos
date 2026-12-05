@@ -1,0 +1,1322 @@
+[
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Qual filme de James Cameron lançado em 1997 conta a trágica história de amor entre Jack e Rose em um navio transatlântico?",
+    "options": [
+      "Titanic",
+      "Avatar",
+      "O Exterminador do Futuro",
+      "Poseidon"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Qual arqueólogo aventureiro usa chapéu fedora e chicote nos filmes criados por George Lucas e Steven Spielberg?",
+    "options": [
+      "Lara Croft",
+      "Indiana Jones",
+      "Allan Quatermain",
+      "Han Solo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Na animação 'O Rei Leão' da Disney, qual filhote de leão precisa recuperar seu trono após a morte de Mufasa?",
+    "options": [
+      "Scar",
+      "Timão",
+      "Simba",
+      "Kovu"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Qual super-herói bilionário veste uma armadura de alta tecnologia vermelha e dourada no Universo Cinematográfico Marvel?",
+    "options": [
+      "Capitão América",
+      "Thor",
+      "Gavião Arqueiro",
+      "Homem de Ferro (Tony Stark)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Em 'Star Wars: O Império Contra-Ataca', qual revelação chocante Darth Vader faz para Luke Skywalker?",
+    "options": [
+      "Ele revela que é o pai de Luke",
+      "Ele revela que é o irmão de Obi-Wan",
+      "Ele revela que construiu o R2-D2",
+      "Ele revela que treinou o Mestre Yoda"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Qual filme clássico de ficção científica mostra Marty McFly viajando no tempo em um carro DeLorean?",
+    "options": [
+      "O Exterminador do Futuro",
+      "De Volta para o Futuro",
+      "E.T. - O Extraterrestre",
+      "Blade Runner"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Qual ogro verde rabugento vive em um pântano ao lado de um Burro falante nas animações da DreamWorks?",
+    "options": [
+      "Sulley",
+      "Hulk",
+      "Shrek",
+      "Megamente"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Na animação 'Toy Story' (1995), qual boneco astronauta acredita que é um verdadeiro patrulheiro espacial?",
+    "options": [
+      "Woody",
+      "Sr. Cabeça de Batata",
+      "Slinky",
+      "Buzz Lightyear"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Qual filme de dinossauros dirigido por Steven Spielberg em 1993 foi baseado no livro de Michael Crichton?",
+    "options": [
+      "Jurassic Park: O Parque dos Dinossauros",
+      "Godzilla",
+      "King Kong",
+      "Viagem ao Centro da Terra"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Em 'Harry Potter e a Pedra Filosofal', em qual escola de magia o jovem bruxo começa seus estudos?",
+    "options": [
+      "Beauxbatons",
+      "Hogwarts",
+      "Durmstrang",
+      "Ilvermorny"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Qual comédia clássica de Natal mostra um menino esquecido pela família em casa enfrentando dois ladrões trapalhões?",
+    "options": [
+      "O Grinch",
+      "Um Duende em Nova York",
+      "Esqueceram de Mim",
+      "Papai Noel às Avessas"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Na animação 'Procurando Nemo', qual espécie de peixe marinho são os personagens Marlin e Nemo?",
+    "options": [
+      "Cirurgião-patela (Blue Tang)",
+      "Peixe-anjo",
+      "Peixe-dourado",
+      "Peixe-palhaço"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Qual super-herói aracnídeo de Nova York foi picado por uma aranha geneticamente modificada e aprendeu que 'com grandes poderes vêm grandes responsabilidades'?",
+    "options": [
+      "Homem-Aranha (Peter Parker)",
+      "Batman",
+      "Demolidor",
+      "Homem-Formiga"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Qual clássico filme de terror de Steven Spielberg sobre um grande tubarão branco aterrorizou banhistas em 1975?",
+    "options": [
+      "Piranha",
+      "Tubarão (Jaws)",
+      "Do Fundo do Mar",
+      "Megatubarão"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Qual cineasta e ator icônico do cinema mudo interpretou o inesquecível personagem 'O Vagabundo' (Carlitos)?",
+    "options": [
+      "Buster Keaton",
+      "Harold Lloyd",
+      "Charlie Chaplin",
+      "Stan Laurel"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Qual filme musical da Disney traz as canções inesquecíveis 'Let It Go' e 'Você Quer Brincar na Neve?'?",
+    "options": [
+      "Enrolados",
+      "Moana",
+      "A Bela e a Fera",
+      "Frozen: Uma Aventura Congelante"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Em 'Matrix' (1999), qual pílula Neo escolhe tomar oferecida por Morpheus para conhecer a verdade do mundo real?",
+    "options": [
+      "A pílula vermelha",
+      "A pílula azul",
+      "A pílula verde",
+      "A pílula dourada"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Qual é o nome do icônico justiceiro mascarado de Gotham City que combate o crime sem superpoderes?",
+    "options": [
+      "Superman",
+      "Batman (Bruce Wayne)",
+      "Flash",
+      "Aquaman"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Qual clássico conto de fadas da Disney mostra uma jovem que perde seu sapatinho de cristal ao fugir à meia-noite?",
+    "options": [
+      "Branca de Neve",
+      "A Bela Adormecida",
+      "Cinderela",
+      "Rapunzel"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Qual cineasta norte-americano dirigiu clássicos como 'Pulp Fiction', 'Kill Bill' e 'Bastardos Inglórios'?",
+    "options": [
+      "Martin Scorsese",
+      "Christopher Nolan",
+      "David Fincher",
+      "Quentin Tarantino"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Em 'O Senhor dos Anéis', qual criatura corrompida pelo Um Anel vivia chamando o anel de 'meu precioso'?",
+    "options": [
+      "Gollum (Sméagol)",
+      "Bilbo Bolseiro",
+      "Saruman",
+      "Gríma"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 1,
+    "question": "Qual filme de ação de 1988 estrelado por Bruce Willis mostra o policial John McClane enfrentando terroristas no prédio Nakatomi Plaza?",
+    "options": [
+      "Máquina Mortífera",
+      "Duro de Matar (Die Hard)",
+      "Comando para Matar",
+      "O Exterminador do Futuro"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Qual drama coreano de 2019 dirigido por Bong Joon-ho se tornou o primeiro filme em língua não-inglesa a vencer o Oscar de Melhor Filme?",
+    "options": [
+      "Roma",
+      "A Vida é Bela",
+      "Parasita",
+      "Cidade de Deus"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Qual filme brasileiro de 2002 dirigido por Fernando Meirelles e Kátia Lund recebeu quatro indicações ao Oscar?",
+    "options": [
+      "Central do Brasil",
+      "Tropa de Elite",
+      "O Que É Isso, Companheiro?",
+      "Cidade de Deus"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Qual ator interpretou o icônico Capitão Jack Sparrow na franquia cinematográfica 'Piratas do Caribe'?",
+    "options": [
+      "Johnny Depp",
+      "Orlando Bloom",
+      "Geoffrey Rush",
+      "Javier Bardem"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Em 'O Silêncio dos Inocentes' (1991), qual brilhante psiquiatra e canibal é interpretado por Anthony Hopkins?",
+    "options": [
+      "Norman Bates",
+      "Dr. Hannibal Lecter",
+      "John Kramer",
+      "Jack Torrance"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Qual atriz brasileira foi indicada ao Oscar de Melhor Atriz em 1999 por sua comovente atuação em 'Central do Brasil'?",
+    "options": [
+      "Glória Pires",
+      "Sônia Braga",
+      "Fernanda Montenegro",
+      "Regina Casé"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Em 'O Cavaleiro das Trevas' (2008), qual ator faleceu antes da estreia e recebeu um Oscar póstumo por sua atuação lendária como Coringa?",
+    "options": [
+      "Joaquin Phoenix",
+      "Jack Nicholson",
+      "Jared Leto",
+      "Heath Ledger"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Em 'O Poderoso Chefão' (1972), qual grande ator viveu o patriarca Don Vito Corleone?",
+    "options": [
+      "Marlon Brando",
+      "Al Pacino",
+      "Robert De Niro",
+      "James Caan"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Qual famoso filme de terror de Stanley Kubrick é baseado em uma obra de Stephen King e se passa no Hotel Overlook?",
+    "options": [
+      "Carrie, a Estranha",
+      "O Iluminado (The Shining)",
+      "It: A Coisa",
+      "Cemitério Maldito"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Em 'Forrest Gump' (1994), Forrest compara a vida a qual objeto doce?",
+    "options": [
+      "Um pote de sorvete",
+      "Uma fatia de torta",
+      "Uma caixa de chocolates",
+      "Um cesto de maçãs"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Qual filme de ficção científica de Christopher Nolan aborda viagens espaciais através de buracos de minhoca em busca de um novo planeta habitável?",
+    "options": [
+      "A Origem",
+      "Tenet",
+      "Perdido em Marte",
+      "Interestelar"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Qual cineasta britânico dirigiu clássicos do suspense como 'Psicose', 'Um Corpo Que Cai' e 'Janela Indiscreta'?",
+    "options": [
+      "Alfred Hitchcock",
+      "Stanley Kubrick",
+      "Billy Wilder",
+      "Roman Polanski"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Qual diretor é famoso pela estética simétrica, paleta de cores pastéis e dirigiu 'O Grande Hotel Budapeste'?",
+    "options": [
+      "Tim Burton",
+      "Wes Anderson",
+      "Paul Thomas Anderson",
+      "Guillermo del Toro"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "No filme 'Clube da Luta' (1999), qual é a primeira e mais importante regra do Clube da Luta?",
+    "options": [
+      "Apenas dois lutam por vez",
+      "Sem sapatos nem camisas",
+      "Você não fala sobre o Clube da Luta",
+      "Se alguém gritar para, a luta acaba"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Qual filme musical de 2016 estrelado por Emma Stone e Ryan Gosling venceu seis estatuetas do Oscar?",
+    "options": [
+      "Os Miseráveis",
+      "Moulin Rouge!",
+      "O Rei do Show",
+      "La La Land: Cantando Estações"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Em 'Tropa de Elite' (2007), qual ator interpretou o capitão Roberto Nascimento do BOPE?",
+    "options": [
+      "Wagner Moura",
+      "Caio Junqueira",
+      "André Ramiro",
+      "Milhem Cortaz"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Qual criatura mitológica meio-homem e meio-leão faz charadas no Egito antigo e em diversas adaptações cinematográficas?",
+    "options": [
+      "Minotauro",
+      "Esfinge",
+      "Centauro",
+      "Quimera"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Em 'Mad Max: Estrada da Fúria' (2015), qual atriz sul-africana interpretou a destemida Imperatriz Furiosa?",
+    "options": [
+      "Anya Taylor-Joy",
+      "Cate Blanchett",
+      "Charlize Theron",
+      "Nicole Kidman"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Qual franquia de ação é estrelada por Keanu Reeves no papel de um assassino lendário aposentado que busca vingança pelo seu cachorro?",
+    "options": [
+      "Busca Implacável",
+      "Identidade Bourne",
+      "O Protetor",
+      "John Wick"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Qual clássico do faroeste italiano de Sergio Leone reuniu 'O Bom, o Mau e o Feio' estrelado por Clint Eastwood?",
+    "options": [
+      "Três Homens em Conflito",
+      "Por um Punhado de Dólares",
+      "Por Uns Dólares a Mais",
+      "Era uma Vez no Oeste"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Qual filme de Steven Spielberg de 1993, filmado em preto e branco, conta a história real de um industrial que salvou mais de mil judeus no Holocausto?",
+    "options": [
+      "O Pianista",
+      "A Lista de Schindler",
+      "A Vida é Bela",
+      "O Menino do Pijama Listrado"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Em 'Pantera Negra' (2018), qual é o metal fictício ultrarresistente e fonte de riqueza do reino de Wakanda?",
+    "options": [
+      "Adamantium",
+      "Kryptonita",
+      "Vibranium",
+      "Beskar"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 2,
+    "question": "Qual diretora fez história em 2010 como a primeira mulher a vencer o Oscar de Melhor Direção pelo filme 'Guerra ao Terror'?",
+    "options": [
+      "Greta Gerwig",
+      "Sofia Coppola",
+      "Jane Campion",
+      "Kathryn Bigelow"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Em 'A Origem' (Inception, 2010), qual objeto Cobb utiliza como seu totem para distinguir o mundo real dos sonhos?",
+    "options": [
+      "Um pião metálico",
+      "Um dado viciado",
+      "Uma moeda furada",
+      "Um relógio de bolso"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Qual filme de terror psicológico de Roman Polanski de 1968 mostra uma jovem grávida desconfiando de seus vizinhos satanistas em Nova York?",
+    "options": [
+      "Repulsa ao Sexo",
+      "O Bebê de Rosemary",
+      "O Inquilino",
+      "A Profecia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Em 'Blade Runner' (1982), qual modelo de andróide com tempo de vida limitado de 4 anos Rick Deckard precisa caçar?",
+    "options": [
+      "Cyborg Cyberdyne T-800",
+      "Sintético Bishop",
+      "Replicante Nexus-6",
+      "Dióide C-3PO"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Qual filme de terror de 1973 causou histeria coletiva nos cinemas ao mostrar a possessão demoníaca da menina Regan MacNeil?",
+    "options": [
+      "Poltergeist",
+      "A Profecia",
+      "O Massacre da Serra Elétrica",
+      "O Exorcista"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Em 'Apocalypse Now' (1979), qual ator icônico interpretou o insano e recluso Coronel Walter E. Kurtz na selva cambojana?",
+    "options": [
+      "Marlon Brando",
+      "Martin Sheen",
+      "Robert Duvall",
+      "Dennis Hopper"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Qual clássico filme expressionista alemão de 1927 dirigido por Fritz Lang retratava uma metrópole futurista dividida entre operários e elite?",
+    "options": [
+      "O Gabinete do Dr. Caligari",
+      "Metrópolis",
+      "Nosferatu",
+      "M, o Vampiro de Düsseldorf"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "No drama policial 'Fargo' (1996) dos Irmãos Coen, qual atriz venceu o Oscar pelo papel da chefe de polícia grávida Marge Gunderson?",
+    "options": [
+      "Holly Hunter",
+      "Julianne Moore",
+      "Frances McDormand",
+      "Patricia Arquette"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Qual ator norte-americano é o único a ter vencido três estatuetas do Oscar de Melhor Ator protagonista ('Meu Pé Esquerdo', 'Sangue Negro' e 'Lincoln')?",
+    "options": [
+      "Jack Nicholson",
+      "Tom Hanks",
+      "Denzel Washington",
+      "Daniel Day-Lewis"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Em 'Cidadão Kane' (1941) de Orson Welles, qual era a última e misteriosa palavra dita pelo magnata Charles Foster Kane no leito de morte?",
+    "options": [
+      "\"Rosebud\"",
+      "\"Susan\"",
+      "\"Inquirer\"",
+      "\"Xanadu\""
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Qual clássico filme de samurai de 1954 dirigido por Akira Kurosawa serviu de inspiração direta para o faroeste 'Sete Homens e um Destino'?",
+    "options": [
+      "Yojimbo",
+      "Os Sete Samurais",
+      "Rashomon",
+      "Ran"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Qual cineasta italiano dirigiu obras-primas como 'A Doce Vida' (1960) e o autorreflexivo '8½' (1963)?",
+    "options": [
+      "Michelangelo Antonioni",
+      "Luchino Visconti",
+      "Federico Fellini",
+      "Pier Paolo Pasolini"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Em 'Pulp Fiction', qual objeto pessoal valioso que pertenceu a seu pai e avô o boxeador Butch Coolidge volta ao apartamento para recuperar?",
+    "options": [
+      "Um colar de pérolas",
+      "Um anel de campeão",
+      "Uma carteira de couro gravada",
+      "Um relógio de ouro"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Em 'Laranja Mecânica' (1971) de Stanley Kubrick, qual compositor erudito é a paixão obsessiva do jovem delinquente Alex DeLarge?",
+    "options": [
+      "Ludwig van Beethoven",
+      "Wolfgang Amadeus Mozart",
+      "Johann Sebastian Bach",
+      "Richard Wagner"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Qual filme de suspense de David Fincher de 1995 mostra dois detetives investigando assassinatos inspirados nos Sete Pecados Capitais?",
+    "options": [
+      "Zodíaco",
+      "Seven: Os Sete Crimes Capitais",
+      "Garota Exemplar",
+      "O Cavaleiro das Trevas"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Qual obra de terror de John Carpenter de 1982 mostra pesquisadores isolados na Antártida sendo caçados por um organismo alienígena metamorfo?",
+    "options": [
+      "Alien, o Oitavo Passageiro",
+      "Sobrenatural",
+      "O Enigma de Outro Mundo (The Thing)",
+      "Nevoeiro"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Qual clássico do Cinema Novo brasileiro dirigido por Glauber Rocha em 1964 traz a frase 'O sertão vai virar mar, dá no coração'?",
+    "options": [
+      "Terra em Transe",
+      "O Dragão da Maldade contra o Santo Guerreiro",
+      "Vidas Secas",
+      "Deus e o Diabo na Terra do Sol"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Em 'Os Bons Companheiros' (Goodfellas, 1990) de Martin Scorsese, qual ator interpreta o mafioso volátil Tommy DeVito e venceu o Oscar?",
+    "options": [
+      "Joe Pesci",
+      "Robert De Niro",
+      "Ray Liotta",
+      "Paul Sorvino"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Qual foi o primeiro longa-metragem animado totalmente produzido por computação gráfica da história do cinema, lançado em 1995?",
+    "options": [
+      "Vida de Inseto",
+      "Toy Story",
+      "FormiguinhaZ",
+      "Monstros S.A."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Em 'Bastardos Inglórios' (2009), qual ator austríaco venceu o Oscar pelo papel do poliglota e implacável coronel Hans Landa?",
+    "options": [
+      "Michael Fassbender",
+      "Daniel Brühl",
+      "Christoph Waltz",
+      "Til Schweiger"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Qual comédia dramática de 1998 dirigida por Peter Weir mostra um homem comum cuja vida inteira é transmitida ao vivo em um reality show sem que ele saiba?",
+    "options": [
+      "Brilho Eterno de uma Mente sem Lembranças",
+      "Quero Ser John Malkovich",
+      "Edtv",
+      "O Show de Truman"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Qual clássico filme de terror de 1960 dirigido por Alfred Hitchcock revolucionou o cinema ao matar a protagonista no chuveiro no primeiro terço?",
+    "options": [
+      "Psicose",
+      "Os Pássaros",
+      "Frenesi",
+      "Cortina Rasgada"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 3,
+    "question": "Qual filme de 1999 de M. Night Shyamalan ficou imortalizado pela frase 'Eu vejo pessoas mortas' dita pelo garotinho Cole Sear?",
+    "options": [
+      "Corpo Fechado",
+      "O Sexto Sentido",
+      "Os Outros",
+      "Sinais"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Qual lendário plano-sequência de abertura de 3 minutos e 20 segundos foi dirigido por Orson Welles no filme noir 'A Marca da Maldade' (1958)?",
+    "options": [
+      "A perseguição de moto pelo deserto de Sonora",
+      "A fuga de um trem em movimento no México",
+      "A cena da bomba relógio sendo colocada no porta-malas do carro na fronteira",
+      "O tiroteio num galpão de espelhos"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Qual filme do diretor soviético Andrei Tarkovsky de 1979 acompanha o Guia, o Escritor e o Professor rumo ao misterioso 'Quarto dos Desejos' na Zona?",
+    "options": [
+      "Solaris",
+      "O Espelho",
+      "Nostalgia",
+      "Stalker"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Em 'Sunset Boulevard' (Crepúsculo dos Deuses, 1950), qual atriz da era do cinema mudo interpretou a decadente e delirante estrela Norma Desmond?",
+    "options": [
+      "Gloria Swanson",
+      "Bette Davis",
+      "Joan Crawford",
+      "Greta Garbo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Qual filme expressionista alemão mudo de 1920 dirigido por Robert Wiene é considerado o pioneiro absoluto do cinema de terror psicológico?",
+    "options": [
+      "Nosferatu",
+      "O Gabinete do Dr. Caligari",
+      "O Golem",
+      "Fausto"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Em '2001: Uma Odisséia no Espaço' (1968), qual é o nome do supercomputador com inteligência artificial da nave Discovery One que enlouquece?",
+    "options": [
+      "GERTY 3000",
+      "MU-TH-UR 6000",
+      "HAL 9000",
+      "SAL 9000"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Qual cineasta sueco dirigiu 'O Sétimo Selo' (1957), no qual um cavaleiro medieval disputa uma lendária partida de xadrez contra a própria Morte?",
+    "options": [
+      "Victor Sjöström",
+      "Lars von Trier",
+      "Carl Theodor Dreyer",
+      "Ingmar Bergman"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Qual comédia ácida sobre a Guerra Fria dirigida por Stanley Kubrick em 1964 traz Peter Sellers atuando brilhantemente em três papéis diferentes?",
+    "options": [
+      "Dr. Fantástico (Dr. Strangelove)",
+      "Glória Feita de Sangue",
+      "Lolita",
+      "Barry Lyndon"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Em 'Taxi Driver' (1976) de Martin Scorsese, qual veterano da Guerra do Vietnã e motorista noturno em Nova York é interpretado por Robert De Niro?",
+    "options": [
+      "Jimmy Conway",
+      "Travis Bickle",
+      "Jake LaMotta",
+      "Rupert Pupkin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "No drama épico 'Sangue Negro' (There Will Be Blood, 2007) de Paul Thomas Anderson, qual bordão sobre canudos e milkshake encerra o clímax?",
+    "options": [
+      "\"Oil is thicker than blood!\"",
+      "\"The church has no power here!\"",
+      "\"I drink your milkshake!\"",
+      "\"I own this valley now!\""
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Qual clássico filme francês de 1959 dirigido por François Truffaut é considerado o marco inicial fundamental da Nouvelle Vague?",
+    "options": [
+      "Acossado (À bout de souffle)",
+      "Hiroshima Meu Amor",
+      "Jules e Jim",
+      "Os Incompreendidos (Les Quatre Cents Coups)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Em 'O Grande Ditador' (1940) de Charlie Chaplin, qual barbeiro judeu e ditador excêntrico Chaplin interpreta em sátira a Adolf Hitler?",
+    "options": [
+      "Adenoid Hynkel",
+      "Benzino Napaloni",
+      "Garbitsch",
+      "Schultz"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Qual filme de terror atmosférico de 2015 dirigido por Robert Eggers mostra o isolamento e paranoia de uma família puritana na Nova Inglaterra do século XVII?",
+    "options": [
+      "O Farol",
+      "A Bruxa (The Witch)",
+      "Hereditário",
+      "Midsommar"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Qual atriz lendária do cinema clássico detém o recorde de quatro vitórias no Oscar na categoria de Melhor Atriz principal ao longo da carreira?",
+    "options": [
+      "Meryl Streep",
+      "Ingrid Bergman",
+      "Katharine Hepburn",
+      "Bette Davis"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "No épico 'Ben-Hur' (1959), quantos Oscars no total o filme conquistou, estabelecendo um recorde absoluto mantido por quase 40 anos?",
+    "options": [
+      "9 Oscars",
+      "10 Oscars",
+      "12 Oscars",
+      "11 Oscars"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Qual clássico do cinema mudo de 1928 dirigido por Carl Theodor Dreyer é reverenciado por seus impressionantes e dramáticos primeiros planos de Maria Falconetti?",
+    "options": [
+      "A Paixão de Joana d'Arc",
+      "O Vampiro (Vampyr)",
+      "Dias de Ira",
+      "A Palavra (Ordet)"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Em 'Chinatown' (1974) de Roman Polanski, qual detetive particular de Los Angeles investiga um escândalo corrupto de fornecimento de água?",
+    "options": [
+      "Philip Marlowe",
+      "J.J. 'Jake' Gittes",
+      "Sam Spade",
+      "Lew Archer"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Qual longa-metragem brasileiro conquistou a cobiçada Palma de Ouro no prestigiado Festival de Cinema de Cannes em 1962?",
+    "options": [
+      "Deus e o Diabo na Terra do Sol",
+      "Vidas Secas",
+      "O Pagador de Promessas",
+      "O Cangaceiro"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Qual cineasta dinamarquês co-criou em 1995 o controverso manifesto estético de cinema 'Dogma 95' ao lado de Thomas Vinterberg?",
+    "options": [
+      "Nicolas Winding Refn",
+      "Bille August",
+      "Susanne Bier",
+      "Lars von Trier"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Em 'Um Corpo Que Cai' (Vertigo, 1958) de Alfred Hitchcock, qual fobia extrema incapacita o ex-detetive John 'Scottie' Ferguson?",
+    "options": [
+      "Acrofobia (medo de alturas / vertigem)",
+      "Claustrofobia",
+      "Agorafobia",
+      "Hidrofobia"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "No drama 'Whiplash: Em Busca da Perfeição' (2014), qual instrutor tirânico de bateria de jazz no Conservatório Shaffer é vivido por J.K. Simmons?",
+    "options": [
+      "Andrew Neiman",
+      "Terence Fletcher",
+      "Jim Chawla",
+      "Ryan Connolly"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Em 'Casablanca' (1942), qual canção nostálgica Rick Blaine pede enfurecido para o pianista Sam parar de tocar no café?",
+    "options": [
+      "\"La Vie en Rose\"",
+      "\"It Had to Be You\"",
+      "\"As Time Goes By\"",
+      "\"Moonlight Serenade\""
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 4,
+    "question": "Qual aclamado filme neorrealista italiano de 1948 dirigido por Vittorio De Sica narra a busca desesperada de um pai e seu filho por um meio de trabalho roubado?",
+    "options": [
+      "Umberto D.",
+      "Roma, Cidade Aberta",
+      "Paisà",
+      "Ladrões de Bicicleta"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "No drama surrealista 'Persona' (1966) de Ingmar Bergman, qual atriz interpreta Elisabet Vogler, a renomada atriz de teatro que para subitamente de falar?",
+    "options": [
+      "Liv Ullmann",
+      "Bibi Andersson",
+      "Ingrid Thulin",
+      "Harriet Andersson"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Em 'Barry Lyndon' (1975) de Stanley Kubrick, quais lentes fotográficas especiais desenvolvidas pela NASA foram utilizadas para filmar cenas apenas à luz de velas?",
+    "options": [
+      "Lentes Leica Noctilux 50mm f/0.95",
+      "Lentes Carl Zeiss Planar 50mm f/0.7",
+      "Lentes Cooke Speed Panchro f/1.2",
+      "Lentes Canon Dream 50mm f/0.95"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Qual clássico curta-metragem surrealista francês de 1929 criado por Luis Buñuel e Salvador Dalí chocou o mundo com a cena de uma navalha cortando um olho?",
+    "options": [
+      "A Idade do Ouro (L'Âge d'or)",
+      "O Sangue de um Poeta",
+      "Um Cão Andaluz (Un Chien Andalou)",
+      "Entreato (Entr'acte)"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Em 'Cidadão Kane' (1941), qual é a última imagem exibida do trenó de infância de Kane enquanto arde na fornalha do palácio de Xanadu?",
+    "options": [
+      "Uma foto em preto e branco de sua mãe ao lado do trenó",
+      "Um globo de neve se espatifando contra o chão de cinzas",
+      "O escudo heráldico da família Foster derretendo",
+      "A palavra 'Rosebud' pintada em sua madeira sendo consumida pelo fogo"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Qual cineasta francês dirigiu o inovador documentário de montagem 'O Homem com uma Câmera' (1929)? Não, o diretor é na verdade pioneiro soviético. Qual é seu nome?",
+    "options": [
+      "Dziga Vertov",
+      "Sergei Eisenstein",
+      "Lev Kuleshov",
+      "Vsevolod Pudovkin"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Qual filme histórico de 1925 de Sergei Eisenstein consagrou a técnica de montagem rítmica na antológica cena da escadaria de Odessa com o carrinho de bebê?",
+    "options": [
+      "Outubro",
+      "O Encouraçado Potemkin",
+      "A Greve",
+      "Ivan, o Terrível"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Qual influente teórico e crítico de cinema francês cofundou em 1951 a revista 'Cahiers du Cinéma', berço de jovens talentos da Nouvelle Vague?",
+    "options": [
+      "Henri Langlois",
+      "Alexandre Astruc",
+      "André Bazin",
+      "Jean Douchet"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Em 'Rashomon' (1950) de Akira Kurosawa, quantas versões testemunhais conflitantes e subjetivas do assassinato do samurai na floresta são apresentadas?",
+    "options": [
+      "Três versões distintas",
+      "Cinco versões distintas",
+      "Duas versões distintas",
+      "Quatro versões distintas"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "No filme expressionista mudo 'Nosferatu' (1922) de F.W. Murnau, qual ator misterioso interpretou o aterrorizante Conde Orlok?",
+    "options": [
+      "Max Schreck",
+      "Bela Lugosi",
+      "Lon Chaney",
+      "Conrad Veidt"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Qual longa-metragem brasileiro de 1967 dirigido por Glauber Rocha retratou as disputas de poder na fictícia república sul-americana de Eldorado?",
+    "options": [
+      "Deus e o Diabo na Terra do Sol",
+      "Terra em Transe",
+      "O Bandido da Luz Vermelha",
+      "A Idade da Terra"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Em 'O Bandido da Luz Vermelha' (1968), clássico do Cinema Marginal brasileiro, quem foi o jovem diretor prodígio responsável pela obra?",
+    "options": [
+      "Júlio Bressane",
+      "Carlos Reichenbach",
+      "Rogério Sganzerla",
+      "Ozualdo Candeias"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "No drama soviético antinazista de 1985 'Vá e Veja' (Idi i Smotri), qual cineasta dirigiu o retrato visceral dos horrores da invasão na Bielorrússia?",
+    "options": [
+      "Andrei Tarkovsky",
+      "Sergei Bondarchuk",
+      "Mikhail Kalatozov",
+      "Elem Klimov"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Qual cineasta japonês mestre dos planos estáticos e do 'plano tatami' dirigiu a obra-prima comovente 'Era uma Vez em Tóquio' (Tokyo Story, 1953)?",
+    "options": [
+      "Yasujiro Ozu",
+      "Kenji Mizoguchi",
+      "Mikio Naruse",
+      "Masaki Kobayashi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "No filme 'O Terceiro Homem' (The Third Man, 1949) de Carol Reed, qual ator aparece misteriosamente sob a luz de um poste na Viena do pós-guerra como Harry Lime?",
+    "options": [
+      "Joseph Cotten",
+      "Orson Welles",
+      "Trevor Howard",
+      "Bernard Lee"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Em 'Festim Diabólico' (Rope, 1948) de Alfred Hitchcock, quantos cortes ocultos e transições de câmera foram usados para simular um único plano contínuo?",
+    "options": [
+      "Apenas 3 cortes",
+      "Zero cortes (plano real contínuo)",
+      "10 cortes (divididos em 11 tomadas)",
+      "24 cortes rápidos"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Qual foi o primeiríssimo filme de ficção científica da história a utilizar efeitos especiais e trucagens, lançado por Georges Méliès em 1902?",
+    "options": [
+      "O Reino das Fadas",
+      "A Viagem Impossível",
+      "O Homem das Mil Cabeças",
+      "Viagem à Lua (Le Voyage dans la Lune)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Qual obra épica de 1962 dirigida por Masaki Kobayashi venceu o Prêmio Especial do Júri em Cannes retratando o suicídio ritual (seppuku) na era Edo?",
+    "options": [
+      "Harakiri (Seppuku)",
+      "Rebelião (Samurai Rebellion)",
+      "Kwaidan",
+      "Goyokin"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "No clássico suspense noir 'Pacto de Sangue' (Double Indemnity, 1944) de Billy Wilder, quem escreveu o roteiro em conjunto com o diretor?",
+    "options": [
+      "Dashiell Hammett",
+      "Raymond Chandler",
+      "James M. Cain",
+      "Ben Hecht"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Em 'A Conversação' (The Conversation, 1974) de Francis Ford Coppola, qual ator interpreta o especialista obsessivo em escutas de áudio Harry Caul?",
+    "options": [
+      "Robert Duvall",
+      "John Cazale",
+      "Gene Hackman",
+      "Harrison Ford"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Qual filme do diretor francês Robert Bresson de 1966 acompanha a vida de provações e sofrimentos de um burro de carga chamado Balthazar?",
+    "options": [
+      "O Batedor de Carteiras (Pickpocket)",
+      "Um Condenado à Morte Escapou",
+      "Diário de um Pároco de Aldeia",
+      "A Grande Testemunha (Au Hasard Balthazar)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "No primeiro Oscar da história (1929), qual filme mudo sobre aviadores da Primeira Guerra Mundial conquistou a primeira estatueta de Melhor Produção/Filme?",
+    "options": [
+      "Asas (Wings)",
+      "Aurora (Sunrise)",
+      "A Turba (The Crowd)",
+      "Sétimo Céu (7th Heaven)"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cinema",
+    "difficulty": 5,
+    "question": "Qual clássico filme húngaro de 1994 dirigido por Béla Tarr é uma obra monumental em preto e branco com mais de 7 horas de duração dividida em 12 partes?",
+    "options": [
+      "As Harmonias de Werckmeister",
+      "Sátántangó",
+      "O Cavalo de Turim",
+      "Damnation"
+    ],
+    "correctIndex": 1
+  }
+]

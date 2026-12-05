@@ -1,0 +1,1442 @@
+[
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Quanto é 9 multiplicado por 6?",
+    "options": [
+      "54",
+      "56",
+      "48",
+      "63"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Quantos lados possui um heptágono regular?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Qual é a raiz quadrada exata de 144?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "14"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Como é classificado um triângulo que possui todos os seus três lados com medidas diferentes entre si?",
+    "options": [
+      "Equilátero",
+      "Isósceles",
+      "Retângulo",
+      "Escaleno"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Quanto é 150 subtraído por 65?",
+    "options": [
+      "85",
+      "75",
+      "95",
+      "80"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Qual número romano representa o valor 100?",
+    "options": [
+      "L",
+      "C",
+      "D",
+      "M"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Quantas faces planas possui um cubo convencional?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Qual é o resultado da operação: 40 dividido por 5 somado com 2?",
+    "options": [
+      "8",
+      "7",
+      "12",
+      "10"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Qual é o sucessor imediato do número 9.999?",
+    "options": [
+      "10.000",
+      "10.001",
+      "9.998",
+      "10.999"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Quantos graus mede uma volta completa em um círculo plano?",
+    "options": [
+      "180°",
+      "360°",
+      "90°",
+      "270°"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Qual é o perímetro de um retângulo com base de 8 cm e altura de 3 cm?",
+    "options": [
+      "11 cm",
+      "24 cm",
+      "22 cm",
+      "16 cm"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Quantos segundos há em 5 minutos completos?",
+    "options": [
+      "60 s",
+      "150 s",
+      "240 s",
+      "300 s"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Quanto vale o dobro de 45 somado com 10?",
+    "options": [
+      "100",
+      "90",
+      "80",
+      "110"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Qual é a fração que representa 50% de uma quantidade inteira?",
+    "options": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "1/5"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Quantos dias há em um ano bissexto?",
+    "options": [
+      "364",
+      "365",
+      "366",
+      "367"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Se uma dúzia de ovos tem 12 unidades, quantos ovos há em 3 dúzias e meia?",
+    "options": [
+      "36",
+      "40",
+      "44",
+      "42"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Qual é o resultado de 11 multiplicado por 11?",
+    "options": [
+      "121",
+      "111",
+      "131",
+      "110"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Qual polígono plano possui exatamente 4 lados de mesmo comprimento e 4 ângulos retos?",
+    "options": [
+      "Trapézio",
+      "Quadrado",
+      "Losango oblíquo",
+      "Retângulo não quadrado"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Em um relógio analógico de 12 horas, quantos graus o ponteiro dos minutos percorre em 15 minutos?",
+    "options": [
+      "45°",
+      "60°",
+      "90°",
+      "120°"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Qual é a metade de três quartos (3/4)?",
+    "options": [
+      "3/2",
+      "6/4",
+      "1/2",
+      "3/8"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Qual é o menor número inteiro positivo primo?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Quantos metros equivalem a 2,5 quilômetros?",
+    "options": [
+      "250 m",
+      "2.500 m",
+      "25.000 m",
+      "25 m"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Se você tem 4 moedas de 50 centavos e 6 moedas de 25 centavos, quanto dinheiro você possui no total?",
+    "options": [
+      "R$ 3,00",
+      "R$ 4,00",
+      "R$ 3,50",
+      "R$ 2,50"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 1,
+    "question": "Qual é o próximo número na sequência simples: 3, 6, 9, 12, ...?",
+    "options": [
+      "13",
+      "14",
+      "16",
+      "15"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Qual é o valor numérico de 3 elevado à quarta potência (3⁴)?",
+    "options": [
+      "81",
+      "64",
+      "27",
+      "243"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Qual é a área de um triângulo que possui base medindo 10 cm e altura de 6 cm?",
+    "options": [
+      "60 cm²",
+      "30 cm²",
+      "16 cm²",
+      "45 cm²"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Quanto é 15% de 200 reais?",
+    "options": [
+      "15 reais",
+      "20 reais",
+      "30 reais",
+      "45 reais"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Quantas arestas possui uma pirâmide regular de base quadrada?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Qual é a solução da equação linear: 4x - 8 = 12?",
+    "options": [
+      "x = 5",
+      "x = 4",
+      "x = 6",
+      "x = 3"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Qual é o valor do MMC (Mínimo Múltiplo Comum) entre os números 6 e 8?",
+    "options": [
+      "48",
+      "24",
+      "14",
+      "12"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Em probabilidade simples com uma moeda honesta, qual é a chance de obter 'coroa' em um único lançamento?",
+    "options": [
+      "25%",
+      "33,3%",
+      "50%",
+      "75%"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Qual é a fórmula do perímetro de uma circunferência de raio r?",
+    "options": [
+      "pi * r²",
+      "2 * pi * r²",
+      "4 * pi * r",
+      "2 * pi * r"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Se uma camisa custava R$ 80,00 e teve um desconto de 25%, qual é o seu novo preço?",
+    "options": [
+      "R$ 60,00",
+      "R$ 65,00",
+      "R$ 55,00",
+      "R$ 70,00"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Qual é a soma dos três ângulos internos de qualquer triângulo retângulo plano?",
+    "options": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Qual número completa a sequência lógica: 2, 5, 10, 17, 26, ...?",
+    "options": [
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Qual é a raiz quadrada do número decimal 0,25?",
+    "options": [
+      "0,05",
+      "2,5",
+      "0,025",
+      "0,5"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Qual é o volume de um paralelepípedo reto retângulo de dimensões 2 m, 3 m e 4 m?",
+    "options": [
+      "24 m³",
+      "12 m³",
+      "18 m³",
+      "9 m³"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Em estatística básica, como se chama o valor central que divide uma amostra ordenada em duas metades iguais?",
+    "options": [
+      "Média",
+      "Mediana",
+      "Moda",
+      "Variância"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Qual é o MDC (Máximo Divisor Comum) entre 18 e 42?",
+    "options": [
+      "3",
+      "12",
+      "6",
+      "9"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Se uma impressora imprime 15 páginas por minuto, quantas páginas imprimirá em 1 hora e 20 minutos?",
+    "options": [
+      "900 páginas",
+      "1.050 páginas",
+      "1.100 páginas",
+      "1.200 páginas"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Qual é a fração irredutível equivalente a 36/48?",
+    "options": [
+      "3/4",
+      "2/3",
+      "4/5",
+      "6/8"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Quantos números inteiros existem entre -4 e +4 (não incluindo os extremos)?",
+    "options": [
+      "8",
+      "7",
+      "9",
+      "6"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Em um triângulo retângulo com catetos medindo 6 cm e 8 cm, quanto mede a hipotenusa?",
+    "options": [
+      "14 cm",
+      "12 cm",
+      "10 cm",
+      "9 cm"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Qual é o valor da expressão matemática: 2 + 3 * 5 - 4?",
+    "options": [
+      "21",
+      "17",
+      "11",
+      "13"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Qual destes números é divisível simultaneamente por 2, 3 e 5?",
+    "options": [
+      "150",
+      "125",
+      "145",
+      "100"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Qual é o suplemento de um ângulo que mede 70 graus?",
+    "options": [
+      "20°",
+      "110°",
+      "290°",
+      "90°"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Se 5 cadernos custam R$ 35,00, quanto custarão 8 cadernos iguais?",
+    "options": [
+      "R$ 48,00",
+      "R$ 52,00",
+      "R$ 56,00",
+      "R$ 60,00"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 2,
+    "question": "Qual número romano corresponde ao número 99?",
+    "options": [
+      "IC",
+      "LXXXXIX",
+      "XCVIII",
+      "XCIX"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é a soma dos ângulos internos de um hexágono regular convexo?",
+    "options": [
+      "720°",
+      "540°",
+      "1080°",
+      "900°"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é o valor de cosseno de 60 graus na trigonometria circular?",
+    "options": [
+      "sqrt(3)/2",
+      "1/2",
+      "sqrt(2)/2",
+      "0"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Em análise combinatória, de quantos modos diferentes 4 livros distintos podem ser enfileirados em uma estante (4!)?",
+    "options": [
+      "12",
+      "16",
+      "24",
+      "48"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é o termo geral a_n de uma Progressão Aritmética (PA) de primeiro termo a1 e razão r?",
+    "options": [
+      "a1 + n*r",
+      "a1 * r^(n-1)",
+      "a1 + (n+1)*r",
+      "a1 + (n-1)*r"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é a soma das raízes da equação quadrática 2x² - 10x + 8 = 0 pela relação de Girard (S = -b/a)?",
+    "options": [
+      "5",
+      "-5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é o valor do logaritmo de 8 na base 2 (log₂ 8)?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "16"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Quantas diagonais possui um decágono regular convexo (polígono de 10 lados)?",
+    "options": [
+      "45",
+      "20",
+      "35",
+      "50"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é a distância euclidiana entre os pontos P(0, 0) e Q(5, 12) no plano cartesiano?",
+    "options": [
+      "17",
+      "15",
+      "16",
+      "13"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é a negação lógica da proposição conjuntiva 'P e Q' pelas Leis de De Morgan?",
+    "options": [
+      "(~P) ou (~Q)",
+      "(~P) e (~Q)",
+      "P ou Q",
+      "Se ~P então Q"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é a derivada da função polinomial f(x) = 5x³ - 2x + 7 em relação a x?",
+    "options": [
+      "15x² + 7",
+      "15x² - 2",
+      "5x² - 2",
+      "15x³ - 2"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Se um capital de R$ 1.000,00 é aplicado a juros simples de 10% ao ano durante 3 anos, qual o montante final?",
+    "options": [
+      "R$ 1.200,00",
+      "R$ 1.331,00",
+      "R$ 1.300,00",
+      "R$ 1.400,00"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é a probabilidade teórica de obter uma soma igual a 7 no lançamento simultâneo de dois dados de 6 faces?",
+    "options": [
+      "1/12",
+      "1/36",
+      "7/36",
+      "1/6 (6/36)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Em matrizes, se a matriz A é de ordem 2x3 e a matriz B é de ordem 3x4, qual é a ordem da matriz produto A*B?",
+    "options": [
+      "2x4",
+      "3x3",
+      "4x2",
+      "Não é possível multiplicar"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é o valor de tangente de 45 graus?",
+    "options": [
+      "0",
+      "1",
+      "sqrt(3)",
+      "Infinito"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é a fórmula da área lateral de um cilindro circular reto de raio r e altura h?",
+    "options": [
+      "pi * r² * h",
+      "2 * pi * r²",
+      "2 * pi * r * h",
+      "4 * pi * r * h"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é a quantidade de subconjuntos possíveis que um conjunto com 4 elementos distintos possui (conjunto das partes)?",
+    "options": [
+      "8",
+      "12",
+      "14",
+      "16 (2⁴)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é o valor de i³ na álgebra dos números complexos (onde i² = -1)?",
+    "options": [
+      "-i",
+      "i",
+      "1",
+      "-1"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Se um ângulo mede pi/3 radianos, qual é a sua medida equivalente em graus?",
+    "options": [
+      "30°",
+      "60°",
+      "45°",
+      "90°"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é o 5º termo da progressão geométrica (PG) com primeiro termo a1 = 2 e razão q = 3?",
+    "options": [
+      "54",
+      "486",
+      "162",
+      "81"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Em lógica dedutiva clássica, a regra de inferência 'Se P então Q; P; logo Q' é formalmente conhecida como:",
+    "options": [
+      "Modus Tollens",
+      "Silogismo Disjuntivo",
+      "Redução ao Absurdo",
+      "Modus Ponens"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é o valor da integral indefinida básica de f(x) = 3x² dx (omitindo a constante C)?",
+    "options": [
+      "x³",
+      "6x",
+      "3x³",
+      "x²"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é o módulo do vetor v = (3, -4) no plano bidimensional R²?",
+    "options": [
+      "1",
+      "5",
+      "7",
+      "25"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é o resultado da combinação simples de 6 elementos tomados 2 a 2 (C(6, 2))?",
+    "options": [
+      "12",
+      "30",
+      "15",
+      "20"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 3,
+    "question": "Qual é o inverso multiplicativo da matriz identidade 2x2?",
+    "options": [
+      "Matriz nula",
+      "Matriz transposta inversa",
+      "Matriz escalar 2I",
+      "A própria matriz identidade"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual método numérico iterativo utiliza a reta tangente f'(x) para encontrar raízes aproximadas de uma equação f(x) = 0?",
+    "options": [
+      "Método de Newton-Raphson",
+      "Regra dos Trapézios",
+      "Método de Monte Carlo",
+      "Eliminação de Gauss"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual é a derivada da função f(x) = cos(2x) em relação a x?",
+    "options": [
+      "2*sen(2x)",
+      "-2*sen(2x)",
+      "-sen(2x)",
+      "2*cos(2x)"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Em teoria dos conjuntos, qual princípio combinatório afirma que se n pombos são postos em m casas e n > m, ao menos uma casa terá mais de um pombo?",
+    "options": [
+      "Princípio da Boa Ordem",
+      "Princípio da Inclusão-Exclusão",
+      "Princípio da Casa dos Pombos (Dirichlet)",
+      "Axioma da Regularidade"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual é o valor do limite fundamental exponencial: lim (n -> inf) de (1 + 1/n)^n?",
+    "options": [
+      "0",
+      "1",
+      "Infinito",
+      "O número de Euler (e)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Em geometria analítica espacial, qual é a equação cartesiana que define uma superfície esférica centrada na origem com raio R?",
+    "options": [
+      "x² + y² + z² = R²",
+      "x² + y² - z² = R²",
+      "x + y + z = R",
+      "x² / a² + y² / b² + z² / c² = 1"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual é a integral definida de e^x no intervalo de x = 0 a x = 1?",
+    "options": [
+      "e",
+      "e - 1",
+      "e + 1",
+      "1"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Em álgebra linear, os autovalores lambda de uma matriz quadrada A são as raízes de qual equação característica fundamental?",
+    "options": [
+      "det(A) = lambda",
+      "tr(A - lambda*I) = 0",
+      "det(A - lambda*I) = 0",
+      "A * v = 0"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual é a probabilidade descrita pela distribuição binomial para k sucessos em n tentativas independentes com probabilidade de sucesso p?",
+    "options": [
+      "C(n, k) * p^n",
+      "p^k * (1-p)^(n-k)",
+      "n! * p^k",
+      "C(n, k) * p^k * (1-p)^(n-k)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual é o teorema do cálculo vetorial que relaciona o fluxo de um campo vetorial através de uma superfície fechada com a integral volumétrica de seu divergente?",
+    "options": [
+      "Teorema da Divergência (de Gauss)",
+      "Teorema de Stokes",
+      "Teorema de Green",
+      "Lema de Poincaré"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual técnica de integração resolve integrais do produto de duas funções baseando-se na fórmula integral(u dv) = u*v - integral(v du)?",
+    "options": [
+      "Substituição trigonométrica",
+      "Integração por partes",
+      "Frações parciais",
+      "Substituição de Weierstrass"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual teste formal de hipóteses estatísticas utiliza o teste qui-quadrado (chi-square) com tabela de contingência?",
+    "options": [
+      "Teste de médias t de Student",
+      "Análise de variância ANOVA",
+      "Teste de independência ou aderência de variáveis categóricas",
+      "Regressão logística multivariada"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual é a série de Taylor da função f(x) = e^x em torno do ponto x = 0 (série de Maclaurin)?",
+    "options": [
+      "Soma de (-1)^n * x^n / n!",
+      "Soma de x^(2n) / (2n)!",
+      "Soma de x^n / n",
+      "Soma de x^n / n! de n=0 a infinito"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Em geometria diferencial, qual invariante escalar mede a curvatura intrínseca de uma superfície bidimensional no espaço, sendo produto das curvaturas principais?",
+    "options": [
+      "Curvatura Gaussiana (K = k1 * k2)",
+      "Curvatura média (H)",
+      "Torção geodésica",
+      "Tensor métrico"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual é a solução da equação diferencial ordinária de primeira ordem dy/dx = y?",
+    "options": [
+      "y(x) = C * x",
+      "y(x) = C * e^x",
+      "y(x) = e^(-x) + C",
+      "y(x) = ln(x) + C"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Em lógica modal, qual operador unário simbolizado por um quadrado (Box) expressa que uma proposição P é verdadeira em todos os mundos acessíveis?",
+    "options": [
+      "Possibilidade (~Box ~P)",
+      "Contingência",
+      "Necessidade (Box P)",
+      "Implicação estrita"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual é o número de soluções inteiras não negativas da equação linear x1 + x2 + x3 = 5 utilizando o método dos pauzinhos e bolinhas?",
+    "options": [
+      "15",
+      "18",
+      "20",
+      "21 (C(5+3-1, 5))"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual é a derivada da função tangente f(x) = tg(x)?",
+    "options": [
+      "sec²(x)",
+      "-sec²(x)",
+      "cos²(x)",
+      "tg(x)*sec(x)"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Em teoria dos anéis, como é denominado um anel comutativo unitário que não possui divisores de zero?",
+    "options": [
+      "Corpo de frações",
+      "Domínio de integridade",
+      "Ideal maximal",
+      "Anel de divisão"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual teorema da análise real estabelece que toda sequência de números reais limitada possui pelo menos uma subsequência convergente?",
+    "options": [
+      "Teorema de Heine-Borel",
+      "Teorema do Valor Intermediário",
+      "Teorema de Bolzano-Weierstrass",
+      "Critério de Cauchy"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual é o produto vetorial entre os vetores unitários fundamentais i e j no espaço euclidiano R³ (i x j)?",
+    "options": [
+      "Vetor nulo",
+      "-k",
+      "i + j",
+      "k"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual critério analítico para equações diferenciais verifica se duas soluções de uma EDO linear de segunda ordem são linearmente independentes?",
+    "options": [
+      "Determinante Wronskiano (W != 0)",
+      "Polinômio característico nulo",
+      "Fator integrante de Euler",
+      "Transformada de Laplace"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Em topologia, um espaço métrico no qual toda sequência de Cauchy converge para um ponto contido no próprio espaço é denominado:",
+    "options": [
+      "Espaço conexo",
+      "Espaço métrico completo",
+      "Espaço compacto",
+      "Espaço separável"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Qual é o resíduo da função meromorfa f(z) = 1 / (z - 2) no polo simples z = 2?",
+    "options": [
+      "0",
+      "2",
+      "1",
+      "Infinito"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 4,
+    "question": "Em probabilidade, qual lei assintótica afirma que a média amostral de ensaios repetidos converge quase certamente para a esperança matemática teórica?",
+    "options": [
+      "Teorema Central do Limite",
+      "Desigualdade de Chebyshev",
+      "Lema de Borel-Cantelli",
+      "Lei Forte dos Grandes Números"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Qual teorema central da teoria ergódica estabelece a igualdade quase em toda parte entre a média temporal e a média espacial para transformações que preservam medida?",
+    "options": [
+      "Teorema Ergódico Individual de Birkhoff",
+      "Teorema de Recorrência de Poincaré",
+      "Teorema de Oseledets",
+      "Teorema de Sinai-Ruelle-Bowen"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Qual lema de geometria diferencial assegura que em uma variedade riemanniana completa conexa, quaisquer dois pontos podem ser unidos por uma geodésica minimizante?",
+    "options": [
+      "Lema de Gauss",
+      "Teorema de Hopf-Rinow",
+      "Teorema de Myers",
+      "Desigualdade de Rauch"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Em teoria de homotopia algébrica, qual sequência exata longa relaciona os grupos de homotopia de um espaço total E, base B e fibra F de uma fibração de Serre?",
+    "options": [
+      "Sequência espectral de Lyndon-Hochschild-Serre",
+      "Sequência de Mayer-Vietoris",
+      "Sequência exata longa de homotopia da fibração",
+      "Sequência exata de Puppe"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Qual é a estrutura matemática definida por uma variedade simplética suave (M, omega) onde omega é uma 2-forma fechada e não degenerada?",
+    "options": [
+      "Variedade de Poisson singular",
+      "Variedade pseudo-riemanniana",
+      "Variedade de contato",
+      "Variedade simplética hamiltoniana"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Qual teorema topológico de ponto fixo estabelece que qualquer função contínua de uma bola fechada de dimensão n em si mesma admite ao menos um ponto fixo?",
+    "options": [
+      "Teorema do Ponto Fixo de Brouwer",
+      "Teorema do Ponto Fixo de Banach",
+      "Teorema de Schauder",
+      "Teorema de Kakutani"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Em teoria analítica dos números, qual teorema estipula que a quantidade de números primos menores que x é assintoticamente equivalente a x / ln(x)?",
+    "options": [
+      "Postulado de Bertrand",
+      "Teorema dos Números Primos (PNT)",
+      "Conjectura de Goldbach",
+      "Lema de Euler"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Qual é a cohomologia de De Rham de ordem zero H⁰_dR(M) de uma variedade conexa suave M?",
+    "options": [
+      "C",
+      "R^n",
+      "O corpo dos números reais R",
+      "Zero"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Em álgebra homológica, qual funtor derivado esquerdo do funtor produto tensorial calcula a torção de módulos sobre um anel comutativo?",
+    "options": [
+      "Ext_n(A, B)",
+      "Hom_n(A, B)",
+      "Cotor_n(A, B)",
+      "Tor_n(A, B)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Qual critério em teoria das representações de grupos finitos garante que uma representação é irredutível se e somente se o produto interno de seu caráter consigo mesmo for igual a 1?",
+    "options": [
+      "Teorema de Ortogonalidade de Caracteres",
+      "Teorema de Maschke",
+      "Lema de Schur para álgebras",
+      "Fórmula de Frobenius"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Na teoria de modelos e lógica matemática, qual teorema de Löwenheim-Skolem ascendente e descendente relaciona a cardinalidade de modelos de teorias de primeira ordem?",
+    "options": [
+      "Teorema da Compacidade",
+      "Teorema de Löwenheim-Skolem",
+      "Teorema da Completude de Gödel",
+      "Critério de Tarski-Vaught"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Em geometria algébrica moderna de Grothendieck, como é formalmente definido um esquema X?",
+    "options": [
+      "Uma variedade projetiva irredutível suave",
+      "Um espaço topológico abstrato com métrica euclidiana",
+      "Um espaço localmente anelado localmente isomórfico ao espectro de um anel comutativo (Spec A)",
+      "Uma categoria fibrada em grupoides"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Qual distribuição limite de valores extremos na teoria das matrizes aleatórias governa as flutuações do maior autovalor do Gaussian Unitary Ensemble (GUE)?",
+    "options": [
+      "Distribuição de Wigner (semicírculo)",
+      "Distribuição de Marchenko-Pastur",
+      "Distribuição de Poisson",
+      "Distribuição de Tracy-Widom"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Qual teorema de análise funcional estipula que em um espaço vetorial topológico localmente convexo, dois conjuntos convexos disjuntos podem ser separados por um hiperplano fechado?",
+    "options": [
+      "Teorema de Hahn-Banach (forma geométrica)",
+      "Teorema de Banach-Steinhaus",
+      "Teorema do Gráfico Fechado",
+      "Teorema da Aplicação Aberta"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Qual paradoxo fundamental em teoria axiomática das probabilidades foi superado pela axiomatização rigorosa com teoria da medida introduzida por Andrey Kolmogorov em 1933?",
+    "options": [
+      "Paradoxo de Simpson",
+      "Paradoxo de Bertrand (cordas ao acaso)",
+      "Paradoxo de São Petersburgo",
+      "Paradoxo de Newcomb"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Em cálculo estocástico, qual lema fundamental fornece o análogo da regra da cadeia diferencial para processos estocásticos governados por movimento browniano com termo de difusão?",
+    "options": [
+      "Teorema de Girsanov",
+      "Fórmula de Feynman-Kac",
+      "Lema de Itô",
+      "Desigualdade de Doob"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Qual conceito da teoria de categorias generaliza a noção de construções universais via limites, colimites e par de funtores F -| G com bijeção natural entre Hom(F(A), B) e Hom(A, G(B))?",
+    "options": [
+      "Funtor representável",
+      "Transformação natural monoidal",
+      "Equivalência de Morita",
+      "Funções adjuntas (adjunção de funtores)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Qual problema em aberto em teoria da informação quântica investiga se canais quânticos emaranhados violam a aditividade estrita da informação acessível de Holevo?",
+    "options": [
+      "Superaditividade da capacidade quântica",
+      "Teorema de Não-Comunicação",
+      "Fórmula de Schumacher",
+      "Limite de Bekenstein"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Qual teorema de classificação matemática, concluído em 2004 com dezenas de milhares de páginas por vários autores, classificou exaustivamente todos os grupos simples finitos?",
+    "options": [
+      "Teorema de Sylow",
+      "Teorema de Classificação dos Grupos Simples Finitos",
+      "Teorema de Feit-Thompson",
+      "Teorema de Jordan-Hölder"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Qual variedade diferencial exótica admite estruturas diferenciáveis não equivalentes à estrutura euclidiana usual em dimensão 4 (R⁴ exóticos)?",
+    "options": [
+      "Sfera tridimensional S³",
+      "Toro plano T²",
+      "Espaço Euclidiano quadridimensional R⁴",
+      "Espaço projetivo complexo CP²"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Na teoria das equações elípticas, qual princípio fundamental afirma que qualquer solução harmônica não constante atinge seus valores extremos estritamente na fronteira do domínio?",
+    "options": [
+      "Princípio da Conservação de Massa",
+      "Lema de Hopf para fronteiras",
+      "Teorema de Liouville para funções inteiras",
+      "Princípio do Máximo Forte"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Em geometria diferencial simplética, o Teorema de Arnold-Liouville estabelece a integrabilidade completa de um sistema hamiltoniano clássico quando existem quantas integrais primeiras em involução?",
+    "options": [
+      "Número de integrais primeiras igual aos graus de liberdade (n)",
+      "Exatamente uma integral primeira",
+      "Infinitas integrais primeiras",
+      "Número de integrais igual à dimensão do espaço de fase (2n)"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Em topologia algébrica, o Teorema de De Rham estabelece um isomorfismo canônico natural entre a cohomologia suave de De Rham e qual cohomologia topológica com coeficientes reais?",
+    "options": [
+      "Homologia de Borel-Moore",
+      "Cohomologia singular com coeficientes em R",
+      "Cohomologia de Cech integral",
+      "K-teoria topológica"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Qual estrutura em álgebra abstrata consiste em um espaço vetorial g dotado de um colchete bilinear antissimétrico satisfazendo a Identidade de Jacobi?",
+    "options": [
+      "Álgebra de Clifford",
+      "Álgebra de Jordan",
+      "Álgebra de Lie",
+      "Álgebra de Hopf"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Matemática & Lógica",
+    "difficulty": 5,
+    "question": "Em teoria de nós e variedades tridimensionais, qual famosa conjectura de geometria de Thurston, provada por Grigori Perelman, afirma que todo 3-manifold pode ser decomposto em pedaços com uma de 8 geometrias canônicas?",
+    "options": [
+      "Conjectura de Poincaré",
+      "Conjectura de Hodge",
+      "Conjectura de Andrews-Curtis",
+      "Conjectura de Geometrização de Thurston"
+    ],
+    "correctIndex": 3
+  }
+]

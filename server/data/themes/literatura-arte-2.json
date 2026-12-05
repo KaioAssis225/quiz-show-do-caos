@@ -1,0 +1,1442 @@
+[
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual famoso detetive particular belga com bigode impecável foi criado pela escritora Agatha Christie?",
+    "options": [
+      "Hercule Poirot",
+      "Sherlock Holmes",
+      "Sam Spade",
+      "Philip Marlowe"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual artista plástico espanhol é mundialmente conhecido por ter pintado o monumental painel antiguerra 'Guernica'?",
+    "options": [
+      "Salvador Dalí",
+      "Pablo Picasso",
+      "Joan Miró",
+      "Francisco de Goya"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Quem escreveu a famosa fábula infantil 'A Cigarra e a Formiga'?",
+    "options": [
+      "Irmãos Grimm",
+      "Hans Christian Andersen",
+      "Esopo",
+      "Charles Perrault"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual obra-prima da literatura brasileira retrata a seca do sertão nordestino e tem a cachorra Baleia como personagem marcante?",
+    "options": [
+      "Grande Sertão: Veredas",
+      "O Cortiço",
+      "O Quinze",
+      "Vidas Secas"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual estilo artístico e arquitetônico da Idade Média é marcado por catedrais com arcos ogivais pontiagudos e vitrais coloridos?",
+    "options": [
+      "Gótico",
+      "Românico",
+      "Barroco",
+      "Neoclássico"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual escritor inglês escreveu o célebre romance distópico '1984'?",
+    "options": [
+      "Aldous Huxley",
+      "George Orwell",
+      "Ray Bradbury",
+      "H. G. Wells"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual pintor holandês pós-impressionista pintou a famosa série de quadros retratando 'Girassóis' em um jarro?",
+    "options": [
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Vincent van Gogh",
+      "Piet Mondrian"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Na tragédia de Shakespeare, qual jovem príncipe da Dinamarca pronuncia a célebre frase 'Ser ou não ser, eis a questão'?",
+    "options": [
+      "Otelo",
+      "Macbeth",
+      "Rei Lear",
+      "Hamlet"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual famoso romance de Antoine de Saint-Exupéry traz uma raposa que ensina que 'o essencial é invisível aos olhos'?",
+    "options": [
+      "O Pequeno Príncipe",
+      "Voo Noturno",
+      "Terra dos Homens",
+      "Cidadela"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual importante museu de arte localizado em Madri abriga obras-primas de Velázquez, Goya e El Greco?",
+    "options": [
+      "Museu do Louvre",
+      "Museu do Prado",
+      "Museu Hermitage",
+      "Galeria Uffizi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Quem escreveu o clássico infantil britânico 'Alice no País das Maravilhas'?",
+    "options": [
+      "C. S. Lewis",
+      "J. M. Barrie",
+      "Lewis Carroll",
+      "Roald Dahl"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual poetisa brasileira é consagrada por poemas como 'Ou Isto ou Aquilo' e pelas 'Canções de Amor e Morte'?",
+    "options": [
+      "Clarice Lispector",
+      "Cora Coralina",
+      "Hilda Hilst",
+      "Cecília Meireles"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual técnica de pintura consiste na aplicação de pigmentos misturados com água diretamente sobre o reboco de gesso ainda fresco e úmido de uma parede?",
+    "options": [
+      "Afresco",
+      "Aquarela",
+      "Óleo sobre tela",
+      "Têmpera"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual autor francês escreveu o clássico romance 'Os Miseráveis', protagonizado pelo ex-condenado Jean Valjean?",
+    "options": [
+      "Alexandre Dumas",
+      "Victor Hugo",
+      "Gustave Flaubert",
+      "Émile Zola"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual famoso artista da Pop Art americana ficou célebre por suas gravuras em serigrafia de latas de sopa Campbell e de Marilyn Monroe?",
+    "options": [
+      "Roy Lichtenstein",
+      "Keith Haring",
+      "Andy Warhol",
+      "Jackson Pollock"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual personagem clássico criado pelo escritor escocês J. M. Barrie é o menino que se recusa a crescer e mora na Terra do Nunca?",
+    "options": [
+      "Pinóquio",
+      "Tom Sawyer",
+      "Mogli",
+      "Peter Pan"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual é o nome da técnica artística e brinquedo ótico de colar pedaços de papel, tecido, madeira ou outros materiais sobre uma superfície para formar uma nova composição?",
+    "options": [
+      "Colagem",
+      "Pontilhismo",
+      "Litografia",
+      "Entalhe"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual escritor brasileiro escreveu o famoso poema 'No meio do caminho tinha uma pedra'?",
+    "options": [
+      "Manuel Bandeira",
+      "Carlos Drummond de Andrade",
+      "Vinicius de Moraes",
+      "Castro Alves"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual clássica escultura grega helenística de mármore, exposta no Museu do Louvre, representa a deusa Afrodite sem os braços?",
+    "options": [
+      "Vitória de Samotrácia",
+      "Discóbolo de Míron",
+      "Vênus de Milo",
+      "Laocoonte e seus Filhos"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Quem escreveu o romance épico e fantástico 'O Senhor dos Anéis' e 'O Hobbit'?",
+    "options": [
+      "George R. R. Martin",
+      "Philip Pullman",
+      "Brandon Sanderson",
+      "J. R. R. Tolkien"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual pintor holandês do Século de Ouro é o autor do aclamado retrato 'Moça com o Brinco de Pérola'?",
+    "options": [
+      "Johannes Vermeer",
+      "Frans Hals",
+      "Rembrandt van Rijn",
+      "Jan Steen"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual poeta e compositor brasileiro foi carinhosamente apelidado de 'O Poetinha' e compôs a letra de 'Garota de Ipanema'?",
+    "options": [
+      "Tom Jobim",
+      "Vinicius de Moraes",
+      "Chico Buarque",
+      "Caetano Veloso"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual famoso romance gótico de Bram Stoker popularizou a lendária figura do vampiro da Transilvânia?",
+    "options": [
+      "Frankenstein",
+      "O Retrato de Dorian Gray",
+      "Drácula",
+      "O Médico e o Monstro"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 1,
+    "question": "Qual destes instrumentos é considerado o principal suporte vertical ajustável de madeira utilizado por pintores para segurar a tela durante a pintura?",
+    "options": [
+      "Paleta",
+      "Espátula",
+      "Gouache",
+      "Cavalete"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual movimento artístico do início do século XX buscava expressar emoções intensas e angústias distorcendo deliberadamente formas e cores?",
+    "options": [
+      "Expressionismo",
+      "Impressionismo",
+      "Neoclassicismo",
+      "Rococó"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual romancista francês escreveu a monumental saga de sete volumes intitulada 'Em Busca do Tempo Perdido'?",
+    "options": [
+      "Honoré de Balzac",
+      "Marcel Proust",
+      "Stendhal",
+      "Albert Camus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Em qual famoso museu da cidade de Florença, na Itália, encontra-se a célebre pintura 'O Nascimento de Vênus' de Botticelli?",
+    "options": [
+      "Museu do Vaticano",
+      "Palácio Pitti",
+      "Galleria degli Uffizi",
+      "Academia de Belas Artes"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual escritora britânica é a autora dos clássicos romances 'Orgulho e Preconceito' e 'Razão e Sensibilidade'?",
+    "options": [
+      "Charlotte Brontë",
+      "Emily Brontë",
+      "Mary Shelley",
+      "Jane Austen"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual pintor norueguês pré-expressionista pintou 'Madonna' e a melancólica cena 'Menina Doente', além de suas gravuras perturbadoras?",
+    "options": [
+      "Edvard Munch",
+      "Anders Zorn",
+      "Vilhelm Hammershøi",
+      "Caspar David Friedrich"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Quem é o autor do clássico poema épico medieval 'A Divina Comédia', dividido em Inferno, Purgatório e Paraíso?",
+    "options": [
+      "Petrarca",
+      "Dante Alighieri",
+      "Giovanni Boccaccio",
+      "Ludovico Ariosto"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual artista modernista brasileiro pintou a célebre tela 'Os Operários' (1933), que retrata a diversidade étnica dos trabalhadores fabris?",
+    "options": [
+      "Anita Malfatti",
+      "Di Cavalcanti",
+      "Tarsila do Amaral",
+      "Candido Portinari"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual romance do escritor russo Fiódor Dostoiévski acompanha os tormentos morais e psicológicos do estudante Rodion Raskólnikov?",
+    "options": [
+      "O Idiota",
+      "Os Irmãos Karamazov",
+      "Os Demônios",
+      "Crime e Castigo"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual artista francês foi o pioneiro do Pontilhismo, técnica de pintar justapondo minúsculos pontos coloridos vista em 'Uma Tarde de Domingo na Ilha de Grande Jatte'?",
+    "options": [
+      "Georges Seurat",
+      "Paul Cézanne",
+      "Henri Matisse",
+      "Edgar Degas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual escritora inglesa assinou o célebre romance 'O Morro dos Ventos Uivantes' sob o pseudônimo Ellis Bell?",
+    "options": [
+      "Charlotte Brontë",
+      "Emily Brontë",
+      "Anne Brontë",
+      "George Eliot"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual pintor holandês barroco é considerado o mestre do claro-escuro e pintou a grandiosa obra coletiva 'A Ronda Noturna'?",
+    "options": [
+      "Frans Hals",
+      "Johannes Vermeer",
+      "Rembrandt van Rijn",
+      "Pieter Bruegel"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual escritor brasileiro nascido em Alagoas escreveu o romance de tom naturalista e regionalista 'São Bernardo' e as memórias 'Infância'?",
+    "options": [
+      "José Lins do Rego",
+      "Rachel de Queiroz",
+      "Jorge Amado",
+      "Graciliano Ramos"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual movimento artístico de vanguarda surgiu em Zurique durante a Primeira Guerra Mundial contestando toda a lógica, razão e valores burgueses por meio do absurdo?",
+    "options": [
+      "Dadaísmo",
+      "Futurismo",
+      "Suprematismo",
+      "Cubismo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual escritor irlandês escreveu 'O Retrato de Dorian Gray' e a peça cômica 'A Importância de Ser Prudente'?",
+    "options": [
+      "James Joyce",
+      "Oscar Wilde",
+      "Samuel Beckett",
+      "George Bernard Shaw"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual pintor impressionista francês dedicou as últimas décadas de sua vida a pintar as 'Ninfeias' (vitórias-régias) em seu jardim aquático em Giverny?",
+    "options": [
+      "Pierre-Auguste Renoir",
+      "Camille Pissarro",
+      "Claude Monet",
+      "Alfred Sisley"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual escritora brasileira nascida na Ucrânia revolucionou a prosa intimista nacional com romances como 'Perto do Coração Selvagem' e 'A Hora da Estrela'?",
+    "options": [
+      "Lygia Fagundes Telles",
+      "Rachel de Queiroz",
+      "Nélida Piñon",
+      "Clarice Lispector"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual é o termo artístico derivado do italiano que descreve o forte contraste entre luz e sombra em uma pintura, muito utilizado por Caravaggio?",
+    "options": [
+      "Chiaroscuro",
+      "Sfumato",
+      "Impasto",
+      "Grisaille"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual poeta romântico brasileiro do século XIX ficou conhecido como 'O Poeta dos Escravos' por poemas inflamados como 'O Navio Negreiro'?",
+    "options": [
+      "Gonçalves Dias",
+      "Castro Alves",
+      "Casimiro de Abreu",
+      "Álvares de Azevedo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual arquiteto e designer catalão projetou em Barcelona a impressionante e ainda inacabada basílica da Sagrada Família?",
+    "options": [
+      "Mies van der Rohe",
+      "Le Corbusier",
+      "Antoni Gaudí",
+      "Frank Gehry"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual romance épico de Leon Tolstói retrata o impacto da invasão napoleônica de 1812 na aristocracia russa através das famílias Bolkonski e Rostov?",
+    "options": [
+      "Anna Karenina",
+      "Ressurreição",
+      "A Morte de Ivan Ilitch",
+      "Guerra e Paz"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual técnica de escultura e modelagem utiliza cera perdida para fundir peças finais em qual metal nobre da estatuária?",
+    "options": [
+      "Bronze",
+      "Mármore",
+      "Gesso",
+      "Granito"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Quem escreveu a clássica peça teatral trágica 'Bodas de Sangue' e foi um dos maiores poetas espanhóis da Geração de 27?",
+    "options": [
+      "Miguel de Unamuno",
+      "Federico García Lorca",
+      "Antonio Machado",
+      "Rafael Alberti"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual famoso artista norte-americano desenvolveu a técnica do 'dripping' (gotejamento de tinta sobre a tela no chão), expoente do expressionismo abstrato?",
+    "options": [
+      "Mark Rothko",
+      "Willem de Kooning",
+      "Jackson Pollock",
+      "Barnett Newman"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 2,
+    "question": "Qual escritor português do século XIX escreveu obras realistas fundamentais como 'O Crime do Padre Amaro' e 'Os Maias'?",
+    "options": [
+      "Camilo Castelo Branco",
+      "Almeida Garrett",
+      "Alexandre Herculano",
+      "Eça de Queirós"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual escritor tcheco de língua alemã escreveu a novela 'A Metamorfose', em que o caixeiro-viajante Gregor Samsa acorda transformado em um inseto monstruoso?",
+    "options": [
+      "Franz Kafka",
+      "Milan Kundera",
+      "Robert Musil",
+      "Stefan Zweig"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual pintor barroco italiano revolucionou a arte com seu realismo cru, iluminação dramática e vida turbulenta, pintando 'A Vocação de São Mateus'?",
+    "options": [
+      "Bernini",
+      "Caravaggio",
+      "Annibale Carracci",
+      "Artemisia Gentileschi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual romance de Aluísio Azevedo publicado em 1890 é o ápice do Naturalismo no Brasil, retratando a vida coletiva em uma habitação coletiva do Rio de Janeiro?",
+    "options": [
+      "O Mulato",
+      "Casa de Pensão",
+      "O Cortiço",
+      "O Ateneu"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual escultor italiano barroco é o autor das magistrais esculturas em mármore 'O Êxtase de Santa Teresa' e 'Apolo e Dafne'?",
+    "options": [
+      "Donatello",
+      "Antonio Canova",
+      "Michelangelo",
+      "Gian Lorenzo Bernini"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual autor alemão escreveu o monumental drama em versos 'Fausto', no qual o sábio protagonista faz um pacto com Mefistófeles?",
+    "options": [
+      "Johann Wolfgang von Goethe",
+      "Friedrich Schiller",
+      "Heinrich Heine",
+      "Thomas Mann"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual pintora modernista brasileira participou ativamente da Semana de Arte Moderna de 1922 e causou polêmica com sua exposição expressionista de 1917 criticada por Monteiro Lobato?",
+    "options": [
+      "Tarsila do Amaral",
+      "Anita Malfatti",
+      "Djanira",
+      "Maria Martins"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual poeta simbolista francês escreveu a revolucionária coletânea de poemas 'As Flores do Mal' (Les Fleurs du Mal) em 1857?",
+    "options": [
+      "Arthur Rimbaud",
+      "Paul Verlaine",
+      "Charles Baudelaire",
+      "Stéphane Mallarmé"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual escritor colombiano laureado com o Nobel de Literatura é o expoente máximo do Realismo Mágico com obras como 'O Amor nos Tempos do Cólera'?",
+    "options": [
+      "Mario Vargas Llosa",
+      "Jorge Luis Borges",
+      "Julio Cortázar",
+      "Gabriel García Márquez"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual artista russo nascido em 1866 é considerado um dos pioneiros absolutos da arte puramente abstrata, tendo lecionado na escola Bauhaus?",
+    "options": [
+      "Wassily Kandinsky",
+      "Kazimir Malevich",
+      "El Lissitzky",
+      "Marc Chagall"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Em qual tragédia de Shakespeare o nobre mouro general de Veneza é manipulado pelo ardiloso Iago a ponto de assassinar sua esposa Desdêmona?",
+    "options": [
+      "Macbeth",
+      "Otelo",
+      "Rei Lear",
+      "Júlio César"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual pintor renascentista holandês é famoso por seus trípticos detalhados repletos de figuras fantásticas e pecadores no inferno, como 'O Jardim das Delícias Terrenas'?",
+    "options": [
+      "Pieter Bruegel, o Velho",
+      "Jan van Eyck",
+      "Hieronymus Bosch",
+      "Rogier van der Weyden"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual escritor brasileiro é o autor do épico regionalista 'Grande Sertão: Veredas', narrado pelo ex-jagunço Riobaldo que rememora seu amor por Diadorim?",
+    "options": [
+      "Jorge Amado",
+      "Érico Veríssimo",
+      "Ariano Suassuna",
+      "João Guimarães Rosa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual estilo decorativo e arquitetônico do final do século XIX caracterizou-se pelo uso de linhas sinuosas e orgânicas inspiradas na natureza e na flora, com expoentes como Victor Horta e Hector Guimard?",
+    "options": [
+      "Art Nouveau",
+      "Art Déco",
+      "Bauhaus",
+      "Neoclassicismo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual autor russo escreveu o romance 'Doutor Jivago', que lhe rendeu o Prêmio Nobel de Literatura em 1958 (que foi obrigado a recusar pelo regime soviético)?",
+    "options": [
+      "Aleksandr Solzhenitsyn",
+      "Boris Pasternak",
+      "Mikhail Bulgakov",
+      "Ivan Turgueniev"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual artista francês liderou o movimento fauvista ('as feras') no início do século XX, consagrado por telas coloridas e vibrantes como 'A Dança' e 'A Alegria de Viver'?",
+    "options": [
+      "André Derain",
+      "Maurice de Vlaminck",
+      "Henri Matisse",
+      "Raoul Dufy"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual dramaturgo brasileiro paraibano escreveu a célebre peça 'Auto da Compadecida', que mistura teatro de cordel e tradição religiosa barroca?",
+    "options": [
+      "Nelson Rodrigues",
+      "Dias Gomes",
+      "Gianfrancesco Guarnieri",
+      "Ariano Suassuna"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual técnica de gravura em madeira consiste em entalhar a matriz de madeira em relevo para depois aplicar tinta e imprimir no papel?",
+    "options": [
+      "Xilogravura",
+      "Litografia",
+      "Água-forte",
+      "Serigrafia"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual romance da literatura modernista norte-americana de F. Scott Fitzgerald tem como figura central o misterioso milionário Jay Gatsby em Long Island?",
+    "options": [
+      "As Vinhas da Ira",
+      "O Grande Gatsby",
+      "O Sol Também se Levanta",
+      "O Som e a Fúria"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual pintor espanhol da corte de Filipe IV pintou a complexa e enigmática obra-prima barroca 'As Meninas' em 1656?",
+    "options": [
+      "Francisco de Zurbarán",
+      "Bartolomé Esteban Murillo",
+      "Diego Velázquez",
+      "Jusepe de Ribera"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual escritor português recebeu o Prêmio Nobel de Literatura em 1998 e escreveu romances célebres como 'Ensaio sobre a Cegueira' e 'Memorial do Convento'?",
+    "options": [
+      "Fernando Pessoa",
+      "Eça de Queirós",
+      "António Lobo Antunes",
+      "José Saramago"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual escola de arte, design e arquitetura vanguardista foi fundada por Walter Gropius em Weimar em 1919 e marcou o modernismo funcionalista?",
+    "options": [
+      "Bauhaus",
+      "Vkhutemas",
+      "De Stijl",
+      "Wiener Werkstätte"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual dramaturgo e poeta irlandês foi uma das figuras centrais do Teatro do Absurdo ao escrever a icônica peça 'Esperando Godot'?",
+    "options": [
+      "Eugène Ionesco",
+      "Samuel Beckett",
+      "Harold Pinter",
+      "Jean Genet"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual pintor romântico espanhol pintou os dramáticos murais conhecidos como as 'Pinturas Negras', incluindo a aterrorizante tela 'Saturno Devorando um Filho'?",
+    "options": [
+      "Diego Velázquez",
+      "El Greco",
+      "Francisco de Goya",
+      "Joaquín Sorolla"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 3,
+    "question": "Qual romancista francês escreveu o romance realista 'Madame Bovary', cuja protagonista Emma Bovary busca escapar do tédio provinciano?",
+    "options": [
+      "Honoré de Balzac",
+      "Émile Zola",
+      "Guy de Maupassant",
+      "Gustave Flaubert"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual pintor flamengo do século XV é considerado pioneiro no aperfeiçoamento da pintura a óleo e pintou o minucioso 'Retrato do Casal Arnolfini'?",
+    "options": [
+      "Jan van Eyck",
+      "Rogier van der Weyden",
+      "Hans Memling",
+      "Robert Campin"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual escritor austríaco escreveu a monumental e inacabada obra-prima em três volumes 'O Homem sem Qualidades' (Der Mann ohne Eigenschaften)?",
+    "options": [
+      "Hermann Broch",
+      "Robert Musil",
+      "Stefan Zweig",
+      "Arthur Schnitzler"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Em qual romance alegórico do escritor italiano Dino Buzzati o oficial Giovanni Drogo passa a vida inteira esperando um ataque inimigo na remota Fortaleza Bastiani?",
+    "options": [
+      "O Deserto dos Líbios",
+      "O Jardim dos Finzi-Contini",
+      "O Deserto dos Tártaros",
+      "A Consciência de Zeno"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual poeta português dos séculos XVI e XVII é autor da célebre sátira moral 'Farsa de Inês Pereira' e da trilogia dos Autos das Barcas, sendo o pai do teatro português?",
+    "options": [
+      "Bernardim Ribeiro",
+      "Sá de Miranda",
+      "Luís de Camões",
+      "Gil Vicente"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual movimento artístico de vanguarda russo fundado por Kazimir Malevich em 1915 propôs a redução radical da pintura a formas geométricas puras, como o 'Quadrado Negro sobre Fundo Branco'?",
+    "options": [
+      "Suprematismo",
+      "Construtivismo",
+      "Raiosismo",
+      "Cubo-futurismo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual filósofo e escritor francês escreveu o romance 'A Náusea' (La Nausée) e o ensaio existencialista 'O Ser e o Nada'?",
+    "options": [
+      "Albert Camus",
+      "Jean-Paul Sartre",
+      "Maurice Merleau-Ponty",
+      "Simone de Beauvoir"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual pintora surrealista espanhola radicada no México produziu obras esotéricas e alquímicas complexas como 'A Criação dos Pássaros' e 'Harmonia'?",
+    "options": [
+      "Leonora Carrington",
+      "Dorothea Tanning",
+      "Remedios Varo",
+      "Leonor Fini"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual importante dramaturgo brasileiro revolucionou a dramaturgia nacional moderna em 1943 com a encenação da inovadora peça 'Vestido de Noiva'?",
+    "options": [
+      "Oduvaldo Vianna Filho",
+      "Augusto Boal",
+      "Plínio Marcos",
+      "Nelson Rodrigues"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual pintor maneirista nascido em Creta que fez carreira em Toledo, na Espanha, é famoso por suas figuras esguias e espiritualizadas vistas em 'O Enterro do Conde de Orgaz'?",
+    "options": [
+      "El Greco",
+      "Tintoretto",
+      "Paolo Veronese",
+      "Parmigianino"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual autor japonês do pós-guerra, membro do movimento 'Buraiha', escreveu as dolorosas novelas confessionais 'Declínio de um Homem' (No Longer Human) e 'O Sol Poente'?",
+    "options": [
+      "Yukio Mishima",
+      "Osamu Dazai",
+      "Ryunosuke Akutagawa",
+      "Junichiro Tanizaki"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual gravador e pintor renascentista alemão da cidade de Nuremberg produziu as célebres gravuras 'Melencolia I', 'O Cavaleiro, a Morte e o Diabo' e 'Rinoceronte'?",
+    "options": [
+      "Lucas Cranach, o Velho",
+      "Hans Holbein, o Jovem",
+      "Albrecht Dürer",
+      "Matthias Grünewald"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual poeta e prosador argentino cego concebeu universos repletos de labirintos, espelhos e bibliotecas infinitas em livros de contos como 'Ficções' e 'O Aleph'?",
+    "options": [
+      "Adolfo Bioy Casares",
+      "Julio Cortázar",
+      "Ernesto Sabato",
+      "Jorge Luis Borges"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual estilo artístico do século XVIII sucedeu o Barroco tardio e caracterizou-se pela leveza, assimetria, conchas estilizadas e tons pastéis na corte francesa de Luís XV?",
+    "options": [
+      "Rococó",
+      "Maneirismo",
+      "Neoclassicismo",
+      "Biedermeier"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual romance do escritor alemão Thomas Mann narra a estadia de Hans Castorp em um sanatório para tuberculosos nos Alpes suíços de Davos?",
+    "options": [
+      "Morte em Veneza",
+      "A Montanha Mágica",
+      "Doutor Fausto",
+      "Os Buddenbrook"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual famoso artista pós-impressionista francês abandonou a civilização europeia para viver e pintar a vida e as cores do Taiti, criando telas como 'De Onde Viemos? O Que Somos? Para Onde Vamos?'?",
+    "options": [
+      "Paul Cézanne",
+      "Henri de Toulouse-Lautrec",
+      "Paul Gauguin",
+      "Odilon Redon"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual poeta barroco brasileiro, conhecido pela alcunha satírica de 'Boca do Inferno', compôs sonetos sacros, líricos e sátiras impiedosas contra a corrupção na Bahia colonial?",
+    "options": [
+      "Bento Teixeira",
+      "Botelho de Oliveira",
+      "Cláudio Manuel da Costa",
+      "Gregório de Matos"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual escultor romeno radicado na França foi um dos fundadores da escultura abstrata moderna, criando obras emblemáticas como 'O Beijo' e a série 'Pássaro no Espaço'?",
+    "options": [
+      "Constantin Brâncuși",
+      "Alberto Giacometti",
+      "Alexander Calder",
+      "Henry Moore"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual romance do escritor irlandês James Joyce publicado em 1922 recria a Odisseia de Homero acompanhando Leopold Bloom ao longo de um único dia em Dublin?",
+    "options": [
+      "Retrato do Artista quando Jovem",
+      "Ulisses",
+      "Finnegans Wake",
+      "Dublinenses"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual arquiteto suíço-francês modernista sintetizou os 'Cinco Pontos da Nova Arquitetura' e projetou a célebre Villa Savoye em Poissy?",
+    "options": [
+      "Walter Gropius",
+      "Mies van der Rohe",
+      "Le Corbusier",
+      "Alvar Aalto"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual contista e dramaturgo russo é considerado o mestre supremo do conto moderno de tom sutil e melancólico, autor das peças 'A Gaivota', 'Tio Vânia' e 'O Jardim das Cerejeiras'?",
+    "options": [
+      "Nikolai Gógol",
+      "Ivan Turgueniev",
+      "Maxim Gorky",
+      "Anton Tchékhov"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual pintor holandês foi o líder do movimento 'De Stijl' (Neoplasticismo), reduzindo a pintura a linhas ortogonais pretas e blocos de cores primárias?",
+    "options": [
+      "Piet Mondrian",
+      "Theo van Doesburg",
+      "Bart van der Leck",
+      "Gerrit Rietveld"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual poeta português dos heterônimos (Álvaro de Campos, Ricardo Reis e Alberto Caeiro) escreveu a monumental obra em prosa fragmentária 'O Livro do Desassossego' sob a assinatura de Bernardo Soares?",
+    "options": [
+      "Mário de Sá-Carneiro",
+      "Fernando Pessoa",
+      "Camilo Pessanha",
+      "Almada Negreiros"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual artista italiano do Renascimento pintou o afresco 'A Escola de Atenas' nos aposentos papais do Vaticano, retratando Platão e Aristóteles no centro?",
+    "options": [
+      "Leonardo da Vinci",
+      "Michelangelo Buonarroti",
+      "Rafael Sanzio",
+      "Sandro Botticelli"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 4,
+    "question": "Qual poeta e romancista austríaco nascido em Praga é autor das 'Elegias de Duíno', dos 'Sonetos a Orfeu' e das clássicas 'Cartas a um Jovem Poeta'?",
+    "options": [
+      "Paul Celan",
+      "Georg Trakl",
+      "Hugo von Hofmannsthal",
+      "Rainer Maria Rilke"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual pintor renascentista veneziano do século XVI é considerado o mestre do colorismo com obras-primas como 'Amor Sacro e Amor Profano' e 'Vênus de Urbino'?",
+    "options": [
+      "Ticiano (Tiziano Vecellio)",
+      "Giorgione",
+      "Tintoretto",
+      "Paolo Veronese"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "No monumental romance experimental 'Finnegans Wake' de James Joyce, qual é o nome do estalajadeiro dublinense cuja consciência e sonhos tecem a narrativa poliglota?",
+    "options": [
+      "Stephen Dedalus",
+      "Humphrey Chimpden Earwicker (HCE)",
+      "Leopold Bloom",
+      "Buck Mulligan"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual pintor e gravador renascentista holandês pintou a misteriosa e minuciosa obra 'Mata-Borbotões' e a impressionante cena camponesa 'Os Caçadores na Neve' (1565)?",
+    "options": [
+      "Lucas van Leyden",
+      "Quinten Massys",
+      "Pieter Bruegel, o Velho",
+      "Jan Gossaert"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual escritor e esteta francês do século XIX, figura máxima do Decadentismo, escreveu o romance 'Às Avessas' (À Rebours), estrelado pelo duque Jean des Esseintes?",
+    "options": [
+      "Jules Barbey d'Aurevilly",
+      "Villiers de L'Isle-Adam",
+      "Maurice Barrès",
+      "Joris-Karl Huysmans"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual escultor italiano do Maneirismo tardio esculpiu a espetacular e dinâmica composição em mármore 'O Rapto das Sabinas' na Loggia dei Lanzi, em Florença?",
+    "options": [
+      "Giambologna (Jean de Boulogne)",
+      "Baccio Bandinelli",
+      "Benvenuto Cellini",
+      "Bartolomeo Ammannati"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual célebre poeta italiano do Trecento consolidou o modelo clássico do soneto e cantou seu amor platônico pela inatingível Laura no cancioneiro 'Rerum vulgarium fragmenta'?",
+    "options": [
+      "Guido Cavalcanti",
+      "Francesco Petrarca",
+      "Dante Alighieri",
+      "Cino da Pistoia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual pintor neoclássico francês, pintor oficial de Napoleão Bonaparte, pintou obras monumentais como 'O Juramento dos Horácios' e 'A Morte de Marat'?",
+    "options": [
+      "Jean-Auguste-Dominique Ingres",
+      "Antoine-Jean Gros",
+      "Jacques-Louis David",
+      "François Gérard"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual filósofo e crítico literário russo formulou os conceitos seminais de 'polifonia', 'dialogismo' e 'carnavalização' na análise dos romances de Dostoiévski e Rabelais?",
+    "options": [
+      "Viktor Shklovsky",
+      "Roman Jakobson",
+      "Yuri Lotman",
+      "Mikhail Bakhtin"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual gravador e desenhista italiano do século XVIII é célebre por suas monumentais gravuras arquitetônicas imaginárias de prisões fantásticas ('Le Carceri d'Invenzione')?",
+    "options": [
+      "Giovanni Battista Piranesi",
+      "Canaletto",
+      "Bernardo Bellotto",
+      "Giambattista Tiepolo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual romancista português do século XX escreveu a aclamada e monumental tetralogia romanesca 'Os Pássaros da Noite' e o romance 'A Sibila'?",
+    "options": [
+      "Maria Velho da Costa",
+      "Agustina Bessa-Luís",
+      "Sophia de Mello Breyner",
+      "Natália Correia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual artista e ensaísta russo foi um dos pioneiros do Construtivismo e projetou em 1919 o ousado e visionário 'Monumento à Terceira Internacional' em espiral metálica?",
+    "options": [
+      "Aleksandr Rodchenko",
+      "Naum Gabo",
+      "Vladimir Tatlin",
+      "Antoine Pevsner"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual poeta e prosador simbolista português publicou em vida um único e influente livro de poemas intitulado 'Clepsydra' (1920)?",
+    "options": [
+      "António Nobre",
+      "Mário de Sá-Carneiro",
+      "Eugénio de Castro",
+      "Camilo Pessanha"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual pintor barroco francês atuou a maior parte de sua vida em Roma e tornou-se o expoente máximo do classicismo pictórico com 'Et in Arcadia ego'?",
+    "options": [
+      "Nicolas Poussin",
+      "Claude Lorrain",
+      "Georges de La Tour",
+      "Simon Vouet"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual romancista brasileiro do século XIX escreveu a obra decadentista e pré-modernista 'Canaã' (1902), retratando o conflito filosófico entre os imigrantes alemães Milkau e Lentz?",
+    "options": [
+      "Raul Pompeia",
+      "Graça Aranha",
+      "Euclides da Cunha",
+      "Coelho Neto"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual escultor italiano renascentista de Florença realizou em 1440 o pioneiro 'Davi' em bronze desnudo, a primeira grande escultura masculina nua e autônoma desde a Antiguidade?",
+    "options": [
+      "Lorenzo Ghiberti",
+      "Andrea del Verrocchio",
+      "Donatello",
+      "Luca della Robbia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual grande dramaturgo espanhol do Século de Ouro escreveu o célebre drama filosófico em versos 'A Vida É Sonho' (La vida es sueño), centrado no príncipe Segismundo?",
+    "options": [
+      "Lope de Vega",
+      "Tirso de Molina",
+      "Juan Ruiz de Alarcón",
+      "Pedro Calderón de la Barca"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual arquiteto e teórico renascentista italiano escreveu os célebres 'Quatro Livros da Arquitetura' (1570) e projetou a harmônica Villa Capra (La Rotonda)?",
+    "options": [
+      "Andrea Palladio",
+      "Filippo Brunelleschi",
+      "Donato Bramante",
+      "Leon Battista Alberti"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual poeta metafísico inglês do século XVII compôs os famosos 'Holy Sonnets' e o sermão contendo o célebre verso 'Nenhum homem é uma ilha... Por isso nunca mandes perguntar por quem os sinos dobram'?",
+    "options": [
+      "George Herbert",
+      "John Donne",
+      "Andrew Marvell",
+      "Henry Vaughan"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual pintor holandês renascentista foi o mestre da natureza-morta barroca de 'Vanitas', pintando também a expressiva 'A Lição de Anatomia do Dr. Nicolaes Tulp'?",
+    "options": [
+      "Jan Steen",
+      "Willem Kalf",
+      "Rembrandt van Rijn",
+      "Pieter Claesz"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual importante poetisa renascentista francesa de Lyon, conhecida como 'La Belle Cordière', compôs audaciosos sonetos de paixão carnal no século XVI?",
+    "options": [
+      "Marguerite de Navarre",
+      "Pernette du Guillet",
+      "Christine de Pizan",
+      "Louise Labé"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual pintor holandês do Século de Ouro especializou-se em interiores arquitetônicos detalhados de igrejas calvinistas despojadas e caiadas de branco, como a 'Igreja de São Bavão em Haarlem'?",
+    "options": [
+      "Pieter Saenredam",
+      "Emanuel de Witte",
+      "Gerrit Berckheyde",
+      "Jan van der Heyden"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual romancista e crítico austríaco escreveu a complexa trilogia romanesca 'Os Sonâmbulos' (Die Schlafwandler) e a lírica obra 'A Morte de Virgílio'?",
+    "options": [
+      "Robert Musil",
+      "Hermann Broch",
+      "Joseph Roth",
+      "Karl Kraus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual artista visual alemã ligada ao movimento Dadaísta de Berlim foi pioneira fundamental na técnica de fotomontagem política com obras como 'Corte com a Faca de Cozinha Dadá...' (1919)?",
+    "options": [
+      "Käthe Kollwitz",
+      "Sophie Taeuber-Arp",
+      "Hannah Höch",
+      "Meret Oppenheim"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Literatura & Arte",
+    "difficulty": 5,
+    "question": "Qual monumental poeta épico romano do século I a.C. compôs as 'Metamorfoses', narrativa mitológica em 15 livros e quase 12 mil versos hexâmetros dactílicos?",
+    "options": [
+      "Virgílio",
+      "Horácio",
+      "Lucano",
+      "Ovídio"
+    ],
+    "correctIndex": 3
+  }
+]

@@ -1,0 +1,1322 @@
+[
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Na mitologia grega, quem é considerado o rei de todos os deuses e senhor do Monte Olimpo?",
+    "options": [
+      "Zeus",
+      "Poseidon",
+      "Hades",
+      "Apolo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Qual deus nórdico empunha o poderoso martelo chamado Mjolnir?",
+    "options": [
+      "Odin",
+      "Thor",
+      "Loki",
+      "Balder"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Qual é o livro sagrado do Cristianismo, composto pelo Antigo e pelo Novo Testamento?",
+    "options": [
+      "Torá",
+      "Alcorão",
+      "Bíblia Sagrada",
+      "Vedas"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Na tradição bíblica judaico-cristã, quem construiu uma grande arca de madeira para salvar os animais do Dilúvio?",
+    "options": [
+      "Abraão",
+      "Moisés",
+      "Davi",
+      "Noé"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Na mitologia grega, quem é o deus dos mares e dos terremotos?",
+    "options": [
+      "Poseidon",
+      "Ares",
+      "Hermes",
+      "Hefesto"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Qual é o livro sagrado do Islã, considerado a palavra literal de Deus revelada ao profeta Maomé?",
+    "options": [
+      "Talmude",
+      "Alcorão",
+      "Tripitaka",
+      "Avesta"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Na mitologia egípcia, qual deus com cabeça de chacal é o responsável pelo embalsamamento e mumificação?",
+    "options": [
+      "Rá",
+      "Osíris",
+      "Anúbis",
+      "Hórus"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Quem é a deusa grega do amor, da beleza física e da fertilidade?",
+    "options": [
+      "Hera",
+      "Atena",
+      "Ártemis",
+      "Afrodite"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Na mitologia grega, qual criatura monstruosa com corpo de homem e cabeça de touro vivia presa no Labirinto de Creta?",
+    "options": [
+      "Minotauro",
+      "Centauro",
+      "Cérbero",
+      "Ciclope"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Quem é o líder espiritual da Igreja Católica em todo o mundo, sediado no Vaticano?",
+    "options": [
+      "Patriarca",
+      "Papa",
+      "Arcebispo",
+      "Cardeal"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Qual herói mitológico grego era famoso por sua força descomunal e por cumprir doze grandes trabalhos?",
+    "options": [
+      "Teseu",
+      "Perseu",
+      "Hércules (Héracles)",
+      "Aquiles"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Na mitologia nórdica, qual deus trapaceiro e astuto é capaz de mudar de forma?",
+    "options": [
+      "Tyr",
+      "Freyr",
+      "Heimdall",
+      "Loki"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Na tradição bíblica, qual jovem pastor derrotou o gigante filisteu Golias usando apenas uma funda e uma pedra?",
+    "options": [
+      "Davi",
+      "Salomão",
+      "Sansão",
+      "Saul"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Quem foi o fundador histórico do Budismo, conhecido como o 'Iluminado'?",
+    "options": [
+      "Confúcio",
+      "Siddhartha Gautama",
+      "Lao Zi",
+      "Dalai Lama"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Na mitologia romana, qual deus é o equivalente direto do deus grego da guerra, Ares?",
+    "options": [
+      "Júpiter",
+      "Netuno",
+      "Marte",
+      "Vulcano"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Qual pássaro mitológico lendário é famoso por queimar em chamas e renascer das próprias cinzas?",
+    "options": [
+      "Grifo",
+      "Harpia",
+      "Pégaso",
+      "Fênix"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Na mitologia grega, qual cão monstruoso de três cabeças guarda os portões do submundo?",
+    "options": [
+      "Cérbero",
+      "Ortros",
+      "Quimera",
+      "Hidra"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Segundo o Livro do Gênesis, quais foram os dois primeiros seres humanos criados por Deus?",
+    "options": [
+      "Abraão e Sara",
+      "Adão e Eva",
+      "Caim e Abel",
+      "Noé e Naama"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Na mitologia grega, qual criatura alada mitológica nasceu do sangue do pescoço da Medusa?",
+    "options": [
+      "Grifo",
+      "Esfinge",
+      "Pégaso",
+      "Hipogrifo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Qual deus egípcio representava o Sol e viajava pelos céus em uma barca solar sagrada?",
+    "options": [
+      "Set",
+      "Thoth",
+      "Sobek",
+      "Rá"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Na mitologia grega, quem abriu uma caixa proibida libertando todos os males e desgraças no mundo, restando apenas a esperança?",
+    "options": [
+      "Pandora",
+      "Helena",
+      "Penélope",
+      "Andrômeda"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 1,
+    "question": "Em qual cidade santa os muçulmanos realizam a peregrinação obrigatória conhecida como Hajj?",
+    "options": [
+      "Medina",
+      "Meca",
+      "Jerusalém",
+      "Cairo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Na mitologia grega, qual era a única parte vulnerável do corpo do herói guerreiro Aquiles?",
+    "options": [
+      "O olho direito",
+      "O peito",
+      "O calcanhar",
+      "A garganta"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "No Hinduísmo, qual divindade com cabeça de elefante é venerada como o removedor de obstáculos e deus da sabedoria?",
+    "options": [
+      "Shiva",
+      "Vishnu",
+      "Brahma",
+      "Ganesha"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Qual é o nome do grande salão dos guerreiros caídos em batalha na mitologia nórdica, presidido por Odin?",
+    "options": [
+      "Valhala",
+      "Asgard",
+      "Midgard",
+      "Niflheim"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Segundo a Bíblia, quem liderou os hebreus na fuga do Egito e recebeu os Dez Mandamentos no Monte Sinai?",
+    "options": [
+      "Josué",
+      "Moisés",
+      "Arão",
+      "Gideão"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Na mitologia grega, quem decapitou a Górgona Medusa utilizando um escudo reflexivo e sandálias aladas?",
+    "options": [
+      "Jasão",
+      "Teseu",
+      "Perseu",
+      "Belerofonte"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Qual rio sagrado da Índia é considerado purificador espiritual por milhões de fiéis hindus?",
+    "options": [
+      "Rio Indo",
+      "Rio Nilo",
+      "Rio Jordão",
+      "Rio Ganges"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Na mitologia grega, quem roubou o fogo sagrado dos deuses para dá-lo à humanidade e foi punido acorrentado a uma rocha?",
+    "options": [
+      "Prometeu",
+      "Epimeteu",
+      "Ícaro",
+      "Dédalo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Em qual religião monoteísta o candelabro sagrado de sete braços chamado Menorá é um símbolo fundamental?",
+    "options": [
+      "Cristianismo",
+      "Judaísmo",
+      "Islã",
+      "Zoroastrismo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Na mitologia nórdica, qual o nome da colossal árvore do mundo que conecta os nove reinos cósmicos?",
+    "options": [
+      "Bifrost",
+      "Mimir",
+      "Yggdrasil",
+      "Gungnir"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Quem é a deusa grega da sabedoria, da guerra justa, das artes e da justiça?",
+    "options": [
+      "Afrodite",
+      "Deméter",
+      "Héstia",
+      "Atena"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Qual deusa egípcia, esposa de Osíris e mãe de Hórus, era reverenciada como deusa da magia e da maternidade?",
+    "options": [
+      "Ísis",
+      "Hathor",
+      "Néftis",
+      "Bastet"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "No Cristianismo católico e ortodoxo, qual é o sacramento que marca a iniciação espiritual e o perdão do pecado original?",
+    "options": [
+      "Confirmação / Crisma",
+      "Batismo",
+      "Eucaristia",
+      "Unção dos Enfermos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Qual titã grego foi condenado a segurar para sempre a abóbada celeste sobre seus ombros?",
+    "options": [
+      "Crono",
+      "Oceano",
+      "Atlas",
+      "Hipérion"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Na mitologia romana, quem são os irmãos gêmeos lendários que foram amamentados por uma loba e fundaram Roma?",
+    "options": [
+      "Cástor e Pólux",
+      "Dédalo e Ícaro",
+      "Tiberius e Gaius",
+      "Rômulo e Remo"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Qual é o mês sagrado de jejum diário para os praticantes do Islã, do nascer ao pôr do sol?",
+    "options": [
+      "Ramadã",
+      "Muharram",
+      "Shawwal",
+      "Rajab"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Na mitologia nórdica, como é chamado o evento apocalíptico do fim do mundo e a batalha final dos deuses?",
+    "options": [
+      "Fimbulwinter",
+      "Ragnarök",
+      "Götterdämmerung",
+      "Helheim"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Qual jovem mitológico grego ignorou os avisos do pai, voou perto demais do Sol com asas de cera e caiu no mar?",
+    "options": [
+      "Belerofonte",
+      "Faetonte",
+      "Ícaro",
+      "Narciso"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Em qual religião de matriz africana muito difundida no Brasil as divindades são conhecidas como Orixás?",
+    "options": [
+      "Xintoísmo",
+      "Espiritismo",
+      "Budismo",
+      "Candomblé"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Na mitologia grega, qual belo jovem se apaixonou perdidamente pela própria imagem refletida na água e morreu de definhamento?",
+    "options": [
+      "Narciso",
+      "Adônis",
+      "Endimião",
+      "Hilas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "No Taoísmo, qual símbolo circular clássico representa a harmonia e o equilíbrio dinâmico entre forças opostas e complementares?",
+    "options": [
+      "Roda do Dharma",
+      "Yin e Yang",
+      "Flor de Lótus",
+      "Om"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Qual monstro marinho da mitologia grega habitava um estreito perigoso oposto ao turbilhão de Caríbdis?",
+    "options": [
+      "Leviatã",
+      "Kraken",
+      "Cila",
+      "Tífon"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 2,
+    "question": "Quem é o deus hindu responsável pela destruição e renovação cósmica na grande tríade (Trimúrti)?",
+    "options": [
+      "Brahma",
+      "Vishnu",
+      "Indra",
+      "Shiva"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Na mitologia egípcia, que cerimônia do além julgava a alma comparando o coração do falecido com a Pena da Verdade?",
+    "options": [
+      "Pesagem do Coração (Psicostasia)",
+      "Abertura da Boca",
+      "Banquete de Osíris",
+      "Travessia de Duat"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Qual deusa da justiça e da ordem cósmica da mitologia egípcia possuía a pena que servia de peso no julgamento dos mortos?",
+    "options": [
+      "Sekhmet",
+      "Maat",
+      "Tefnut",
+      "Hathor"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Na mitologia grega, qual músico excepcional desceu ao mundo dos mortos para resgatar sua amada Eurídice tocando sua lira?",
+    "options": [
+      "Anfíon",
+      "Lino",
+      "Orfeu",
+      "Aríon"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Na mitologia nórdica, qual deus guardião de sentidos aguçados vigia a ponte do arco-íris Bifrost contra os gigantes?",
+    "options": [
+      "Vidar",
+      "Bragi",
+      "Ullr",
+      "Heimdall"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Qual é a divindade suprema benéfica e criadora do Zoroastrismo, antiga religião persa?",
+    "options": [
+      "Ahura Mazda",
+      "Angra Mainyu",
+      "Mitra",
+      "Ahriman"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Na mitologia grega, qual rei foi punido nos Campos de Punição a empurrar eternamente uma pedra até o cume de uma montanha?",
+    "options": [
+      "Tântalo",
+      "Sísifo",
+      "Íxion",
+      "Prometeu"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "No Candomblé e na Umbanda, qual orixá feminino é a rainha das águas salgadas e protetora dos pescadores?",
+    "options": [
+      "Oxum",
+      "Iansã",
+      "Iemanjá",
+      "Nanã"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Qual dos doze discípulos de Jesus na narrativa bíblica é conhecido por tê-lo traído por trinta moedas de prata?",
+    "options": [
+      "Pedro",
+      "Tomé",
+      "João",
+      "Judas Iscariotes"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Na mitologia grega, qual monstro serpentino de múltiplas cabeças regenerava duas novas cabeças sempre que uma era cortada?",
+    "options": [
+      "Hidra de Lerna",
+      "Quimera",
+      "Cérbero",
+      "Ládon"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Qual é a religião tradicional do Japão, centrada na reverência aos espíritos e divindades da natureza conhecidos como 'Kami'?",
+    "options": [
+      "Confucionismo",
+      "Xintoísmo",
+      "Xamanismo Siberiano",
+      "Jainismo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Na mitologia nórdica, qual planta insignificante foi usada por Loki para fabricar o dardo que matou o deus Balder?",
+    "options": [
+      "Mandrágora",
+      "Beladona",
+      "Visgo (Visco)",
+      "Acônito"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Na mitologia grega, quem foi a deusa do submundo raptada por Hades, filha de Deméter e associada às estações do ano?",
+    "options": [
+      "Hécate",
+      "Perséfone",
+      "Reia",
+      "Anfitrite"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Qual texto sagrado do Hinduísmo é uma conversa filosófica em forma de poema entre o príncipe Arjuna e o deus Krishna no campo de batalha?",
+    "options": [
+      "Bhagavad Gita",
+      "Upanixades",
+      "Rigveda",
+      "Ramayana"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "No Cristianismo, qual festa litúrgica celebra a descida do Espírito Santo sobre os apóstolos reunidos cinquenta dias após a Páscoa?",
+    "options": [
+      "Ascensão",
+      "Pentecostes",
+      "Epifania",
+      "Transfiguração"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Na mitologia grega, qual criatura monstruosa alada possuía cabeça de leão, corpo de cabra e cauda de serpente?",
+    "options": [
+      "Manticora",
+      "Esfinge",
+      "Quimera",
+      "Basilisco"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Quem é o anjo que, na tradição bíblica e corânica, foi enviado para anunciar à Virgem Maria a concepção de Jesus?",
+    "options": [
+      "Miguel",
+      "Rafael",
+      "Uriel",
+      "Gabriel"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Na mitologia asteca, qual deus serpente emplumada era associado ao vento, ao conhecimento, ao sacerdócio e ao planeta Vênus?",
+    "options": [
+      "Quetzalcóatl",
+      "Huitzilopochtli",
+      "Tezcatlipoca",
+      "Tlaloc"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "No Budismo, como se chama o conceito central que designa o ciclo interminável de renascimentos, mortes e sofrimentos?",
+    "options": [
+      "Nirvana",
+      "Samsara",
+      "Dharma",
+      "Karma"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Qual deus nórdico perdeu uma das mãos ao colocá-la na boca do lobo monstruoso Fenrir como garantia?",
+    "options": [
+      "Heimdall",
+      "Njord",
+      "Tyr",
+      "Forseti"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Na mitologia grega, qual barqueiro do submundo transporta as almas através dos rios Aqueronte e Estige mediante o pagamento de uma moeda?",
+    "options": [
+      "Tânato",
+      "Hipnos",
+      "Hermes Psicopompo",
+      "Caronte"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Qual denominação do Islã reúne a maioria absoluta dos muçulmanos no mundo (cerca de 85-90%)?",
+    "options": [
+      "Sunitas",
+      "Xiitas",
+      "Ibaditas",
+      "Alauitas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 3,
+    "question": "Na mitologia grega, qual rei da Frígia recebeu o dom de transformar tudo o que tocava em ouro puro, tornando sua vida um tormento?",
+    "options": [
+      "Giges",
+      "Midas",
+      "Croesus",
+      "Príamo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Na mitologia grega, qual titã era a personificação da memória e foi a mãe das nove Musas canônicas geradas com Zeus?",
+    "options": [
+      "Tétis",
+      "Reia",
+      "Mnemósine",
+      "Febe"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "No Jainismo, qual princípio ético fundamental e rigoroso exige a absoluta não-violência e o respeito a todas as formas de vida?",
+    "options": [
+      "Satya",
+      "Asteya",
+      "Aparigraha",
+      "Ahimsa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Na mitologia nórdica, qual é o nome da colossal serpente que circunda o mundo dos homens e morde a própria cauda?",
+    "options": [
+      "Jörmungandr (Serpente de Midgard)",
+      "Níðhöggr",
+      "Fafnir",
+      "Garmr"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "No misticismo judaico da Cabala, qual é o diagrama simbólico composto por dez esferas espirituais interconectadas?",
+    "options": [
+      "Estrela de Davi",
+      "Árvore da Vida (Etz Chaim)",
+      "Templo de Salomão",
+      "Merkaba"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Na mitologia suméria e mesopotâmica, quem é a rainha do submundo sombrio e irmã da deusa do amor Inanna/Ishtar?",
+    "options": [
+      "Tiamat",
+      "Ninhursag",
+      "Ereshkigal",
+      "Nammu"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Em qual conselho ecumênico, realizado em 325 d.C. sob o imperador Constantino I, foi condenado o arianismo e formulado o Credo Niceno?",
+    "options": [
+      "Concílio de Calcedônia",
+      "Concílio de Constantinopla",
+      "Concílio de Éfeso",
+      "Primeiro Concílio de Niceia"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Na mitologia grega, quais três divindades irmãs tecem, medem e cortam o fio do destino humano (Cloto, Láquesis e Átropos)?",
+    "options": [
+      "Moiras",
+      "Górgonas",
+      "Erínias",
+      "Graias"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Qual deusa da sabedoria, música, artes e eloquência no Hinduísmo é a consorte do deus criador Brahma e empunha uma cítara vina?",
+    "options": [
+      "Lakshmi",
+      "Saraswati",
+      "Parvati",
+      "Durga"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Na mitologia egípcia, quem personificava a serpente do caos e da escuridão eterna, que tentava devorar a barca solar de Rá toda noite?",
+    "options": [
+      "Set",
+      "Sobek",
+      "Apep (Apófis)",
+      "Anúbis"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Qual escola mística do Islã busca a união direta com Deus por meio do desapego ascético, meditação, poesia e danças extáticas dos dervixes?",
+    "options": [
+      "Sufismo",
+      "Wahhabismo",
+      "Salafismo",
+      "Mutazilismo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Na mitologia nórdica, quais são os nomes dos dois corvos que pousam nos ombros de Odin e viajam o mundo trazendo notícias?",
+    "options": [
+      "Geri e Freki",
+      "Hugin e Munin",
+      "Skoll e Hati",
+      "Tanngrisnir e Tanngnjóstr"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "No panteão iorubá, qual orixá detém o segredo da adivinhação, orienta o sistema de Ifá e testemunhou a criação do destino?",
+    "options": [
+      "Ogum",
+      "Xangô",
+      "Orunmilá",
+      "Oxóssi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Na mitologia grega, quem foi punido no Tártaro com fome e sede insaciáveis, cercado por frutos e água que recuavam sempre que tentava alcançá-los?",
+    "options": [
+      "Íxion",
+      "Prometeu",
+      "Salmoneu",
+      "Tântalo"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Em qual religião indiana monoteísta fundada pelo Guru Nanak os praticantes masculinos tradicionalmente usam turbante e deixam o cabelo intocado (Kesh)?",
+    "options": [
+      "Sikhismo",
+      "Jainismo",
+      "Bahaísmo",
+      "Zoroastrismo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Na mitologia grega, qual criatura alada metade leão e metade águia tinha a função lendária de guardar tesouros dourados?",
+    "options": [
+      "Esfinge",
+      "Grifo",
+      "Manticora",
+      "Hipogrifo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Qual imperador romano converteu-se ao cristianismo e promulgou em 313 d.C. o Edito de Milão, garantindo liberdade de culto?",
+    "options": [
+      "Teodósio I",
+      "Marco Aurélio",
+      "Constantino, o Grande",
+      "Trajano"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Na mitologia romana, quem era a deusa do lar, do fogo sagrado doméstico e da família, cujas sacerdotisas mantinham uma chama perpétua?",
+    "options": [
+      "Minerva",
+      "Diana",
+      "Juno",
+      "Vesta"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "No épico mesopotâmico de Gilgamesh, quem é o homem selvagem criado pelos deuses para ser o rival e que se torna o irmão de alma de Gilgamesh?",
+    "options": [
+      "Enkidu",
+      "Utnapishtim",
+      "Humbaba",
+      "Urshanabi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Qual tradição budista, originada na Índia e consolidada no Japão, enfatiza a meditação sentada (zazen) e enigmas paradoxais (koans)?",
+    "options": [
+      "Theravada",
+      "Zen",
+      "Tântrico Vajrayana",
+      "Terra Pura"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Na mitologia nórdica, de qual raça de deuses faziam parte Njord, Freyr e Freyja antes de se unirem aos Aesir na grande reconciliação?",
+    "options": [
+      "Jotuns",
+      "Elfos da Luz",
+      "Vanir",
+      "Anões"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "No catolicismo romano, a famosa doutrina da 'Imaculada Conceição' proclamada em 1854 refere-se a quê?",
+    "options": [
+      "Ao nascimento virginal de Jesus",
+      "À ressurreição corpórea de Maria",
+      "À concepção de João Batista",
+      "À preservação de Maria sem a mancha do pecado original"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 4,
+    "question": "Na mitologia grega, qual ninfa rejeitada consumiu-se de tristeza por Narciso até que restasse apenas sua voz errante pelas montanhas?",
+    "options": [
+      "Eco",
+      "Dafne",
+      "Calipso",
+      "Siringe"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "No zoroastrismo, como se chama a ponte celestial que as almas dos mortos devem cruzar, que se torna larga como nove lanças para os justos e afiada como uma navalha para os ímpios?",
+    "options": [
+      "Ponte Sirat",
+      "Ponte Chinvat",
+      "Ponte Bifrost",
+      "Ponte Al-Araf"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "Na teogonia de Hesíodo, quem foi a primeira divindade a emergir do nada primordial antes do surgimento de Gaia, Tártaro e Eros?",
+    "options": [
+      "Urano",
+      "Nyx",
+      "Caos",
+      "Érebo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "Na mitologia mesopotâmica babilônica narrada no poema 'Enuma Elish', qual deusa primordial das águas salgadas é esquartejada por Marduk para formar o céu e a terra?",
+    "options": [
+      "Apsu",
+      "Kingu",
+      "Ki",
+      "Tiamat"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "No livro apócrifo de 1 Enoque, qual anjo caído é apontado como o líder dos sentinelas (Grigori) que desceram à Terra e ensinaram feitiçaria e armamento aos homens?",
+    "options": [
+      "Semjaza (ou Azazel)",
+      "Metatron",
+      "Raziel",
+      "Samael"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "No gnosticismo cristão primitivo dos séculos II e III, qual entidade inferior e arrogante cria o mundo material ilusório acreditando ser o único Deus?",
+    "options": [
+      "Barbelo",
+      "Demiurgo (Yaldabaoth)",
+      "Aeon Sofia",
+      "Monad"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "Na mitologia nórdica, qual dragão malévolo habita a nascente subterrânea de Hvergelmir e rói incessantemente a raiz mais profunda de Yggdrasil?",
+    "options": [
+      "Fafnir",
+      "Jörmungandr",
+      "Níðhöggr",
+      "Gullinbursti"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "No panteão cananeu e ugarítico da Idade do Bronze, quem era o deus supremo pai de todos os deuses e da humanidade, cujo filho rival era Baal?",
+    "options": [
+      "Dagon",
+      "Moloque",
+      "Mot",
+      "El (Il)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "Na mitologia grega, qual dos Gigantes foi esmagado pela deusa Atena sob a ilha da Sicília durante a Gigantomaquia?",
+    "options": [
+      "Encélado",
+      "Porfírio",
+      "Alcioneu",
+      "Polibotes"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "Qual imperador romano pagão do século IV, cognominado 'o Apóstata', rejeitou o cristianismo e tentou restaurar o helenismo clássico no Império?",
+    "options": [
+      "Diocleciano",
+      "Juliano",
+      "Valente",
+      "Justiniano I"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "Na mitologia xintoísta japonesa, qual deus da tempestade e do mar foi banido do céu após desrespeitar sua irmã Amaterasu e depois matou o monstro Yamata no Orochi?",
+    "options": [
+      "Tsukuyomi",
+      "Izanagi",
+      "Susanoo",
+      "Ninigi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "No épico sânscrito Ramayana, qual é o nome do rei demônio de dez cabeças de Lanka que sequestrou a princesa Sita?",
+    "options": [
+      "Kumbhakarna",
+      "Maricha",
+      "Indrajit",
+      "Ravana"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "No Alcorão, quem é a misteriosa figura imortal e sábia (associada à sabedoria esotérica divina) que viaja com Moisés e realiza atos enigmáticos na Sura Al-Kahf?",
+    "options": [
+      "Al-Khidr",
+      "Idris",
+      "Luqman",
+      "Dhul-Qarnayn"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "Na mitologia nórdica, qual é o nome do cavalo de oito patas de Odin, filho do deus Loki?",
+    "options": [
+      "Skinfaxi",
+      "Sleipnir",
+      "Gullfaxi",
+      "Grani"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "Qual papa medieval promulgou em 1302 a célebre bula papal 'Unam Sanctam', afirmando a supremacia absoluta do poder papal sobre todos os governantes temporais da Terra?",
+    "options": [
+      "Inocêncio III",
+      "Gregório VII",
+      "Bonifácio VIII",
+      "Urbano II"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "Na teologia protestante do século XVI, qual teólogo e reformador holandês rejeitou a predestinação absoluta de Calvino, dando origem à teologia remons trante?",
+    "options": [
+      "Ulrico Zuínglio",
+      "Menno Simons",
+      "Martinho Bucero",
+      "Jacó Armínio"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "No épico maia 'Popol Vuh', quais irmãos gêmeos divinos descem ao submundo de Xibalba para vingar seu pai e derrotar os senhores da morte em um jogo de bola?",
+    "options": [
+      "Hunahpú e Ixbalanqué",
+      "Vucub Caquix e Zipacna",
+      "Balam Quitzé e Balam Acab",
+      "Tepeu e Gucumatz"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "Na mitologia grega, qual rei da Arcádia foi transformado em lobo por Zeus após tentar servir a carne do próprio neto em um banquete sacrificial?",
+    "options": [
+      "Tântalo",
+      "Licáon",
+      "Átreu",
+      "Pelóps"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "Qual antiga religião dualista universal foi fundada na Mesopotâmia persa no século III pelo profeta Mani, postulando a eterna luta cósmica entre Luz e Trevas?",
+    "options": [
+      "Mandeísmo",
+      "Bogomilismo",
+      "Maniqueísmo",
+      "Catarismo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "No xamanismo e mitologia inuíte do Ártico, qual deusa marinha reside no fundo do oceano e controla todas as criaturas marinhas e mamíferos aquáticos?",
+    "options": [
+      "Malina",
+      "Pinga",
+      "Kiviuq",
+      "Sedna"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "No panteão celta irlandês do ciclo mitológico, qual povo mítico de semideuses dotados de artes mágicas invadiu e governou a Irlanda antes dos gaélicos?",
+    "options": [
+      "Tuatha Dé Danann",
+      "Fomorianos",
+      "Fir Bolg",
+      "Miledianos"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "Qual tratado monástico clássico escrito por Evágrio Pôntico no século IV identificou pela primeira vez os 'oito pensamentos malignos' que inspiraram os sete pecados capitais?",
+    "options": [
+      "A Cidade de Deus",
+      "Praktikos",
+      "Escada do Paraíso",
+      "Colações"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Mitologia & Religião",
+    "difficulty": 5,
+    "question": "Na mitologia védica mais antiga da Índia, qual divindade personificava o suco ritual sagrado, alucinógeno ou revigorante, consumido pelos sacerdotes e deuses nos sacrifícios?",
+    "options": [
+      "Agni",
+      "Varuna",
+      "Soma",
+      "Mitra"
+    ],
+    "correctIndex": 2
+  }
+]

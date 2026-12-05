@@ -1,0 +1,1382 @@
+[
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Em que ano teve início a Segunda Guerra Mundial?",
+    "options": [
+      "1914",
+      "1939",
+      "1945",
+      "1929"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Quem foi o primeiro presidente dos Estados Unidos?",
+    "options": [
+      "George Washington",
+      "Abraham Lincoln",
+      "Thomas Jefferson",
+      "Benjamin Franklin"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Qual civilização antiga construiu as famosas Pirâmides de Gizé?",
+    "options": [
+      "Romanos",
+      "Gregos",
+      "Babilônios",
+      "Egípcios"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Qual líder francês se autoproclamou imperador em 1804 e conquistou grande parte da Europa?",
+    "options": [
+      "Luís XIV",
+      "Carlos Magno",
+      "Napoleão Bonaparte",
+      "Robespierre"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Qual cidade grega antiga era conhecida por sua sociedade guerreira e formação militar rígida?",
+    "options": [
+      "Atenas",
+      "Esparta",
+      "Corinto",
+      "Tebas"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Quem pintou a 'Mona Lisa' e também foi um grande inventor do Renascimento?",
+    "options": [
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Rafael Sanzio",
+      "Donatello"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Qual grande evento histórico teve início em 1789 com a Queda da Bastilha?",
+    "options": [
+      "Revolução Russa",
+      "Revolução Industrial",
+      "Revolução Americana",
+      "Revolução Francesa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Quem foi o líder do movimento de independência da Índia que pregava a resistência pacífica?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Indira Gandhi",
+      "Mahatma Gandhi",
+      "Subhas Chandra Bose"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Qual país lançou as bombas atômicas sobre Hiroshima e Nagasaki em 1945?",
+    "options": [
+      "União Soviética",
+      "Estados Unidos",
+      "Reino Unido",
+      "Alemanha"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Em qual século ocorreu o descobrimento da América por Cristóvão Colombo (1492)?",
+    "options": [
+      "Século XV",
+      "Século XIV",
+      "Século XVI",
+      "Século XVII"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Qual civilização pré-colombiana vivia na região onde hoje é a região andina do Peru?",
+    "options": [
+      "Astecas",
+      "Maias",
+      "Zapotecas",
+      "Incas"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Qual regime político totalitário governou a Alemanha entre 1933 e 1945 sob o comando de Adolf Hitler?",
+    "options": [
+      "Fascismo",
+      "Comunismo",
+      "Nazismo",
+      "Monarquia Absolutista"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Qual famoso líder dos direitos civis nos EUA fez o discurso 'I Have a Dream'?",
+    "options": [
+      "Malcolm X",
+      "Martin Luther King Jr.",
+      "Barack Obama",
+      "Nelson Mandela"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Em que continente surgiu a espécie humana?",
+    "options": [
+      "África",
+      "Europa",
+      "Ásia",
+      "América"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Qual imperador francês foi derrotado definitivamente na Batalha de Waterloo em 1815?",
+    "options": [
+      "Luís XVI",
+      "Napoleão III",
+      "Filipe Augusto",
+      "Napoleão Bonaparte"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Qual lendário navio de passageiros naufragou em abril de 1912 após colidir com um iceberg?",
+    "options": [
+      "Lusitania",
+      "Britannic",
+      "Titanic",
+      "Queen Mary"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Qual país sul-africano teve o líder Nelson Mandela como seu primeiro presidente negro eleito?",
+    "options": [
+      "Nigéria",
+      "África do Sul",
+      "Angola",
+      "Moçambique"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Quem era considerado o rei dos deuses na mitologia da Grécia Antiga?",
+    "options": [
+      "Zeus",
+      "Poseidon",
+      "Hades",
+      "Apolo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Em que ano terminou a Segunda Guerra Mundial?",
+    "options": [
+      "1943",
+      "1944",
+      "1950",
+      "1945"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Qual civilização antiga desenvolveu a democracia na cidade de Atenas?",
+    "options": [
+      "Egípcia",
+      "Romana",
+      "Grega",
+      "Persa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Qual importante invenção de Johannes Gutenberg no século XV revolucionou a circulação de livros?",
+    "options": [
+      "Bússola",
+      "Imprensa com tipos móveis",
+      "Pólvora",
+      "Telescópio"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "O Coliseu, famoso anfiteatro antigo, foi construído por qual civilização?",
+    "options": [
+      "Romana",
+      "Grega",
+      "Cartaginesa",
+      "Etrusca"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 1,
+    "question": "Qual foi o conflito global que ocorreu entre 1914 e 1918?",
+    "options": [
+      "Segunda Guerra Mundial",
+      "Guerra Fria",
+      "Guerra dos Trinta Anos",
+      "Primeira Guerra Mundial"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Quem foi o primeiro imperador de Roma?",
+    "options": [
+      "Júlio César",
+      "Nero",
+      "Augusto",
+      "Calígula"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Em que ano caiu o Muro de Berlim, simbolizando o fim da Guerra Fria?",
+    "options": [
+      "1985",
+      "1989",
+      "1991",
+      "1993"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Qual civilização antiga construiu a cidade de Machu Picchu?",
+    "options": [
+      "Incas",
+      "Maias",
+      "Astecas",
+      "Olmecas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Qual navegador comandou a primeira viagem de circum-navegação da Terra (iniciada em 1519)?",
+    "options": [
+      "Vasco da Gama",
+      "Cristóvão Colombo",
+      "Pedro Álvares Cabral",
+      "Fernão de Magalhães"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Qual cientista ganhou dois Prêmios Nobel em áreas científicas diferentes (Física e Química)?",
+    "options": [
+      "Albert Einstein",
+      "Isaac Newton",
+      "Marie Curie",
+      "Nikola Tesla"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "A Guerra Fria foi uma disputa geopolítica e ideológica travada principalmente entre quais duas potências?",
+    "options": [
+      "EUA e China",
+      "EUA e União Soviética",
+      "Reino Unido e Alemanha",
+      "França e Rússia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Em qual país teve início a Revolução Industrial no século XVIII?",
+    "options": [
+      "Inglaterra",
+      "França",
+      "Alemanha",
+      "Estados Unidos"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Quem foi a rainha do Egito Antigo que teve romances históricos com Júlio César e Marco Antônio?",
+    "options": [
+      "Nefertiti",
+      "Hatshepsut",
+      "Nefertari",
+      "Cleópatra VII"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Qual monarca britânica reinou por 70 anos, de 1952 até sua morte em 2022?",
+    "options": [
+      "Vitória",
+      "Elizabeth I",
+      "Elizabeth II",
+      "Mary I"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Em que ano eclodiu a Revolução Russa, que levou os bolcheviques ao poder?",
+    "options": [
+      "1905",
+      "1917",
+      "1914",
+      "1922"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Quem escreveu o 'Manifesto Comunista' em 1848 juntamente com Friedrich Engels?",
+    "options": [
+      "Karl Marx",
+      "Vladimir Lenin",
+      "Leon Trotsky",
+      "Mikhail Bakunin"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Qual foi o motivo imediato que desencadeou o início da Primeira Guerra Mundial em 1914?",
+    "options": [
+      "Invasão da Polônia",
+      "Ataque a Pearl Harbor",
+      "Queda do Império Otomano",
+      "Assassinato do Arquiduque Francisco Ferdinando"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Qual general cartaginês cruzou os Alpes com elefantes de guerra para combater Roma?",
+    "options": [
+      "Amílcar Barca",
+      "Cipião Africano",
+      "Aníbal Barca",
+      "Asdrúbal"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Qual país foi governado pelo regime do Apartheid, de segregação racial, até a década de 1990?",
+    "options": [
+      "Zimbábue",
+      "África do Sul",
+      "Namíbia",
+      "Quênia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Qual imperador romano converteu-se ao cristianismo e fundou Constantinopla?",
+    "options": [
+      "Constantino",
+      "Nero",
+      "Marco Aurélio",
+      "Trajano"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Qual conflito militar entre França e Inglaterra durou, na verdade, 116 anos (1337-1453)?",
+    "options": [
+      "Guerra dos Trinta Anos",
+      "Guerra das Rosas",
+      "Guerra dos Sete Anos",
+      "Guerra dos Cem Anos"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Quem foi o líder supremo da União Soviética durante toda a Segunda Guerra Mundial?",
+    "options": [
+      "Vladimir Lenin",
+      "Nikita Khrushchev",
+      "Josef Stalin",
+      "Leon Trotsky"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Em que país a Peste Negra (Peste Bubônica) do século XIV entrou primeiro na Europa continental?",
+    "options": [
+      "Inglaterra",
+      "Itália",
+      "Alemanha",
+      "Rússia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Qual conquistador espanhol liderou a conquista do Império Asteca no atual México?",
+    "options": [
+      "Hernán Cortés",
+      "Francisco Pizarro",
+      "Diego de Almagro",
+      "Vasco Núñez de Balboa"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Em que ano o homem pisou na Lua pela primeira vez com a missão Apollo 11?",
+    "options": [
+      "1965",
+      "1972",
+      "1959",
+      "1969"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Qual civilização da Mesopotâmia antiga é creditada pela invenção da escrita cuneiforme?",
+    "options": [
+      "Babilônios",
+      "Assírios",
+      "Sumérios",
+      "Hititas"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Qual líder militar e político criou o maior império contíguo da história terrestre no século XIII?",
+    "options": [
+      "Átila, o Huno",
+      "Gêngis Khan",
+      "Tamerlão",
+      "Alexandre, o Grande"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 2,
+    "question": "Qual documento assinado em 1215 na Inglaterra limitou os poderes absolutos do rei João Sem-Terra?",
+    "options": [
+      "Magna Carta",
+      "Declaração de Direitos",
+      "Tratado de Utrecht",
+      "Édito de Nantes"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Qual foi a famosa aliança militar formada pelas potências do Eixo na Segunda Guerra Mundial?",
+    "options": [
+      "Londres-Paris-Moscou",
+      "Washington-Londres-Berlim",
+      "Viena-Roma-Madri",
+      "Roma-Berlim-Tóquio"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "A queda de qual importante capital imperial em 1453 marca tradicionalmente a transição da Idade Média para a Idade Moderna?",
+    "options": [
+      "Roma",
+      "Alexandria",
+      "Constantinopla",
+      "Bagdá"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Quem era o imperador da França capturado pelos prussianos na Batalha de Sedan em 1870?",
+    "options": [
+      "Napoleão Bonaparte",
+      "Napoleão III",
+      "Napoleão II",
+      "Luís Filipe I"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Qual dinastia imperial governou a Rússia por mais de trezentos anos, de 1613 até a revolução de 1917?",
+    "options": [
+      "Dinastia Romanov",
+      "Dinastia Rurik",
+      "Dinastia Habsburgo",
+      "Dinastia Bourbon"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Quem foi a heroína francesa da Guerra dos Cem Anos que foi queimada na fogueira em Rouen em 1431?",
+    "options": [
+      "Catarina de Médici",
+      "Maria Antonieta",
+      "Leonor da Aquitânia",
+      "Joana d'Arc"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Em que ano ocorreu o Tratado de Tordesilhas, que dividiu as terras descobertas entre Portugal e Espanha?",
+    "options": [
+      "1492",
+      "1498",
+      "1494",
+      "1500"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Qual monarca inglês rompeu com a Igreja Católica de Roma e fundou a Igreja Anglicana para anular seu casamento?",
+    "options": [
+      "Henrique VII",
+      "Henrique VIII",
+      "Carlos I",
+      "Jaime I"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Qual civilização pré-colombiana possuía uma escrita hieroglífica complexa e um calendário de alta precisão astronômica na América Central?",
+    "options": [
+      "Maias",
+      "Astecas",
+      "Incas",
+      "Toltecas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Qual cidade-estado grega derrotou Atenas na Guerra do Peloponeso?",
+    "options": [
+      "Tebas",
+      "Corinto",
+      "Argos",
+      "Esparta"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Quem foi o chanceler prussiano conhecido como o 'Chanceler de Ferro', responsável pela unificação da Alemanha em 1871?",
+    "options": [
+      "Helmuth von Moltke",
+      "Klemens von Metternich",
+      "Otto von Bismarck",
+      "Guilherme I"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "A invasão da Baía dos Porcos em 1961 foi uma tentativa fracassada de derrubar qual governo?",
+    "options": [
+      "Governo de Salvador Allende no Chile",
+      "Governo de Fidel Castro em Cuba",
+      "Governo de Daniel Ortega na Nicarágua",
+      "Governo de Juan Perón na Argentina"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Qual tratado encerrou formalmente o estado de guerra entre a Alemanha e os Aliados na Primeira Guerra Mundial em 1919?",
+    "options": [
+      "Tratado de Versalhes",
+      "Tratado de Brest-Litovsk",
+      "Tratado de Saint-Germain",
+      "Tratado de Trianon"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Qual imperador bizantino compilou o 'Corpus Juris Civilis', base fundamental do direito civil ocidental moderno?",
+    "options": [
+      "Constantino I",
+      "Heráclio",
+      "Basílio II",
+      "Justiniano I"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Qual filósofo iluminista francês escreveu 'O Espírito das Leis', formulando a teoria da separação dos três poderes?",
+    "options": [
+      "Voltaire",
+      "Jean-Jacques Rousseau",
+      "Montesquieu",
+      "Denis Diderot"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Qual faraó do Egito Antigo tentou instituir o culto monoteísta ao deus Sol Aton no século XIV a.C.?",
+    "options": [
+      "Tutancâmon",
+      "Aquenáton (Amenófis IV)",
+      "Ramsés II",
+      "Tutmés III"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Em que conferência em 1884-1885 as potências europeias organizaram a partilha colonial da África?",
+    "options": [
+      "Conferência de Berlim",
+      "Conferência de Viena",
+      "Conferência de Versalhes",
+      "Conferência de Yalta"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Qual monarca francesa foi guilhotinada durante o Período do Terror da Revolução Francesa em 1793?",
+    "options": [
+      "Catarina de Médici",
+      "Madame de Pompadour",
+      "Ana da Áustria",
+      "Maria Antonieta"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Qual conquistador espanhol foi responsável pela captura do imperador Atahualpa e queda do Império Inca?",
+    "options": [
+      "Hernán Cortés",
+      "Pedro de Valdivia",
+      "Francisco Pizarro",
+      "Juan Ponce de León"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Qual papa convocou a Primeira Cruzada em 1095 no Concílio de Clermont?",
+    "options": [
+      "Papa Inocêncio III",
+      "Papa Urbano II",
+      "Papa Gregório VII",
+      "Papa Leão IX"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Quem foi o líder da Reforma Protestante que afixou suas 95 Teses na igreja de Wittenberg em 1517?",
+    "options": [
+      "Martinho Lutero",
+      "João Calvino",
+      "Ulrico Zuínglio",
+      "Thomas Müntzer"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Qual presidente americano emitiu a Proclamação de Emancipação durante a Guerra Civil dos Estados Unidos?",
+    "options": [
+      "Andrew Jackson",
+      "Ulysses S. Grant",
+      "Thomas Jefferson",
+      "Abraham Lincoln"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Qual nação foi a primeira a abolir a escravidão por meio de uma revolução bem-sucedida liderada por escravizados (1791-1804)?",
+    "options": [
+      "Cuba",
+      "Jamaica",
+      "Haiti",
+      "República Dominicana"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 3,
+    "question": "Qual evento de outubro de 1929 na Bolsa de Nova York marcou o início da Grande Depressão?",
+    "options": [
+      "Segunda-feira Sangrenta",
+      "Quinta-feira Negra",
+      "Noite dos Cristais",
+      "Domingo Sangrento"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual foi o tratado de 1648 que encerrou a Guerra dos Trinta Anos e estabeleceu as bases da soberania dos Estados nacionais modernos?",
+    "options": [
+      "Paz de Vestfália",
+      "Paz de Augsburgo",
+      "Tratado de Utrecht",
+      "Tratado de Nijmegen"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual rainha governou o Reino de Iceni e liderou uma grande revolta indígena contra a ocupação romana na Britânia em 60-61 d.C.?",
+    "options": [
+      "Cleópatra",
+      "Zenóbia",
+      "Cartimandua",
+      "Boudica"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual imperador romano foi derrotado e morto pelos visigodos na Batalha de Adrianópolis em 378 d.C.?",
+    "options": [
+      "Valentiniano I",
+      "Teodósio I",
+      "Valente",
+      "Graciano"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "A Dinastia Meiji, que iniciou a modernização e ocidentalização acelerada do Japão, restaurou o poder imperial em que ano?",
+    "options": [
+      "1853",
+      "1868",
+      "1889",
+      "1905"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual rei inglês foi executado por decapitação em 1649 após ser derrotado na Guerra Civil Inglesa liderada por Oliver Cromwell?",
+    "options": [
+      "Carlos I",
+      "Jaime I",
+      "Carlos II",
+      "Jaime II"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual batalha naval em 1571 colocou fim ao avanço marítimo otomano no Mediterrâneo pela Liga Santa?",
+    "options": [
+      "Batalha de Actium",
+      "Batalha de Navarino",
+      "Batalha de Trafalgar",
+      "Batalha de Lepanto"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Quem foi o último czar do Império Russo, executado com sua família em Ecaterimburgo em 1918?",
+    "options": [
+      "Alexandre III",
+      "Alexandre II",
+      "Nicolau II",
+      "Nicolau I"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual líder revolucionário mexicano comandou o Exército Libertador do Sul defendendo a reforma agrária radical ('Terra e Liberdade')?",
+    "options": [
+      "Pancho Villa",
+      "Emiliano Zapata",
+      "Francisco Madero",
+      "Venustiano Carranza"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "A Guerra dos Bôeres (1899–1902) foi travada na África do Sul entre o Império Britânico e os colonos de ascendência predominantemente...",
+    "options": [
+      "Holandesa / Africâner",
+      "Francesa",
+      "Portuguesa",
+      "Alemã"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual império pré-colombiano foi governado por governantes chamados de 'Tlatoani'?",
+    "options": [
+      "Inca",
+      "Maia",
+      "Muisca",
+      "Asteca (Mexica)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Em que ano a República da China foi fundada por Sun Yat-sen após a queda da Dinastia Qing?",
+    "options": [
+      "1900",
+      "1921",
+      "1912",
+      "1949"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual foi o codinome da invasão alemã da União Soviética iniciada em junho de 1941?",
+    "options": [
+      "Operação Leão Marinho",
+      "Operação Barbarossa",
+      "Operação Overlord",
+      "Operação Cidadela"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual almirante britânico liderou a vitória naval na Batalha de Trafalgar em 1805, onde acabou sendo morto em combate?",
+    "options": [
+      "Horatio Nelson",
+      "Arthur Wellesley",
+      "Francis Drake",
+      "John Jellicoe"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual imperador romano dividiu formalmente o império em duas metades (Ocidente e Oriente) entre seus dois filhos em 395 d.C.?",
+    "options": [
+      "Constantino I",
+      "Diocleciano",
+      "Marco Aurélio",
+      "Teodósio I"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Quem foi o autor do primeiro código de leis escritas quase completo preservado da Babilônia Antiga?",
+    "options": [
+      "Nabucodonosor II",
+      "Sargão da Acádia",
+      "Hamurabi",
+      "Assurbanípal"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual líder político checoslovaco liderou a tentativa de abertura e democratização conhecida como Primavera de Praga em 1968?",
+    "options": [
+      "Gustáv Husák",
+      "Alexander Dubček",
+      "Václav Havel",
+      "Klement Gottwald"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual califado islâmico sucedeu o Califado Omíada em 750 d.C. e estabeleceu sua capital em Bagdá?",
+    "options": [
+      "Califado Abássida",
+      "Califado Fatímida",
+      "Califado Ortodoxo (Rashidun)",
+      "Califado Almoada"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual líder militar romano derrotou Vercingetórix na decisiva Batalha de Alésia em 52 a.C., subjugando a Gália?",
+    "options": [
+      "Pompeu, o Grande",
+      "Marco Licínio Crasso",
+      "Cipião Emiliano",
+      "Júlio César"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual país travou com a Grã-Bretanha a Guerra do Ópio (1839-1842), resultando na cessão de Hong Kong aos britânicos?",
+    "options": [
+      "Índia",
+      "Japão",
+      "China",
+      "Birmânia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "A Rebelião dos Taiping (1850-1864), uma das guerras mais sangrentas da história humana, foi liderada por Hong Xiuquan, que afirmava ser...",
+    "options": [
+      "A reencarnação de Buda",
+      "O irmão mais novo de Jesus Cristo",
+      "O descendente direto de Confúcio",
+      "O Imperador Amarelo ressuscitado"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual rei da França era conhecido como o 'Rei Sol' e consolidou a monarquia absolutista em Versalhes?",
+    "options": [
+      "Luís XIV",
+      "Luís XIII",
+      "Luís XV",
+      "Luís XVI"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Qual presidente americano ordenou o bloqueio naval durante a Crise dos Mísseis de Cuba em outubro de 1962?",
+    "options": [
+      "Dwight D. Eisenhower",
+      "Lyndon B. Johnson",
+      "Richard Nixon",
+      "John F. Kennedy"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 4,
+    "question": "Em que país ocorreu o Massacre de Katyn em 1940, no qual milhares de oficiais militares e intelectuais poloneses foram executados pelas forças soviéticas?",
+    "options": [
+      "Polônia",
+      "Ucrânia",
+      "Rússia (na floresta de Katyn)",
+      "Bielorrússia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Qual batalha em 732 d.C. viu as forças francas de Carlos Martel deterem o avanço das forças do Califado Omíada na Europa Ocidental?",
+    "options": [
+      "Batalha de Roncesvalles",
+      "Batalha de Poitiers (Tours)",
+      "Batalha de Tolbiac",
+      "Batalha de Vouillé"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Qual tratado em 843 d.C. dividiu o Império Carolíngio fundado por Carlos Magno entre seus três netos?",
+    "options": [
+      "Tratado de Verdun",
+      "Tratado de Meerssen",
+      "Tratado de Ribemont",
+      "Tratado de Troyes"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Quem foi o último imperador do Império Romano do Ocidente, deposto pelo chefe hérulo Odoacro em 476 d.C.?",
+    "options": [
+      "Júlio Nepos",
+      "Majoriano",
+      "Antêmio",
+      "Rômulo Augusto (Augústulo)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Em que batalha da Primeira Guerra Mundial, travada em 1916, os britânicos introduziram os tanques de guerra pela primeira vez?",
+    "options": [
+      "Batalha de Verdun",
+      "Batalha de Passchendaele",
+      "Batalha do Somme",
+      "Batalha de Galípoli"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Qual rainha governou o Império de Palmira no século III d.C. e conquistou o Egito romano antes de ser derrotada pelo imperador Aureliano?",
+    "options": [
+      "Mavia",
+      "Zenóbia",
+      "Amanirenas",
+      "Tomíris"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Qual líder persa fundou o Império Aquemênida no século VI a.C. e promulgou o famoso cilindro com diretrizes de tolerância cultural e religiosa?",
+    "options": [
+      "Ciro, o Grande",
+      "Dario I",
+      "Xerxes I",
+      "Cambises II"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "A Revolta da Chibata (1910) na Marinha brasileira ocorreu no mesmo ano em que Portugal viveu qual importante transformação política?",
+    "options": [
+      "Restauração da Monarquia",
+      "Início do Estado Novo de Salazar",
+      "Adesão à Primeira Guerra Mundial",
+      "Implantação da República Portuguesa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Qual batalha marítima em 31 a.C. selou a vitória de Otaviano sobre as frotas combinadas de Marco Antônio e Cleópatra?",
+    "options": [
+      "Batalha de Filipos",
+      "Batalha de Farsália",
+      "Batalha de Áccio (Actium)",
+      "Batalha de Milas"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Qual papa assinou com Benito Mussolini os Tratados de Latrão em 1929, criando o Estado soberano da Cidade do Vaticano?",
+    "options": [
+      "Papa Bento XV",
+      "Papa Pio XI",
+      "Papa Pio XII",
+      "Papa Pio X"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Qual rei sueco, apelidado de 'Leão do Norte', foi uma figura militar proeminente na Guerra dos Trinta Anos até sua morte na Batalha de Lützen (1632)?",
+    "options": [
+      "Gustavo II Adolfo",
+      "Carlos IX",
+      "Carlos XII",
+      "Érico XIV"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Qual dinastia chinesa foi fundada pelo líder mongol Kublai Khan em 1271 após conquistar o sul da China?",
+    "options": [
+      "Dinastia Song",
+      "Dinastia Ming",
+      "Dinastia Jin",
+      "Dinastia Yuan"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "A Batalha de Kadesh (por volta de 1274 a.C.), a maior batalha com carruagens da Antiguidade, foi disputada entre o Egito de Ramsés II e qual império?",
+    "options": [
+      "Império Assírio",
+      "Império Babilônico",
+      "Império Hitita",
+      "Império Mitani"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Quem foi o arquiteto do plano econômico da NEP (Nova Política Econômica) na Rússia Soviética no início da década de 1920?",
+    "options": [
+      "Leon Trotsky",
+      "Vladimir Lenin",
+      "Nikolai Bukharin",
+      "Lev Kamenev"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Em 1204, as forças da Quarta Cruzada desviaram de seu destino original e saquearam violentamente qual grande capital cristã?",
+    "options": [
+      "Constantinopla",
+      "Jerusalém",
+      "Antioquia",
+      "Nicéia"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Qual estadista ateniense liderou Atenas durante a Idade de Ouro no século V a.C., patrocinando a construção do Partenon?",
+    "options": [
+      "Clístenes",
+      "Solon",
+      "Pisístrato",
+      "Péricles"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Qual país asiático foi o único a manter-se independente da colonização formal europeia no sudeste asiático no século XIX, atuando como estado-tampão?",
+    "options": [
+      "Birmânia",
+      "Laos",
+      "Sião (Tailândia)",
+      "Camboja"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Qual conferência diplomática de 1814-1815 reorganizou o mapa político da Europa após a derrota de Napoleão Bonaparte?",
+    "options": [
+      "Congresso de Paris",
+      "Congresso de Viena",
+      "Congresso de Aachen",
+      "Congresso de Verona"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Qual líder carismático fundou o Império Zulu no início do século XIX, transformando-o em uma temida potência militar no sul da África?",
+    "options": [
+      "Shaka Zulu",
+      "Cetshwayo",
+      "Dingane",
+      "Mzilikazi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Em qual famoso julgamento de 1945–1946 os principais líderes civis e militares do Terceiro Reich foram julgados por crimes contra a humanidade?",
+    "options": [
+      "Julgamento de Tóquio",
+      "Julgamento de Haia",
+      "Julgamento de Frankfurt",
+      "Julgamentos de Nuremberg"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Qual imperador bizantino era conhecido pelo epíteto 'Mata-Búlgaros' (Boulgaroktonos) por suas campanhas no início do século XI?",
+    "options": [
+      "Basílio I",
+      "Leão VI",
+      "Basílio II",
+      "Romano I"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "A Guerra de Restauração Portuguesa (1640–1668) encerrou o período de união dinástica entre as coroas de Portugal e Espanha, conhecido como...",
+    "options": [
+      "Pacto Ibérico",
+      "União Ibérica",
+      "Confederação Peninsular",
+      "Tratado de Lisboa"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Qual cidade mesopotâmica foi a capital do rei Senaqueribe e famosa por sua biblioteca fundada pelo rei Assurbanípal?",
+    "options": [
+      "Nínive",
+      "Babilônia",
+      "Ur",
+      "Nipur"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "História",
+    "difficulty": 5,
+    "question": "Quem foi o general bizantino que liderou as campanhas de reconquista da Itália e Norte da África sob o reinado de Justiniano I?",
+    "options": [
+      "Narses",
+      "Mundo",
+      "Germano",
+      "Belisário"
+    ],
+    "correctIndex": 3
+  }
+]

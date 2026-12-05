@@ -1,0 +1,2923 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "name": "Quiz do Caos!",
+    "concept": "Party game multiplayer com duas telas: o Host abre o Telão (TV/PC) e os convidados entram pelo celular via QR Code ou código de 4 letras. Mistura quiz estilo Show do Milhão, sabotagens de cartas estilo Munchkin, Mercador com Tigrinho, Momento de Duelo automático, Eventos Lendários e 9 Chefões invasores, com personagens memes brasileiros que reagem em 5 humores.",
+    "stack": {
+      "client": "React 19 + Vite 6 + Tailwind 4 + socket.io-client + canvas-confetti + lucide-react (client/)",
+      "server": "Node.js ESM + Express 4 + Socket.IO 4 + qrcode (server/); estado autoritativo efêmero em memória; RoomManager com TTL de 30 min ocioso e 5 min de Host órfão",
+      "shared": "shared/characters.mjs (13 personagens)",
+      "data": "server/data/cards.json (48), server/data/legendaryCards.json (15), server/data/bosses.json (9), server/data/questions.json + server/data/themes/*.json, server/data/i18n/{ui,cards,themes,languages,questions.<lang>}.json",
+      "tests": "node --test com server/tests/{game,characters,room-recovery,cards63}.test.js (script 'npm test' na raiz)",
+      "persistence_today": "nenhuma no servidor; client usa localStorage apenas para SESSION_KEY (PlayerView.jsx:59-145) e LANG_STORAGE_KEY (context/I18nContext.jsx:16,120)"
+    },
+    "repository_root": "c:\\Users\\koian\\OneDrive\\Desktop\\VIckKaio"
+  },
+  "generated_at": "2026-12-01T23:00:00Z",
+  "generated_by": {
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "method": "cross_lens_synthesis_via_claude_cli"
+  },
+  "source_conversations": [
+    {
+      "conversation_id": "2cb00a3b-1160-4860-98fe-b573ebc15eb5",
+      "role": "Lente de Gamificação & CURR (estratégia de retenção inspirada no Duolingo)",
+      "synthesis_contribution": "Definiu a North Star em duas camadas (Taxa de Revanche dentro da sessão e Retorno Semanal do Host), os baldes de engajamento (Host recorrente, Convidado QR, Solo/Bots), os antipadrões Gardenscapes/FarmVille 2/Uber MGM, a Copa da Noite com Revanche em 1 clique, as Barras de Corrida até a meta, as barras de trajetória persistentes e a Escada de Desbloqueio intra e entre partidas para as 63 cartas."
+    },
+    {
+      "conversation_id": "67a36daa-aaba-482e-b58f-5a19de4962b0",
+      "role": "Lente Sakurai Skill (game feel, ritmo e design de party game)",
+      "synthesis_contribution": "Diagnosticou ~70% de tempo morto por cronômetros fixos (PREPARATION/MERCHANT/MINIGAME_BET), botões sem reação (#104), falta de Pausa (#178), onboarding frio (#017/#085), risco de 63 cartas para casuais (#146/#256), coreografia de REVEAL em 3 batidas e hitstop (#003/#047), pódio com prêmios (#095/#168), bots que precisam respeitar sabotagens e ter arquétipos (#219/#204), Ajuda ao Lanterna (#200), balance.json + Debug Drawer (#046/#193) e playtest silencioso (#246)."
+    },
+    {
+      "conversation_id": "c2519555-aedc-421f-99a9-8f4e89c23c8d",
+      "role": "Lente Awesome Gamedev Agent Skills (assets, performance, áudio, card-game, UI/UX, docs)",
+      "synthesis_contribution": "Quantificou o payload (~78 MB em client/dist: 62,42 MB de PNG, 7,39 MB de WAV carregados com eager, 7,77 MB de JPG), exigiu asset-manifest.json, buses de Web Audio com ducking e variação de pitch, zona limbo antes de deck.discard, PRNG com seed, efeitos declarativos no lugar do switch, testes de propriedade do baralho, prefers-reduced-motion/safe-area/aria/focus-visible e sincronização entre docs e código."
+    },
+    {
+      "conversation_id": "5be2ba2e-9ea2-420e-8584-c4ede53762cc",
+      "role": "Auditor de Direção Visual 2.5D (P0/P1/P2)",
+      "synthesis_contribution": "Mapeou a ruptura visual entre Menu/Lobby (menu.css roxo-noturno/âmbar) e a partida (.studio-bg azul + Tailwind saturado), os 6 avatares legados em emoji, as cartas encapsuladas dentro de outra carta, os 5 humores ainda desconectados da HUD, os chefões espremidos em 64-96px, as lacunas de fase contra a bíblia visual (palco em 6 camadas, VETO com carimbo e recuo Z, REVEAL com camera punch, pódio 2-1-3) e o polimento P2 (wipe, dutch tilt, clima por chefe, verso de carta, foil)."
+    },
+    {
+      "conversation_id": "current_cli_session",
+      "role": "Arquiteto Principal de Produto, Game Design e Engenharia (este documento)",
+      "synthesis_contribution": "Cruzou as 4 lentes com o estado real do repositório em 01/12/2026, removeu achados já resolvidos (CountdownBadge do Jogo da Velha, filtro de lendárias no descarte do Host, softlock pigeon/fakePopups), confirmou os bugs ainda abertos com arquivo:linha e organizou tudo em 4 ondas com governança, telemetria e critérios de manter ou pivotar."
+    }
+  ],
+  "current_baseline_already_done": {
+    "cards_63_backend_and_frontend": {
+      "status": "done",
+      "detail": "48 cartas normais (110 cópias) em server/data/cards.json + 15 lendárias em server/data/legendaryCards.json; arte completa 480x672 (5:7) para as 63 em client/public/card-art/<id>.jpg; efeitos resolvidos em GameRoom.js (playCard:698, applySelfCard:804, applySingleCard:950, applyGlobalCard:1143, applyGlobalChaosCard:1368); overlays no cliente (MinigamePigeon.jsx, MinigamePopups.jsx, QuestionChaosOverlays.jsx, useQuestionEffects.js, cardHelpers.js, CardArt.jsx); handlers de limpeza no servidor (hitIce:1897, clearInk:1913, shooPigeon:1925, closePopup:1941, startSlowCharge:1957).",
+      "softlock_p0_pigeon_fakepopups": "resolvido na Onda 3 (01/12/2026)"
+    },
+    "duel_moment_outside_deck": {
+      "status": "done",
+      "detail": "As antigas cartas duel_evenodd/duel_tictactoe/casino_2or1 saíram do baralho; o Momento de Duelo é automático (GameRoom.getDuelMomentInterval:2602, shouldTriggerDuelMoment:2606, pickDuelMomentType:2630, selectDuelists:2640, startDuelMoment:2679) com duelInitial/duelInterval por preset (GameRoom.js:42-73) e anti-colisão coberta em cards63.test.js:583."
+    },
+    "ninth_boss_purple_owl": {
+      "status": "done",
+      "detail": "A Coruja Roxa é o 9º chefão oficial em server/data/bosses.json, identidade-visual-chefoes/purple_owl.png (sprite 2x2) e identidade-auditiva-projeto/chefoes-vozes/purple_owl.wav."
+    },
+    "i18n_11_languages": {
+      "status": "closing_today_wave_4_of_previous_plan",
+      "detail": "server/data/i18n/ui.json (555 chaves), cards.json (63 x 11), themes.json, languages.json, questions.<lang>.json (4.657 perguntas x 11: pt, en, es, fr, de, ru, ja, ko, zh, tr, ar), seletor de idioma no Lobby, RTL para árabe e preferência salva em localStorage (I18nContext.jsx)."
+    },
+    "characters_13_x_5_moods": {
+      "status": "done",
+      "detail": "65 PNGs 512x512 com recorte die-cut em client/public/assets/characters/<id>/<mood>.png; o servidor calcula o humor em GameRoom.getPlayerMood:2917; o cliente renderiza com AvatarArt.jsx."
+    },
+    "bosses_9_sprite_2x2": {
+      "status": "done",
+      "detail": "9 sprite sheets ~1254x1254 em identidade-visual-chefoes/<bossId>.png com recorte por quadrante (ameaça/poder/derrotado/gargalhada) em BossRoundBanner.jsx; carregados hoje com import.meta.glob eager (BossRoundBanner.jsx:5)."
+    },
+    "new_menu_lobby": {
+      "status": "done",
+      "detail": "menu.css com tokens --caos-* e prefers-reduced-motion (menu.css:247), MainMenu.jsx, MenuFrame.jsx, HostLobby.jsx com presets fast/standard/marathon (HostLobby.jsx:21-24) e painéis em <details>, PlayerMenu.jsx e hero client/public/assets/menu/quiz-buzzer.jpg."
+    },
+    "test_suites": {
+      "status": "done",
+      "detail": "npm test roda node --test em server/tests/game.test.js, characters.test.js, room-recovery.test.js e cards63.test.js (inclui matchPoint:490 e Momento de Duelo:583)."
+    },
+    "bugs_from_lenses_already_fixed_verified_in_repo": [
+      "CountdownBadge do Jogo da Velha já recebe endTime={mg.turnEndTime} (MiniGameArena.jsx:427-428).",
+      "O descarte no modo Host+Jogador já usa getNormalHandCards (HostView.jsx:273) e mostra 'N/5 + ✨L' (HostView.jsx:761).",
+      "BotManager já lê fx e adiciona atraso por ink/ice/runaway/pigeon/fakePopups (BotManager.js:411-431) e protege lendárias no descarte (BotManager.js:134,152).",
+      "O REVEAL já narra 'ninguém acertou' (HostView.jsx:213-217)."
+    ],
+    "bugs_still_open_verified_in_repo": [
+      "HostView.jsx:208 toca soundEngine.playCorrect() incondicionalmente no REVEAL.",
+      "server.js:185-205 (host:skipPhase) não trata REVEAL nem tic_tac_toe dentro de MINIGAME_PLAY; também não existe Pausar.",
+      "index.css:51 aplica sirenFlash 0.9s infinite em .boss-bg sem prefers-reduced-motion (só menu.css:247 tem).",
+      "BossRoundBanner.jsx:5 e voiceHost.js:2 usam import.meta.glob com eager: true.",
+      "HostView.jsx:1514 ainda renderiza p.emoji (faixa de endividados) e MiniGameArena.jsx ainda usa p.emoji em vários trechos.",
+      "CardDeck.js usa Math.random (shuffle:62, drawLegendary:95) e GameRoom.playCard descarta antes de resolver os efeitos.",
+      "RoomManager.js:4 apaga tudo após 30 min; não existe nenhuma telemetria nem progresso persistente do Host.",
+      "README.md e docs/DOCUMENTACAO_PROJETO.md devem ser revalidados contra 48+15 ao fechar a Onda 4 anterior."
+    ]
+  },
+  "paused_tracks": [
+    {
+      "track_id": "AUDIO_V2_AND_DUBBING",
+      "status": "done",
+      "paused_since": "2026-12-01",
+      "resumed_and_completed_at": "2026-12-02",
+      "resume_condition": "Liberado e implementado na Onda 3 (Sub-Ondas 3A e 3B). Os 22 .wav existentes (9 chefões + 13 personagens) e 5 sons de plateia-real estão conectados em lazy load; transcodificação ffmpeg (Opus 48k) e dublagem adicional via Gemini seguem opcionais.",
+      "scope": [
+        "Grafo Web Audio Master -> BGM/SFX/Crowd/Voice com sliders em dB e ducking (identidade-auditiva-projeto/01-arquitetura-dual-screen-mixagem.md, 05-engenharia-web-audio-handoff.md)",
+        "Integração de identidade-auditiva-projeto/plateia-real/{crowd_applause.wav, crowd_laugh.wav, crowd_oooh.mp3, crowd_cheer.mp3, crowd_boo.mp3}",
+        "BGM adaptativa para as 11 fases (02-trilha-adaptativa-fases.md)",
+        "Separação de áudio entre Telão e Celular (01-arquitetura-dual-screen-mixagem.md)",
+        "Narrador/plateia por idioma (03-narrador-plateia-idiomas.md) e SFX de cartas/humores/chefões (04-sfx-cartas-humores-chefoes.md)",
+        "Dublagem via Gemini dos roteiros 06-roteiro-falas-quiz-do-caos.md e 07-roteiro-falas-personagens-quiz-do-caos.md, usando personagens-vozes/*.wav e chefoes-vozes/*.wav, com lazy load por fase/chefe"
+      ],
+      "allowed_while_paused": [
+        "Correção de bug que só reutiliza métodos já existentes de soundEngine.js (ex.: trocar playCorrect por playWrong no REVEAL quando ninguém acerta).",
+        "Remover eager: true de voiceHost.js (só muda quando o arquivo carrega, sem mexer em conteúdo ou mixagem)."
+      ],
+      "explicitly_not_allowed_while_paused": [
+        "Transcodificar ou regravar vozes",
+        "Ligar plateia-real",
+        "Criar buses ou BGM",
+        "Gerar dublagem"
+      ]
+    }
+  ],
+  "north_star_and_metrics": {
+    "session_curr": {
+      "name": "Taxa de Revanche da Sessão (CURR intra-sessão)",
+      "definition": "Percentual de salas que chegam ao GAME_OVER e iniciam uma 2ª partida com pelo menos 2 dos mesmos jogadores humanos antes de a sala expirar.",
+      "formula": "count_distinct(room_id em rematch_started com match_index>=2) / count_distinct(room_id em match_over com match_index=1)",
+      "secondary": "Série Profunda = salas com match_index>=3 / salas com match_over",
+      "current_value": "não medido (zero telemetria hoje; o servidor é 100% efêmero)",
+      "baseline_capture": "7 dias de coleta depois de W1-T01 antes de qualquer meta valer",
+      "target": {
+        "30_days_after_wave_1": ">= 45% com revanche; >= 20% com 3ª partida",
+        "90_days": ">= 60% com revanche; >= 30% com 3ª partida"
+      },
+      "guardrails": [
+        "Mediana da duração da partida no preset standard entre 12 e 20 min",
+        "Abandono no meio da partida (player_left durante a partida / jogadores) <= 15%",
+        "Salas que chegam à Rodada 1 depois do Lobby >= 85%"
+      ]
+    },
+    "ecosystem_curr": {
+      "name": "Retorno Semanal do Host (CURR inter-sessão)",
+      "definition": "Percentual de Hosts (identificados por um host_device_id anônimo no localStorage) ativos na semana W-1 que abrem e começam ao menos uma partida na semana W.",
+      "formula": "|hosts_ativos(W-1) ∩ hosts_ativos(W)| / |hosts_ativos(W-1)|, em que ativo = emitiu match_started",
+      "target": {
+        "60_days": ">= 25%",
+        "120_days": ">= 35%"
+      },
+      "supporting_metric": "Conversão Convidado -> Host = room_created com source='guest_cta' / jogadores humanos únicos em match_over (meta >= 5%)"
+    },
+    "engagement_buckets": [
+      {
+        "bucket": "host_recorrente",
+        "definition": "host_device_id com >= 2 dias distintos de match_started nos últimos 28 dias",
+        "why_it_matters": "É o motor de aquisição: cada Host traz de 2 a 8 convidados por noite.",
+        "levers": [
+          "Copa da Noite",
+          "progresso inter-partidas da Escada no localStorage do Host",
+          "barras de trajetória (Caçador de Chefões 0/9, Álbum 0/63)",
+          "Temporada da Mesa (W4)"
+        ]
+      },
+      {
+        "bucket": "convidado_qr",
+        "definition": "Jogador humano que entrou por player:join e nunca emitiu room_created",
+        "why_it_matters": "Pode virar Host; é o mais sensível a sobrecarga cognitiva na 1ª partida.",
+        "levers": [
+          "Ato 1 enxuto",
+          "botão Pronto",
+          "CTA 'Seja o Host da próxima' no GAME_OVER do celular",
+          "Prêmios de Auditório para quem não venceu"
+        ]
+      },
+      {
+        "bucket": "solo_bots",
+        "definition": "Salas com 1 humano + >= 1 bot (inclui o modo 'Jogar neste telão')",
+        "why_it_matters": "Funciona como tutorial e treino entre festas; depende de bots críveis.",
+        "levers": [
+          "arquétipos de bot (W4)",
+          "Ajuda ao Lanterna",
+          "Ligas Semanais pareadas por engajamento (W4)"
+        ]
+      }
+    ],
+    "anti_patterns_to_avoid": [
+      {
+        "pattern": "Gardenscapes (copiar uma mecânica legal sem medir)",
+        "quiz_do_caos_mapping": "Criar cartas, minigames ou modos novos antes de medir a Taxa de Revanche. As 63 cartas e os 9 chefões já cobrem a variedade.",
+        "rule": "Moratória: nenhum conteúdo novo de gameplay (carta, chefão, minigame) até completar 4 semanas de telemetria da wave_1."
+      },
+      {
+        "pattern": "FarmVille 2 (eventos paralelos canibalizando o core loop)",
+        "quiz_do_caos_mapping": "No preset standard (GameRoom.js:53-62) há Mercador a cada 3 rodadas, Duelo a cada 3 (início em 2), Evento Lendário a cada 4 e Chefão a cada 5, então quase toda rodada interrompe o loop responder + sabotar.",
+        "rule": "Orçamento de interrupção: no máximo 1 segmento paralelo (Mercador/Duelo/Lendário) por rodada, com prioridade Chefão > Lendário > Duelo > Mercador. O segmento que perde é adiado 1 rodada (W1-T05)."
+      },
+      {
+        "pattern": "Uber MGM / Duolingo Plus (esquecer quem puxa o jogo)",
+        "quiz_do_caos_mapping": "Hoje o Host perde tudo no GAME_OVER e quando a sala expira (RoomManager.js:4). Indicações pagas ou recompensas por convite não combinam com party game local.",
+        "rule": "Investir no Host: progresso persistente, Copa da Noite, títulos, CTA convidado -> Host. Proibido gating por convite, paywall ou trava de avatar/tema/idioma."
+      }
+    ],
+    "telemetry_events": [
+      {
+        "event_name": "room_created",
+        "trigger_file_and_method": "server/server.js (handler host:createRoom) logo após roomManager.createRoom()",
+        "payload_schema": {
+          "ts": "ISO8601",
+          "room_id": "string (uuid por sala; nunca o código de 4 letras)",
+          "host_device_hash": "string (sha256 truncado a 16 hex do host_device_id enviado pelo cliente)",
+          "source": "'menu' | 'guest_cta' | 'rematch_new_room'",
+          "ui_lang": "string",
+          "app_version": "string"
+        },
+        "kpi_impacted": [
+          "ecosystem_curr",
+          "guest_to_host_conversion"
+        ],
+        "storage_strategy": "append JSONL em server/telemetry/events-YYYY-MM-DD.jsonl via fs.appendFile (sem dependência nova)",
+        "privacy_notes": "Sem IP, nome, user-agent ou código da sala. host_device_id é um UUID aleatório gerado no cliente, só com hash no servidor. Desligável com TELEMETRY=off."
+      },
+      {
+        "event_name": "player_joined",
+        "trigger_file_and_method": "server/game/GameRoom.js addPlayer() (~L298) quando o join é novo (não reconexão); addBot() (~L359) com is_bot=true",
+        "payload_schema": {
+          "ts": "ISO8601",
+          "room_id": "string",
+          "is_bot": "boolean",
+          "is_host_player": "boolean",
+          "phase_at_join": "string",
+          "humans_in_room": "int"
+        },
+        "kpi_impacted": [
+          "engagement_buckets",
+          "funnel_lobby_to_round1"
+        ],
+        "storage_strategy": "JSONL",
+        "privacy_notes": "Sem nome nem avatar. Nenhum id de jogador persiste entre salas."
+      },
+      {
+        "event_name": "match_started",
+        "trigger_file_and_method": "GameRoom.startVetoPhase() (~L421) depois da validação bem-sucedida",
+        "payload_schema": {
+          "ts": "ISO8601",
+          "room_id": "string",
+          "match_index": "int (1..n dentro da sala)",
+          "series_id": "string|null",
+          "preset": "'fast'|'standard'|'marathon'",
+          "deck_mode": "'ladder'|'classic_18'|'chaos_total_63'",
+          "party_mode_unlock_all": "boolean",
+          "humans": "int",
+          "bots": "int",
+          "room_lang": "string",
+          "host_device_hash": "string"
+        },
+        "kpi_impacted": [
+          "session_curr",
+          "ecosystem_curr"
+        ],
+        "storage_strategy": "JSONL",
+        "privacy_notes": "Agregável por semana; sem PII."
+      },
+      {
+        "event_name": "round_completed",
+        "trigger_file_and_method": "GameRoom.finishQuestionPhase() (~L2073) ao emitir o REVEAL",
+        "payload_schema": {
+          "ts": "ISO8601",
+          "room_id": "string",
+          "match_index": "int",
+          "round": "int",
+          "act": "1|2|3",
+          "is_boss": "boolean",
+          "segment": "'none'|'merchant'|'duel'|'legendary'",
+          "answered_ratio": "float",
+          "correct_ratio": "float",
+          "cards_played": "int",
+          "phase_durations_ms": "{ preparation, reading, question, reveal }",
+          "ended_by_ready": "boolean"
+        },
+        "kpi_impacted": [
+          "dead_time_ratio",
+          "act_progression",
+          "guardrail_match_duration"
+        ],
+        "storage_strategy": "JSONL; amostragem de 100% até 10k eventos/dia, depois 25%",
+        "privacy_notes": "Sem ids de jogador."
+      },
+      {
+        "event_name": "match_over",
+        "trigger_file_and_method": "GameRoom.finishGame(winnerPlayer) (~L2866)",
+        "payload_schema": {
+          "ts": "ISO8601",
+          "room_id": "string",
+          "match_index": "int",
+          "series_id": "string|null",
+          "duration_s": "int",
+          "rounds": "int",
+          "winner_is_bot": "boolean",
+          "humans_at_end": "int",
+          "humans_at_start": "int",
+          "max_act_reached": "1|2|3",
+          "bosses_defeated": "int",
+          "deck_mode": "string",
+          "awards_given": "string[] (ids dos prêmios)"
+        },
+        "kpi_impacted": [
+          "session_curr (denominador)",
+          "guardrail_abandon"
+        ],
+        "storage_strategy": "JSONL",
+        "privacy_notes": "Sem PII."
+      },
+      {
+        "event_name": "rematch_started",
+        "trigger_file_and_method": "Novo GameRoom.startRematch() chamado pelo socket host:rematch (W1-T02)",
+        "payload_schema": {
+          "ts": "ISO8601",
+          "room_id": "string",
+          "match_index": "int (>=2)",
+          "series_id": "string|null",
+          "seconds_since_game_over": "int",
+          "humans_retained": "int",
+          "humans_previous": "int",
+          "via": "'rematch_button'|'lobby_restart'"
+        },
+        "kpi_impacted": [
+          "session_curr (numerador)"
+        ],
+        "storage_strategy": "JSONL",
+        "privacy_notes": "Sem PII."
+      },
+      {
+        "event_name": "room_closed",
+        "trigger_file_and_method": "GameRoom.destroy() (~L246) disparado pela varredura do RoomManager (RoomManager.js:75-76) ou por encerramento manual",
+        "payload_schema": {
+          "ts": "ISO8601",
+          "room_id": "string",
+          "reason": "'idle_ttl'|'host_orphan'|'manual'",
+          "matches_played": "int",
+          "series_completed": "boolean",
+          "lifetime_s": "int"
+        },
+        "kpi_impacted": [
+          "session_curr",
+          "series_depth"
+        ],
+        "storage_strategy": "JSONL; consolidação diária opcional em SQLite (node:sqlite nativo, Node >= 22.5) só se o volume justificar",
+        "privacy_notes": "Arquivos JSONL rotacionados e apagados após 90 dias."
+      }
+    ]
+  },
+  "cross_lens_synthesis": {
+    "high_consensus_convergences": [
+      {
+        "topic": "Tempo morto e falta de controle do Host",
+        "lenses": [
+          "Sakurai",
+          "Gamificação/CURR",
+          "Awesome Gamedev (game-ui-ux)",
+          "Visual 2.5D"
+        ],
+        "evidence": "PREPARATION fixo de 12-15s (PRESETS em GameRoom.js:42-73), MERCHANT fixo, MINIGAME_BET 1v1 esperando o cronômetro inteiro; host:skipPhase sem REVEAL/tic_tac_toe (server.js:185-205); sem Pausar.",
+        "immediate_action": "W1-T05 (botão Pronto, encerramento automático, orçamento de interrupção, skip completo e Pausar)."
+      },
+      {
+        "topic": "GAME_OVER mata a competição; falta revanche, série e elogio",
+        "lenses": [
+          "Gamificação/CURR",
+          "Sakurai (#116, #095, #168)",
+          "Visual 2.5D (pódio Apoteose)"
+        ],
+        "evidence": "resetToLobby() (GameRoom.js:2879) zera tudo e devolve todos ao Lobby; o pódio é linear e o Canto da Humilhação usa emoji.",
+        "immediate_action": "W1-T02 (Revanche Expressa + Copa da Noite + Prêmios) e W2-T08 (Pódio físico 2-1-3)."
+      },
+      {
+        "topic": "63 cartas liberadas de cara geram sobrecarga cognitiva",
+        "lenses": [
+          "Gamificação/CURR (escada)",
+          "Sakurai (#146, #256, #017)",
+          "Awesome Gamedev (card-game)"
+        ],
+        "evidence": "CardDeck.buildAndShuffle() (CardDeck.js:36-45) e generateMerchantStock() (CardDeck.js:99) usam o catálogo inteiro desde a Rodada 1.",
+        "immediate_action": "W1-T06 (Escada Progressiva com 3 Atos + pacotes entre partidas + Modo Festa)."
+      },
+      {
+        "topic": "Peso do build no Wi-Fi local (~78 MB)",
+        "lenses": [
+          "Awesome Gamedev (performance)",
+          "Sakurai (#044)",
+          "Visual 2.5D (sprites de chefão)"
+        ],
+        "evidence": "65 PNGs de personagens a ~600 KB, 9 sprites de chefão de 2,3-2,9 MB com eager (BossRoundBanner.jsx:5), WAVs de voz com eager (voiceHost.js:2).",
+        "immediate_action": "W1-T03 (pipeline WebP + lazy load + asset-manifest.json)."
+      },
+      {
+        "topic": "A meta é só número; falta corrida visível",
+        "lenses": [
+          "Gamificação/CURR (barra de corrida)",
+          "Sakurai (#023)",
+          "Visual 2.5D (bancadas com odometer)"
+        ],
+        "evidence": "Placar do HostView e do PlayerView mostra '450 PTS / META 2000' só em texto; matchPoint já existe em getPublicState (GameRoom.js:2993).",
+        "immediate_action": "W1-T04 (Barras de Corrida + Match Point visível + Escaleta do Programa)."
+      },
+      {
+        "topic": "Acessibilidade e segurança fotossensível",
+        "lenses": [
+          "Sakurai (#055, #212, #033)",
+          "Awesome Gamedev (game-feel, game-ui-ux)",
+          "Visual 2.5D"
+        ],
+        "evidence": "index.css:51 com sirenFlash infinito; zero aria/focus-visible/safe-area-inset em HostView/PlayerView; Tigrinho diferencia resultado só por verde/vermelho.",
+        "immediate_action": "W1-T08 (crítico: reduced-motion + safe-area) e W2-T09 (completo)."
+      },
+      {
+        "topic": "Partida com cara de outro jogo em relação ao Menu",
+        "lenses": [
+          "Visual 2.5D",
+          "Sakurai (#111, #129, #136)",
+          "Awesome Gamedev (game-ui-ux)"
+        ],
+        "evidence": "menu.css usa #100c18/#ffbf47/#c4a6ff; index.css .studio-bg usa #0b1033 azul; topbar .gold-bevel com text-red-700.",
+        "immediate_action": "W2-T01 (tokens unificados + data-lighting por fase)."
+      },
+      {
+        "topic": "Motor de cartas frágil para escalar",
+        "lenses": [
+          "Awesome Gamedev (card-game)",
+          "Sakurai (#046, #193)"
+        ],
+        "evidence": "switch gigante em applySelfCard/applySingleCard/applyGlobalCard/applyGlobalChaosCard (GameRoom.js:804-1527), Math.random em CardDeck.js:62/95, descarte antes da resolução.",
+        "immediate_action": "W4-T01 e W4-T02."
+      }
+    ],
+    "tensions_and_resolutions": [
+      {
+        "tension": "As 63 cartas acabaram de ser implementadas (backend+frontend) × sobrecarga de ler 63 efeitos em 15s no celular",
+        "lenses_in_conflict": [
+          "Baseline do produto",
+          "Sakurai #146",
+          "Gamificação (escada)"
+        ],
+        "resolution": "Nenhuma carta é removida. Entra a Escada Progressiva como padrão (deck_mode='ladder'): o Ato 1 usa as 18 cartas Clássicas, o Ato 2 e o Ato 3 injetam as demais dentro da partida, e pacotes entre partidas destravam o resto no localStorage do Host. 'chaos_total_63' continua a um toggle de distância para veteranos e streamers, e o Modo Festa ignora as travas entre partidas. Os testes de cards63.test.js continuam válidos porque rodam em chaos_total_63."
+      },
+      {
+        "tension": "Cortar tempo morto × leitura dramática do narrador e suspense do REVEAL",
+        "lenses_in_conflict": [
+          "Sakurai #073",
+          "Sakurai #003",
+          "Visual 2.5D (suspense de 0,4s)"
+        ],
+        "resolution": "Cortar espera passiva, não clímax. O botão Pronto e o encerramento automático valem só para PREPARATION, MERCHANT e MINIGAME_BET. QUESTION_READING e o REVEAL ganham piso fixo curto (REVEAL mínimo de 3,5s com coreografia de 3 batidas) e continuam puláveis pelo Host. A narração (voiceHost) nunca bloqueia avanço de fase."
+      },
+      {
+        "tension": "Payload ~78 MB × qualidade visual 2.5D (standees, mega-chefões, cartas 5:7)",
+        "lenses_in_conflict": [
+          "Awesome Gamedev (performance)",
+          "Visual 2.5D"
+        ],
+        "resolution": "Gerar WebP no tamanho de exibição real: personagens 512 -> 384px q82 com alpha, cartas 480x672 q80, chefões em 2 variantes (sprite 1254 para o Telão, 627 para o celular), tudo com lazy load. Os originais ficam em identidade-*/ como fonte de verdade. Meta < 12 MB no dist sem perda perceptível em TV 1080p."
+      },
+      {
+        "tension": "Preset standard longo e cheio de segmentos × ritmo de revanche (Copa da Noite Melhor de 3)",
+        "lenses_in_conflict": [
+          "Gamificação (FarmVille 2)",
+          "Sakurai #105",
+          "Design atual de PRESETS"
+        ],
+        "resolution": "Orçamento de interrupção de no máximo 1 segmento paralelo por rodada. A Copa da Noite usa o preset escolhido, mas mostra no lobby a duração estimada; se a mediana passar de 20 min por partida na telemetria, o padrão da Copa vira 'fast'."
+      },
+      {
+        "tension": "Segurança anti-focus-fire × liberdade Munchkin de atacar o líder",
+        "lenses_in_conflict": [
+          "Sakurai #200 (handicap)",
+          "Identidade Munchkin do jogo"
+        ],
+        "resolution": "Trava leve: no máximo 2 cartas single-target por alvo em cada PREPARATION (as globais e o Meteoro no Líder continuam livres, o que preserva a caça ao líder). Para quem está endividado, a Torcida Grátis dá uma aposta sem custo na Arquibancada do duelo, mantendo a pessoa jogando sem recompensar o mau desempenho em excesso."
+      },
+      {
+        "tension": "Polir o REVEAL com som × trilha de Áudio v2 pausada",
+        "lenses_in_conflict": [
+          "Sakurai #255",
+          "Decisão do usuário"
+        ],
+        "resolution": "A onda 1 corrige só o bug lógico (HostView.jsx:208 chamando playWrong quando ninguém acerta, com métodos já existentes). Plateia real, buses, BGM, ducking e dublagem ficam todos na wave_3 com status paused_by_user."
+      },
+      {
+        "tension": "Persistência para o CURR entre sessões × servidor efêmero e zero dependências pesadas",
+        "lenses_in_conflict": [
+          "Gamificação",
+          "Awesome Gamedev",
+          "Arquitetura atual"
+        ],
+        "resolution": "Progresso do Host em localStorage (qdc.hostProgress.v1) e telemetria em JSONL append-only no servidor. Ligas e Temporada (W4) só passam para node:sqlite se a telemetria mostrar demanda (kill criteria em orchestration_governance)."
+      }
+    ]
+  },
+  "card_progression_ladder": {
+    "deck_modes_in_lobby": [
+      {
+        "id": "ladder",
+        "label_i18n_key": "lobby.deckMode.ladder",
+        "default": true,
+        "opt_in": "automático (é o padrão de toda sala nova)",
+        "behavior": "Os 3 Atos dentro da partida escalam o pool. O pool máximo de cada Ato é a interseção com os pacotes que o Host já destravou entre partidas. Os Eventos Lendários só começam no Ato 2.",
+        "target_audience": "Grupos novos, festas e convidados de primeira viagem"
+      },
+      {
+        "id": "classic_18",
+        "label_i18n_key": "lobby.deckMode.classic",
+        "default": false,
+        "behavior": "Pool fixo com as 18 cartas tier_1_starter durante a partida inteira, sem escalonamento de Ato. Lendárias limitadas a legendary_core (7 de alvo próprio).",
+        "target_audience": "Crianças, famílias e públicos que querem previsibilidade"
+      },
+      {
+        "id": "chaos_total_63",
+        "label_i18n_key": "lobby.deckMode.chaosTotal",
+        "default": false,
+        "behavior": "Comportamento atual: 48 normais + 15 lendárias desde a Rodada 1, sem Atos e sem travas.",
+        "target_audience": "Veteranos e streamers"
+      }
+    ],
+    "party_mode_unlock_all": {
+      "id": "partyModeUnlockAll",
+      "location": "HostLobby.jsx em <details> 'Configurações avançadas'",
+      "default": false,
+      "behavior": "No modo ladder, ignora as travas entre partidas (todos os pacotes disponíveis) mas mantém os 3 Atos. Não altera o progresso salvo."
+    },
+    "intra_match_acts": [
+      {
+        "act": 1,
+        "name": "Aquecimento",
+        "entry_condition": "Início da partida",
+        "pool": "tier_1_starter ∩ pacotes destravados (sempre as 18)",
+        "legendary_events": false,
+        "starting_hand": "3 cartas na Rodada 1 (em vez de 5); a mão completa chega após o 1º REVEAL",
+        "announcement": "nenhum"
+      },
+      {
+        "act": 2,
+        "name": "Nível de Caos 2",
+        "entry_condition": "round >= 4 OU max(score) >= 0.35 * targetScore (o que vier primeiro)",
+        "pool_added": "tier_2_tactical ∩ pacotes destravados + legendary_core habilitado nos Eventos Lendários",
+        "injection": "As cópias novas são embaralhadas no drawPile (não no descarte); o estoque do Mercador passa a usar o pool ativo",
+        "announcement": "Carimbo 'NÍVEL DE CAOS 2 DESBLOQUEADO!' no Telão + toast no celular listando até 3 cartas novas"
+      },
+      {
+        "act": 3,
+        "name": "Caos Total",
+        "entry_condition": "max(score) >= 0.70 * targetScore OU algum jogador em matchPoint OU round >= {fast:7, standard:9, marathon:12}",
+        "pool_added": "tier_3_chaos_master ∩ pacotes destravados + legendary_chaos",
+        "announcement": "Carimbo 'MODO CAOS TOTAL!' com dimmer de 1,2s",
+        "rule": "Os Atos só avançam, nunca regridem. Com resetToLobby ou startRematch, o Ato volta a 1."
+      }
+    ],
+    "inter_match_unlocks": {
+      "storage": "localStorage do Telão do Host, chave 'qdc.hostProgress.v1' = { version:1, hostDeviceId, matchesCompleted, bossesDefeatedIds:[], cupsWon, cardsSeen:[], unlockedPackages:[], titles:[] }",
+      "sync": "O cliente envia unlockedPackages no host:createRoom/host:updateSettings; o servidor valida que só contêm ids conhecidos. Se forem adulterados, o efeito máximo é liberar cartas, que já são grátis no Modo Festa.",
+      "packages": [
+        {
+          "id": "classic_core",
+          "cards": 18,
+          "unlock_rule": "sempre"
+        },
+        {
+          "id": "legendary_core",
+          "cards": 7,
+          "unlock_rule": "sempre (prêmio de Evento Lendário a partir do Ato 2)"
+        },
+        {
+          "id": "tactile_sabotage",
+          "cards": 8,
+          "unlock_rule": "matchesCompleted >= 1"
+        },
+        {
+          "id": "corporate_finance",
+          "cards": 15,
+          "unlock_rule": "matchesCompleted >= 3 OU bossesDefeatedIds.length >= 3"
+        },
+        {
+          "id": "chaos_total",
+          "cards": 7,
+          "unlock_rule": "matchesCompleted >= 5 OU cupsWon >= 1"
+        },
+        {
+          "id": "legendary_chaos",
+          "cards": 8,
+          "unlock_rule": "mesmo gatilho de chaos_total"
+        }
+      ],
+      "never_locked": [
+        "13 personagens e seus 5 humores",
+        "20 temas",
+        "11 idiomas",
+        "presets",
+        "bots",
+        "perguntas personalizadas via JSON"
+      ],
+      "no_paywall": true,
+      "trajectory_bars": [
+        "Caçador de Chefões X/9 (bossesDefeatedIds)",
+        "Álbum do Caos X/63 (cardsSeen)",
+        "Partidas até o próximo pacote"
+      ]
+    },
+    "cards_tier_mapping": [
+      {
+        "id": "squid_ink",
+        "name": "Tinta de Lula",
+        "type": "sabotage",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 1,
+        "rationale": "Ícone do jogo: esfregar para limpar é autoexplicativo."
+      },
+      {
+        "id": "arctic_ice",
+        "name": "Gelo Ártico",
+        "type": "sabotage",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 1,
+        "rationale": "Martelar o gelo é um gesto tátil imediato."
+      },
+      {
+        "id": "shaky_buttons",
+        "name": "Dedo Nervoso",
+        "type": "sabotage",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 1,
+        "rationale": "Botões tremendo: efeito visível e óbvio."
+      },
+      {
+        "id": "point_thief",
+        "name": "Ladrão de Pontos",
+        "type": "sabotage",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Roubo direto de pontos ensina o conceito de alvo."
+      },
+      {
+        "id": "half_time",
+        "name": "Pressão Extrema",
+        "type": "sabotage",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 1,
+        "rationale": "Metade do tempo cabe em 3 palavras."
+      },
+      {
+        "id": "tiny_text",
+        "name": "Lupa Invertida",
+        "type": "sabotage",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 1,
+        "rationale": "Texto minúsculo: o efeito se vê na hora."
+      },
+      {
+        "id": "oracle_5050",
+        "name": "Oráculo 50/50",
+        "type": "buff",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 1,
+        "rationale": "Clássico de quiz televisivo que todo mundo conhece."
+      },
+      {
+        "id": "double_points",
+        "name": "Dobro ou Nada",
+        "type": "buff",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Ensina risco × retorno, pilar do jogo."
+      },
+      {
+        "id": "error_insurance",
+        "name": "Seguro contra Erro",
+        "type": "buff",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 1,
+        "rationale": "Proteção simples que reduz o medo do novato."
+      },
+      {
+        "id": "quick_bonus",
+        "name": "Dedo Mais Rápido",
+        "type": "buff",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 1,
+        "rationale": "Bônus por velocidade, conceito central do quiz."
+      },
+      {
+        "id": "extra_time",
+        "name": "Tempo Extra",
+        "type": "buff",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 1,
+        "rationale": "Contraponto direto de Pressão Extrema."
+      },
+      {
+        "id": "second_chance",
+        "name": "Segunda Chance",
+        "type": "buff",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 1,
+        "rationale": "Regra autoexplicativa."
+      },
+      {
+        "id": "xray_scan",
+        "name": "Raio-X",
+        "type": "buff",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Barata (80) e ensina a ler a informação dos rivais."
+      },
+      {
+        "id": "teflon_shield",
+        "name": "Escudo de Teflon",
+        "type": "defense",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 1,
+        "rationale": "Defesa básica: bloqueia sabotagem."
+      },
+      {
+        "id": "magic_mirror",
+        "name": "Espelho Mágico",
+        "type": "defense",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Reflexo é icônico e gera o primeiro 'ooooh' da sala."
+      },
+      {
+        "id": "diplomatic_immunity",
+        "name": "Imunidade Diplomática",
+        "type": "defense",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 1,
+        "rationale": "Imune nesta rodada: zero ambiguidade."
+      },
+      {
+        "id": "robin_hood",
+        "name": "Robin Hood",
+        "type": "chaos",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Caos global de leitura imediata e anti-bola-de-neve."
+      },
+      {
+        "id": "money_rain",
+        "name": "Chuva de Dinheiro",
+        "type": "chaos",
+        "tier": "tier_1_starter",
+        "unlock_act": 1,
+        "unlock_package": "classic_core",
+        "cognitive_load_1_to_5": 1,
+        "rationale": "Caos positivo para todos; ensina que existem cartas globais."
+      },
+      {
+        "id": "stage_pigeon",
+        "name": "Pombo no Telão",
+        "type": "sabotage",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "tactile_sabotage",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Tátil (espantar), mas bloqueia a resposta: só depois de dominar o loop base."
+      },
+      {
+        "id": "fake_popups",
+        "name": "Pop-up de Vírus",
+        "type": "sabotage",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "tactile_sabotage",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Fechar 3 pop-ups exige atenção dividida."
+      },
+      {
+        "id": "cracked_screen",
+        "name": "Tela Rachada",
+        "type": "sabotage",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "tactile_sabotage",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Obstrução visual parcial."
+      },
+      {
+        "id": "slow_motion",
+        "name": "Câmera Lenta",
+        "type": "sabotage",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "tactile_sabotage",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Mecânica de carregar a resposta (startSlowCharge) é nova para o novato."
+      },
+      {
+        "id": "runaway_button",
+        "name": "Botão Fujão",
+        "type": "sabotage",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "tactile_sabotage",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Botão que foge gera risada, mas frustra quem ainda está aprendendo."
+      },
+      {
+        "id": "butter_fingers",
+        "name": "Mão de Manteiga",
+        "type": "sabotage",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "tactile_sabotage",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Toque escorregadio altera a resposta sem aviso óbvio."
+      },
+      {
+        "id": "tv_static",
+        "name": "Sinal de TV Ruim",
+        "type": "sabotage",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "tactile_sabotage",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Ruído visual de intensidade média."
+      },
+      {
+        "id": "blackout_flashlight",
+        "name": "Modo Noturno Total",
+        "type": "sabotage",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "tactile_sabotage",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Lanterna exige exploração ativa da tela."
+      },
+      {
+        "id": "point_tax",
+        "name": "Imposto de Renda",
+        "type": "sabotage",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "corporate_finance",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Economia percentual faz mais sentido com placar já formado."
+      },
+      {
+        "id": "babel_curse",
+        "name": "Torre de Babel",
+        "type": "sabotage",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "corporate_finance",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Pergunta em outro idioma depende do i18n; forte demais na 1ª rodada."
+      },
+      {
+        "id": "chaos_siren",
+        "name": "Alarme Falso",
+        "type": "sabotage",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "corporate_finance",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Blefe psicológico pede contexto do jogo."
+      },
+      {
+        "id": "fake_hint",
+        "name": "Palpite Falso",
+        "type": "sabotage",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "corporate_finance",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Desinformação só funciona depois que o jogador confia nas dicas reais."
+      },
+      {
+        "id": "nerd_peek",
+        "name": "Cola do Nerd",
+        "type": "buff",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "corporate_finance",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Pede leitura de dados de outros jogadores (getNerdPeekData)."
+      },
+      {
+        "id": "high_roller",
+        "name": "Aposta Alta",
+        "type": "buff",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "corporate_finance",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Aposta com risco extra, depois que Dobro ou Nada já foi entendido."
+      },
+      {
+        "id": "host_whisper",
+        "name": "Sopro do Apresentador",
+        "type": "buff",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "corporate_finance",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Dica ambígua (computeHostWhisperHint) exige interpretação."
+      },
+      {
+        "id": "hot_streak",
+        "name": "Combo Quente",
+        "type": "buff",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "corporate_finance",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Depende de correctStreak >= 1 (GameRoom.js:740); só faz sentido no meio da partida."
+      },
+      {
+        "id": "merchant_coupon",
+        "name": "Vale-Desconto",
+        "type": "buff",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "corporate_finance",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Só tem valor depois que o Mercador aparece."
+      },
+      {
+        "id": "clean_wipe",
+        "name": "Pano de Microfibra",
+        "type": "defense",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "corporate_finance",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Limpa efeitos (applyCleanWipeToEffects): pressupõe conhecer as sabotagens táteis."
+      },
+      {
+        "id": "lightning_rod",
+        "name": "Para-Raios",
+        "type": "defense",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "corporate_finance",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Redireciona ataques: regra de interação entre jogadores."
+      },
+      {
+        "id": "shady_lawyer",
+        "name": "Advogado de Porta de Cadeia",
+        "type": "defense",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "corporate_finance",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Interage com Fiado/Nome Sujo, economia intermediária."
+      },
+      {
+        "id": "vip_bunker",
+        "name": "Bunker VIP",
+        "type": "defense",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "corporate_finance",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Defesa cara (150) para quem já entende de economia."
+      },
+      {
+        "id": "decoy_card",
+        "name": "Carta-Isca",
+        "type": "defense",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "corporate_finance",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Reação a roubo (consumeDecoyForTheft): pede conhecer o Ladrão."
+      },
+      {
+        "id": "hand_lock",
+        "name": "Selo Anti-Caos",
+        "type": "defense",
+        "tier": "tier_2_tactical",
+        "unlock_act": 2,
+        "unlock_package": "corporate_finance",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Protege a mão contra Troca-Troca (consumeAutoHandLock): antecipa o Ato 3."
+      },
+      {
+        "id": "sudden_death",
+        "name": "Morte Súbita",
+        "type": "chaos",
+        "tier": "tier_3_chaos_master",
+        "unlock_act": 3,
+        "unlock_package": "chaos_total",
+        "cognitive_load_1_to_5": 4,
+        "rationale": "Virada extrema; dramaticamente perfeita na reta final."
+      },
+      {
+        "id": "hand_swap",
+        "name": "Troca-Troca",
+        "type": "chaos",
+        "tier": "tier_3_chaos_master",
+        "unlock_act": 3,
+        "unlock_package": "chaos_total",
+        "cognitive_load_1_to_5": 4,
+        "rationale": "Embaralha as mãos de todos: só depois de conhecer as cartas."
+      },
+      {
+        "id": "studio_blackout",
+        "name": "Apagão no Estúdio",
+        "type": "chaos",
+        "tier": "tier_3_chaos_master",
+        "unlock_act": 3,
+        "unlock_package": "chaos_total",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Escurece a tela de todos; impacto global alto."
+      },
+      {
+        "id": "musical_chairs",
+        "name": "Cadeira Musical",
+        "type": "chaos",
+        "tier": "tier_3_chaos_master",
+        "unlock_act": 3,
+        "unlock_package": "chaos_total",
+        "cognitive_load_1_to_5": 5,
+        "rationale": "Rotação de placar/posições é a carta mais disruptiva (1 cópia)."
+      },
+      {
+        "id": "hyper_inflation",
+        "name": "Inflação Galopante",
+        "type": "chaos",
+        "tier": "tier_3_chaos_master",
+        "unlock_act": 3,
+        "unlock_package": "chaos_total",
+        "cognitive_load_1_to_5": 4,
+        "rationale": "Altera a economia global, inclusive os preços do Mercador."
+      },
+      {
+        "id": "mirror_room",
+        "name": "Modo Espelho",
+        "type": "chaos",
+        "tier": "tier_3_chaos_master",
+        "unlock_act": 3,
+        "unlock_package": "chaos_total",
+        "cognitive_load_1_to_5": 4,
+        "rationale": "Inversão espacial global confunde quem ainda não tem memória muscular."
+      },
+      {
+        "id": "time_bomb",
+        "name": "Bomba-Relógio",
+        "type": "chaos",
+        "tier": "tier_3_chaos_master",
+        "unlock_act": 3,
+        "unlock_package": "chaos_total",
+        "cognitive_load_1_to_5": 4,
+        "rationale": "Efeito adiado entre rodadas; exige acompanhar o estado."
+      },
+      {
+        "id": "legend_divine_armor",
+        "name": "Armadura Divina",
+        "type": "legendary",
+        "tier": "legendary_reward",
+        "unlock_act": 2,
+        "unlock_package": "legendary_core",
+        "cognitive_load_1_to_5": 1,
+        "rationale": "Proteção total de alvo próprio: a primeira lendária ideal."
+      },
+      {
+        "id": "legend_supreme_oracle",
+        "name": "Oráculo Supremo",
+        "type": "legendary",
+        "tier": "legendary_reward",
+        "unlock_act": 2,
+        "unlock_package": "legendary_core",
+        "cognitive_load_1_to_5": 1,
+        "rationale": "Evolução óbvia do 50/50."
+      },
+      {
+        "id": "legend_triple_or_nothing",
+        "name": "Triplo ou Nada",
+        "type": "legendary",
+        "tier": "legendary_reward",
+        "unlock_act": 2,
+        "unlock_package": "legendary_core",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Evolução direta de Dobro ou Nada."
+      },
+      {
+        "id": "legend_midas_touch",
+        "name": "Mão de Midas",
+        "type": "legendary",
+        "tier": "legendary_reward",
+        "unlock_act": 2,
+        "unlock_package": "legendary_core",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Economia de alvo próprio, fácil de entender."
+      },
+      {
+        "id": "legend_time_freeze",
+        "name": "Tempo Congelado",
+        "type": "legendary",
+        "tier": "legendary_reward",
+        "unlock_act": 2,
+        "unlock_package": "legendary_core",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Tempo extra elevado ao máximo."
+      },
+      {
+        "id": "legend_rigged_judge",
+        "name": "Juiz Comprado",
+        "type": "legendary",
+        "tier": "legendary_reward",
+        "unlock_act": 2,
+        "unlock_package": "legendary_core",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Erro vira meio-acerto (GameRoom.js:2143): seguro premium."
+      },
+      {
+        "id": "legend_clone_card",
+        "name": "Clonagem",
+        "type": "legendary",
+        "tier": "legendary_reward",
+        "unlock_act": 2,
+        "unlock_package": "legendary_core",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Clona carta normal (cloneNormalCard); requer mão formada."
+      },
+      {
+        "id": "legend_zeus_fury",
+        "name": "Fúria de Zeus",
+        "type": "legendary",
+        "tier": "legendary_reward",
+        "unlock_act": 3,
+        "unlock_package": "legendary_chaos",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Ataque global lendário: clímax do Ato 3."
+      },
+      {
+        "id": "legend_bank_heist",
+        "name": "Assalto ao Banco",
+        "type": "legendary",
+        "tier": "legendary_reward",
+        "unlock_act": 3,
+        "unlock_package": "legendary_chaos",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Roubo massivo single-target: virada de reta final."
+      },
+      {
+        "id": "legend_royal_leech",
+        "name": "Sanguessuga Real",
+        "type": "legendary",
+        "tier": "legendary_reward",
+        "unlock_act": 3,
+        "unlock_package": "legendary_chaos",
+        "cognitive_load_1_to_5": 3,
+        "rationale": "Dreno contínuo sobre um alvo; precisa de placar amplo."
+      },
+      {
+        "id": "legend_director_remote",
+        "name": "Controle Remoto do Diretor",
+        "type": "legendary",
+        "tier": "legendary_reward",
+        "unlock_act": 3,
+        "unlock_package": "legendary_chaos",
+        "cognitive_load_1_to_5": 4,
+        "rationale": "Manipula a fase/rodada global: metajogo avançado."
+      },
+      {
+        "id": "legend_leader_meteor",
+        "name": "Meteoro no Líder",
+        "type": "legendary",
+        "tier": "legendary_reward",
+        "unlock_act": 3,
+        "unlock_package": "legendary_chaos",
+        "cognitive_load_1_to_5": 2,
+        "rationale": "Anti-líder: só tem drama quando já existe um líder claro."
+      },
+      {
+        "id": "legend_black_hole",
+        "name": "Buraco Negro",
+        "type": "legendary",
+        "tier": "legendary_reward",
+        "unlock_act": 3,
+        "unlock_package": "legendary_chaos",
+        "cognitive_load_1_to_5": 4,
+        "rationale": "Consome cartas/pontos globalmente; altíssima disrupção."
+      },
+      {
+        "id": "legend_private_show",
+        "name": "Show Privado",
+        "type": "legendary",
+        "tier": "legendary_reward",
+        "unlock_act": 3,
+        "unlock_package": "legendary_chaos",
+        "cognitive_load_1_to_5": 4,
+        "rationale": "Altera quem participa da rodada: regra global complexa."
+      },
+      {
+        "id": "legend_chaos_button",
+        "name": "Botão Vermelho do Caos",
+        "type": "legendary",
+        "tier": "legendary_reward",
+        "unlock_act": 3,
+        "unlock_package": "legendary_chaos",
+        "cognitive_load_1_to_5": 5,
+        "rationale": "Efeito aleatório máximo: fecho perfeito do Modo Caos Total."
+      }
+    ],
+    "tier_counts_check": {
+      "tier_1_starter": 18,
+      "tier_2_tactical": 23,
+      "tier_3_chaos_master": 7,
+      "legendary_reward": 15,
+      "total": 63
+    }
+  },
+  "execution_waves": {
+    "wave_1_pace_payload_telemetry_and_curr": {
+      "goal": "Medir antes de mexer, cortar tempo morto, transformar o GAME_OVER em revanche e domar as 63 cartas sem removê-las.",
+      "estimated_calendar": "2026-12-02 a 2026-12-16",
+      "tasks": [
+        {
+          "id": "W1-T01",
+          "title": "Telemetria dos 7 eventos de funil em JSONL + host_device_id anônimo",
+          "priority": "P0",
+          "status": "done",
+          "owner_role": "backend_engineer",
+          "supporting_lenses": [
+            "Gamificação/CURR",
+            "Sakurai #246"
+          ],
+          "problem_statement": "Sem dados de Lobby -> Rodada 1 -> Game Over -> Revanche -> Retorno D7, qualquer ajuste é chute (lição Gardenscapes).",
+          "metric_hypothesis": "Habilita medir session_curr e ecosystem_curr; não move métrica por si só.",
+          "effort_days": 1.5,
+          "dependencies": [],
+          "target_files": [
+            "server/telemetry.js (novo, < 60 linhas)",
+            "server/server.js",
+            "server/game/GameRoom.js",
+            "server/game/RoomManager.js",
+            "client/src/components/menu/HostLobby.jsx",
+            ".gitignore"
+          ],
+          "technical_specification": {
+            "backend_changes": [
+              "server/telemetry.js exporta track(event, payload) que faz fs.appendFile de JSON.stringify({ts, event, ...payload}) + '\\n' em server/telemetry/events-YYYY-MM-DD.jsonl, sem await bloqueante e com erro engolido e logado.",
+              "No-op quando process.env.TELEMETRY === 'off'.",
+              "GameRoom ganha this.roomId = crypto.randomUUID() e this.matchIndex = 0 (incrementado em startVetoPhase).",
+              "Pontos de chamada: room_created (server.js host:createRoom), player_joined (addPlayer/addBot), match_started (startVetoPhase:421), round_completed (finishQuestionPhase:2073), match_over (finishGame:2866), rematch_started (startRematch, W1-T02), room_closed (destroy:246 com reason vindo do RoomManager:75-76).",
+              "host_device_hash = sha256(hostDeviceId).slice(0,16), só quando hostDeviceId for UUID válido."
+            ],
+            "frontend_changes": [
+              "HostLobby.jsx: na criação da sala, ler ou gerar localStorage 'qdc.hostDeviceId' com crypto.randomUUID() e enviar em host:createRoom."
+            ],
+            "data_or_css_changes": [
+              "Adicionar server/telemetry/ ao .gitignore."
+            ],
+            "socket_events": [
+              "host:createRoom payload += { hostDeviceId, source }"
+            ],
+            "ui_ux_details": [
+              "Linha discreta no rodapé do HostLobby: 'Coletamos estatísticas anônimas de partida (sem nomes).'"
+            ]
+          },
+          "risks_and_mitigations": [
+            "Disco cheio: rotação diária e script tools/telemetry-prune.mjs para apagar arquivos com mais de 90 dias.",
+            "PII vazando: payloads construídos com allowlist explícita de campos; teste garante que nenhum campo 'name' aparece."
+          ],
+          "acceptance_criteria": [
+            "Uma partida completa com revanche gera exatamente 1 room_created, N player_joined, 2 match_started, R round_completed, 1 match_over por partida, 1 rematch_started e 1 room_closed.",
+            "Com TELEMETRY=off nenhum arquivo é criado.",
+            "Nenhuma linha contém nome, código de sala ou IP."
+          ],
+          "automated_tests": [
+            "server/tests/telemetry.test.js: monkeypatch do caminho do arquivo para um tmpdir, simula uma partida com bots e valida a sequência de eventos e a ausência de campos proibidos."
+          ]
+        },
+        {
+          "id": "W1-T02",
+          "title": "Revanche Expressa em 1 clique + Copa da Noite Melhor de 3 + Prêmios da Noite + CTA convidado -> Host",
+          "priority": "P0",
+          "status": "done",
+          "owner_role": "fullstack_engineer",
+          "supporting_lenses": [
+            "Gamificação/CURR",
+            "Sakurai #116 #095 #168",
+            "Visual 2.5D (Apoteose)"
+          ],
+          "problem_statement": "resetToLobby() (GameRoom.js:2879) zera tudo e manda todos ao Lobby; a competição morre no GAME_OVER e o convidado não tem caminho para virar Host.",
+          "metric_hypothesis": "session_curr sobe de baseline X para >= 45% em 30 dias; conversão convidado -> host >= 5%.",
+          "effort_days": 3,
+          "dependencies": [
+            "W1-T01"
+          ],
+          "target_files": [
+            "server/game/GameRoom.js",
+            "server/server.js",
+            "client/src/components/host/HostView.jsx",
+            "client/src/components/player/PlayerView.jsx",
+            "client/src/components/menu/HostLobby.jsx",
+            "server/data/i18n/ui.json"
+          ],
+          "technical_specification": {
+            "backend_changes": [
+              "GameRoom.startRematch(): reutiliza o corpo de resetToLobby (extrair resetMatchState() compartilhado), mantém jogadores e bots conectados e chama startVetoPhase({ skipVeto: settings.rematchSkipVeto, lastThemes }).",
+              "this.series = { id, bestOf: 3, wins: {playerId: n}, matchIndex, enabled: settings.nightCup !== false } (opt-in automático). finishGame incrementa wins; a série encerra quando alguém chega a 2 vitórias ou o Host encerra.",
+              "Prêmios da Noite em computeNightAwards() puro, a partir de estatísticas acumuladas por jogador na série (sabotageCount, vitórias de velocidade via winStreak, inDebt, chefões derrotados com acerto): ids 'top_saboteur', 'speed_king', 'official_debtor', 'boss_survivor'. Desempate por id estável.",
+              "Estatísticas acumuladas da série sobrevivem a startRematch; resetToLobby explícito pelo Host encerra a série."
+            ],
+            "frontend_changes": [
+              "HostView GAME_OVER: botão primário 'REVANCHE!' (host:rematch), secundário 'Voltar ao Lobby' (host:resetGame), placar da Copa 'Partida 2/3 — Lulu 1 × 0 Betão' e cartões de Prêmios da Noite.",
+              "PlayerView GAME_OVER: mostra colocação e prêmio próprio + CTA 'Seja o Host da próxima!' que abre o menu com ?host=1&source=guest_cta.",
+              "HostLobby: toggle 'Copa da Noite (Melhor de 3)' ligado por padrão."
+            ],
+            "data_or_css_changes": [
+              "Chaves i18n novas: gameOver.rematch, gameOver.backToLobby, cup.title, cup.score, awards.* em server/data/i18n/ui.json nos 11 idiomas (fallback pt)."
+            ],
+            "socket_events": [
+              "host:rematch -> room.startRematch()",
+              "publicState.series = { enabled, bestOf, matchIndex, wins, finished, champion }",
+              "publicState.nightAwards = [{ awardId, playerId }]"
+            ],
+            "ui_ux_details": [
+              "Botão de revanche aparece 1,5s depois do pódio (ritmo Apoteose) e tem foco automático no teclado.",
+              "Na série encerrada: carimbo 'CAMPEÃO DA NOITE'."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Jogador desconectado entre partidas: startRematch remove fantasmas desconectados como resetToLobby já faz (game.test.js:144).",
+            "Spam de revanche: o handler aceita só no GAME_OVER."
+          ],
+          "acceptance_criteria": [
+            "Da tela de GAME_OVER até a 1ª pergunta da revanche em <= 2 cliques do Host e < 20s.",
+            "A série registra vitórias corretamente em 3 partidas consecutivas.",
+            "Prêmios são determinísticos para o mesmo histórico."
+          ],
+          "automated_tests": [
+            "server/tests/rematch.test.js: 3 partidas com bots via finishGame forçado; valida series.wins, champion e que resetToLobby encerra a série.",
+            "Teste puro de computeNightAwards com fixture."
+          ]
+        },
+        {
+          "id": "W1-T03",
+          "title": "Pipeline de assets: PNG/JPG -> WebP, lazy load de chefões/vozes, asset-manifest.json (78 MB -> < 12 MB)",
+          "priority": "P0",
+          "status": "done",
+          "owner_role": "build_performance_engineer",
+          "supporting_lenses": [
+            "Awesome Gamedev (create-game-assets, performance-optimization)",
+            "Sakurai #044",
+            "Visual 2.5D"
+          ],
+          "problem_statement": "client/dist ~78 MB: 65 PNGs de personagens (~600 KB cada), 9 sprites de chefão de 2,3-2,9 MB com eager (BossRoundBanner.jsx:5), 63 JPGs de cartas (7,77 MB) e WAVs de voz com eager (voiceHost.js:2). Oito celulares no mesmo Wi-Fi engasgam.",
+          "metric_hypothesis": "Tempo até o 1º render interativo no celular (Wi-Fi local, 8 clientes) cai mais de 60%; abandono no Lobby cai.",
+          "effort_days": 2,
+          "dependencies": [],
+          "target_files": [
+            "tools/optimize-assets.mjs (novo)",
+            "tools/package.json (devDependency sharp, isolada do client/server)",
+            "client/public/assets/characters/**",
+            "client/public/card-art/**",
+            "client/public/assets/bosses/ (novo, gerado)",
+            "client/src/components/common/BossRoundBanner.jsx",
+            "client/src/components/common/AvatarArt.jsx",
+            "client/src/components/common/CardArt.jsx",
+            "client/src/utils/voiceHost.js",
+            "asset-manifest.json (raiz)"
+          ],
+          "technical_specification": {
+            "backend_changes": [],
+            "frontend_changes": [
+              "BossRoundBanner.jsx: trocar import.meta.glob eager por URL estática `${import.meta.env.BASE_URL}assets/bosses/${id}.webp` (Telão) e `${id}@627.webp` (celular), via <img loading='lazy' decoding='async'>.",
+              "Prefetch do chefe sorteado em PREPARATION da rodada de chefe (new Image().src).",
+              "AvatarArt/CardArt: trocar a extensão para .webp mantendo fallback onError para o original.",
+              "voiceHost.js: trocar eager: true por glob lazy (import.meta.glob sem eager) e resolver a URL sob demanda no speak(); o conteúdo dos áudios não muda (Áudio v2 continua pausado)."
+            ],
+            "data_or_css_changes": [
+              "tools/optimize-assets.mjs com sharp: personagens -> 384px WebP q82 com alpha; cartas -> 480x672 WebP q80; chefões -> 1254 e 627 WebP q82 com alpha. Os originais em identidade-*/ continuam sendo a fonte de verdade.",
+              "asset-manifest.json gerado: [{ path, source, tool, license, width, height, bytes, qa_status }]."
+            ],
+            "socket_events": [],
+            "ui_ux_details": [
+              "Placeholder de silhueta com a cor do personagem enquanto o WebP carrega, sem layout shift (width/height fixos)."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Halo no alpha do die-cut: inspeção visual dos 65 standees (checklist no manifest qa_status); ajustar com alphaQuality: 100.",
+            "Transcodificar WAV de voz conflita com a pausa do Áudio: NÃO transcodificar nesta onda; só lazy load. Transcodificação fica em W3-T05."
+          ],
+          "acceptance_criteria": [
+            "du de client/dist < 12 MB, sem contar WAVs lazy que só baixam sob demanda.",
+            "Nenhum import.meta.glob com eager: true em client/src.",
+            "Lighthouse mobile da rota do jogador: LCP < 2,5s em throttling 'Fast 4G'."
+          ],
+          "automated_tests": [
+            "tools/check-dist-size.mjs no CI: falha se client/dist > 12 MB.",
+            "Teste node que valida que cada id de cards.json/legendaryCards.json/characters.mjs/bosses.json tem WebP correspondente e entrada no manifest."
+          ]
+        },
+        {
+          "id": "W1-T04",
+          "title": "Barras de Corrida até a meta + Match Point visível + Escaleta do Programa + bônus de correctStreak",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "frontend_engineer",
+          "supporting_lenses": [
+            "Gamificação (barras de progresso)",
+            "Sakurai #023 #105",
+            "Visual 2.5D (bancadas)"
+          ],
+          "problem_statement": "O placar mostra '450 PTS / META 2000' só em texto; ninguém enxerga a corrida, quem está em match point nem o que vem nas próximas rodadas.",
+          "metric_hypothesis": "Mais sabotagens mirando o líder perto da meta (cards_played em Atos 2-3) e menor abandono no meio da partida.",
+          "effort_days": 2,
+          "dependencies": [],
+          "target_files": [
+            "client/src/components/host/HostView.jsx",
+            "client/src/components/player/PlayerView.jsx",
+            "client/src/index.css",
+            "server/game/GameRoom.js"
+          ],
+          "technical_specification": {
+            "backend_changes": [
+              "getPublicState() (GameRoom.js:2970) adiciona upcomingSegments: [{ round, kind: 'boss'|'merchant'|'duel'|'legendary' }] para as próximas 3 rodadas, calculado a partir de PRESETS e da regra de orçamento de W1-T05 (função pura nextSegments(round, preset)).",
+              "correctStreak (já existe, GameRoom.js:2154/2358): bônus fixo +10 PTS por acerto a partir do 3º consecutivo, teto +30, desligado se hot_streak estiver ativo para não acumular; exposto como p.correctStreak em getPublicState."
+            ],
+            "frontend_changes": [
+              "Componente RaceBar inline (div com width = min(100, score/target*100)%) com marcos de 50%, zona de perigo de 80% e bandeira MATCH POINT; usa p.matchPoint (GameRoom.js:2993).",
+              "Barra no placar lateral do HostView e no cabeçalho do PlayerView.",
+              "Escaleta: faixa horizontal no topo do Telão com ícones das próximas 3 rodadas.",
+              "Selo 'EM CHAMAS xN' quando correctStreak >= 3."
+            ],
+            "data_or_css_changes": [
+              "index.css: .race-bar com transition width 600ms ease-out; desliga a transição em prefers-reduced-motion."
+            ],
+            "socket_events": [
+              "publicState.upcomingSegments",
+              "publicState.players[].correctStreak"
+            ],
+            "ui_ux_details": [
+              "Barra com rótulo numérico sempre visível (não depende só de cor).",
+              "Faixa 'A 1 ACERTO DE VENCER!' piscando 2x (não em loop)."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Score negativo (Fiado): clamp em 0% e exibir 'NOME SUJO' ao lado.",
+            "Bônus de streak gera bola de neve: teto de +30 e monitorar com round_completed."
+          ],
+          "acceptance_criteria": [
+            "Barras visíveis no Telão e no celular para todos os jogadores.",
+            "A Escaleta coincide 100% com o segmento que de fato acontece (validado por teste)."
+          ],
+          "automated_tests": [
+            "Teste de nextSegments contra simulação de 30 rodadas em cada preset, comparando com os gatilhos reais (shouldTriggerDuelMoment, shouldTriggerLegendaryEvent, bossInterval, merchantInterval)."
+          ]
+        },
+        {
+          "id": "W1-T05",
+          "title": "Ritmo: botão Pronto, encerramento automático, orçamento de interrupção, skip completo e Pausar",
+          "priority": "P0",
+          "status": "done",
+          "owner_role": "backend_engineer",
+          "supporting_lenses": [
+            "Sakurai #073 #104 #178 #248",
+            "Gamificação (FarmVille 2)"
+          ],
+          "problem_statement": "~70% da rodada é espera de cronômetro; host:skipPhase (server.js:185-205) ignora REVEAL e tic_tac_toe; não existe Pausar; o preset standard empilha segmentos paralelos.",
+          "metric_hypothesis": "phase_durations_ms.preparation mediano cai >= 40%; duração mediana da partida standard <= 18 min; session_curr sobe.",
+          "effort_days": 2.5,
+          "dependencies": [
+            "W1-T01"
+          ],
+          "target_files": [
+            "server/game/GameRoom.js",
+            "server/game/MiniGameEngine.js",
+            "server/server.js",
+            "client/src/components/host/HostView.jsx",
+            "client/src/components/player/PlayerView.jsx"
+          ],
+          "technical_specification": {
+            "backend_changes": [
+              "GameRoom.readySet = new Set() zerado a cada setPhaseTimer; markReady(playerId) e, quando todos os humanos ativos estiverem prontos em PREPARATION/MERCHANT, chama o callback da fase na hora.",
+              "startPreparationPhase (L507): se nenhum humano tiver cartas jogáveis, prepTime efetivo = 3s.",
+              "MERCHANT: encerra 2s depois que todo o estoque estiver sold e não houver spin de Tigrinho em andamento.",
+              "MiniGameEngine.placeBet: em duelos 1v1, encerra MINIGAME_BET quando mg.duelBetLocked e todos os espectadores elegíveis apostaram (ou imediatamente se não houver espectadores).",
+              "Guardar this.revealContinuation no fim de finishQuestionPhase; skipPhase em REVEAL o executa.",
+              "server.js skipPhase: adicionar `else if (t === 'tic_tac_toe') room.miniGame.resolveTicTacToeTimeout()` (ou o método existente equivalente) e o ramo de REVEAL.",
+              "Pausa: room.pause() guarda remainingMs = phaseEndTime - now e limpa o timer; room.resume() chama setPhaseTimer(remainingMs/1000, savedCallback). Durante a pausa, submitAnswer/playCard retornam { error: 'paused' }.",
+              "Orçamento de interrupção: resolveRoundSegment(round) escolhe no máximo 1 segmento paralelo (prioridade Chefão > Lendário > Duelo > Mercador) e adia o perdedor via flag pendingSegment."
+            ],
+            "frontend_changes": [
+              "PlayerView: botão grande 'PRONTO ✓' em PREPARATION e MERCHANT; depois do clique, vira 'Aguardando N...'.",
+              "HostView: contador 'Prontos 3/5', botão Pausar/Retomar no cabeçalho ao lado do SkipForward (HostView.jsx:537) e overlay 'PAUSADO' em tela cheia.",
+              "Correção: HostView.jsx:208 chama playCorrect só se reveal.breakdown.some(r => r.isCorrect); caso contrário, playWrong (método existente; não é Áudio v2)."
+            ],
+            "data_or_css_changes": [],
+            "socket_events": [
+              "player:ready -> room.markReady",
+              "host:pause / host:resume",
+              "publicState.readyCount, publicState.readyTotal, publicState.paused, publicState.pausedRemainingMs"
+            ],
+            "ui_ux_details": [
+              "Botão Pronto com área de toque >= 56px e atalho Enter no desktop.",
+              "Ao pausar, o CountdownBadge congela no valor restante."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Bots marcando pronto cedo demais: bots não entram no readySet; só humanos ativos contam.",
+            "Pausa durante animação de minigame: só pausa timers do servidor; animações do cliente param pelo overlay.",
+            "Orçamento de segmentos quebra os testes de cadência de duelo (cards63.test.js:583): atualizar o teste para a nova regra de adiamento."
+          ],
+          "acceptance_criteria": [
+            "Com 4 humanos prontos, PREPARATION termina em < 300 ms.",
+            "skipPhase funciona em todas as fases, inclusive REVEAL e tic_tac_toe.",
+            "Pausar/retomar preserva o tempo restante com tolerância de ±250 ms.",
+            "Nenhuma rodada tem mais de 1 segmento paralelo."
+          ],
+          "automated_tests": [
+            "server/tests/pace.test.js: ready encerra a fase; prep curta sem cartas; encerramento do Mercador; aposta 1v1 encerrada cedo; pause/resume com fake timers (node:test mock.timers).",
+            "Simulação de 50 rodadas: no máximo 1 segmento por rodada e nenhum segmento perdido (só adiado)."
+          ]
+        },
+        {
+          "id": "W1-T06",
+          "title": "Escada de Cartas: deck_mode (ladder/classic_18/chaos_total_63), 3 Atos, pacotes entre partidas e Modo Festa",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "game_systems_engineer",
+          "supporting_lenses": [
+            "Gamificação (escada)",
+            "Sakurai #146 #017 #256",
+            "Awesome Gamedev (card-game)"
+          ],
+          "problem_statement": "CardDeck.buildAndShuffle (CardDeck.js:36) e generateMerchantStock (CardDeck.js:99) usam as 48 cartas desde a Rodada 1; o novato encara 48 efeitos em 15s e o veterano não tem nada novo para destravar.",
+          "metric_hypothesis": "Novatos jogam pelo menos 1 carta na Rodada 1-3 em >= 70% dos casos; Hosts com pacotes pendentes retornam mais (ecosystem_curr).",
+          "effort_days": 3,
+          "dependencies": [
+            "W1-T01"
+          ],
+          "target_files": [
+            "server/data/cardTiers.json (novo: id -> tier/package, exatamente o mapeamento de card_progression_ladder)",
+            "server/game/CardDeck.js",
+            "server/game/GameRoom.js",
+            "server/server.js",
+            "client/src/components/menu/HostLobby.jsx",
+            "client/src/components/host/HostView.jsx",
+            "client/src/components/player/PlayerView.jsx",
+            "client/src/utils/hostProgress.js (novo)"
+          ],
+          "technical_specification": {
+            "backend_changes": [
+              "CardDeck: construtor aceita allowedIds (Set|null); buildAndShuffle e generateMerchantStock filtram this.catalog por allowedIds; expandPool(newIds) cria as cópias novas, embaralha no drawPile e atualiza allowedIds.",
+              "drawLegendary filtra legendaryCatalog por allowedLegendaryIds (legendary_core no Ato 2, + legendary_chaos no Ato 3).",
+              "GameRoom.currentAct (1..3) e checkActAdvance() chamado no fim de finishQuestionPhase; emite pushFeed e publicState.actUnlocked = { act, newCardIds:[...3] }.",
+              "shouldTriggerLegendaryEvent (L2546) retorna false enquanto currentAct < 2 no modo ladder.",
+              "Rodada 1 no modo ladder: dealing inicial de 3 cartas e completa até 5 no 1º REVEAL.",
+              "settings += { deckMode: 'ladder'|'classic_18'|'chaos_total_63', partyModeUnlockAll: bool, unlockedPackages: string[] } validados em updateSettings (GameRoom.js:270) contra ids de cardTiers.json."
+            ],
+            "frontend_changes": [
+              "HostLobby: seletor de 3 cartões de modo de baralho (padrão ladder) + toggle Modo Festa em 'Avançado' + barra 'Próximo pacote: Sabotagem Tátil — 1 partida'.",
+              "hostProgress.js: load/save de 'qdc.hostProgress.v1', applyMatchResult(publicState) chamado no GAME_OVER do Telão (matchesCompleted++, bossesDefeatedIds, cardsSeen, cupsWon) e computeUnlockedPackages(progress).",
+              "HostView: carimbo do Ato com as cartas novas; toast de 'NOVO PACOTE DESBLOQUEADO' no GAME_OVER.",
+              "PlayerView: toast curto 'Novas cartas no baralho!' com até 3 miniaturas."
+            ],
+            "data_or_css_changes": [
+              "server/data/cardTiers.json com as 63 entradas.",
+              "i18n: lobby.deckMode.*, act.unlock2, act.unlock3, package.* nos 11 idiomas."
+            ],
+            "socket_events": [
+              "host:updateSettings payload += deckMode, partyModeUnlockAll, unlockedPackages",
+              "publicState.currentAct, publicState.actUnlocked, publicState.settings.deckMode"
+            ],
+            "ui_ux_details": [
+              "Cartas ainda trancadas aparecem no Álbum do Caos como silhueta com o requisito, nunca como paywall."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Cartas de defesa que dependem de cartas do Ato 3 (hand_lock vs hand_swap): hand_lock no Ato 2 é intencional (antecipação) e continua com valor contra Troca-Troca no Ato 3.",
+            "Regressão nos testes existentes: cards63.test.js passa a instanciar a sala com deckMode='chaos_total_63' explicitamente."
+          ],
+          "acceptance_criteria": [
+            "No modo ladder, nenhuma carta tier_2/tier_3 aparece na mão ou no Mercador durante o Ato 1 (verificado em 200 simulações).",
+            "classic_18 nunca sai das 18 cartas iniciais.",
+            "chaos_total_63 se comporta exatamente como hoje.",
+            "Progresso entre partidas sobrevive a recarregar o Telão."
+          ],
+          "automated_tests": [
+            "server/tests/ladder.test.js: transições de Ato por round/score/matchPoint; filtro de Mercador; legendary gating; validação de unlockedPackages inválidos.",
+            "Teste de integridade: cardTiers.json cobre exatamente os 63 ids de cards.json + legendaryCards.json."
+          ]
+        },
+        {
+          "id": "W1-T07",
+          "title": "Trava anti-focus-fire (máx. 2 single-target por alvo) + Torcida Grátis para endividados",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "game_systems_engineer",
+          "supporting_lenses": [
+            "Sakurai #200 #219",
+            "Gamificação (retenção do convidado)"
+          ],
+          "problem_statement": "Um alvo pode receber todas as sabotagens da rodada e o jogador endividado fica sem ação nos duelos; os dois perfis abandonam.",
+          "metric_hypothesis": "Abandono no meio da partida (guardrail) <= 15%; jogadores inDebt continuam respondendo (answered_ratio estável).",
+          "effort_days": 1,
+          "dependencies": [],
+          "target_files": [
+            "server/game/GameRoom.js",
+            "server/game/MiniGameEngine.js",
+            "client/src/components/player/PlayerView.jsx",
+            "client/src/components/common/MiniGameArena.jsx"
+          ],
+          "technical_specification": {
+            "backend_changes": [
+              "GameRoom.playCard (L698): se card.targetType==='single' e roundEffects.incomingSingleCount[targetId] >= 2, retorna { error: 'targetSaturated' } antes de consumir a carta. O contador zera em startPreparationPhase.",
+              "Configurável por settings.focusFireCap (padrão 2; 0 = sem limite).",
+              "MiniGameEngine.placeBet: se player.inDebt, aceita { free: true } uma vez por duelo; vitória paga 30 PTS, derrota custa 0."
+            ],
+            "frontend_changes": [
+              "Seletor de alvo no PlayerView mostra o alvo saturado acinzentado com '🛡 2/2'.",
+              "MiniGameArena: botão 'TORCER DE GRAÇA' para endividados."
+            ],
+            "data_or_css_changes": [
+              "i18n: errors.targetSaturated, arena.freeCheer."
+            ],
+            "socket_events": [
+              "publicState.players[].incomingSingleCount (apenas em PREPARATION)"
+            ],
+            "ui_ux_details": [
+              "Feedback imediato (Sakurai #104): a carta treme e volta para a mão com o motivo."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Bots tentando um alvo saturado: BotManager.pickTarget filtra pelo mesmo contador."
+          ],
+          "acceptance_criteria": [
+            "A 3ª carta single no mesmo alvo é rejeitada sem consumir a carta.",
+            "Cartas globais e o Meteoro no Líder não são afetados."
+          ],
+          "automated_tests": [
+            "Casos em server/tests/cards63.test.js ou novo focusfire.test.js: cap, reset por rodada, cap=0 e aposta grátis do endividado."
+          ]
+        },
+        {
+          "id": "W1-T08",
+          "title": "A11y crítica: prefers-reduced-motion no .boss-bg e global + safe-area-inset + viewport-fit",
+          "priority": "P0",
+          "status": "done",
+          "owner_role": "frontend_engineer",
+          "supporting_lenses": [
+            "Awesome Gamedev (game-feel, game-ui-ux)",
+            "Sakurai #055",
+            "Visual 2.5D"
+          ],
+          "problem_statement": "index.css:51 aplica sirenFlash infinito na tela inteira (risco WCAG 2.3.1) e o PlayerView não respeita notch/barra gestual.",
+          "metric_hypothesis": "Risco de segurança; métrica não se aplica. Zero relatos de corte de botão em iOS/Android.",
+          "effort_days": 0.5,
+          "dependencies": [],
+          "target_files": [
+            "client/src/index.css",
+            "client/index.html",
+            "client/src/components/player/PlayerView.jsx"
+          ],
+          "technical_specification": {
+            "backend_changes": [],
+            "frontend_changes": [
+              "PlayerView: container raiz com padding env(safe-area-inset-*) e barra de ações inferior com padding-bottom calc(12px + env(safe-area-inset-bottom))."
+            ],
+            "data_or_css_changes": [
+              "index.css: @media (prefers-reduced-motion: reduce) { .boss-bg { animation: none; } .shake-hit, .stamp-anim { animation-duration: 1ms; } }",
+              "Fora do reduced-motion: sirenFlash passa a no máximo 3 ciclos (animation-iteration-count: 3) com alternância escuro/claro em vez de flash puro (Sakurai #221).",
+              "index.html: meta viewport com viewport-fit=cover."
+            ],
+            "socket_events": [],
+            "ui_ux_details": [
+              "Toggle 'Reduzir efeitos' fica para W2-T09; aqui só o respeito à preferência do sistema."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Perda de drama na invasão do chefe: compensada em W2-T05 com entrada de mega-chefe em vez de flash."
+          ],
+          "acceptance_criteria": [
+            "Com reduce ligado no SO, nenhum elemento anima em loop.",
+            "No iPhone com notch, nenhum botão fica sob a barra gestual."
+          ],
+          "automated_tests": [
+            "Teste node que lê index.css e falha se existir animation com 'infinite' fora de um bloco que tenha override em prefers-reduced-motion (regex simples)."
+          ]
+        },
+        {
+          "id": "W1-T09",
+          "title": "Sincronização de docs com código (48+15, Momento de Duelo, Escada, telemetria)",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "tech_writer",
+          "supporting_lenses": [
+            "Awesome Gamedev (game-docs)"
+          ],
+          "problem_statement": "Docs divergiram do código no passado (19+5 / 18+5); a wave_1 adiciona modos de baralho, série e telemetria.",
+          "metric_hypothesis": "Zero divergência numérica entre docs e dados.",
+          "effort_days": 0.5,
+          "dependencies": [
+            "W1-T02",
+            "W1-T05",
+            "W1-T06"
+          ],
+          "target_files": [
+            "README.md",
+            "docs/DOCUMENTACAO_PROJETO.md",
+            "docs/CHEFE_DE_BALANCEAMENTO.md"
+          ],
+          "technical_specification": {
+            "backend_changes": [],
+            "frontend_changes": [],
+            "data_or_css_changes": [
+              "Seções: Modos de Baralho, Atos, Pacotes, Copa da Noite, Telemetria e Privacidade."
+            ],
+            "socket_events": [],
+            "ui_ux_details": []
+          },
+          "risks_and_mitigations": [
+            "Números voltarem a divergir: teste automatizado abaixo."
+          ],
+          "acceptance_criteria": [
+            "Todos os números de cartas/chefões/personagens/idiomas nos docs batem com os JSONs."
+          ],
+          "automated_tests": [
+            "server/tests/docs-sync.test.js: extrai '48', '15', '63', '9 chefões', '13 personagens' e '11 idiomas' do README e compara com os arquivos de dados."
+          ]
+        }
+      ]
+    },
+    "wave_2_visual_25d_gamefeel_and_a11y": {
+      "goal": "Fazer a partida parecer o mesmo produto premium do Menu, com palco 2.5D, impacto nos clímax e acessibilidade completa, sem áudio novo.",
+      "estimated_calendar": "2026-12-17 a 2027-01-14",
+      "tasks": [
+        {
+          "id": "W2-T01",
+          "title": "Design System único Menu <-> Partida (tokens + data-lighting por fase + header unificado)",
+          "priority": "P0",
+          "status": "done",
+          "owner_role": "ui_designer_engineer",
+          "supporting_lenses": [
+            "Visual 2.5D P0.1",
+            "Sakurai #111 #129 #136",
+            "Awesome Gamedev (game-ui-ux)"
+          ],
+          "problem_statement": "menu.css (#100c18/#ffbf47/#c4a6ff) e index.css .studio-bg (#0b1033 azul) + Tailwind saturado parecem dois jogos; a topbar .gold-bevel com text-red-700 foge da marca do MenuFrame.",
+          "metric_hypothesis": "Percepção de qualidade no playtest silencioso (W4-T06) >= 4/5; sem métrica de funil direta.",
+          "effort_days": 3,
+          "dependencies": [
+            "W1-T08"
+          ],
+          "target_files": [
+            "client/src/index.css",
+            "client/src/components/menu/menu.css",
+            "client/index.html",
+            "client/src/components/host/HostView.jsx",
+            "client/src/components/player/PlayerView.jsx"
+          ],
+          "technical_specification": {
+            "backend_changes": [],
+            "frontend_changes": [
+              "HostView/PlayerView: raiz recebe data-lighting={phaseToLighting(phase, isBossRound)}, com mapa VETO->decision, PREPARATION->warm, QUESTION_READING->focus, QUESTION->focus, REVEAL->reveal, MERCHANT->backstage, GAME_OVER->apotheosis, boss->boss.",
+              "Header do HostView reutiliza a marca .caos-mark do MenuFrame.jsx no lugar de .gold-bevel."
+            ],
+            "data_or_css_changes": [
+              "index.css :root com tokens --studio-deep #090D26, --gold-show #FACC15, --neon-cyan #38BDF8, --neon-magenta #EC4899 + aliases --caos-* que menu.css passa a consumir (fonte única).",
+              "[data-lighting=...] define --stage-bg, --spot-a, --spot-b e transição de 500ms.",
+              "Substituir as classes Tailwind de cor dura mais repetidas (border-fuchsia-400, bg-blue-900) por utilitários baseados em tokens."
+            ],
+            "socket_events": [],
+            "ui_ux_details": [
+              "Fonte display só para títulos; UI com tabular-nums em placares."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Refactor visual amplo em arquivos grandes (HostView ~1.500 linhas): fazer por fase, um PR por fase, com captura de tela antes/depois."
+          ],
+          "acceptance_criteria": [
+            "Nenhuma cor hex hardcoded nova em HostView/PlayerView.",
+            "A transição Lobby -> VETO não muda a família de paleta."
+          ],
+          "automated_tests": [
+            "Teste node que conta hex literais em HostView.jsx/PlayerView.jsx e falha se o número subir em relação ao baseline registrado."
+          ]
+        },
+        {
+          "id": "W2-T02",
+          "title": "Remover os 6 avatares legados em emoji e trocar todo p.emoji por <AvatarArt />",
+          "priority": "P0",
+          "status": "done",
+          "owner_role": "frontend_engineer",
+          "supporting_lenses": [
+            "Visual 2.5D P0.2/P0.4"
+          ],
+          "problem_statement": "client/src/utils/avatars.js junta os 13 CHARACTERS com samurai/wizard/octopus/dragon/sumo/showhost em emoji; HostView.jsx:1514 e MiniGameArena ainda renderizam p.emoji.",
+          "metric_hypothesis": "100% dos participantes com standee e 5 humores.",
+          "effort_days": 1,
+          "dependencies": [],
+          "target_files": [
+            "client/src/utils/avatars.js",
+            "client/src/components/menu/HostLobby.jsx",
+            "client/src/components/menu/PlayerMenu.jsx",
+            "client/src/components/common/MiniGameArena.jsx",
+            "client/src/components/host/HostView.jsx",
+            "server/game/GameRoom.js",
+            "server/game/BotManager.js"
+          ],
+          "technical_specification": {
+            "backend_changes": [
+              "GameRoom.addPlayer (L298): se o avatar não estiver em shared/characters.mjs, mapear para um personagem livre (compatibilidade com sessões salvas).",
+              "Confirmar que o pool do BotManager.js:33 usa só CHARACTERS."
+            ],
+            "frontend_changes": [
+              "AVATARS = CHARACTERS.",
+              "Substituir as ocorrências de p.emoji (grep) por <AvatarArt character={p.avatar} mood={p.mood} size='sm' />."
+            ],
+            "data_or_css_changes": [],
+            "socket_events": [],
+            "ui_ux_details": [
+              "Texto alternativo do AvatarArt = nome do personagem + humor."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Reconexão com avatar legado: tratada pelo mapeamento no servidor."
+          ],
+          "acceptance_criteria": [
+            "grep 'p.emoji' em client/src retorna 0 ocorrências de renderização."
+          ],
+          "automated_tests": [
+            "characters.test.js: addPlayer com avatar 'samurai' recebe um personagem válido."
+          ]
+        },
+        {
+          "id": "W2-T03",
+          "title": "CardArt como carta real 5:7, sem cápsula dupla, com painel de inspeção e foil nas lendárias",
+          "priority": "P0",
+          "status": "done",
+          "owner_role": "frontend_engineer",
+          "supporting_lenses": [
+            "Visual 2.5D P0.3",
+            "Sakurai #042"
+          ],
+          "problem_statement": "As 63 artes já são cartas completas, mas HostView/PlayerView colocam <CardArt/> encolhida dentro de outro botão gradiente com nome repetido.",
+          "metric_hypothesis": "Tempo de decisão em PREPARATION cai (phase_durations_ms com botão Pronto).",
+          "effort_days": 2,
+          "dependencies": [
+            "W1-T03"
+          ],
+          "target_files": [
+            "client/src/components/common/CardArt.jsx",
+            "client/src/components/host/HostView.jsx",
+            "client/src/components/player/PlayerView.jsx",
+            "client/src/index.css"
+          ],
+          "technical_specification": {
+            "backend_changes": [],
+            "frontend_changes": [
+              "CardArt renderiza aspect-[5/7] com borda 2.5D inferior de 4-5px; prop selected eleva a carta 28px; isLegendary aplica a classe .foil.",
+              "A mão e o Mercador mostram só a carta + selo de alvo (🎯/🙋/🌍) ou preço/VENDIDO.",
+              "Painel único de inspeção (descrição i18n completa) para a carta selecionada."
+            ],
+            "data_or_css_changes": [
+              ".foil com linear-gradient animado via background-position, desligado em reduced-motion."
+            ],
+            "socket_events": [],
+            "ui_ux_details": [
+              "Mão em leque no celular com scroll horizontal snap; descrição mínima de 12px."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Cartas pequenas demais no celular de 360px: leque com sobreposição e carta selecionada ampliada."
+          ],
+          "acceptance_criteria": [
+            "Nenhum título de carta é renderizado duas vezes.",
+            "As 63 cartas aparecem com a arte inteira visível."
+          ],
+          "automated_tests": [
+            "Teste de dados: cada id do baralho tem arte WebP (reuso do teste de W1-T03)."
+          ]
+        },
+        {
+          "id": "W2-T04",
+          "title": "Standees die-cut com 5 humores dirigindo auras e badges na HUD",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "frontend_engineer",
+          "supporting_lenses": [
+            "Visual 2.5D P0.4",
+            "Sakurai #252"
+          ],
+          "problem_statement": "As auras usam flags antigas (winStreak/missStreak/sabotageCount) e o standee fica preso em um quadrado gradiente que corta o recorte.",
+          "metric_hypothesis": "Qualitativa (playtest): jogadores identificam o humor dos rivais.",
+          "effort_days": 1.5,
+          "dependencies": [
+            "W2-T02"
+          ],
+          "target_files": [
+            "client/src/components/common/AvatarArt.jsx",
+            "client/src/components/host/HostView.jsx",
+            "client/src/components/player/PlayerView.jsx",
+            "client/src/index.css"
+          ],
+          "technical_specification": {
+            "backend_changes": [],
+            "frontend_changes": [
+              "Remover o wrapper 'bg-gradient-to-br ${p.color} border-2 border-white' do placar; o PNG usa drop-shadow + halo traseiro definido por [data-mood].",
+              "Aura derivada de p.mood (getPlayerMood em GameRoom.js:2917); as flags antigas continuam só como badges de texto."
+            ],
+            "data_or_css_changes": [
+              "[data-mood=feliz] halo dourado com bounce curto; [data-mood=triste] dessaturação de 0,3; [data-mood=maldoso] halo magenta; [data-mood=implacavel] halo vermelho com pulso lento; tudo desligado em reduced-motion."
+            ],
+            "socket_events": [],
+            "ui_ux_details": [
+              "No REVEAL do PlayerView, mostrar o próprio standee reagindo com o novo humor."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Ruído visual com 8 jogadores: halo com opacidade máxima de 0,5 no placar."
+          ],
+          "acceptance_criteria": [
+            "Mudar o humor no servidor reflete o halo em < 1 broadcast."
+          ],
+          "automated_tests": [
+            "Teste de getPlayerMood existente em characters.test.js continua verde."
+          ]
+        },
+        {
+          "id": "W2-T05",
+          "title": "Mega-Chefões no palco (192-256px, frame-break) + BOSS_VISUALS com clima temático dos 9 chefes",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "frontend_engineer",
+          "supporting_lenses": [
+            "Visual 2.5D P0.5/P2.2",
+            "Sakurai #003"
+          ],
+          "problem_statement": "BossRoundBanner mostra o chefe em 64-96px numa barra genérica igual para os 9.",
+          "metric_hypothesis": "correct_ratio em rodadas de chefe sem mudança (é só visual); percepção de evento no playtest.",
+          "effort_days": 2.5,
+          "dependencies": [
+            "W1-T03",
+            "W1-T08",
+            "W2-T01"
+          ],
+          "target_files": [
+            "client/src/components/common/BossRoundBanner.jsx",
+            "client/src/components/host/HostView.jsx",
+            "client/src/components/player/PlayerView.jsx",
+            "client/src/utils/bossVisuals.js (novo, objeto literal)",
+            "client/src/index.css"
+          ],
+          "technical_specification": {
+            "backend_changes": [],
+            "frontend_changes": [
+              "Entrada de 2,5s no Telão: chefe em 256px escorrega de cima, com dutch tilt de -1,5deg e carimbo do nome; depois fica em 192px acima do card da pergunta, saindo da moldura.",
+              "bossVisuals.js: { [bossId]: { spotA, spotB, border, climate: 'snow'|'glitch'|'cards'|'speech'|'sparks'|..., label } } para os 9 ids de bosses.json (inclui purple_owl).",
+              "Clima em CSS leve (pseudo-elementos com background animado), não em canvas.",
+              "Carimbo 'CHEFE DERROTADO!' / 'MASSACRE DO CHEFE!' sobre o quadrante (0,1)/(1,1) no REVEAL."
+            ],
+            "data_or_css_changes": [
+              "Remover o .boss-bg genérico em favor de [data-lighting=boss][data-boss=<id>]."
+            ],
+            "socket_events": [],
+            "ui_ux_details": [
+              "No celular o chefe aparece em 96px no topo (variante @627)."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Performance em TV box fraca: clima limitado a 1 camada e transform/opacity apenas."
+          ],
+          "acceptance_criteria": [
+            "Os 9 chefes têm paleta e clima distintos.",
+            "Nada pisca em loop com reduced-motion."
+          ],
+          "automated_tests": [
+            "Teste node: bossVisuals.js cobre exatamente os ids de server/data/bosses.json."
+          ]
+        },
+        {
+          "id": "W2-T06",
+          "title": "Palco 2.5D contínuo em camadas Z-0..Z-5 + bancadas de placar com espessura",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "ui_designer_engineer",
+          "supporting_lenses": [
+            "Visual 2.5D P1.1",
+            "Sakurai #136"
+          ],
+          "problem_statement": "O Telão é um fundo estático com placar em lista vertical, sem perspectiva nem holofotes.",
+          "metric_hypothesis": "Qualitativa (playtest).",
+          "effort_days": 3,
+          "dependencies": [
+            "W2-T01"
+          ],
+          "target_files": [
+            "client/src/components/host/StudioStage.jsx (novo)",
+            "client/src/components/host/HostView.jsx",
+            "client/src/index.css"
+          ],
+          "technical_specification": {
+            "backend_changes": [],
+            "frontend_changes": [
+              "StudioStage: Z-0 gradiente + vinheta; Z-1 três cones de holofote com mix-blend-mode: screen e crossfade de 500ms por data-lighting; Z-2 piso com perspective 1100px e rotateX(62deg); Z-3 bancadas; Z-4 conteúdo da fase; Z-5 overlays (cut-ins, carimbos).",
+              "Bancadas do placar com borda inferior 2.5D, indicador 'travou resposta' em QUESTION e reordenação com FLIP (getBoundingClientRect + transform) no REVEAL."
+            ],
+            "data_or_css_changes": [
+              "Camadas só com transform/opacity; will-change apenas durante transições."
+            ],
+            "socket_events": [
+              "publicState.players[].hasAnswered (se ainda não exposto)"
+            ],
+            "ui_ux_details": [
+              "Breathing sutil (scale 1.00-1.005) desligado em reduced-motion."
+            ]
+          },
+          "risks_and_mitigations": [
+            "GPU de smart TV: modo 'lite' automático se requestAnimationFrame medir < 40fps por 3s."
+          ],
+          "acceptance_criteria": [
+            "60fps em notebook médio e >= 40fps em Chromecast/Fire TV no Chrome."
+          ],
+          "automated_tests": [
+            "Teste puro de phaseToLighting para todas as 11 fases."
+          ]
+        },
+        {
+          "id": "W2-T07",
+          "title": "Cut-in de cartas + REVEAL em 3 tempos (suspense -> hitstop/flash -> odometer)",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "gameplay_feel_engineer",
+          "supporting_lenses": [
+            "Sakurai #003 #047 #103 #221",
+            "Awesome Gamedev (game-feel)",
+            "Visual 2.5D P1.2"
+          ],
+          "problem_statement": "Jogar carta só gera uma linha no feed; o REVEAL troca seco, sem tensão nem contagem animada.",
+          "metric_hypothesis": "cards_played por rodada sobe (a carta vira momento de palco).",
+          "effort_days": 3,
+          "dependencies": [
+            "W2-T03",
+            "W2-T04",
+            "W2-T06"
+          ],
+          "target_files": [
+            "client/src/components/host/HostView.jsx",
+            "client/src/components/player/PlayerView.jsx",
+            "client/src/components/common/CardCutIn.jsx (novo)",
+            "client/src/utils/feedback.js (novo: shake tiers + vibrate)",
+            "client/src/index.css",
+            "server/game/GameRoom.js"
+          ],
+          "technical_specification": {
+            "backend_changes": [
+              "pushFeed (L1527) para cartas passa a incluir { cardId, authorId, targetId } estruturado para alimentar o cut-in.",
+              "REVEAL com piso de 3,5s (o servidor já controla o timer)."
+            ],
+            "frontend_changes": [
+              "CardCutIn: 1,2s no centro do palco com <CardArt/> + standee do autor (maldoso/feliz) e do alvo (triste); fila FIFO se várias cartas chegarem juntas, comprimindo para 600ms cada a partir da 3ª.",
+              "feedback.js: shake('small'|'medium'|'large') via classes com decaimento + navigator.vibrate?.(ms) só no celular; buff = vertical leve, sabotagem = horizontal média, global/lendária = grande + flash escuro/claro.",
+              "REVEAL: t0 dimmer 'E a resposta é...' 0,5s -> t1 hitstop de 80ms + camera punch 1.00->1.025->1.00 + correta salta e erradas recuam (scale .96, opacity .38, saturate .4) -> t2 odometer de pontos via requestAnimationFrame em 800ms.",
+              "Ampliar o uso de canvas-confetti (já usado em HostView.jsx:172) para chefe derrotado e Copa vencida."
+            ],
+            "data_or_css_changes": [
+              "Keyframes shake-s/m/l; tudo encurtado a 1ms em reduced-motion."
+            ],
+            "socket_events": [
+              "battleFeed[] += { cardId, authorId, targetId }"
+            ],
+            "ui_ux_details": [
+              "MinigameIce com rachaduras SVG progressivas de 1 a 5 e cacos no 5º toque (sem som novo); MinigameInk com flash limpo em 100%."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Fila de cut-ins atrasando o jogo: o cut-in é puramente visual e nunca segura timer do servidor."
+          ],
+          "acceptance_criteria": [
+            "Toda carta jogada gera cut-in no Telão em < 200ms após o broadcast.",
+            "O odometer termina antes do fim do REVEAL."
+          ],
+          "automated_tests": [
+            "Teste puro da fila de cut-ins (compressão de duração).",
+            "Teste do formato estruturado de battleFeed no servidor."
+          ]
+        },
+        {
+          "id": "W2-T08",
+          "title": "Pódio físico 2-1-3 + Prêmios de Auditório (opt-in automático) + GAME_OVER do celular com standee",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "frontend_engineer",
+          "supporting_lenses": [
+            "Visual 2.5D (Apoteose)",
+            "Sakurai #095 #168",
+            "Gamificação"
+          ],
+          "problem_statement": "Top 3 em fila linear; o Canto da Humilhação usa emoji; o celular mostra só 🏆/👏.",
+          "metric_hypothesis": "session_curr (o pódio é a porta da revanche).",
+          "effort_days": 1.5,
+          "dependencies": [
+            "W1-T02",
+            "W2-T04"
+          ],
+          "target_files": [
+            "client/src/components/host/HostView.jsx",
+            "client/src/components/player/PlayerView.jsx",
+            "client/src/index.css"
+          ],
+          "technical_specification": {
+            "backend_changes": [
+              "Reusa nightAwards de W1-T02; settings.audienceAwards padrão true."
+            ],
+            "frontend_changes": [
+              "Pódio com 3 degraus em ordem visual 2º-1º-3º, entrada 3º -> 2º -> 1º com 400ms entre degraus, feixe vertical dourado no 1º e botões aparecendo após 1,5s.",
+              "Cartões de prêmio com standee do premiado.",
+              "PlayerView: standee próprio + colocação + prêmio."
+            ],
+            "data_or_css_changes": [],
+            "socket_events": [],
+            "ui_ux_details": [
+              "Pelo menos 3 jogadores fora do top 3 recebem algum prêmio quando possível."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Prêmio constrangedor (Caloteiro): tom humorístico revisado no i18n e opção de desligar."
+          ],
+          "acceptance_criteria": [
+            "Pódio correto com 2, 3 e 8 jogadores (com 2: só 1º e 2º)."
+          ],
+          "automated_tests": [
+            "Teste puro de ordenação do pódio com empates."
+          ]
+        },
+        {
+          "id": "W2-T09",
+          "title": "A11y completa: daltonismo no Tigrinho, atalhos 1-4/Espaço, pisos de fonte 12px/14px, aria e focus-visible, toggle Reduzir efeitos, SEUS STATUS completo",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "frontend_engineer",
+          "supporting_lenses": [
+            "Sakurai #033 #055 #195 #212 #227 #252",
+            "Awesome Gamedev (game-ui-ux)"
+          ],
+          "problem_statement": "Textos de 9-10px; Tigrinho só verde/vermelho; 0 aria/focus-visible na partida; sem atalhos no desktop; SEUS STATUS omite vários efeitos; o preset fast não avisa que desliga Eventos Lendários.",
+          "metric_hypothesis": "Conformidade básica WCAG AA nas telas de partida.",
+          "effort_days": 2.5,
+          "dependencies": [
+            "W2-T01"
+          ],
+          "target_files": [
+            "client/src/components/common/TigrinhoPanel.jsx",
+            "client/src/components/host/HostView.jsx",
+            "client/src/components/player/PlayerView.jsx",
+            "client/src/components/menu/HostLobby.jsx",
+            "client/src/index.css",
+            "client/src/context/I18nContext.jsx"
+          ],
+          "technical_specification": {
+            "backend_changes": [],
+            "frontend_changes": [
+              "Tigrinho: cada fatia com ícone ✓/✕ e hachura (repeating-linear-gradient) além da cor.",
+              "useEffect com keydown: 1-4 respondem em QUESTION, Espaço no Relógio Cego e no Gelo, Enter = Pronto; ignorado quando o foco está em um input.",
+              "aria-label em botões só com ícone, role='dialog' + aria-modal nos modais, aria-live='polite' no feed de batalha.",
+              "SEUS STATUS lista todos os efeitos de getPlayerEffects (diplomaticImmunity, divineArmor, supremeOracle, quickBonus, halfTime, babelLang etc.) com ícone + texto.",
+              "Toggle 'Reduzir efeitos' salvo em localStorage, que adiciona data-reduce-fx na raiz e espelha prefers-reduced-motion.",
+              "HostLobby: detalhe do preset fast menciona que não tem Eventos Lendários."
+            ],
+            "data_or_css_changes": [
+              ":focus-visible com outline de 3px var(--gold-show).",
+              "Pisos de fonte: html[data-device=phone] mínimo 12px, Telão mínimo 14-16px e texto crítico 26px em 1080p."
+            ],
+            "socket_events": [],
+            "ui_ux_details": [
+              "Contraste mínimo 4.5:1 em texto de corpo nas novas superfícies de token."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Atalhos acionados sem querer: só ativos na fase correspondente e com o foco no documento."
+          ],
+          "acceptance_criteria": [
+            "axe-core (via devtools manual) sem violações críticas em HostView/PlayerView.",
+            "Nenhum font-size < 12px no celular."
+          ],
+          "automated_tests": [
+            "Teste node que varre os JSX por text-[9px]/text-[10px] e falha se encontrar."
+          ]
+        },
+        {
+          "id": "W2-T10",
+          "title": "Reforma visual do MiniGameArena + Verso de Carta oficial + coreografia VETO/MERCHANT",
+          "priority": "P2",
+          "status": "done",
+          "owner_role": "ui_designer_engineer",
+          "supporting_lenses": [
+            "Visual 2.5D P1.3/P2.3",
+            "Sakurai #129"
+          ],
+          "problem_statement": "MiniGameArena é uma caixa roxa cheia de emojis; VETO não usa stampSlam; MERCHANT continua no fundo azul; não existe verso de carta.",
+          "metric_hypothesis": "Qualitativa.",
+          "effort_days": 3,
+          "dependencies": [
+            "W2-T01",
+            "W2-T02",
+            "W2-T03"
+          ],
+          "target_files": [
+            "client/src/components/common/MiniGameArena.jsx",
+            "client/src/components/common/TigrinhoPanel.jsx",
+            "client/src/components/common/CardBack.jsx (novo)",
+            "client/src/components/host/HostView.jsx",
+            "client/src/components/player/PlayerView.jsx"
+          ],
+          "technical_specification": {
+            "backend_changes": [],
+            "frontend_changes": [
+              "Duelo VS com standees em escala de confronto; Eventos Lendários mostram CardBack prismático virando (rotateY 180deg) para revelar a lendária ganha.",
+              "Mostradores 2.5D: régua luminosa na Bolinha 0-100, painel LED no Relógio Cego, cofres chanfrados.",
+              "VETO: stampSlam 'VETADO' + recuo translateZ(-40px) no bloco vetado; vencedor em dourado.",
+              "MERCHANT em data-lighting=backstage, cartas 5:7 com spot individual e carimbo VENDIDO! idêntico no Telão e no celular.",
+              "CardBack: #0B1033 com padrão Art Déco dourado e selo '? CAOS!'."
+            ],
+            "data_or_css_changes": [],
+            "socket_events": [],
+            "ui_ux_details": [
+              "Tilt 3D de carta por pointermove apenas no desktop e sem reduced-motion."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Escopo grande: dividir em 3 PRs (Arena, VETO/MERCHANT, CardBack)."
+          ],
+          "acceptance_criteria": [
+            "Zero emoji como avatar no MiniGameArena.",
+            "Verso visível em compras no Mercador e no Troca-Troca."
+          ],
+          "automated_tests": [
+            "Snapshot leve por render-to-string do CardBack (sem framework novo; só se o projeto adotar algum, caso contrário verificação manual)."
+          ]
+        }
+      ]
+    },
+    "wave_3_audio_v2_and_dubbing_paused": {
+      "goal": "Alma sonora de auditório com mixagem profissional e dublagem. Concluída nas Sub-Ondas 3A e 3B.",
+      "status": "done",
+      "resume_condition": "Liberada e concluída pelo usuário em 2026-12-02.",
+      "tasks": [
+        {
+          "id": "W3-T01",
+          "title": "Audio Engine v2: grafo Web Audio Master -> BGM/SFX/Crowd/Voice, sliders em dB, ducking e variação de SFX",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "audio_engineer",
+          "supporting_lenses": [
+            "Awesome Gamedev (audio-design)",
+            "Sakurai #032 #165 #255"
+          ],
+          "problem_statement": "soundEngine.js conecta osciladores direto em ctx.destination; voiceHost usa new Audio fora do mixer; não há ducking; os SFX repetem a mesma frequência.",
+          "metric_hypothesis": "Qualitativa (playtest); retenção de sessão secundária.",
+          "effort_days": 3,
+          "dependencies": [
+            "liberação do usuário"
+          ],
+          "target_files": [
+            "client/src/utils/soundEngine.js",
+            "client/src/utils/voiceHost.js",
+            "identidade-auditiva-projeto/05-engenharia-web-audio-handoff.md"
+          ],
+          "technical_specification": {
+            "backend_changes": [],
+            "frontend_changes": [
+              "GainNodes master/bgm/sfx/crowd/voice + musicDuck; voz via MediaElementAudioSourceNode -> voice bus; ducking com setTargetAtTime(-9 dB) enquanto a voz toca.",
+              "Variação de pitch ±3-6% e de ganho ±1-2 dB por disparo.",
+              "Sliders com mapeamento quadrático, salvos em localStorage."
+            ],
+            "data_or_css_changes": [],
+            "socket_events": [],
+            "ui_ux_details": [
+              "Painel de volume no Telão e no celular."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Autoplay bloqueado: resume() do AudioContext no primeiro gesto."
+          ],
+          "acceptance_criteria": [
+            "A voz abaixa a BGM de forma audível sem cliques."
+          ],
+          "automated_tests": [
+            "Teste puro do mapeamento slider -> ganho."
+          ]
+        },
+        {
+          "id": "W3-T02",
+          "title": "Integração de plateia-real (applause/cheer/oooh/boo/laugh) por evento",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "audio_engineer",
+          "supporting_lenses": [
+            "Sakurai #202 #095",
+            "Awesome Gamedev (audio-design)"
+          ],
+          "problem_statement": "Os 5 arquivos de identidade-auditiva-projeto/plateia-real/ não estão ligados ao jogo.",
+          "metric_hypothesis": "Qualitativa.",
+          "effort_days": 1,
+          "dependencies": [
+            "W3-T01"
+          ],
+          "target_files": [
+            "client/src/utils/soundEngine.js",
+            "client/src/components/host/HostView.jsx",
+            "client/public/audio/crowd/* (gerado)"
+          ],
+          "technical_specification": {
+            "backend_changes": [],
+            "frontend_changes": [
+              "Mapa: acerto/pódio -> applause/cheer; sabotagem forte, Espelho e Morte Súbita -> oooh; ninguém acertou ou Tigrinho perdido -> boo/laugh; só no Telão."
+            ],
+            "data_or_css_changes": [
+              "Transcodificar para Opus/MP3 de 96 kbps."
+            ],
+            "socket_events": [],
+            "ui_ux_details": [
+              "Cooldown de 2s por categoria para evitar efeito metralhadora."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Plateia cansativa: probabilidade de 70% por gatilho e variação de pitch."
+          ],
+          "acceptance_criteria": [
+            "Cada um dos 5 arquivos toca em pelo menos 1 gatilho."
+          ],
+          "automated_tests": [
+            "Teste puro do mapa evento -> categoria."
+          ]
+        },
+        {
+          "id": "W3-T03",
+          "title": "BGM adaptativa para as 11 fases + tick dos 5s finais + roleta do Tigrinho",
+          "priority": "P2",
+          "status": "done",
+          "owner_role": "audio_engineer",
+          "supporting_lenses": [
+            "Sakurai #025",
+            "Awesome Gamedev (audio-design)"
+          ],
+          "problem_statement": "Silêncio entre falas; CountdownBadge sem tick; o Tigrinho gira 3,2s mudo.",
+          "metric_hypothesis": "Qualitativa.",
+          "effort_days": 2.5,
+          "dependencies": [
+            "W3-T01"
+          ],
+          "target_files": [
+            "client/src/utils/soundEngine.js",
+            "client/src/components/common/CountdownBadge.jsx",
+            "client/src/components/common/TigrinhoPanel.jsx",
+            "identidade-auditiva-projeto/02-trilha-adaptativa-fases.md"
+          ],
+          "technical_specification": {
+            "backend_changes": [],
+            "frontend_changes": [
+              "Crossfade de stems por fase em 500ms; tick com pitch crescente nos últimos 5s; cliques desacelerando na roleta."
+            ],
+            "data_or_css_changes": [],
+            "socket_events": [],
+            "ui_ux_details": [
+              "BGM só no Telão."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Licenciamento de trilha: registrar no asset-manifest.json."
+          ],
+          "acceptance_criteria": [
+            "Todas as 11 fases têm estado de trilha definido."
+          ],
+          "automated_tests": [
+            "Teste puro de phase -> trackState."
+          ]
+        },
+        {
+          "id": "W3-T04",
+          "title": "Separação de áudio entre Telão e Celular",
+          "priority": "P2",
+          "status": "done",
+          "owner_role": "audio_engineer",
+          "supporting_lenses": [
+            "Sakurai #054",
+            "identidade-auditiva-projeto/01-arquitetura-dual-screen-mixagem.md"
+          ],
+          "problem_statement": "Risco de cacofonia com 8 celulares tocando a mesma coisa.",
+          "metric_hypothesis": "Qualitativa.",
+          "effort_days": 1,
+          "dependencies": [
+            "W3-T01"
+          ],
+          "target_files": [
+            "client/src/utils/soundEngine.js",
+            "client/src/components/player/PlayerView.jsx"
+          ],
+          "technical_specification": {
+            "backend_changes": [],
+            "frontend_changes": [
+              "soundEngine.role = 'tv'|'phone'; no celular, só micro-SFX táteis + vibrate; BGM, plateia e narrador só na TV."
+            ],
+            "data_or_css_changes": [],
+            "socket_events": [],
+            "ui_ux_details": []
+          },
+          "risks_and_mitigations": [
+            "Modo 'Jogar neste telão': role tv com SFX do jogador habilitados."
+          ],
+          "acceptance_criteria": [
+            "Nenhum celular toca BGM."
+          ],
+          "automated_tests": [
+            "Teste puro da matriz role x categoria."
+          ]
+        },
+        {
+          "id": "W3-T05",
+          "title": "Dublagem via Gemini dos roteiros 06/07 + transcodificação WAV -> Opus/MP3 + lazy load por fase/chefe",
+          "priority": "P2",
+          "status": "done",
+          "implementation_note": "Os 22 .wav existentes (9 chefões + 13 personagens) e os 5 sons de plateia-real estão conectados em lazy load via voiceHost.js v2 e soundEngine.js v2 com sistema de legendas (qdc.subtitles). A transcodificação ffmpeg para Opus 48k/MP3 96k (tools/optimize-assets.mjs) e a geração adicional de falas via Gemini (identidade-auditiva-projeto/gerar-dublagem-gemini.mjs com GEMINI_API_KEY) permanecem opcionais e prontas para execução.",
+          "owner_role": "audio_content_producer",
+          "supporting_lenses": [
+            "Awesome Gamedev (audio-design, performance)",
+            "Gamificação (identidade do Host)"
+          ],
+          "problem_statement": "Os roteiros 06-roteiro-falas-quiz-do-caos.md e 07-roteiro-falas-personagens-quiz-do-caos.md não estão produzidos; as vozes chefoes-vozes/*.wav e personagens-vozes/*.wav estão em WAV pesado.",
+          "metric_hypothesis": "Qualitativa; payload de voz -90%.",
+          "effort_days": 4,
+          "dependencies": [
+            "W3-T01",
+            "W1-T03"
+          ],
+          "target_files": [
+            "identidade-auditiva-projeto/06-roteiro-falas-quiz-do-caos.md",
+            "identidade-auditiva-projeto/07-roteiro-falas-personagens-quiz-do-caos.md",
+            "identidade-auditiva-projeto/chefoes-vozes/*",
+            "identidade-auditiva-projeto/personagens-vozes/*",
+            "client/src/utils/voiceHost.js",
+            "tools/optimize-assets.mjs"
+          ],
+          "technical_specification": {
+            "backend_changes": [],
+            "frontend_changes": [
+              "voiceHost resolve falas por {lang, speaker, lineId} com import dinâmico e prefetch no início da rodada de chefe; fallback para speechSynthesis."
+            ],
+            "data_or_css_changes": [
+              "ffmpeg -c:a libopus -b:a 48k (voz) com fallback MP3 para Safari antigo; registrar no asset-manifest.json."
+            ],
+            "socket_events": [],
+            "ui_ux_details": [
+              "Legenda opcional da fala no Telão (acessibilidade)."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Custo/licença da geração: registrar ferramenta e licença por arquivo; a chave Gemini continua sendo do Host (settings.geminiApiKey)."
+          ],
+          "acceptance_criteria": [
+            "Nenhuma voz carregada antes de ser necessária."
+          ],
+          "automated_tests": [
+            "Teste de cobertura: cada lineId dos roteiros tem arquivo em pt."
+          ]
+        }
+      ]
+    },
+    "wave_4_architecture_bots_and_table_leagues": {
+      "goal": "Engenharia que aguenta escala (motor declarativo, RNG reproduzível, balanceamento externo), bots com personalidade e retenção entre semanas.",
+      "estimated_calendar": "2027-01-15 a 2027-02-28",
+      "tasks": [
+        {
+          "id": "W4-T01",
+          "title": "Motor de cartas declarativo: handlers por carta + zona limbo antes do descarte",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "game_systems_engineer",
+          "supporting_lenses": [
+            "Awesome Gamedev (card-game Pattern 1)",
+            "Sakurai #046"
+          ],
+          "problem_statement": "applySelfCard/applySingleCard/applyGlobalCard/applyGlobalChaosCard (GameRoom.js:804-1527) formam um switch gigante num GameRoom de ~3.200 linhas; o descarte acontece antes da resolução e permite que reciclagens reembaralhem a carta em execução.",
+          "metric_hypothesis": "Tempo para criar ou ajustar uma carta cai; zero bugs de duplicação de instanceId.",
+          "effort_days": 5,
+          "dependencies": [
+            "W1-T06"
+          ],
+          "target_files": [
+            "server/game/cards/handlers.js (novo: mapa id -> função)",
+            "server/game/GameRoom.js",
+            "server/game/CardDeck.js"
+          ],
+          "technical_specification": {
+            "backend_changes": [
+              "handlers.js exporta um objeto { [cardId]: (ctx) => void } com ctx = { room, player, target, card, fx, meta }; GameRoom.playCard faz lookup e lança erro em id desconhecido.",
+              "Migração mecânica de cada case existente para o handler, sem mudar comportamento (refactor puro).",
+              "CardDeck.limbo = [] e playCard move a carta para o limbo, executa o handler e então chama deck.discard, inclusive em caso de exceção (try/finally)."
+            ],
+            "frontend_changes": [],
+            "data_or_css_changes": [],
+            "socket_events": [],
+            "ui_ux_details": []
+          },
+          "risks_and_mitigations": [
+            "Regressão sutil de efeito: rodar cards63.test.js inteiro antes e depois; migrar por família (sabotage, buff, defense, chaos, legendary) em commits separados."
+          ],
+          "acceptance_criteria": [
+            "Os 63 ids têm handler.",
+            "Todos os testes existentes passam sem alteração de asserts."
+          ],
+          "automated_tests": [
+            "Teste de cobertura handlers ⊇ ids do catálogo.",
+            "Teste de propriedade: 10.000 jogadas aleatórias conservam o conjunto de instanceIds entre drawPile, discardPile, mãos, limbo e estoque."
+          ]
+        },
+        {
+          "id": "W4-T02",
+          "title": "PRNG com seed por partida + server/data/balance.json",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "game_systems_engineer",
+          "supporting_lenses": [
+            "Awesome Gamedev (card-game)",
+            "Sakurai #046"
+          ],
+          "problem_statement": "Math.random global em CardDeck.js:62/95, MiniGameEngine e BotManager impede reproduzir bugs; tempos, custos e intervalos estão espalhados (PRESETS em GameRoom.js:42-73 etc.).",
+          "metric_hypothesis": "Bugs reportados reprodutíveis por seed em 100% dos casos.",
+          "effort_days": 2.5,
+          "dependencies": [
+            "W4-T01"
+          ],
+          "target_files": [
+            "server/game/rng.js (novo, mulberry32 em ~10 linhas)",
+            "server/game/CardDeck.js",
+            "server/game/MiniGameEngine.js",
+            "server/game/BotManager.js",
+            "server/game/GameRoom.js",
+            "server/data/balance.json (novo)"
+          ],
+          "technical_specification": {
+            "backend_changes": [
+              "rng.js: export function createRng(seed) retornando () => float (mulberry32). GameRoom.rng = createRng(settings.seed ?? cryptoSeed) recriado a cada startVetoPhase; o seed é logado em match_started.",
+              "Substituir Math.random nos módulos de jogo por this.room.rng() (QuestionBank incluído). RoomManager pode continuar com Math.random para o código da sala.",
+              "balance.json com presets, prepTime, merchant, tigrinho, focusFireCap, actThresholds, streakBonus; GameRoom importa uma vez. Os custos das cartas continuam em cards.json."
+            ],
+            "frontend_changes": [],
+            "data_or_css_changes": [
+              "Mover PRESETS para balance.json mantendo `export const PRESETS` como reexport (compatibilidade com testes)."
+            ],
+            "socket_events": [],
+            "ui_ux_details": []
+          },
+          "risks_and_mitigations": [
+            "Seed previsível usado para trapacear: o seed nunca é enviado ao cliente."
+          ],
+          "acceptance_criteria": [
+            "Mesmo seed e mesma sequência de inputs produzem estado final idêntico.",
+            "grep Math.random em server/game retorna só RoomManager."
+          ],
+          "automated_tests": [
+            "Teste de determinismo: duas salas com seed 42 e os mesmos bots dão o mesmo resultado.",
+            "Teste qui-quadrado do shuffle com 20.000 amostras."
+          ]
+        },
+        {
+          "id": "W4-T03",
+          "title": "Dev Debug Drawer (somente import.meta.env.DEV + servidor com DEBUG=1)",
+          "priority": "P2",
+          "status": "done",
+          "owner_role": "fullstack_engineer",
+          "supporting_lenses": [
+            "Sakurai #193"
+          ],
+          "problem_statement": "Testar um chefe, evento ou carta específico exige jogar várias rodadas.",
+          "metric_hypothesis": "Tempo de QA por carta cai de minutos para segundos.",
+          "effort_days": 1.5,
+          "dependencies": [
+            "W4-T02"
+          ],
+          "target_files": [
+            "client/src/components/host/DebugDrawer.jsx (novo)",
+            "server/server.js"
+          ],
+          "technical_specification": {
+            "backend_changes": [
+              "Handlers debug:* registrados apenas se process.env.DEBUG === '1': forcePhase, summonBoss(id), triggerLegendaryEvent(type), giveCard(playerId, cardId), setScore, freezeTimer, setAct."
+            ],
+            "frontend_changes": [
+              "Drawer lateral no HostView renderizado só quando import.meta.env.DEV."
+            ],
+            "data_or_css_changes": [],
+            "socket_events": [
+              "debug:forcePhase, debug:summonBoss, debug:triggerEvent, debug:giveCard, debug:setScore, debug:freezeTimer, debug:setAct"
+            ],
+            "ui_ux_details": []
+          },
+          "risks_and_mitigations": [
+            "Vazar para produção: dupla trava (build DEV + env DEBUG no servidor) e teste que garante que os handlers não existem sem DEBUG."
+          ],
+          "acceptance_criteria": [
+            "O build de produção não contém a string 'debug:giveCard'."
+          ],
+          "automated_tests": [
+            "Teste do servidor sem DEBUG: emitir debug:giveCard não altera o estado."
+          ]
+        },
+        {
+          "id": "W4-T04",
+          "title": "Arquétipos de Bots sem safeCap artificial + Ajuda ao Lanterna configurável",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "ai_gameplay_engineer",
+          "supporting_lenses": [
+            "Sakurai #204 #219 #200"
+          ],
+          "problem_statement": "Os bots já respeitam fx, mas são clones; um teto absoluto impede que estourem o tempo sob sabotagens empilhadas; a aura ZICADO é só cosmética.",
+          "metric_hypothesis": "Bucket solo_bots: partidas solo terminadas / iniciadas >= 80%; taxa de revanche em salas com bots se aproxima das salas só com humanos.",
+          "effort_days": 3,
+          "dependencies": [
+            "W4-T02"
+          ],
+          "target_files": [
+            "server/game/BotManager.js",
+            "shared/characters.mjs",
+            "server/game/GameRoom.js",
+            "client/src/components/menu/HostLobby.jsx"
+          ],
+          "technical_specification": {
+            "backend_changes": [
+              "ARCHETYPES em BotManager: caotico { accuracy .5, cardPlayProb .85, tigrinhoProb .5 }, cranio { .75, .4, .1, prefersBuffs }, apostador { .6, .5, .8, duelBias }, defensor { .65, .5, .2, prefersDefense }; mapeamento personagem -> arquétipo como campo botArchetype em shared/characters.mjs.",
+              "Remover o safeCap: o atraso pode passar de getEffectiveQuestionTime(fx); nesse caso o bot não responde (tomou timeout como um humano).",
+              "Ajuda ao Lanterna (settings.underdogAssist, padrão true): jogador com missStreak >= 2 ou score < 40% do líder recebe 1 carta grátis ao ficar de mão vazia ou 25% de desconto no Mercador (getEffectiveMerchantPrice:2745). Visível na HUD como aura ZICADO com ícone."
+            ],
+            "frontend_changes": [
+              "HostLobby: toggle 'Ajuda ao Lanterna' em Avançado; nome do bot mostra o arquétipo (ex.: 'Betão · Caótico')."
+            ],
+            "data_or_css_changes": [
+              "Parâmetros dos arquétipos e do underdog em balance.json."
+            ],
+            "socket_events": [
+              "publicState.players[].botArchetype, publicState.players[].underdogActive"
+            ],
+            "ui_ux_details": []
+          },
+          "risks_and_mitigations": [
+            "Bots fracos demais: calibrar com 1.000 partidas simuladas por seed (W4-T02) mirando taxa de vitória de bot de 25-40% contra a média."
+          ],
+          "acceptance_criteria": [
+            "Com 4 sabotagens empilhadas, o bot estoura o tempo em pelo menos 30% dos casos.",
+            "Os arquétipos produzem distribuições de cartas jogadas estatisticamente distintas."
+          ],
+          "automated_tests": [
+            "server/tests/bots.test.js com seed fixo: accuracy por arquétipo dentro de ±5%; timeout sob sabotagem; desconto do underdog aplicado."
+          ]
+        },
+        {
+          "id": "W4-T05",
+          "title": "Temporada da Mesa / Copa do Rolê (persistência leve) + Ligas Semanais pareadas por engajamento + dificuldade adaptativa",
+          "priority": "P3",
+          "status": "done",
+          "owner_role": "backend_engineer",
+          "supporting_lenses": [
+            "Gamificação (ligas Duolingo)",
+            "Sakurai #168"
+          ],
+          "problem_statement": "Não há motivo para voltar entre festas fora do localStorage do Host; um ranking global desanimaria (lição Duolingo).",
+          "metric_hypothesis": "ecosystem_curr >= 35% em 120 dias para Hosts em ligas vs controle.",
+          "effort_days": 6,
+          "dependencies": [
+            "W1-T01",
+            "W4-T02",
+            "kill/pivot gate de orchestration_governance"
+          ],
+          "target_files": [
+            "server/storage.js (novo, node:sqlite nativo)",
+            "server/server.js",
+            "server/game/GameRoom.js",
+            "server/game/QuestionBank.js",
+            "client/src/components/menu/MainMenu.jsx"
+          ],
+          "technical_specification": {
+            "backend_changes": [
+              "node:sqlite (DatabaseSync, Node >= 22.5, sem dependência npm) com tabelas hosts(host_device_hash, created_at), table_seasons(host_device_hash, season_week, points, matches), leagues(id, season_week, tier, members_json).",
+              "Temporada da Mesa: pontos por partida completada/revanche/chefe derrotado, só jogando normalmente (opt-in automático).",
+              "Ligas: na segunda 00:00 UTC, agrupar Hosts em ligas de até 20 por faixa de matches da semana anterior (engajamento parecido); top 5 sobem e bottom 5 descem.",
+              "Dificuldade adaptativa: QuestionBank.getDifficultyRangeForRound recebe o viés da taxa de acerto da sala nas últimas 5 rodadas (±1 estrela, limitada pelo range do preset)."
+            ],
+            "frontend_changes": [
+              "MainMenu: cartão 'Sua Mesa nesta semana: 2º na Liga Ouro' quando houver dados."
+            ],
+            "data_or_css_changes": [],
+            "socket_events": [
+              "host:getSeason -> { week, points, league, rank }"
+            ],
+            "ui_ux_details": [
+              "Nunca mostrar ranking global; só a liga de 20."
+            ]
+          },
+          "risks_and_mitigations": [
+            "node:sqlite experimental: encapsular em storage.js com fallback para JSON em disco.",
+            "Spoof de hostDeviceId: impacto só cosmético (ligas sem prêmio material)."
+          ],
+          "acceptance_criteria": [
+            "Liga formada automaticamente para todo Host ativo na semana anterior.",
+            "Sem PII armazenada."
+          ],
+          "automated_tests": [
+            "Teste do algoritmo de pareamento com 100 Hosts sintéticos.",
+            "Teste do clamp da dificuldade adaptativa."
+          ]
+        },
+        {
+          "id": "W4-T06",
+          "title": "Onboarding: Veto rápido de 6-8 temas + dicas de primeira vez + playtest silencioso com novatos",
+          "priority": "P1",
+          "status": "done",
+          "owner_role": "product_designer",
+          "supporting_lenses": [
+            "Sakurai #017 #085 #167 #246",
+            "Gamificação"
+          ],
+          "problem_statement": "VETO lista 20 temas no celular; não há dicas contextuais na primeira vez de cada mecânica; nunca houve teste com novatos.",
+          "metric_hypothesis": "Funil Lobby -> Rodada 1 >= 90%; duração do VETO < 15s.",
+          "effort_days": 2,
+          "dependencies": [
+            "W1-T06",
+            "W2-T09"
+          ],
+          "target_files": [
+            "server/game/GameRoom.js",
+            "client/src/components/player/PlayerView.jsx",
+            "client/src/components/host/HostView.jsx",
+            "docs/PLAYTEST_PROTOCOLO.md (novo)"
+          ],
+          "technical_specification": {
+            "backend_changes": [
+              "startVetoPhase (L421): settings.vetoPoolSize (padrão 8) sorteia os temas em destaque via room.rng(); 0 = pular o veto."
+            ],
+            "frontend_changes": [
+              "Dicas de 1 linha na primeira vez (1º Mercador, 1º Chefão, 1ª carta de alvo, 1º Duelo), com flags em localStorage 'qdc.seenTips.v1' no celular."
+            ],
+            "data_or_css_changes": [
+              "i18n tips.* nos 11 idiomas."
+            ],
+            "socket_events": [],
+            "ui_ux_details": [
+              "Dica dispensável com 1 toque e nunca bloqueante."
+            ]
+          },
+          "risks_and_mitigations": [
+            "Viés do playtest: 3-4 pessoas que nunca viram o jogo, sem instrução verbal, com anotação silenciosa de onde olham confusas ou entediadas."
+          ],
+          "acceptance_criteria": [
+            "Protocolo executado e relatório com top 5 atritos virando issues."
+          ],
+          "automated_tests": [
+            "Teste: o veto com vetoPoolSize=8 oferece exatamente 8 temas distintos e válidos."
+          ]
+        }
+      ]
+    }
+  },
+  "orchestration_governance": {
+    "exclusive_file_ownership_by_role": {
+      "backend_engineer": [
+        "server/server.js",
+        "server/telemetry.js",
+        "server/game/RoomManager.js",
+        "server/storage.js"
+      ],
+      "game_systems_engineer": [
+        "server/game/GameRoom.js (lock por PR: uma tarefa por vez)",
+        "server/game/CardDeck.js",
+        "server/game/cards/handlers.js",
+        "server/game/rng.js",
+        "server/data/cardTiers.json",
+        "server/data/balance.json"
+      ],
+      "ai_gameplay_engineer": [
+        "server/game/BotManager.js"
+      ],
+      "fullstack_engineer": [
+        "server/game/MiniGameEngine.js",
+        "client/src/components/host/DebugDrawer.jsx"
+      ],
+      "frontend_engineer": [
+        "client/src/components/player/PlayerView.jsx",
+        "client/src/components/common/CardArt.jsx",
+        "client/src/components/common/AvatarArt.jsx",
+        "client/src/components/common/BossRoundBanner.jsx",
+        "client/src/utils/hostProgress.js",
+        "client/src/utils/avatars.js"
+      ],
+      "ui_designer_engineer": [
+        "client/src/index.css",
+        "client/src/components/menu/menu.css",
+        "client/src/components/host/StudioStage.jsx",
+        "client/src/components/common/MiniGameArena.jsx",
+        "client/src/components/common/CardBack.jsx"
+      ],
+      "gameplay_feel_engineer": [
+        "client/src/components/common/CardCutIn.jsx",
+        "client/src/utils/feedback.js"
+      ],
+      "build_performance_engineer": [
+        "tools/**",
+        "asset-manifest.json",
+        "client/public/assets/**",
+        "client/public/card-art/**"
+      ],
+      "audio_engineer (paused)": [
+        "client/src/utils/soundEngine.js (exceto a correção de 1 linha do REVEAL em W1-T05)",
+        "client/src/utils/voiceHost.js (exceto a remoção de eager em W1-T03)"
+      ],
+      "tech_writer": [
+        "README.md",
+        "docs/**"
+      ],
+      "shared_hotspots_rule": "client/src/components/host/HostView.jsx e server/data/i18n/ui.json são arquivos de alto conflito: edição serializada por fila (um PR aberto por vez), com o dono da tarefa da vez declarado no título do PR."
+    },
+    "parallel_execution_rules": [
+      "wave_1: W1-T01 primeiro (dia 1). Em paralelo depois disso: {W1-T03, W1-T08} (frontend/build) || {W1-T05} (servidor/ritmo) || {W1-T07}. W1-T02 e W1-T06 tocam GameRoom.js e entram em série depois de W1-T05. W1-T04 pode ir em paralelo com W1-T06 se usar só getPublicState. W1-T09 fecha a onda.",
+      "wave_2 só começa quando o gate de 7 dias de baseline de telemetria tiver dados (pode sobrepor a última semana da wave_1). W2-T01 bloqueia W2-T05/06/09/10; W2-T02 e W2-T03 podem começar logo após W1-T03.",
+      "wave_3 não pode iniciar enquanto status = paused_by_user; nenhum PR pode tocar plateia-real, buses ou BGM.",
+      "wave_4: W4-T01 -> W4-T02 -> {W4-T03, W4-T04} em paralelo; W4-T05 só após passar no gate de kill/pivot; W4-T06 pode rodar em paralelo a partir de W2-T09.",
+      "Todo PR roda 'npm test' + 'npm run build' + tools/check-dist-size.mjs antes do merge.",
+      "Nenhuma carta, chefão ou minigame novo durante a moratória Gardenscapes (4 semanas de telemetria pós-wave_1)."
+    ],
+    "definition_of_done_per_wave": {
+      "wave_1_pace_payload_telemetry_and_curr": [
+        "Os 7 eventos de telemetria fluindo em produção, com teste de privacidade verde.",
+        "Revanche em 1 clique e Copa da Noite funcionando com 2-8 jogadores e bots.",
+        "client/dist < 12 MB e zero eager em client/src.",
+        "skipPhase cobre 100% das fases; Pausar funciona; botão Pronto em PREPARATION/MERCHANT.",
+        "Modos ladder/classic_18/chaos_total_63 operacionais, com cardTiers.json cobrindo os 63 ids.",
+        "reduced-motion e safe-area verificados em iOS e Android.",
+        "Docs sincronizados (docs-sync.test.js verde).",
+        "npm test inteiro verde."
+      ],
+      "wave_2_visual_25d_gamefeel_and_a11y": [
+        "Zero p.emoji renderizado e zero avatares legados.",
+        "As 63 cartas aparecem como cartas reais 5:7 sem duplicação de título.",
+        "Os 9 chefes com BOSS_VISUALS distintos; palco 2.5D >= 40fps em TV box.",
+        "REVEAL em 3 tempos, cut-ins e pódio 2-1-3 entregues.",
+        "Nenhum texto < 12px no celular; atalhos 1-4/Espaço/Enter; aria/focus-visible nas telas de partida; Tigrinho seguro para daltônicos.",
+        "Playtest interno (equipe) aprovado."
+      ],
+      "wave_3_audio_v2_and_dubbing_paused": [
+        "Só avaliado depois da liberação do usuário: buses + ducking audíveis, plateia ligada, BGM por fase, separação TV/celular, dublagem com lazy load e payload de voz -90%."
+      ],
+      "wave_4_architecture_bots_and_table_leagues": [
+        "Os 63 handlers declarativos com teste de propriedade de 10.000 jogadas verde.",
+        "Determinismo por seed comprovado; grep Math.random em server/game só no RoomManager.",
+        "Debug Drawer ausente do build de produção.",
+        "4 arquétipos calibrados por simulação; Ajuda ao Lanterna configurável.",
+        "Ligas ativas somente se aprovadas no gate de telemetria; playtest silencioso documentado."
+      ]
+    },
+    "telemetry_kill_or_pivot_criteria": [
+      {
+        "checkpoint": "D+14 após o deploy da wave_1",
+        "metric": "session_curr",
+        "kill_or_pivot": "Se for < 25%: pivotar para revanche com veto pulado por padrão e preset da Copa em 'fast'; investigar duração mediana da partida (guardrail > 20 min indica que o problema é ritmo, não o botão)."
+      },
+      {
+        "checkpoint": "D+14",
+        "metric": "Funil Lobby -> Rodada 1",
+        "kill_or_pivot": "Se for < 80%: priorizar W4-T06 (veto rápido/onboarding) antes da wave_2."
+      },
+      {
+        "checkpoint": "D+21",
+        "metric": "Ato 1 do modo ladder: cartas jogadas por novato nas rodadas 1-3",
+        "kill_or_pivot": "Se for < 50% dos jogadores: reduzir o Ato 1 para 12 cartas (cortar xray_scan, magic_mirror, point_thief, robin_hood, tiny_text, second_chance). Se o uso de chaos_total_63 passar de 60% das salas, tornar o ladder mais curto (Ato 2 na rodada 3)."
+      },
+      {
+        "checkpoint": "D+28",
+        "metric": "ecosystem_curr (retorno semanal do Host)",
+        "kill_or_pivot": "Se for < 15% e sem tendência de alta: não construir W4-T05 (ligas); investir em CTA convidado -> host e em compartilhar resultados. Se for >= 25%: aprovar W4-T05."
+      },
+      {
+        "checkpoint": "Contínuo",
+        "metric": "Guardrail de abandono no meio da partida",
+        "kill_or_pivot": "Se uma mudança de ritmo/escada elevar o abandono acima de 15% por 7 dias seguidos: rollback por feature flag em settings (deckMode padrão, focusFireCap, readyButton)."
+      },
+      {
+        "checkpoint": "Contínuo",
+        "metric": "Orçamento de interrupção (FarmVille 2)",
+        "kill_or_pivot": "Se round_completed mostrar segment != 'none' em mais de 50% das rodadas no standard: aumentar merchantInterval para 4 e duelInterval para 4 em balance.json."
+      }
+    ]
+  }
+}

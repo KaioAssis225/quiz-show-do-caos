@@ -1,0 +1,569 @@
+[
+  {
+    "id": "squid_ink",
+    "name": "Tinta de Lula",
+    "type": "sabotage",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 1
+  },
+  {
+    "id": "arctic_ice",
+    "name": "Gelo Ártico",
+    "type": "sabotage",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 1
+  },
+  {
+    "id": "shaky_buttons",
+    "name": "Dedo Nervoso",
+    "type": "sabotage",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 1
+  },
+  {
+    "id": "point_thief",
+    "name": "Ladrão de Pontos",
+    "type": "sabotage",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "half_time",
+    "name": "Pressão Extrema",
+    "type": "sabotage",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 1
+  },
+  {
+    "id": "tiny_text",
+    "name": "Lupa Invertida",
+    "type": "sabotage",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 1
+  },
+  {
+    "id": "oracle_5050",
+    "name": "Oráculo 50/50",
+    "type": "buff",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 1
+  },
+  {
+    "id": "double_points",
+    "name": "Dobro ou Nada",
+    "type": "buff",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "error_insurance",
+    "name": "Seguro contra Erro",
+    "type": "buff",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 1
+  },
+  {
+    "id": "quick_bonus",
+    "name": "Dedo Mais Rápido",
+    "type": "buff",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 1
+  },
+  {
+    "id": "extra_time",
+    "name": "Tempo Extra",
+    "type": "buff",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 1
+  },
+  {
+    "id": "second_chance",
+    "name": "Segunda Chance",
+    "type": "buff",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 1
+  },
+  {
+    "id": "xray_scan",
+    "name": "Raio-X",
+    "type": "buff",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "teflon_shield",
+    "name": "Escudo de Teflon",
+    "type": "defense",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 1
+  },
+  {
+    "id": "magic_mirror",
+    "name": "Espelho Mágico",
+    "type": "defense",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "diplomatic_immunity",
+    "name": "Imunidade Diplomática",
+    "type": "defense",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 1
+  },
+  {
+    "id": "robin_hood",
+    "name": "Robin Hood",
+    "type": "chaos",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "money_rain",
+    "name": "Chuva de Dinheiro",
+    "type": "chaos",
+    "tier": "tier_1_starter",
+    "unlock_act": 1,
+    "unlock_package": "classic_core",
+    "cognitive_load_1_to_5": 1
+  },
+  {
+    "id": "stage_pigeon",
+    "name": "Pombo no Telão",
+    "type": "sabotage",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "tactile_sabotage",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "fake_popups",
+    "name": "Pop-up de Vírus",
+    "type": "sabotage",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "tactile_sabotage",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "cracked_screen",
+    "name": "Tela Rachada",
+    "type": "sabotage",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "tactile_sabotage",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "slow_motion",
+    "name": "Câmera Lenta",
+    "type": "sabotage",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "tactile_sabotage",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "runaway_button",
+    "name": "Botão Fujão",
+    "type": "sabotage",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "tactile_sabotage",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "butter_fingers",
+    "name": "Mão de Manteiga",
+    "type": "sabotage",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "tactile_sabotage",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "tv_static",
+    "name": "Sinal de TV Ruim",
+    "type": "sabotage",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "tactile_sabotage",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "blackout_flashlight",
+    "name": "Modo Noturno Total",
+    "type": "sabotage",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "tactile_sabotage",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "point_tax",
+    "name": "Imposto de Renda",
+    "type": "sabotage",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "corporate_finance",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "babel_curse",
+    "name": "Torre de Babel",
+    "type": "sabotage",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "corporate_finance",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "chaos_siren",
+    "name": "Alarme Falso",
+    "type": "sabotage",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "corporate_finance",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "fake_hint",
+    "name": "Palpite Falso",
+    "type": "sabotage",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "corporate_finance",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "nerd_peek",
+    "name": "Cola do Nerd",
+    "type": "buff",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "corporate_finance",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "high_roller",
+    "name": "Aposta Alta",
+    "type": "buff",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "corporate_finance",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "host_whisper",
+    "name": "Sopro do Apresentador",
+    "type": "buff",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "corporate_finance",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "hot_streak",
+    "name": "Combo Quente",
+    "type": "buff",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "corporate_finance",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "merchant_coupon",
+    "name": "Vale-Desconto",
+    "type": "buff",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "corporate_finance",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "clean_wipe",
+    "name": "Pano de Microfibra",
+    "type": "defense",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "corporate_finance",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "lightning_rod",
+    "name": "Para-Raios",
+    "type": "defense",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "corporate_finance",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "shady_lawyer",
+    "name": "Advogado de Porta de Cadeia",
+    "type": "defense",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "corporate_finance",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "vip_bunker",
+    "name": "Bunker VIP",
+    "type": "defense",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "corporate_finance",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "decoy_card",
+    "name": "Carta-Isca",
+    "type": "defense",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "corporate_finance",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "hand_lock",
+    "name": "Selo Anti-Caos",
+    "type": "defense",
+    "tier": "tier_2_tactical",
+    "unlock_act": 2,
+    "unlock_package": "corporate_finance",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "sudden_death",
+    "name": "Morte Súbita",
+    "type": "chaos",
+    "tier": "tier_3_chaos_master",
+    "unlock_act": 3,
+    "unlock_package": "chaos_total",
+    "cognitive_load_1_to_5": 4
+  },
+  {
+    "id": "hand_swap",
+    "name": "Troca-Troca",
+    "type": "chaos",
+    "tier": "tier_3_chaos_master",
+    "unlock_act": 3,
+    "unlock_package": "chaos_total",
+    "cognitive_load_1_to_5": 4
+  },
+  {
+    "id": "studio_blackout",
+    "name": "Apagão no Estúdio",
+    "type": "chaos",
+    "tier": "tier_3_chaos_master",
+    "unlock_act": 3,
+    "unlock_package": "chaos_total",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "musical_chairs",
+    "name": "Cadeira Musical",
+    "type": "chaos",
+    "tier": "tier_3_chaos_master",
+    "unlock_act": 3,
+    "unlock_package": "chaos_total",
+    "cognitive_load_1_to_5": 5
+  },
+  {
+    "id": "hyper_inflation",
+    "name": "Inflação Galopante",
+    "type": "chaos",
+    "tier": "tier_3_chaos_master",
+    "unlock_act": 3,
+    "unlock_package": "chaos_total",
+    "cognitive_load_1_to_5": 4
+  },
+  {
+    "id": "mirror_room",
+    "name": "Modo Espelho",
+    "type": "chaos",
+    "tier": "tier_3_chaos_master",
+    "unlock_act": 3,
+    "unlock_package": "chaos_total",
+    "cognitive_load_1_to_5": 4
+  },
+  {
+    "id": "time_bomb",
+    "name": "Bomba-Relógio",
+    "type": "chaos",
+    "tier": "tier_3_chaos_master",
+    "unlock_act": 3,
+    "unlock_package": "chaos_total",
+    "cognitive_load_1_to_5": 4
+  },
+  {
+    "id": "legend_divine_armor",
+    "name": "Armadura Divina",
+    "type": "legendary",
+    "tier": "legendary_reward",
+    "unlock_act": 2,
+    "unlock_package": "legendary_core",
+    "cognitive_load_1_to_5": 1
+  },
+  {
+    "id": "legend_supreme_oracle",
+    "name": "Oráculo Supremo",
+    "type": "legendary",
+    "tier": "legendary_reward",
+    "unlock_act": 2,
+    "unlock_package": "legendary_core",
+    "cognitive_load_1_to_5": 1
+  },
+  {
+    "id": "legend_triple_or_nothing",
+    "name": "Triplo ou Nada",
+    "type": "legendary",
+    "tier": "legendary_reward",
+    "unlock_act": 2,
+    "unlock_package": "legendary_core",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "legend_midas_touch",
+    "name": "Mão de Midas",
+    "type": "legendary",
+    "tier": "legendary_reward",
+    "unlock_act": 2,
+    "unlock_package": "legendary_core",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "legend_time_freeze",
+    "name": "Tempo Congelado",
+    "type": "legendary",
+    "tier": "legendary_reward",
+    "unlock_act": 2,
+    "unlock_package": "legendary_core",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "legend_rigged_judge",
+    "name": "Juiz Comprado",
+    "type": "legendary",
+    "tier": "legendary_reward",
+    "unlock_act": 2,
+    "unlock_package": "legendary_core",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "legend_clone_card",
+    "name": "Clonagem",
+    "type": "legendary",
+    "tier": "legendary_reward",
+    "unlock_act": 2,
+    "unlock_package": "legendary_core",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "legend_zeus_fury",
+    "name": "Fúria de Zeus",
+    "type": "legendary",
+    "tier": "legendary_reward",
+    "unlock_act": 3,
+    "unlock_package": "legendary_chaos",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "legend_bank_heist",
+    "name": "Assalto ao Banco",
+    "type": "legendary",
+    "tier": "legendary_reward",
+    "unlock_act": 3,
+    "unlock_package": "legendary_chaos",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "legend_royal_leech",
+    "name": "Sanguessuga Real",
+    "type": "legendary",
+    "tier": "legendary_reward",
+    "unlock_act": 3,
+    "unlock_package": "legendary_chaos",
+    "cognitive_load_1_to_5": 3
+  },
+  {
+    "id": "legend_director_remote",
+    "name": "Controle Remoto do Diretor",
+    "type": "legendary",
+    "tier": "legendary_reward",
+    "unlock_act": 3,
+    "unlock_package": "legendary_chaos",
+    "cognitive_load_1_to_5": 4
+  },
+  {
+    "id": "legend_leader_meteor",
+    "name": "Meteoro no Líder",
+    "type": "legendary",
+    "tier": "legendary_reward",
+    "unlock_act": 3,
+    "unlock_package": "legendary_chaos",
+    "cognitive_load_1_to_5": 2
+  },
+  {
+    "id": "legend_black_hole",
+    "name": "Buraco Negro",
+    "type": "legendary",
+    "tier": "legendary_reward",
+    "unlock_act": 3,
+    "unlock_package": "legendary_chaos",
+    "cognitive_load_1_to_5": 4
+  },
+  {
+    "id": "legend_private_show",
+    "name": "Show Privado",
+    "type": "legendary",
+    "tier": "legendary_reward",
+    "unlock_act": 3,
+    "unlock_package": "legendary_chaos",
+    "cognitive_load_1_to_5": 4
+  },
+  {
+    "id": "legend_chaos_button",
+    "name": "Botão Vermelho do Caos",
+    "type": "legendary",
+    "tier": "legendary_reward",
+    "unlock_act": 3,
+    "unlock_package": "legendary_chaos",
+    "cognitive_load_1_to_5": 5
+  }
+]

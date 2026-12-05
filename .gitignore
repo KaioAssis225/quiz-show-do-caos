@@ -1,0 +1,9 @@
+node_modules/
+dist/
+/quiz-do-caos.git/
+*.log
+.env
+.env.*
+!.env.example
+server/telemetry/
+server/storage/

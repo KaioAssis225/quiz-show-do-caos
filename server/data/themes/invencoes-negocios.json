@@ -1,0 +1,1382 @@
+[
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual famosa empresa de tecnologia foi fundada por Steve Jobs e Steve Wozniak em uma garagem?",
+    "options": [
+      "Apple",
+      "Microsoft",
+      "IBM",
+      "Sony"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Quem é historicamente creditado pela popularização da lâmpada incandescente comercial viável?",
+    "options": [
+      "Nikola Tesla",
+      "Thomas Edison",
+      "Alexander Graham Bell",
+      "Henry Ford"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual empresa é a criadora do sistema operacional Windows para computadores?",
+    "options": [
+      "Google",
+      "Oracle",
+      "Microsoft",
+      "Dell"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual é a maior rede de restaurantes de fast-food do mundo famosa pelos arcos dourados e pelo Big Mac?",
+    "options": [
+      "Burger King",
+      "Subway",
+      "KFC",
+      "McDonald's"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual invenção revolucionou as comunicações ao permitir conversas de voz à distância por fios no século XIX?",
+    "options": [
+      "Telefone",
+      "Telégrafo",
+      "Rádio",
+      "Televisão"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Quem fundou a gigante do comércio eletrônico Amazon, que começou vendendo livros pela internet?",
+    "options": [
+      "Elon Musk",
+      "Jeff Bezos",
+      "Bill Gates",
+      "Mark Zuckerberg"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual rede social foi criada em 2004 por Mark Zuckerberg e seus colegas na Universidade de Harvard?",
+    "options": [
+      "Twitter",
+      "Instagram",
+      "Facebook",
+      "LinkedIn"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "O que a sigla CEO significa no mundo corporativo e de negócios?",
+    "options": [
+      "Central Economic Operator",
+      "Company Enterprise Officer",
+      "Chief Energy Official",
+      "Chief Executive Officer (Diretor Executivo)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual meio de transporte terrestre foi amplamente revolucionado pela introdução da linha de montagem de Henry Ford?",
+    "options": [
+      "Automóvel",
+      "Bicicleta",
+      "Trem a vapor",
+      "Avião"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual refrigerante de cor escura criado em 1886 por John Pemberton tornou-se uma das marcas mais valiosas do planeta?",
+    "options": [
+      "Pepsi",
+      "Coca-Cola",
+      "Guaraná Jesus",
+      "Dr Pepper"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual empresa de buscas na internet possui o slogan histórico 'Don't be evil' e o sistema operacional Android?",
+    "options": [
+      "Yahoo",
+      "Baidu",
+      "Google",
+      "Bing"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual brasileiro é celebrado internacionalmente como pioneiro da aviação pelo voo do 14-Bis em Paris?",
+    "options": [
+      "Bartolomeu de Gusmão",
+      "Marcos Pontes",
+      "Casimiro Montenegro",
+      "Santos Dumont"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "O que é um 'lucro' em uma operação comercial básica?",
+    "options": [
+      "O valor que sobra quando a receita supera todas as despesas",
+      "O custo de produção",
+      "O total de impostos pagos",
+      "O valor emprestado pelo banco"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual invenção alemã de Johannes Gutenberg no século XV permitiu a impressão em massa de livros e bíblias?",
+    "options": [
+      "Tinta nanquim",
+      "Prensa de tipos móveis",
+      "Papel vegetal",
+      "Máquina de escrever"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual empresa fabricante de carros elétricos tem Elon Musk como principal líder e acionista?",
+    "options": [
+      "Rivian",
+      "Lucid",
+      "Tesla",
+      "BYD"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "O que significa 'patente' no contexto de invenções e tecnologia?",
+    "options": [
+      "Um selo de produto descartável",
+      "Um imposto sobre importação",
+      "Uma permissão para contratar funcionários",
+      "O direito legal exclusivo concedido ao inventor de explorar sua criação"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual plataforma de streaming de vídeos foi criada em 2005 e adquirida pelo Google no ano seguinte?",
+    "options": [
+      "YouTube",
+      "Vimeo",
+      "Dailymotion",
+      "Twitch"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual empresário e filantropo norte-americano é o cofundador mais famoso da Microsoft?",
+    "options": [
+      "Steve Ballmer",
+      "Bill Gates",
+      "Larry Ellison",
+      "Paul Allen"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual dispositivo portátil lançado pela Apple em 2001 revolucionou a indústria da música digital?",
+    "options": [
+      "Walkman",
+      "Discman",
+      "iPod",
+      "iPad"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual é o principal objetivo da publicidade e do marketing em uma empresa?",
+    "options": [
+      "Demitiu funcionários",
+      "Calcular os impostos anuais",
+      "Desenvolver códigos de computador",
+      "Promover produtos ou serviços para atrair e fidelizar clientes"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual moeda única foi adotada oficialmente pela maioria dos países da União Europeia a partir de 1999/2002?",
+    "options": [
+      "Euro",
+      "Libra Esterlina",
+      "Franco Suíço",
+      "Marco Alemão"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Qual aplicativo de transporte urbano por aplicativo fundado em 2009 popularizou o conceito de carona remunerada pelo celular?",
+    "options": [
+      "Cabify",
+      "Uber",
+      "99",
+      "Lyft"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 1,
+    "question": "Como é chamado o local onde ações de empresas de capital aberto são compradas e vendidas diariamente?",
+    "options": [
+      "Banco Central",
+      "Receita Federal",
+      "Bolsa de Valores",
+      "Câmara de Comércio"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual foi o primeiro modelo de automóvel produzido em massa de forma acessível na linha de montagem da Ford em 1908?",
+    "options": [
+      "Ford Mustang",
+      "Ford Corcel",
+      "Ford Taunus",
+      "Ford Modelo T"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "O que caracteriza uma empresa 'Startup' no vocabulário contemporâneo de negócios?",
+    "options": [
+      "Uma empresa jovem e inovadora, com modelo de negócios escalável e repetível",
+      "Uma empresa centenária tradicional",
+      "Uma estatal controlada pelo governo",
+      "Uma cooperativa de produtores rurais"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual inventor e cientista servo-americano desenvolveu o sistema elétrico de corrente alternada (AC)?",
+    "options": [
+      "Guglielmo Marconi",
+      "Nikola Tesla",
+      "James Watt",
+      "Michael Faraday"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual investidor bilionário norte-americano, conhecido como o 'Oráculo de Omaha', lidera a holding Berkshire Hathaway?",
+    "options": [
+      "Ray Dalio",
+      "Carl Icahn",
+      "Warren Buffett",
+      "George Soros"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "O que significa a sigla IPO no mercado financeiro e de capitais?",
+    "options": [
+      "Internal Profit Organization",
+      "Investment Portfolio Option",
+      "International Price Order",
+      "Initial Public Offering (Oferta Pública Inicial)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual empresa de streaming foi fundada em 1997 como um serviço de entrega de DVDs pelo correio antes de virar gigante global?",
+    "options": [
+      "Netflix",
+      "Hulu",
+      "Blockbuster",
+      "Amazon Prime"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual invenção médica acidental de Alexander Fleming em 1928 inaugurou a era dos antibióticos modernos?",
+    "options": [
+      "Insulina",
+      "Penicilina",
+      "Aspirina",
+      "Morfina"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual termo é dado a uma startup que atinge uma avaliação de mercado igual ou superior a 1 bilhão de dólares?",
+    "options": [
+      "Centauro",
+      "Decacórnio",
+      "Unicórnio",
+      "Fênix"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Quem foi a fundadora do império de cosméticos Mary Kay em 1963 com modelo inovador de venda direta?",
+    "options": [
+      "Estée Lauder",
+      "Helena Rubinstein",
+      "Coco Chanel",
+      "Mary Kay Ash"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual banco central é a autoridade monetária máxima dos Estados Unidos responsável pela taxa de juros básica?",
+    "options": [
+      "Federal Reserve (Fed)",
+      "Banco Mundial",
+      "FMI",
+      "Securities and Exchange Commission (SEC)"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual invenção de James Watt no século XVIII aperfeiçoou a máquina a vapor e impulsionou a Revolução Industrial?",
+    "options": [
+      "O tear mecânico",
+      "O condensador separado na máquina a vapor",
+      "A lâmpada a óleo",
+      "O dínamo de indução"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual empresa sueca fundada por Ingvar Kamprad revolucionou o mercado global de móveis pré-fabricados e desmontáveis?",
+    "options": [
+      "H&M",
+      "Volvo",
+      "IKEA",
+      "Electrolux"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual criptomoeda pioneira e descentralizada foi criada em 2008 sob o pseudônimo Satoshi Nakamoto?",
+    "options": [
+      "Ethereum",
+      "Ripple",
+      "Dogecoin",
+      "Bitcoin"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "O que descreve a estratégia de 'franquia' (franchising) no mundo empresarial?",
+    "options": [
+      "Cessão do direito de uso de uma marca e modelo de negócios comprovado a terceiros",
+      "Fechamento temporário de filiais",
+      "Venda de ações diretamente ao governo",
+      "Fusão obrigatória entre concorrentes"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual empresa multinacional de calçados e vestuário esportivo foi criada por Phil Knight e Bill Bowerman com o famoso símbolo 'Swoosh'?",
+    "options": [
+      "Adidas",
+      "Nike",
+      "Puma",
+      "Reebok"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual invenção dos químicos da DuPont na década de 1930 introduziu a primeira fibra têxtil sintética de grande escala?",
+    "options": [
+      "Algodão orgânico",
+      "Lã merino",
+      "Nylon",
+      "Viscose"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "O que representa o índice Dow Jones na bolsa de valores de Nova York (NYSE)?",
+    "options": [
+      "O preço diário do barril de petróleo",
+      "A taxa de câmbio entre dólar e ouro",
+      "O total de desemprego nos EUA",
+      "A média de desempenho das ações de 30 grandes companhias americanas"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual gigante sul-coreana começou em 1938 exportando peixe seco e macarrão antes de se tornar potência em eletrônicos e semicondutores?",
+    "options": [
+      "Samsung",
+      "LG",
+      "Hyundai",
+      "Daewoo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual invenção de Tim Berners-Lee em 1989 no CERN viabilizou a navegação por hipertextos e páginas na internet?",
+    "options": [
+      "O e-mail",
+      "A World Wide Web (WWW)",
+      "O protocolo Bluetooth",
+      "O cabo submarino de fibra óptica"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual empresa aeroespacial privada foi fundada por Elon Musk com a meta de reutilizar foguetes e baratear viagens orbitais?",
+    "options": [
+      "Blue Origin",
+      "Virgin Galactic",
+      "SpaceX",
+      "Boeing Space"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "O que é 'Crowdfunding' no financiamento coletivo de novas ideias e produtos?",
+    "options": [
+      "Empréstimo direto com taxa do FMI",
+      "Investimento governamental exclusivo",
+      "Venda de patrimônio imobiliário",
+      "Captação de recursos financeiros através da colaboração coletiva de muitas pessoas pela internet"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "Qual plataforma profissional de conexões de negócios e carreiras foi fundada por Reid Hoffman e adquirida pela Microsoft em 2016?",
+    "options": [
+      "LinkedIn",
+      "Glassdoor",
+      "Indeed",
+      "Monster"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 2,
+    "question": "O que significa 'B2B' (Business to Business) no jargão comercial?",
+    "options": [
+      "Vendas diretas ao consumidor final",
+      "Transações comerciais realizadas entre empresas",
+      "Doações corporativas a ONGs",
+      "Compras exclusivamente governamentais"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual empresário do aço financiou bibliotecas públicas e escreveu o influente ensaio 'O Evangelho da Riqueza'?",
+    "options": [
+      "John D. Rockefeller",
+      "J.P. Morgan",
+      "Andrew Carnegie",
+      "Cornelius Vanderbilt"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual economista escocês do século XVIII formulou a ideia da 'mão invisível' do mercado em 'A Riqueza das Nações'?",
+    "options": [
+      "David Ricardo",
+      "John Maynard Keynes",
+      "Milton Friedman",
+      "Adam Smith"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual invenção de Percy Spencer em 1945 surgiu do teste com ondas de radar (magnetron) que derreteu uma barra de chocolate no seu bolso?",
+    "options": [
+      "Forno de micro-ondas",
+      "Televisor colorido",
+      "Refrigerador elétrico",
+      "Rádio transistorizado"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "No início do século XX, qual magnata do petróleo fundou a Standard Oil, que veio a controlar mais de 90% das refinarias norte-americanas?",
+    "options": [
+      "J. Paul Getty",
+      "John D. Rockefeller",
+      "Howard Hughes",
+      "Henry Flagler"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "O que mede o indicador financeiro EBITDA utilizado na avaliação de empresas?",
+    "options": [
+      "O lucro líquido após todos os tributos",
+      "A liquidez imediata em conta corrente",
+      "Os lucros antes de juros, impostos, depreciação e amortização",
+      "O valor total das dívidas de longo prazo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual cientista e inventor desenvolveu o primeiro processo industrial acessível para a produção em massa de aço resistente em 1856?",
+    "options": [
+      "Rudolf Diesel",
+      "Carl Benz",
+      "Thomas Newcomen",
+      "Henry Bessemer"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "O que é 'Venture Capital' (Capital de Risco) no ecossistema de investimentos?",
+    "options": [
+      "Investimento financeiro focado em startups e empresas emergentes de alto potencial e risco elevado",
+      "Depósitos a prazo fixo em bancos estatais",
+      "Títulos públicos com garantia soberana",
+      "Linhas de crédito para refinanciamento de dívidas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual engenheiro alemão patenteou em 1886 o 'Motorwagen', considerado o primeiro automóvel comercial movido a motor de combustão interna a gasolina?",
+    "options": [
+      "Gottlieb Daimler",
+      "Karl Benz",
+      "Ferdinand Porsche",
+      "Wilhelm Maybach"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual conceito administrativo formulado por Michael Porter analisa rivalidade, ameaça de novos entrantes, substitutos e poder de barganha?",
+    "options": [
+      "Matriz BCG",
+      "Metodologia Ágil Scrum",
+      "As Cinco Forças de Porter",
+      "Curva de Gauss"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual engenheiro e empresário fundou a empresa de semicondutores Intel junto com Robert Noyce em 1968 e formulou uma famosa lei sobre o crescimento dos transistores?",
+    "options": [
+      "Steve Jobs",
+      "Andy Grove",
+      "Arthur Rock",
+      "Gordon Moore"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual foi o impacto histórico do Acordo de Bretton Woods assinado em 1944 para a economia global?",
+    "options": [
+      "Estabeleceu o dólar americano lastreado em ouro como moeda central e criou o FMI e o Banco Mundial",
+      "Instituiu o padrão-ouro exclusivo em moedas europeias",
+      "Proibiu tarifas aduaneiras em todo o continente americano",
+      "Criou a moeda única da zona do euro"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual empresário fundou o grupo de comércio eletrônico Alibaba na China em 1999?",
+    "options": [
+      "Pony Ma",
+      "Jack Ma",
+      "Robin Li",
+      "Lei Jun"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "O que caracteriza uma aquisição 'Hostile Takeover' (oferta hostil de compra) no mercado de ações?",
+    "options": [
+      "Compra autorizada unanimemente pela diretoria",
+      "Intervenção judicial por fraude contábil",
+      "Tentativa de adquirir o controle de uma empresa contra a vontade da sua administração e conselho",
+      "Venda de ativos a preço vil determinada pelo Estado"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual laboratório icônico de pesquisa da Xerox nos anos 1970 inventou a interface gráfica (GUI), o mouse para computadores e a rede Ethernet?",
+    "options": [
+      "Bell Labs",
+      "IBM Watson Research",
+      "MIT Media Lab",
+      "Xerox PARC (Palo Alto Research Center)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual economista austríaco popularizou o conceito de 'destruição criativa' como motor essencial da inovação capitalista?",
+    "options": [
+      "Joseph Schumpeter",
+      "Friedrich Hayek",
+      "Ludwig von Mises",
+      "Karl Polanyi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual empresa japonesa de videogames começou em 1889 fabricando cartas de baralho tradicionais japonesas conhecidas como Hanafuda?",
+    "options": [
+      "Sega",
+      "Nintendo",
+      "Bandai Namco",
+      "Capcom"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual invenção do engenheiro sueco Alfred Nobel em 1867 tornou o manuseio da nitroglicerina muito mais seguro para mineração e engenharia civil?",
+    "options": [
+      "Pólvora negra",
+      "Gelignite",
+      "Dinamite",
+      "TNT puro"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual estratégia de marketing de produto foca no 'Product-Market Fit'?",
+    "options": [
+      "Aumentar gastos com publicidade televisiva",
+      "Contratar influenciadores digitais famosos",
+      "Reduzir o preço abaixo do custo de matéria-prima",
+      "Ajustar o produto para que atenda com precisão a uma forte demanda real de um mercado específico"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Em que consistiu a famosa crise financeira internacional de 2008 desencadeada nos Estados Unidos?",
+    "options": [
+      "Crise das hipotecas 'subprime' e colapso de derivativos imobiliários podres",
+      "Colapso do mercado de títulos públicos alemães",
+      "Hiperinflação provocada por choques do petróleo",
+      "Quebra generalizada de empresas 'ponto com' de tecnologia"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual método ágil de desenvolvimento e gestão de projetos utiliza quadros visuais com cartões organizados em colunas de fluxo de trabalho criado originalmente na Toyota?",
+    "options": [
+      "Scrum",
+      "Kanban",
+      "Six Sigma",
+      "Waterfall"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual invenção dos pesquisadores John Bardeen, Walter Brattain e William Shockley em 1947 no Bell Labs substituiu as válvulas eletrônicas e fundou a moderna computação?",
+    "options": [
+      "Circuito impresso",
+      "Microprocessador de silício",
+      "Transistor",
+      "Resistor cerâmico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "Qual magnata das telecomunicações mexicano foi considerado o homem mais rico do mundo pela Forbes entre 2010 e 2013 através de seu conglomerado América Móvil / Claro?",
+    "options": [
+      "Lorenzo Mendoza",
+      "Jorge Paulo Lemann",
+      "Ricardo Salinas",
+      "Carlos Slim"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 3,
+    "question": "O que descreve a metodologia 'Lean Startup' proposta por Eric Ries?",
+    "options": [
+      "Ciclo rápido de construir, medir e aprender usando Produtos Mínimos Viáveis (MVP) para validar hipóteses",
+      "Financiamento pesado via dívida bancária prévia",
+      "Desenvolvimento secreto por anos antes do lançamento",
+      "Contratação imediata de equipe de vendas em larga escala"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual economista formulou o Teorema que afirma que, na ausência de custos de transação e com direitos de propriedade bem definidos, as partes negociarão soluções eficientes para externalidades?",
+    "options": [
+      "Kenneth Arrow",
+      "Ronald Coase",
+      "Amartya Sen",
+      "Elinor Ostrom"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual empresa holding multinacional de tecnologia foi criada em 2015 para ser a controladora direta do Google e de seus projetos experimentais (como Waymo e Verily)?",
+    "options": [
+      "Meta Platforms",
+      "In-Q-Tel",
+      "Alphabet Inc.",
+      "Omnicom Group"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "O que postula a Teoria dos Mercados Eficientes (EMH) formulada por Eugene Fama na década de 1970?",
+    "options": [
+      "Os preços das ações são facilmente manipuláveis por investidores comuns",
+      "O valor de mercado de uma firma é inversamente proporcional ao seu fluxo de caixa",
+      "Bolsas de valores sempre antecipam recessões com precisão matemática absoluta",
+      "Os preços dos ativos refletem prontamente todas as informações relevantes disponíveis no mercado"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual matemático e estrategista da Guerra Fria desenvolveu no fundo Medallion (Renaissance Technologies) o modelo quantitativo mais lucrativo da história de Wall Street?",
+    "options": [
+      "Jim Simons",
+      "Ray Dalio",
+      "David Shaw",
+      "Edward Thorp"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual modelo matemático de precificação de opções financeiras de compra e venda foi publicado em 1973 e rendeu o Prêmio Nobel de Economia?",
+    "options": [
+      "Modelo CAPM",
+      "Modelo de Black-Scholes-Merton",
+      "Modelo Fama-French",
+      "Equação de Bellman"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual empresário holandês organizou no início do século XVII a primeira corporação multinacional moderna de capital aberto a emitir ações negociáveis em bolsa?",
+    "options": [
+      "Companhia Britânica das Índias Ocidentais",
+      "Banco da Inglaterra",
+      "Companhia Holandesa das Índias Orientais (VOC)",
+      "Companhia dos Mares do Sul"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual processo químico industrial desenvolvido na Alemanha no início do século XX permitiu a síntese em larga escala de amônia a partir de nitrogênio e hidrogênio atmosféricos?",
+    "options": [
+      "Processo Solvay",
+      "Processo Fischer-Tropsch",
+      "Processo Ostwald",
+      "Processo Haber-Bosch"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "O que prevê o Teorema de Modigliani-Miller na moderna teoria das finanças corporativas sob premissas de mercados perfeitos e sem impostos?",
+    "options": [
+      "A estrutura de capital (relação dívida/patrimônio) não afeta o valor total de mercado de uma empresa",
+      "Aumentar dividendos sempre eleva o valor intrínseco da ação",
+      "Firmas endividadas possuem custo de capital ponderado decrescente indefinido",
+      "A emissão primária de ações gera retornos anormais garantidos"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual inovação em engenharia militar e civil introduzida por Eli Whitney no final do século XVIII transformou a indústria manufatureira?",
+    "options": [
+      "O torno revólver manual",
+      "A padronização e o uso de partes e peças intercambiáveis",
+      "O controle numérico computadorizado",
+      "A galvanização eletrolítica"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "O que estabelece a Lei Clayton Antitruste de 1914 nos Estados Unidos?",
+    "options": [
+      "A criação do imposto de renda federal permanente",
+      "A desregulamentação total de monopólios de energia",
+      "A proibição de práticas comerciais anticompetitivas, discriminação de preços desleal e fusões que reduzam substancialmente a concorrência",
+      "A obrigatoriedade de lastro em ouro para emissões de títulos corporativos"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual empresário e designer industrial britânico fundou a empresa de tecnologia famosa por seus aspiradores de pó ciclônicos sem saco e secadores de mão inovadores?",
+    "options": [
+      "Terence Conran",
+      "Jony Ive",
+      "Trevor Baylis",
+      "James Dyson"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "O que indica o índice WACC (Weighted Average Cost of Capital) na análise financeira de uma corporação?",
+    "options": [
+      "O custo médio ponderado de capital exigido por acionistas e credores para financiar os ativos da empresa",
+      "A taxa média de juros cobrada pelos cartões de crédito corporativos",
+      "O percentual de depreciação anual dos equipamentos industriais",
+      "O custo total de conformidade tributária e contábil"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual corporação norte-americana foi o centro do infame escândalo contábil e de auditoria de 2001 que levou à falência da Arthur Andersen e à criação da Lei Sarbanes-Oxley?",
+    "options": [
+      "WorldCom",
+      "Enron",
+      "Tyco International",
+      "Lehman Brothers"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual mecanismo de consenso criptográfico pioneiro o Bitcoin introduziu para resolver o problema dos Generais Bizantinos e o gasto duplo?",
+    "options": [
+      "Proof of Stake (PoS)",
+      "Proof of Authority",
+      "Proof of Work (PoW - Prova de Trabalho)",
+      "Delegated BFT"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual empresário e pioneiro da aviação americana fundou a Pan American World Airways (Pan Am) em 1927 e liderou a era dourada do transporte aéreo transoceânico?",
+    "options": [
+      "Howard Hughes",
+      "Eddie Rickenbacker",
+      "Donald Douglas",
+      "Juan Trippe"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "No comércio e transporte marítimo global, qual inovação de Malcolm McLean em 1956 reduziu drasticamente custos logísticos e acelerou a globalização moderna?",
+    "options": [
+      "A padronização dos contêineres intermodais de carga",
+      "O motor a diesel marítimo turboalimentado",
+      "O sistema de posicionamento dinâmico por satélite",
+      "Os navios quebra-gelo nucleares"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual é o objetivo principal de um 'Credit Default Swap' (CDS) no mercado financeiro de derivativos?",
+    "options": [
+      "Garantir taxa de câmbio pré-fixada em importações",
+      "Atuar como seguro contra a inadimplência ou calote de um emissor de dívida",
+      "Permitir compras a termo de commodities agrícolas",
+      "Alavancar operações de day-trade em microchips"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual empresa holandesa sediada em Veldhoven é a única fabricante mundial de máquinas de litografia ultravioleta extrema (EUV) indispensáveis para semicondutores de ponta?",
+    "options": [
+      "Applied Materials",
+      "Lam Research",
+      "ASML",
+      "Tokyo Electron"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual matemático e economista recebeu o Prêmio Nobel de Economia em 1994 por formular o conceito de Equilíbrio de Nash em jogos não cooperativos?",
+    "options": [
+      "John von Neumann",
+      "Reinhard Selten",
+      "John Harsanyi",
+      "John Nash"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "O que descreve o conceito de 'Fosso Econômico' (Economic Moat) popularizado por Warren Buffett na análise fundamentalista de ações?",
+    "options": [
+      "Uma vantagem competitiva sustentável e duradoura que protege a empresa e seus lucros contra competidores",
+      "O endividamento de curto prazo acumulado pela companhia",
+      "A presença de incentivos fiscais concedidos pelo governo estadual",
+      "O montante de reservas monetárias alocadas no exterior"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual banco de investimentos de Wall Street com 158 anos de história colapsou em setembro de 2008, marcando o ápice da crise financeira mundial?",
+    "options": [
+      "Bear Stearns",
+      "Lehman Brothers",
+      "Merrill Lynch",
+      "Salomon Brothers"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual pesquisador da computação e empresário formulou em 1980 a lei que afirma que o valor de uma rede de telecomunicações é proporcional ao quadrado do número de usuários conectados (V ∝ n²)?",
+    "options": [
+      "Robert Kahn",
+      "Vint Cerf",
+      "Bob Metcalfe",
+      "Ray Tomlinson"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 4,
+    "question": "Qual conglomerado industrial indiano, fundado em 1868 por Jamsetji Tata, fabrica de software e aço até automóveis de luxo (como Jaguar Land Rover)?",
+    "options": [
+      "Reliance Industries",
+      "Adani Group",
+      "Mahindra Group",
+      "Tata Group"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual hedge fund quantitativo e de arbitragem de renda fixa colapsou em 1998, exigindo um resgate privado de 3,6 bilhões de dólares orquestrado pelo Fed após as crises asiática e russa?",
+    "options": [
+      "Long-Term Capital Management (LTCM)",
+      "Tiger Management",
+      "Amaranth Advisors",
+      "Quantum Fund"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual pioneiro da computação projetou no século XIX a 'Máquina Diferencial' e a concebeu a 'Máquina Analítica' mecânica com cartões perfurados?",
+    "options": [
+      "Herman Hollerith",
+      "Charles Babbage",
+      "Ada Lovelace",
+      "Vannevar Bush"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Em teoria dos leilões e economia da informação, qual formato de leilão selado de segundo preço recompensa cada participante que dá seu lance equivalente à sua verdadeira valoração?",
+    "options": [
+      "Leilão Holandês",
+      "Leilão Inglês ascendente",
+      "Leilão de Vickrey",
+      "Leilão de primeiro preço selado"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual empresário e financista liderou a criação da gigante General Electric (GE) em 1892 e mais tarde organizou o truste colossal da U.S. Steel em 1901?",
+    "options": [
+      "Jay Gould",
+      "Charles Schwab",
+      "Marcus Goldman",
+      "J. Pierpont Morgan (J.P. Morgan)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual economista e ganhador do Prêmio Nobel introduziu o conceito de 'Seleção Adversa' em mercados com assimetria de informação no clássico artigo 'The Market for Lemons' (1970)?",
+    "options": [
+      "George Akerlof",
+      "Joseph Stiglitz",
+      "Michael Spence",
+      "Kenneth Arrow"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual cientista do Bell Labs é reconhecido como o pai da Teoria da Informação pelo artigo fundamental de 1948 'A Mathematical Theory of Communication'?",
+    "options": [
+      "Norbert Wiener",
+      "Claude Shannon",
+      "John von Neumann",
+      "Alan Turing"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual crise especulativa ocorrida na Holanda em 1636-1637 é frequentemente citada na literatura econômica como uma das primeiras bolhas financeiras registradas da história moderna?",
+    "options": [
+      "Bolha dos Mares do Sul",
+      "Bolha do Mississippi de John Law",
+      "Mania das Tulipas (Tulipomania)",
+      "Crise dos Empréstimos Poyais"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual cláusula legal em acordos de Venture Capital impede que investidores de rodadas anteriores sofram diluição severa se a startup emitir novas ações a um valuation menor (Down Round)?",
+    "options": [
+      "Drag-Along Right",
+      "Tag-Along Right",
+      "Liquidation Preference 1x Non-Participating",
+      "Anti-Dilution Clause (como Full Ratchet ou Weighted Average)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Em teoria dos contratos e finanças corporativas, qual problema decorre da divergência de interesses e informação entre proprietários (acionistas) e gestores (executivos)?",
+    "options": [
+      "Problema do Principal-Agente",
+      "Tragédia dos Comuns",
+      "Curva de Laffer",
+      "Risco Moral em Co-seguros"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual empresa farmacêutica alemã sintetizou em 1897 o ácido acetilsalicílico (Aspirina) e foi pioneira na pesquisa da diamorfina sob liderança de Arthur Eichengrün e Felix Hoffmann?",
+    "options": [
+      "Merck KGaA",
+      "Bayer",
+      "Boehringer Ingelheim",
+      "Hoechst"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "O que caracteriza um veículo corporativo do tipo SPAC (Special Purpose Acquisition Company) no mercado financeiro?",
+    "options": [
+      "Uma empresa criada exclusivamente para gerenciar fundos de previdência de servidores",
+      "Um fundo imobiliário voltado a galpões logísticos automatizados",
+      "Uma 'empresa de cheque em branco' listada em bolsa com o objetivo único de se fundir com uma empresa privada e torná-la pública",
+      "Uma subsidiária dedicada à compensação de créditos de carbono"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual matemático desenvolveu o algoritmo original do PageRank no Stanford Digital Library Project, servindo de alicerce para o motor de busca do Google?",
+    "options": [
+      "Sergey Brin",
+      "Terry Winograd",
+      "Jeffrey Ullman",
+      "Larry Page"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual acordo regulatório bancário internacional introduziu em 2010 exigências rigorosas de capital suplementar ('buffer' de conservação de capital) e o Liquidity Coverage Ratio (LCR)?",
+    "options": [
+      "Acordo de Basileia III",
+      "Acordo de Basileia I",
+      "Tratado de Maastricht",
+      "Acordo de Plaza"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual inventor e químico norte-americano desenvolveu em 1907 a Baquelite, considerada o primeiro plástico totalmente sintético termoendurecível do mundo?",
+    "options": [
+      "Wallace Carothers",
+      "Leo Baekeland",
+      "Charles Goodyear",
+      "Roy Plunkett"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "No contexto da gestão estratégica e da teoria baseada em recursos (RBV), qual acrônimo avalia se um recurso empresarial é fonte de vantagem competitiva sustentável?",
+    "options": [
+      "SWOT",
+      "PESTEL",
+      "VRIO (Valor, Raridade, Inimitabilidade, Organização)",
+      "SMART"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual empresário e engenheiro francês fundou a prestigiada grife e empresa automobilística em Molsheim em 1909, produzindo o mítico Type 35 e Type 41 Royale?",
+    "options": [
+      "Armand Peugeot",
+      "André Citroën",
+      "Louis Renault",
+      "Ettore Bugatti"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual foi a consequência do histórico 'Acordo de Plaza' firmado em Nova York em setembro de 1985 pelos países do G5?",
+    "options": [
+      "Desvalorização coordenada do dólar americano em relação ao iene japonês e ao marco alemão",
+      "Criação da Organização Mundial do Comércio (OMC)",
+      "Congelamento de preços das commodities minerais no hemisfério ocidental",
+      "Fixação do câmbio na cotação do franco francês"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual pioneira da programação desenvolveu em 1952 o primeiro compilador da história (A-0 System) e concebeu as bases para a linguagem COBOL nos computadores UNIVAC?",
+    "options": [
+      "Ada Lovelace",
+      "Grace Hopper",
+      "Margaret Hamilton",
+      "Kathleen Booth"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Em microeconomia avançada, o que caracteriza formalmente um 'Bem de Giffen'?",
+    "options": [
+      "Um bem cujo consumo cai exponencialmente quando a renda aumenta",
+      "Um bem de luxo cujo apelo está estritamente no preço conspícuo",
+      "Um bem inferior cuja demanda aumenta quando seu preço sobe, violando a lei básica da demanda devido ao forte efeito-renda negativo",
+      "Um produto sem nenhum substituto tecnológico próximo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual empresa automobilística britânica foi fundada por Charles Rolls e Henry Royce em 1904 com foco pioneiro em padrões extremos de engenharia e silêncio mecânico?",
+    "options": [
+      "Bentley Motors",
+      "Aston Martin",
+      "Jaguar Cars",
+      "Rolls-Royce"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual economista e cientista político formulou em 1937 o artigo clássico 'The Nature of the Firm', explicando por que corporações existem com base em custos de transação?",
+    "options": [
+      "Ronald Coase",
+      "Oliver Williamson",
+      "Herbert Simon",
+      "Armen Alchian"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual engenheiro e empresário americano fundou em 1957 a empresa Digital Equipment Corporation (DEC), líder no mercado global de minicomputadores (como as linhas PDP e VAX)?",
+    "options": [
+      "Seymour Cray",
+      "Ken Olsen",
+      "Thomas Watson Jr.",
+      "Gene Amdahl"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Invenções & Negócios",
+    "difficulty": 5,
+    "question": "Qual foi a primeira operação de 'Leveraged Buyout' (LBO) hostil multibilionária retratada no clássico livro de negócios 'Barbarians at the Gate' em 1988?",
+    "options": [
+      "A compra da Revlon pela Pantry Pride",
+      "A compra da Texaco pela Chevron",
+      "A aquisição da RJR Nabisco pela KKR (Kohlberg Kravis Roberts)",
+      "A cisão forçada da AT&T nas 'Baby Bells'"
+    ],
+    "correctIndex": 2
+  }
+]

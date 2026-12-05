@@ -1,0 +1,3593 @@
+{
+  "squid_ink": {
+    "pt": {
+      "name": "Tinta de Lula",
+      "attributeLabel": "Trapaça",
+      "description": "Cobre a tela do alvo com tinta preta viscosa! Ele precisa esfregar o dedo para conseguir ler."
+    },
+    "en": {
+      "name": "Squid Ink",
+      "attributeLabel": "Sabotage",
+      "description": "Blots the target's screen with sticky black ink! They must scrub it away with their finger to read."
+    },
+    "es": {
+      "name": "Tinta de Calamar",
+      "attributeLabel": "Trampa",
+      "description": "¡Cubre la pantalla del objetivo con tinta negra viscosa! Tendrá que frotar con el dedo para poder leer."
+    },
+    "ru": {
+      "name": "Чернила каракатицы",
+      "attributeLabel": "Диверсия",
+      "description": "Заливает экран цели чернильной жижей! Придется тереть пальцем экран, чтобы прочесть вопрос."
+    },
+    "ja": {
+      "name": "イカスミ",
+      "attributeLabel": "妨害",
+      "description": "ターゲットの画面を真っ黒な墨で覆う！指でこすって拭き取らないと問題が読めない！"
+    },
+    "ko": {
+      "name": "오징어 먹물",
+      "attributeLabel": "방해",
+      "description": "상대방의 화면을 검은 먹물로 뒤덮습니다! 손가락으로 문질러 지워야 문제를 읽을 수 있습니다."
+    },
+    "zh": {
+      "name": "墨鱼汁",
+      "attributeLabel": "干扰",
+      "description": "用粘稠的黑墨汁遮住目标的屏幕！对方必须用手指擦拭才能看清题目。"
+    },
+    "fr": {
+      "name": "Encre de Seiche",
+      "attributeLabel": "Sabotage",
+      "description": "Recouvre l'écran de la cible d'encre noire gluante ! Elle doit frotter avec son doigt pour lire."
+    },
+    "de": {
+      "name": "Tintenfischtinte",
+      "attributeLabel": "Sabotage",
+      "description": "Bedeckt den Bildschirm des Ziels mit zäher schwarzer Tinte! Man muss wischen, um lesen zu können."
+    },
+    "tr": {
+      "name": "Mürekkep Balığı",
+      "attributeLabel": "Sabotaj",
+      "description": "Hedefin ekranını yapışkan siyah mürekkeple kaplar! Okumak için parmağıyla ekranı ovalamalıdır."
+    },
+    "ar": {
+      "name": "حبر الحبار",
+      "attributeLabel": "مكيدة",
+      "description": "يغطي شاشة الخصم بحبر أسود لزج! عليه فرك الشاشة بإصبعه ليتمكن من القراءة."
+    }
+  },
+  "arctic_ice": {
+    "pt": {
+      "name": "Gelo Ártico",
+      "attributeLabel": "Trapaça",
+      "description": "Congela o celular do alvo! Ele precisa martelar 5 toques rápidos para quebrar o gelo."
+    },
+    "en": {
+      "name": "Arctic Ice",
+      "attributeLabel": "Sabotage",
+      "description": "Freezes the target's phone! They must rapid-tap 5 times to shatter the ice."
+    },
+    "es": {
+      "name": "Hielo Ártico",
+      "attributeLabel": "Trampa",
+      "description": "¡Congela el móvil del objetivo! Debe tocar 5 veces a toda velocidad para romper el hielo."
+    },
+    "ru": {
+      "name": "Арктический лед",
+      "attributeLabel": "Диверсия",
+      "description": "Замораживает телефон жертвы! Ей нужно быстро постучать 5 раз, чтобы расколоть лед."
+    },
+    "ja": {
+      "name": "極寒の氷",
+      "attributeLabel": "妨害",
+      "description": "ターゲットの画面を凍結！5回すばやくタップして氷を砕かないと操作不能！"
+    },
+    "ko": {
+      "name": "북극 얼음",
+      "attributeLabel": "방해",
+      "description": "상대의 스마트폰을 얼려버립니다! 얼음을 깨려면 빠르게 5번 탭해야 합니다."
+    },
+    "zh": {
+      "name": "极地寒冰",
+      "attributeLabel": "干扰",
+      "description": "冻结目标的手机！对方必须快速连击5次才能击碎坚冰。"
+    },
+    "fr": {
+      "name": "Glace Arctique",
+      "attributeLabel": "Sabotage",
+      "description": "Gèle l'écran de la cible ! Elle doit tapoter rapidement 5 fois pour briser la glace."
+    },
+    "de": {
+      "name": "Arktisches Eis",
+      "attributeLabel": "Sabotage",
+      "description": "Friert das Handy des Ziels ein! Man muss 5 Mal schnell tippen, um das Eis zu brechen."
+    },
+    "tr": {
+      "name": "Kutup Buzu",
+      "attributeLabel": "Sabotaj",
+      "description": "Hedefin telefonunu dondurur! Buzu kırmak için ekrana 5 kez hızlıca dokunması gerekir."
+    },
+    "ar": {
+      "name": "الجليد القطبي",
+      "attributeLabel": "مكيدة",
+      "description": "يجمّد هاتف الخصم! عليه النقر 5 مرات متتالية وسريعة لتحطيم الجليد."
+    }
+  },
+  "shaky_buttons": {
+    "pt": {
+      "name": "Dedo Nervoso",
+      "attributeLabel": "Trapaça",
+      "description": "Embaralha a ordem das alternativas no celular do alvo durante a pergunta!"
+    },
+    "en": {
+      "name": "Scrambled Fingers",
+      "attributeLabel": "Sabotage",
+      "description": "Shuffles the order of answer options on the target's phone during the question!"
+    },
+    "es": {
+      "name": "Dedos Traviesos",
+      "attributeLabel": "Trampa",
+      "description": "¡Mezcla el orden de las opciones en el móvil del objetivo durante la pregunta!"
+    },
+    "ru": {
+      "name": "Шальные пальцы",
+      "attributeLabel": "Диверсия",
+      "description": "Перемешивает порядок вариантов ответа на телефоне цели во время вопроса!"
+    },
+    "ja": {
+      "name": "ボタンシャッフル",
+      "attributeLabel": "妨害",
+      "description": "問題中、ターゲットの画面の選択肢の順番をシャッフルする！"
+    },
+    "ko": {
+      "name": "흔들리는 손가락",
+      "attributeLabel": "방해",
+      "description": "문제 진행 중 상대방 화면의 보기 순서를 무작위로 뒤섞습니다!"
+    },
+    "zh": {
+      "name": "错乱按键",
+      "attributeLabel": "干扰",
+      "description": "在答题期间打乱目标手机上各选项的排列顺序！"
+    },
+    "fr": {
+      "name": "Doigts Fébriles",
+      "attributeLabel": "Sabotage",
+      "description": "Mélange l'ordre des réponses sur le téléphone de la cible pendant la question !"
+    },
+    "de": {
+      "name": "Zitterfinger",
+      "attributeLabel": "Sabotage",
+      "description": "Mischt die Reihenfolge der Antwortoptionen auf dem Handy des Ziels während der Frage!"
+    },
+    "tr": {
+      "name": "Karmakarışık Parmaklar",
+      "attributeLabel": "Sabotaj",
+      "description": "Soru sırasında hedefin telefonundaki şıkların sırasını karıştırır!"
+    },
+    "ar": {
+      "name": "الأصابع المرتجفة",
+      "attributeLabel": "مكيدة",
+      "description": "يبعثر ترتيب خيارات الإجابة على هاتف الخصم أثناء السؤال!"
+    }
+  },
+  "point_thief": {
+    "pt": {
+      "name": "Ladrão de Pontos",
+      "attributeLabel": "Trapaça",
+      "description": "Se o alvo acertar a pergunta, 50% dos pontos ganhos por ele são transferidos para você!"
+    },
+    "en": {
+      "name": "Point Thief",
+      "attributeLabel": "Sabotage",
+      "description": "If the target answers correctly, 50% of the points they earn are transferred to you!"
+    },
+    "es": {
+      "name": "Ladrón de Puntos",
+      "attributeLabel": "Trampa",
+      "description": "¡Si el objetivo acierta la pregunta, el 50% de los puntos que gane se transfieren a ti!"
+    },
+    "ru": {
+      "name": "Вор очков",
+      "attributeLabel": "Диверсия",
+      "description": "Если цель ответит верно, 50% ее заработанных очков перейдут прямо к вам!"
+    },
+    "ja": {
+      "name": "ポイント泥棒",
+      "attributeLabel": "妨害",
+      "description": "ターゲットが正解した場合、獲得ポイントの50%を奪って自分のものにする！"
+    },
+    "ko": {
+      "name": "점수 도둑",
+      "attributeLabel": "방해",
+      "description": "대상이 정답을 맞히면 획득한 점수의 50%를 당신이 가로챕니다!"
+    },
+    "zh": {
+      "name": "积分小偷",
+      "attributeLabel": "干扰",
+      "description": "如果目标答对题目，其获得积分的50%将直接转移给你！"
+    },
+    "fr": {
+      "name": "Voleur de Points",
+      "attributeLabel": "Sabotage",
+      "description": "Si la cible répond correctement, 50% de ses points gagnés vous sont transférés !"
+    },
+    "de": {
+      "name": "Punkte-Dieb",
+      "attributeLabel": "Sabotage",
+      "description": "Wenn das Ziel richtig antwortet, werden 50% der gewonnenen Punkte an dich übertragen!"
+    },
+    "tr": {
+      "name": "Puan Hırsızı",
+      "attributeLabel": "Sabotaj",
+      "description": "Hedef doğru cevap verirse, kazandığı puanların %50'si sana aktarılır!"
+    },
+    "ar": {
+      "name": "سارق النقاط",
+      "attributeLabel": "مكيدة",
+      "description": "إذا أجاب الخصم بشكل صحيح، يُحوّل 50% من نقاطه المكتسبة إليك!"
+    }
+  },
+  "half_time": {
+    "pt": {
+      "name": "Pressão Extrema",
+      "attributeLabel": "Trapaça",
+      "description": "Corta o tempo disponível do alvo pela metade nesta pergunta!"
+    },
+    "en": {
+      "name": "Time Crunch",
+      "attributeLabel": "Sabotage",
+      "description": "Cuts the target's available timer in half for this question!"
+    },
+    "es": {
+      "name": "Presión Extrema",
+      "attributeLabel": "Trampa",
+      "description": "¡Reduce a la mitad el tiempo disponible del objetivo en esta pregunta!"
+    },
+    "ru": {
+      "name": "Цейтнот",
+      "attributeLabel": "Диверсия",
+      "description": "Сокращает время на ответ для цели в два раза в этом раунде!"
+    },
+    "ja": {
+      "name": "タイムプレッシャー",
+      "attributeLabel": "妨害",
+      "description": "この問題でターゲットの解答タイマーを半分に減らす！"
+    },
+    "ko": {
+      "name": "극한의 압박",
+      "attributeLabel": "방해",
+      "description": "이번 문제에서 대상의 제한 시간을 절반으로 줄여버립니다!"
+    },
+    "zh": {
+      "name": "极限倒数",
+      "attributeLabel": "干扰",
+      "description": "本题将目标的作答时间直接削减一半！"
+    },
+    "fr": {
+      "name": "Pression Extrême",
+      "attributeLabel": "Sabotage",
+      "description": "Réduit de moitié le temps de réponse de la cible pour cette question !"
+    },
+    "de": {
+      "name": "Extremer Zeitdruck",
+      "attributeLabel": "Sabotage",
+      "description": "Halbiert die verfügbare Zeit des Ziels bei dieser Frage!"
+    },
+    "tr": {
+      "name": "Zaman Baskısı",
+      "attributeLabel": "Sabotaj",
+      "description": "Bu soruda hedefin süresini yarı yarıya düşürür!"
+    },
+    "ar": {
+      "name": "ضغط الوقت",
+      "attributeLabel": "مكيدة",
+      "description": "يقلص الوقت المتاح للخصم إلى النصف في هذا السؤال!"
+    }
+  },
+  "babel_curse": {
+    "pt": {
+      "name": "Torre de Babel",
+      "attributeLabel": "Trapaça",
+      "description": "Traduz a pergunta e alternativas do alvo para outro idioma e embaralha os botões!"
+    },
+    "en": {
+      "name": "Tower of Babel",
+      "attributeLabel": "Sabotage",
+      "description": "Translates the target's question and options into another language and shuffles the buttons!"
+    },
+    "es": {
+      "name": "Torre de Babel",
+      "attributeLabel": "Trampa",
+      "description": "¡Traduce la pregunta y opciones del objetivo a otro idioma y mezcla los botones!"
+    },
+    "ru": {
+      "name": "Вавилонская башня",
+      "attributeLabel": "Диверсия",
+      "description": "Переводит вопрос и варианты цели на другой язык и перемешивает кнопки!"
+    },
+    "ja": {
+      "name": "バベルの塔",
+      "attributeLabel": "妨害",
+      "description": "ターゲットの問題と選択肢を外国語に翻訳し、ボタンもシャッフルする！"
+    },
+    "ko": {
+      "name": "바벨탑의 저주",
+      "attributeLabel": "방해",
+      "description": "대상의 문제와 보기를 다른 언어로 번역하고 버튼 위치까지 뒤섞습니다!"
+    },
+    "zh": {
+      "name": "巴别塔诅咒",
+      "attributeLabel": "干扰",
+      "description": "将目标的题目和选项翻译成另一门语言，并打乱按键顺序！"
+    },
+    "fr": {
+      "name": "Tour de Babel",
+      "attributeLabel": "Sabotage",
+      "description": "Traduit la question et les choix de la cible dans une autre langue et mélange les boutons !"
+    },
+    "de": {
+      "name": "Turm zu Babel",
+      "attributeLabel": "Sabotage",
+      "description": "Übersetzt Frage und Antworten des Ziels in eine andere Sprache und mischt die Buttons!"
+    },
+    "tr": {
+      "name": "Babil Kulesi",
+      "attributeLabel": "Sabotaj",
+      "description": "Hedefin sorusunu ve şıklarını başka bir dile çevirir ve butonları karıştırır!"
+    },
+    "ar": {
+      "name": "برج بابل",
+      "attributeLabel": "مكيدة",
+      "description": "يترجم سؤال الخصم وخياراته إلى لغة أخرى ويبعثر الأزرار!"
+    }
+  },
+  "runaway_button": {
+    "pt": {
+      "name": "Botão Fujão",
+      "attributeLabel": "Trapaça",
+      "description": "Os botões de resposta fogem dentro da grade nos primeiros 3,5 segundos!"
+    },
+    "en": {
+      "name": "Runaway Button",
+      "attributeLabel": "Sabotage",
+      "description": "The answer buttons dodge around the grid during the first 3.5 seconds!"
+    },
+    "es": {
+      "name": "Botón Fugitivo",
+      "attributeLabel": "Trampa",
+      "description": "¡Los botones de respuesta huyen dentro de la cuadrícula durante los primeros 3,5 segundos!"
+    },
+    "ru": {
+      "name": "Убегающая кнопка",
+      "attributeLabel": "Диверсия",
+      "description": "Кнопки ответов убегают по сетке в первые 3,5 секунды!"
+    },
+    "ja": {
+      "name": "逃げるボタン",
+      "attributeLabel": "妨害",
+      "description": "最初の3.5秒間、解答ボタンがグリッド内をあちこち逃げ回る！"
+    },
+    "ko": {
+      "name": "도망치는 버튼",
+      "attributeLabel": "방해",
+      "description": "처음 3.5초 동안 정답 버튼들이 격자 안에서 요리조리 도망 다닙니다!"
+    },
+    "zh": {
+      "name": "逃跑按钮",
+      "attributeLabel": "干扰",
+      "description": "答题前3.5秒内，选项按钮会在方格内四处乱窜躲避点击！"
+    },
+    "fr": {
+      "name": "Bouton Fuyard",
+      "attributeLabel": "Sabotage",
+      "description": "Les boutons de réponse s'esquivent dans la grille pendant les 3,5 premières secondes !"
+    },
+    "de": {
+      "name": "Flüchtender Button",
+      "attributeLabel": "Sabotage",
+      "description": "Die Antwort-Buttons weichen in den ersten 3,5 Sekunden im Raster aus!"
+    },
+    "tr": {
+      "name": "Kaçan Buton",
+      "attributeLabel": "Sabotaj",
+      "description": "İlk 3,5 saniye boyunca cevap butonları ızgara içinde köşe bucak kaçar!"
+    },
+    "ar": {
+      "name": "الزر الهارب",
+      "attributeLabel": "مكيدة",
+      "description": "تهرب أزرار الإجابة داخل الشبكة خلال أول 3.5 ثوانٍ!"
+    }
+  },
+  "cracked_screen": {
+    "pt": {
+      "name": "Tela Rachada",
+      "attributeLabel": "Trapaça",
+      "description": "Trinca o vidro da tela do alvo com rachaduras e leve deslocamento visual!"
+    },
+    "en": {
+      "name": "Cracked Screen",
+      "attributeLabel": "Sabotage",
+      "description": "Shatters the target's screen glass with cracks and a slight visual shift!"
+    },
+    "es": {
+      "name": "Pantalla Rota",
+      "attributeLabel": "Trampa",
+      "description": "¡Agrieta el cristal de la pantalla del objetivo con fisuras y un ligero desfase visual!"
+    },
+    "ru": {
+      "name": "Треснувший экран",
+      "attributeLabel": "Диверсия",
+      "description": "Покрывает экран цели трещинами и слегка сдвигает изображение!"
+    },
+    "ja": {
+      "name": "ひび割れ画面",
+      "attributeLabel": "妨害",
+      "description": "ターゲットの画面ガラスをバキバキに割り、少し視界を歪ませる！"
+    },
+    "ko": {
+      "name": "깨진 액정",
+      "attributeLabel": "방해",
+      "description": "대상의 화면 유리에 금을 내고 화면을 살짝 어긋나게 만듭니다!"
+    },
+    "zh": {
+      "name": "碎屏打击",
+      "attributeLabel": "干扰",
+      "description": "让目标屏幕出现蜘蛛网裂纹并伴随轻微视觉偏移！"
+    },
+    "fr": {
+      "name": "Écran Fissuré",
+      "attributeLabel": "Sabotage",
+      "description": "Fissure la vitre de l'écran cible avec des craquelures et un léger décalage visuel !"
+    },
+    "de": {
+      "name": "Gesprungener Bildschirm",
+      "attributeLabel": "Sabotage",
+      "description": "Zersplittert das Display des Ziels mit Rissen und leichtem Bildversatz!"
+    },
+    "tr": {
+      "name": "Çatlak Ekran",
+      "attributeLabel": "Sabotaj",
+      "description": "Hedefin ekran camını çatlaklarla kaplar ve görüntüyü hafifçe kaydırır!"
+    },
+    "ar": {
+      "name": "شاشة متصدعة",
+      "attributeLabel": "مكيدة",
+      "description": "يُشقق زجاج شاشة الخصم مع إزاحة بصرية خفيفة!"
+    }
+  },
+  "stage_pigeon": {
+    "pt": {
+      "name": "Pombo no Telão",
+      "attributeLabel": "Trapaça",
+      "description": "Um pombo folgado pousa na frente das alternativas! Dê 3 tapinhas para espantá-lo."
+    },
+    "en": {
+      "name": "Stage Pigeon",
+      "attributeLabel": "Sabotage",
+      "description": "A cheeky pigeon lands right in front of the options! Tap it 3 times to shoo it away."
+    },
+    "es": {
+      "name": "Paloma en Escena",
+      "attributeLabel": "Trampa",
+      "description": "¡Una paloma descarada se posa frente a las opciones! Dale 3 toques para espantarla."
+    },
+    "ru": {
+      "name": "Наглый голубь",
+      "attributeLabel": "Диверсия",
+      "description": "Наглый голубь садится прямо перед вариантами ответа! Шлепните по нему 3 раза, чтобы прогнать."
+    },
+    "ja": {
+      "name": "邪魔なハト",
+      "attributeLabel": "妨害",
+      "description": "図々しいハトが選択肢の前に居座った！3回タップして追い払おう。"
+    },
+    "ko": {
+      "name": "무대 위의 비둘기",
+      "attributeLabel": "방해",
+      "description": "뻔뻔한 비둘기가 보기 앞에 앉았습니다! 3번 톡톡 쳐서 쫓아내야 합니다."
+    },
+    "zh": {
+      "name": "捣蛋鸽子",
+      "attributeLabel": "干扰",
+      "description": "一只赖皮鸽子停在了选项前面！连拍3下才能把它赶走。"
+    },
+    "fr": {
+      "name": "Pigeon sur Scène",
+      "attributeLabel": "Sabotage",
+      "description": "Un pigeon sans-gêne se pose devant les choix ! Tapotez 3 fois pour le chasser."
+    },
+    "de": {
+      "name": "Bühnen-Taube",
+      "attributeLabel": "Sabotage",
+      "description": "Eine freche Taube landet genau vor den Optionen! Tippe 3 Mal, um sie zu verscheuchen."
+    },
+    "tr": {
+      "name": "Sahne Güvercini",
+      "attributeLabel": "Sabotaj",
+      "description": "Yüzsüz bir güvercin şıkların tam önüne konar! Kovalamak için 3 kez dokun."
+    },
+    "ar": {
+      "name": "حمامة المسرح",
+      "attributeLabel": "مكيدة",
+      "description": "حمامة متطفلة تحط أمام الخيارات! انقر عليها 3 مرات لطردها."
+    }
+  },
+  "tiny_text": {
+    "pt": {
+      "name": "Lupa Invertida",
+      "attributeLabel": "Trapaça",
+      "description": "Encolhe o texto das alternativas no celular do alvo durante a pergunta!"
+    },
+    "en": {
+      "name": "Inverted Loupe",
+      "attributeLabel": "Sabotage",
+      "description": "Shrinks the option text on the target's phone during the question!"
+    },
+    "es": {
+      "name": "Lupa Invertida",
+      "attributeLabel": "Trampa",
+      "description": "¡Encoge el texto de las opciones en el móvil del objetivo durante la pregunta!"
+    },
+    "ru": {
+      "name": "Обратная лупа",
+      "attributeLabel": "Диверсия",
+      "description": "Сжимает текст вариантов ответа на телефоне цели во время вопроса!"
+    },
+    "ja": {
+      "name": "スモールライト",
+      "attributeLabel": "妨害",
+      "description": "問題中、ターゲットの画面の選択肢の文字を極小サイズに縮める！"
+    },
+    "ko": {
+      "name": "거꾸로 돋보기",
+      "attributeLabel": "방해",
+      "description": "문제 진행 중 대상의 화면에 있는 보기 글씨를 아주 작게 줄여버립니다!"
+    },
+    "zh": {
+      "name": "缩小放大镜",
+      "attributeLabel": "干扰",
+      "description": "在答题期间将目标手机上的选项文字缩到极小！"
+    },
+    "fr": {
+      "name": "Loupe Inversée",
+      "attributeLabel": "Sabotage",
+      "description": "Rétrécit le texte des réponses sur le téléphone de la cible pendant la question !"
+    },
+    "de": {
+      "name": "Umgekehrte Lupe",
+      "attributeLabel": "Sabotage",
+      "description": "Schrumpft den Text der Antwortoptionen auf dem Handy des Ziels während der Frage!"
+    },
+    "tr": {
+      "name": "Ters Büyüteç",
+      "attributeLabel": "Sabotaj",
+      "description": "Soru sırasında hedefin telefonundaki şık yazılarını küçültür!"
+    },
+    "ar": {
+      "name": "العدسة العكسية",
+      "attributeLabel": "مكيدة",
+      "description": "يصغّر نص خيارات الإجابة على هاتف الخصم أثناء السؤال!"
+    }
+  },
+  "tv_static": {
+    "pt": {
+      "name": "Sinal de TV Ruim",
+      "attributeLabel": "Trapaça",
+      "description": "Interferência de TV antiga com chuvisco em rajadas curtas atrapalha a leitura!"
+    },
+    "en": {
+      "name": "Bad TV Signal",
+      "attributeLabel": "Sabotage",
+      "description": "Old-school TV static bursts interfere with reading the screen!"
+    },
+    "es": {
+      "name": "Mala Señal de TV",
+      "attributeLabel": "Trampa",
+      "description": "¡Interferencias de TV antigua con estática en ráfagas cortas dificultan la lectura!"
+    },
+    "ru": {
+      "name": "Плохой ТВ-сигнал",
+      "attributeLabel": "Диверсия",
+      "description": "Помехи старого телевизора с короткими вспышками ряби мешают читать!"
+    },
+    "ja": {
+      "name": "砂嵐ノイズ",
+      "attributeLabel": "妨害",
+      "description": "古いテレビのような砂嵐ノイズが断続的に発生し、文字が読みづらくなる！"
+    },
+    "ko": {
+      "name": "TV 전파 방해",
+      "attributeLabel": "방해",
+      "description": "옛날 TV처럼 지직거리는 노이즈가 간헐적으로 나타나 읽기를 방해합니다!"
+    },
+    "zh": {
+      "name": "雪花干扰",
+      "attributeLabel": "干扰",
+      "description": "老式电视的雪花噪点间歇性闪烁，严重干扰读题！"
+    },
+    "fr": {
+      "name": "Mauvais Signal TV",
+      "attributeLabel": "Sabotage",
+      "description": "Des parasites de vieille télé avec de la neige gênent la lecture par rafales !"
+    },
+    "de": {
+      "name": "Schlechtes TV-Signal",
+      "attributeLabel": "Sabotage",
+      "description": "Alte Fernsehstörungen mit kurzen Rauschschüben erschweren das Lesen!"
+    },
+    "tr": {
+      "name": "Bozuk TV Sinyali",
+      "attributeLabel": "Sabotaj",
+      "description": "Kısa aralıklarla gelen eski TV karıncalanması okumayı zorlaştırır!"
+    },
+    "ar": {
+      "name": "تشويش التلفاز",
+      "attributeLabel": "مكيدة",
+      "description": "تداخل تلفزيوني قديم مع تشوش متقطع يعيق القراءة!"
+    }
+  },
+  "point_tax": {
+    "pt": {
+      "name": "Imposto de Renda",
+      "attributeLabel": "Trapaça",
+      "description": "Tributa o alvo: se ele acertar a pergunta, perde 25% dos pontos ganhos na rodada!"
+    },
+    "en": {
+      "name": "Income Tax",
+      "attributeLabel": "Sabotage",
+      "description": "Taxes the target: if they answer correctly, they lose 25% of their earned round points!"
+    },
+    "es": {
+      "name": "Impuesto sobre la Renta",
+      "attributeLabel": "Trampa",
+      "description": "Grava al objetivo: si acierta la pregunta, ¡pierde el 25% de los puntos ganados en la ronda!"
+    },
+    "ru": {
+      "name": "Подоходный налог",
+      "attributeLabel": "Диверсия",
+      "description": "Облагает цель налогом: при верном ответе она теряет 25% заработанных за раунд очков!"
+    },
+    "ja": {
+      "name": "所得税",
+      "attributeLabel": "妨害",
+      "description": "ターゲットに課税！正解しても、そのラウンドの獲得ポイントの25%が没収される！"
+    },
+    "ko": {
+      "name": "소득세 징수",
+      "attributeLabel": "방해",
+      "description": "대상에게 세금을 매깁니다: 정답을 맞혀도 이번 라운드 획득 점수의 25%를 잃습니다!"
+    },
+    "zh": {
+      "name": "个人所得税",
+      "attributeLabel": "干扰",
+      "description": "向目标征税：若其答对题目，本轮获得积分的25%将被直接扣除！"
+    },
+    "fr": {
+      "name": "Impôt sur le Revenu",
+      "attributeLabel": "Sabotage",
+      "description": "Taxe la cible : si elle répond juste, elle perd 25% des points gagnés ce tour-ci !"
+    },
+    "de": {
+      "name": "Einkommensteuer",
+      "attributeLabel": "Sabotage",
+      "description": "Besteuert das Ziel: Bei richtiger Antwort verliert es 25% der Rundenpunkte!"
+    },
+    "tr": {
+      "name": "Gelir Vergisi",
+      "attributeLabel": "Sabotaj",
+      "description": "Hedefi vergilendirir: doğru bilirse o turda kazandığı puanın %25'ini kaybeder!"
+    },
+    "ar": {
+      "name": "ضريبة الدخل",
+      "attributeLabel": "مكيدة",
+      "description": "يفرض ضريبة على الخصم: إذا أجاب بشكل صحيح يخسر 25% من نقاط الجولة!"
+    }
+  },
+  "fake_popups": {
+    "pt": {
+      "name": "Pop-up de Vírus",
+      "attributeLabel": "Trapaça",
+      "description": "3 janelas retrô saltam na tela do alvo! Precisa fechar todas no X para responder."
+    },
+    "en": {
+      "name": "Virus Pop-ups",
+      "attributeLabel": "Sabotage",
+      "description": "3 retro pop-up windows jump onto the target's screen! Must close all with X to answer."
+    },
+    "es": {
+      "name": "Pop-up de Virus",
+      "attributeLabel": "Trampa",
+      "description": "¡3 ventanas retro saltan en la pantalla del objetivo! Debe cerrarlas con la X para responder."
+    },
+    "ru": {
+      "name": "Всплывающий вирус",
+      "attributeLabel": "Диверсия",
+      "description": "На экране цели выскакивают 3 ретро-окна! Нужно закрыть все на крестик, чтобы ответить."
+    },
+    "ja": {
+      "name": "ウイルスポップアップ",
+      "attributeLabel": "妨害",
+      "description": "レトロな警告ウィンドウが3つ出現！すべてXボタンで閉じないと解答できない！"
+    },
+    "ko": {
+      "name": "바이러스 팝업",
+      "attributeLabel": "방해",
+      "description": "대상의 화면에 레트로 팝업창 3개가 뜹니다! 모두 X 버튼으로 닫아야 답할 수 있습니다."
+    },
+    "zh": {
+      "name": "病毒弹窗",
+      "attributeLabel": "干扰",
+      "description": "目标屏幕上跳出3个复古弹窗！必须全部点X关闭后才能答题。"
+    },
+    "fr": {
+      "name": "Pop-up Virus",
+      "attributeLabel": "Sabotage",
+      "description": "3 fenêtres rétro surgissent sur l'écran cible ! Il faut toutes les fermer avec la croix pour répondre."
+    },
+    "de": {
+      "name": "Virus-Pop-ups",
+      "attributeLabel": "Sabotage",
+      "description": "3 Retro-Pop-ups springen auf dem Bildschirm auf! Alle müssen per X geschlossen werden."
+    },
+    "tr": {
+      "name": "Virüs Pencereleri",
+      "attributeLabel": "Sabotaj",
+      "description": "Hedefin ekranında 3 retro pencere açılır! Cevaplamak için hepsini X ile kapatmalıdır."
+    },
+    "ar": {
+      "name": "نوافذ الفيروس المنبثقة",
+      "attributeLabel": "مكيدة",
+      "description": "تظهر 3 نوافذ مزعجة على شاشة الخصم! يجب إغلاقها جميعاً بزر X للإجابة."
+    }
+  },
+  "butter_fingers": {
+    "pt": {
+      "name": "Mão de Manteiga",
+      "attributeLabel": "Trapaça",
+      "description": "Faz o 1º toque do alvo escorregar pro lado sem confirmar! Só o 2º clique vale."
+    },
+    "en": {
+      "name": "Butter Fingers",
+      "attributeLabel": "Sabotage",
+      "description": "Makes the target's 1st tap slip aside without confirming! Only the 2nd click counts."
+    },
+    "es": {
+      "name": "Manos de Mantequilla",
+      "attributeLabel": "Trampa",
+      "description": "¡Hace que el 1.er toque del objetivo resbale sin confirmar! Solo vale el 2.º clic."
+    },
+    "ru": {
+      "name": "Дырявые руки",
+      "attributeLabel": "Диверсия",
+      "description": "Первое нажатие цели соскальзывает без подтверждения! Засчитывается только второй клик."
+    },
+    "ja": {
+      "name": "バターフィンガー",
+      "attributeLabel": "妨害",
+      "description": "ターゲットの最初のタップが横に滑って無効になる！2回目のクリックで確定。"
+    },
+    "ko": {
+      "name": "미끌미끌 버터 손",
+      "attributeLabel": "방해",
+      "description": "대상의 첫 번째 터치가 확정되지 않고 미끄러집니다! 두 번째 클릭부터 유효합니다."
+    },
+    "zh": {
+      "name": "黄油滑手",
+      "attributeLabel": "干扰",
+      "description": "使目标的第一次点击打滑无效！只有第二次点击才会生效。"
+    },
+    "fr": {
+      "name": "Mains de Beurre",
+      "attributeLabel": "Sabotage",
+      "description": "Fait glisser le 1er appui de la cible sans valider ! Seul le 2e clic compte."
+    },
+    "de": {
+      "name": "Butterfinger",
+      "attributeLabel": "Sabotage",
+      "description": "Lässt den 1. Tipp des Ziels abrutschen! Erst der 2. Klick zählt."
+    },
+    "tr": {
+      "name": "Tereyağı Parmak",
+      "attributeLabel": "Sabotaj",
+      "description": "Hedefin ilk dokunuşunun onaylanmadan kaymasını sağlar! Sadece 2. tıklama geçerlidir."
+    },
+    "ar": {
+      "name": "أصابع الزبدة",
+      "attributeLabel": "مكيدة",
+      "description": "يجعل النقرة الأولى للخصم تنزلق دون تأكيد! النقرة الثانية فقط هي المعتمدة."
+    }
+  },
+  "blackout_flashlight": {
+    "pt": {
+      "name": "Modo Noturno Total",
+      "attributeLabel": "Trapaça",
+      "description": "Apaga a tela do alvo por até 6s! Ele precisa guiar a lanterna com o dedo para ler."
+    },
+    "en": {
+      "name": "Total Blackout",
+      "attributeLabel": "Sabotage",
+      "description": "Blacks out the target's screen for up to 6s! They must drag a flashlight with their finger to read."
+    },
+    "es": {
+      "name": "Modo Nocturno Total",
+      "attributeLabel": "Trampa",
+      "description": "¡Apaga la pantalla del objetivo hasta 6s! Debe guiar la linterna con el dedo para leer."
+    },
+    "ru": {
+      "name": "Полный блэкаут",
+      "attributeLabel": "Диверсия",
+      "description": "Гасит экран цели до 6 секунд! Придется водить пальцем фонарик, чтобы читать."
+    },
+    "ja": {
+      "name": "暗闇フラッシュライト",
+      "attributeLabel": "妨害",
+      "description": "最大6秒間ターゲットの画面が真っ暗に！指で懐中電灯を動かして読むしかない。"
+    },
+    "ko": {
+      "name": "완전 야간 모드",
+      "attributeLabel": "방해",
+      "description": "최대 6초간 대상의 화면을 끕니다! 손가락으로 손전등을 비춰가며 읽어야 합니다."
+    },
+    "zh": {
+      "name": "暗夜手电筒",
+      "attributeLabel": "干扰",
+      "description": "令目标屏幕全黑最多6秒！对方必须用手指拖动光束才能看题。"
+    },
+    "fr": {
+      "name": "Mode Nuit Totale",
+      "attributeLabel": "Sabotage",
+      "description": "Éteint l'écran de la cible jusqu'à 6s ! Elle doit guider la lampe torche au doigt pour lire."
+    },
+    "de": {
+      "name": "Totaler Nachtmodus",
+      "attributeLabel": "Sabotage",
+      "description": "Verdunkelt den Bildschirm des Ziels bis zu 6s! Man muss per Finger mit der Taschenlampe suchen."
+    },
+    "tr": {
+      "name": "Tam Karanlık Mod",
+      "attributeLabel": "Sabotaj",
+      "description": "Hedefin ekranını 6 sn kadar karartır! Okumak için parmağıyla el fenerini gezdirmelidir."
+    },
+    "ar": {
+      "name": "الوضع الليلي التام",
+      "attributeLabel": "مكيدة",
+      "description": "يُظلم شاشة الخصم لمدة تصل إلى 6 ثوانٍ! عليه تحريك الكشاف بإصبعه ليقرأ."
+    }
+  },
+  "slow_motion": {
+    "pt": {
+      "name": "Câmera Lenta",
+      "attributeLabel": "Trapaça",
+      "description": "Deixa a resposta em câmera lenta! Clicar leva 1,5s carregando antes de confirmar."
+    },
+    "en": {
+      "name": "Slow Motion",
+      "attributeLabel": "Sabotage",
+      "description": "Puts answering in slow motion! Clicking takes 1.5s to charge before confirming."
+    },
+    "es": {
+      "name": "Cámara Lenta",
+      "attributeLabel": "Trampa",
+      "description": "¡Pone la respuesta en cámara lenta! Al pulsar tarda 1,5s en cargar antes de confirmar."
+    },
+    "ru": {
+      "name": "Замедленная съемка",
+      "attributeLabel": "Диверсия",
+      "description": "Включает замедление! Нажатие заряжается 1,5 секунды перед подтверждением ответа."
+    },
+    "ja": {
+      "name": "スローモーション",
+      "attributeLabel": "妨害",
+      "description": "解答操作がスローモーションに！ボタンを押してから確定まで1.5秒かかる。"
+    },
+    "ko": {
+      "name": "슬로우 모션",
+      "attributeLabel": "방해",
+      "description": "답변 제출이 느려집니다! 클릭 후 확정되기까지 1.5초의 로딩이 걸립니다."
+    },
+    "zh": {
+      "name": "慢动作",
+      "attributeLabel": "干扰",
+      "description": "答题进入慢动作！点击选项后需要读条1.5秒才能确认提交。"
+    },
+    "fr": {
+      "name": "Ralenti",
+      "attributeLabel": "Sabotage",
+      "description": "Met la réponse au ralenti ! Le clic met 1,5s à charger avant d'être validé."
+    },
+    "de": {
+      "name": "Zeitlupe",
+      "attributeLabel": "Sabotage",
+      "description": "Versetzt das Antworten in Zeitlupe! Ein Klick lädt 1,5s lang, bevor er bestätigt wird."
+    },
+    "tr": {
+      "name": "Ağır Çekim",
+      "attributeLabel": "Sabotaj",
+      "description": "Cevaplamayı ağır çekime alır! Tıkladıktan sonra onaylamak 1,5 sn sürer."
+    },
+    "ar": {
+      "name": "التصوير البطيء",
+      "attributeLabel": "مكيدة",
+      "description": "يجعل الإجابة بالحركة البطيئة! يستغرق النقر 1.5 ثانية للتحميل قبل التأكيد."
+    }
+  },
+  "fake_hint": {
+    "pt": {
+      "name": "Palpite Falso",
+      "attributeLabel": "Trapaça",
+      "description": "Destaca uma alternativa em neon gritante tentando induzir o alvo ao erro!"
+    },
+    "en": {
+      "name": "Fake Hint",
+      "attributeLabel": "Sabotage",
+      "description": "Highlights an option in flashy neon trying to bait the target into picking wrong!"
+    },
+    "es": {
+      "name": "Pista Falsa",
+      "attributeLabel": "Trampa",
+      "description": "¡Resalta una opción en neón llamativo intentando inducir al objetivo al error!"
+    },
+    "ru": {
+      "name": "Ложная подсказка",
+      "attributeLabel": "Диверсия",
+      "description": "Подсвечивает вариант ярким неоном, пытаясь сбить цель с толку!"
+    },
+    "ja": {
+      "name": "ウソのヒント",
+      "attributeLabel": "妨害",
+      "description": "1つの選択肢をド派手なネオンで光らせ、ターゲットを不正解へ誘導する！"
+    },
+    "ko": {
+      "name": "가짜 힌트",
+      "attributeLabel": "방해",
+      "description": "화려한 네온으로 보기 하나를 강조해 상대가 오답을 고르게 유인합니다!"
+    },
+    "zh": {
+      "name": "虚假提示",
+      "attributeLabel": "干扰",
+      "description": "用刺眼的霓虹灯高亮一个选项，企图诱导目标选错！"
+    },
+    "fr": {
+      "name": "Faux Indice",
+      "attributeLabel": "Sabotage",
+      "description": "Surligne un choix en néon criard pour tenter d'induire la cible en erreur !"
+    },
+    "de": {
+      "name": "Falscher Tipp",
+      "attributeLabel": "Sabotage",
+      "description": "Hebt eine Option grell in Neon hervor, um das Ziel in die Irre zu führen!"
+    },
+    "tr": {
+      "name": "Sahte İpucu",
+      "attributeLabel": "Sabotaj",
+      "description": "Bir şıkkı parlak neonla vurgulayarak hedefi yanlışa sürüklemeye çalışır!"
+    },
+    "ar": {
+      "name": "تلميح مزيف",
+      "attributeLabel": "مكيدة",
+      "description": "يُبرز أحد الخيارات بلون نيون صارخ لمحاولة تضليل الخصم نحو الخطأ!"
+    }
+  },
+  "chaos_siren": {
+    "pt": {
+      "name": "Alarme Falso",
+      "attributeLabel": "Trapaça",
+      "description": "Aciona uma sirene piscando e tremendo a borda do celular do alvo durante a pergunta!"
+    },
+    "en": {
+      "name": "False Alarm",
+      "attributeLabel": "Sabotage",
+      "description": "Triggers a flashing siren that shakes the edge of the target's phone during the question!"
+    },
+    "es": {
+      "name": "Falsa Alarma",
+      "attributeLabel": "Trampa",
+      "description": "¡Activa una sirena parpadeante que sacude el borde del móvil del objetivo durante la pregunta!"
+    },
+    "ru": {
+      "name": "Ложная тревога",
+      "attributeLabel": "Диверсия",
+      "description": "Включает мигающую сирену, сотрясающую края экрана цели во время вопроса!"
+    },
+    "ja": {
+      "name": "偽警報サイレン",
+      "attributeLabel": "妨害",
+      "description": "問題中、ターゲットの画面の縁が点滅して揺れるうるさいサイレンを発動！"
+    },
+    "ko": {
+      "name": "거짓 경보",
+      "attributeLabel": "방해",
+      "description": "문제 진행 중 대상의 휴대폰 테두리가 번쩍이며 흔들리는 사이렌을 울립니다!"
+    },
+    "zh": {
+      "name": "虚假警报",
+      "attributeLabel": "干扰",
+      "description": "在答题期间触发闪烁并震动目标手机边框的警报器！"
+    },
+    "fr": {
+      "name": "Fausse Alarme",
+      "attributeLabel": "Sabotage",
+      "description": "Déclenche une sirène clignotante qui fait vibrer le bord du téléphone cible pendant la question !"
+    },
+    "de": {
+      "name": "Fehlalarm",
+      "attributeLabel": "Sabotage",
+      "description": "Löst eine blinkende Sirene aus, die den Rand des Ziel-Handys während der Frage rüttelt!"
+    },
+    "tr": {
+      "name": "Yanlış Alarm",
+      "attributeLabel": "Sabotaj",
+      "description": "Soru sırasında hedefin telefon kenarını titreten yanıp sönen bir siren çalar!"
+    },
+    "ar": {
+      "name": "إنذار كاذب",
+      "attributeLabel": "مكيدة",
+      "description": "يُطلق صفارة إنذار وامضة تهز حافة هاتف الخصم أثناء السؤال!"
+    }
+  },
+  "oracle_5050": {
+    "pt": {
+      "name": "Oráculo 50/50",
+      "attributeLabel": "Conhecimento",
+      "description": "Elimina instantaneamente duas alternativas erradas na sua tela!"
+    },
+    "en": {
+      "name": "Oracle 50/50",
+      "attributeLabel": "Knowledge",
+      "description": "Instantly eliminates two wrong answers from your screen!"
+    },
+    "es": {
+      "name": "Oráculo 50/50",
+      "attributeLabel": "Conocimiento",
+      "description": "¡Elimina al instante dos respuestas incorrectas de tu pantalla!"
+    },
+    "ru": {
+      "name": "Оракул 50/50",
+      "attributeLabel": "Знания",
+      "description": "Мгновенно убирает два неверных варианта ответа с вашего экрана!"
+    },
+    "ja": {
+      "name": "50/50オラクル",
+      "attributeLabel": "知識",
+      "description": "自分の画面から不正解の選択肢を瞬時に2つ消去する！"
+    },
+    "ko": {
+      "name": "오라클 50/50",
+      "attributeLabel": "지식",
+      "description": "내 화면에서 오답 2개를 즉시 지워줍니다!"
+    },
+    "zh": {
+      "name": "神谕 50/50",
+      "attributeLabel": "知识",
+      "description": "立刻从你的屏幕上排除两个错误选项！"
+    },
+    "fr": {
+      "name": "Oracle 50/50",
+      "attributeLabel": "Connaissance",
+      "description": "Élimine instantanément deux mauvaises réponses sur votre écran !"
+    },
+    "de": {
+      "name": "Orakel 50/50",
+      "attributeLabel": "Wissen",
+      "description": "Entfernt sofort zwei falsche Antwortmöglichkeiten von deinem Bildschirm!"
+    },
+    "tr": {
+      "name": "Kahin 50/50",
+      "attributeLabel": "Bilgi",
+      "description": "Ekranındaki yanlış iki seçeneği anında eler!"
+    },
+    "ar": {
+      "name": "العراف 50/50",
+      "attributeLabel": "معرفة",
+      "description": "يحذف خيارين خاطئين فوراً من شاشتك!"
+    }
+  },
+  "double_points": {
+    "pt": {
+      "name": "Dobro ou Nada",
+      "attributeLabel": "Conhecimento",
+      "description": "Se acertar a pergunta desta rodada, ganha 2x pontos (1,5x no Chefe)!"
+    },
+    "en": {
+      "name": "Double or Nothing",
+      "attributeLabel": "Knowledge",
+      "description": "If you answer this round's question correctly, you earn 2x points (1.5x vs Boss)!"
+    },
+    "es": {
+      "name": "Doble o Nada",
+      "attributeLabel": "Conocimiento",
+      "description": "¡Si aciertas la pregunta de esta ronda, ganas 2x puntos (1,5x en Jefe)!"
+    },
+    "ru": {
+      "name": "Двойной куш",
+      "attributeLabel": "Знания",
+      "description": "При верном ответе в этом раунде вы получаете 2x очков (1,5x на Боссе)!"
+    },
+    "ja": {
+      "name": "ダブルスコア",
+      "attributeLabel": "知識",
+      "description": "この問題に正解すると獲得ポイントが2倍（ボス戦では1.5倍）になる！"
+    },
+    "ko": {
+      "name": "더블 찬스",
+      "attributeLabel": "지식",
+      "description": "이번 라운드 문제를 맞히면 점수를 2배(보스전에서는 1.5배)로 획득합니다!"
+    },
+    "zh": {
+      "name": "双倍暴击",
+      "attributeLabel": "知识",
+      "description": "若在本轮答对题目，获得 2 倍积分（Boss 战为 1.5 倍）！"
+    },
+    "fr": {
+      "name": "Quitte ou Double",
+      "attributeLabel": "Connaissance",
+      "description": "Si vous répondez juste ce tour-ci, vous gagnez 2x points (1,5x contre un Boss) !"
+    },
+    "de": {
+      "name": "Doppelt oder Nichts",
+      "attributeLabel": "Wissen",
+      "description": "Bei richtiger Antwort in dieser Runde erhältst du 2x Punkte (1,5x beim Boss)!"
+    },
+    "tr": {
+      "name": "Çifte Kazanç",
+      "attributeLabel": "Bilgi",
+      "description": "Bu turdaki soruyu doğru bilirsen 2x puan kazanırsın (Patron turunda 1,5x)!"
+    },
+    "ar": {
+      "name": "الضعف أو لا شيء",
+      "attributeLabel": "معرفة",
+      "description": "إذا أجبت بشكل صحيح في هذه الجولة، تكسب ضعف النقاط 2x (و1.5x ضد الزعيم)!"
+    }
+  },
+  "error_insurance": {
+    "pt": {
+      "name": "Seguro contra Erro",
+      "attributeLabel": "Conhecimento",
+      "description": "Se você errar, fica 100% protegido contra perdas de pontos e descarte do Magnata!"
+    },
+    "en": {
+      "name": "Mistake Shield",
+      "attributeLabel": "Knowledge",
+      "description": "If you miss, you are 100% protected against point losses and the Tycoon's discard!"
+    },
+    "es": {
+      "name": "Seguro de Error",
+      "attributeLabel": "Conocimiento",
+      "description": "¡Si fallas, quedas 100% protegido contra pérdidas de puntos y el descarte del Magnate!"
+    },
+    "ru": {
+      "name": "Страховка от ошибки",
+      "attributeLabel": "Знания",
+      "description": "При промахе вы на 100% защищены от потери очков и сброса карты Магнатом!"
+    },
+    "ja": {
+      "name": "ミス保険",
+      "attributeLabel": "知識",
+      "description": "間違えても減点ペナルティやカジノ大富豪のカード破棄から100%守られる！"
+    },
+    "ko": {
+      "name": "오답 보험",
+      "attributeLabel": "지식",
+      "description": "틀리더라도 점수 감점과 카지노 거물의 카드 버리기 페널티에서 100% 보호됩니다!"
+    },
+    "zh": {
+      "name": "免错保险",
+      "attributeLabel": "知识",
+      "description": "即使答错，也能 100% 免受扣分惩罚以及赌场大亨的弃牌惩罚！"
+    },
+    "fr": {
+      "name": "Assurance Erreur",
+      "attributeLabel": "Connaissance",
+      "description": "En cas d'erreur, vous êtes protégé à 100% contre les pertes de points et la défausse du Magnat !"
+    },
+    "de": {
+      "name": "Fehler-Versicherung",
+      "attributeLabel": "Wissen",
+      "description": "Bei falscher Antwort bist du zu 100% vor Punktverlust und dem Abwurf des Tycoons geschützt!"
+    },
+    "tr": {
+      "name": "Hata Sigortası",
+      "attributeLabel": "Bilgi",
+      "description": "Yanlış yaparsan puan kaybından ve Kumarhane Patronunun kart attırmasından %100 korunursun!"
+    },
+    "ar": {
+      "name": "تأمين الأخطاء",
+      "attributeLabel": "معرفة",
+      "description": "إذا أخطأت، فأنت محمي بنسبة 100% من خسارة النقاط وإسقاط البطاقات من قطب الكازينو!"
+    }
+  },
+  "quick_bonus": {
+    "pt": {
+      "name": "Dedo Mais Rápido",
+      "attributeLabel": "Conhecimento",
+      "description": "Garante +75 pontos extras fixos se você acertar a pergunta desta rodada!"
+    },
+    "en": {
+      "name": "Speedy Reflexes",
+      "attributeLabel": "Knowledge",
+      "description": "Grants +75 guaranteed bonus points if you answer this round's question correctly!"
+    },
+    "es": {
+      "name": "Reflejos Rápidos",
+      "attributeLabel": "Conocimiento",
+      "description": "¡Garantiza +75 puntos extra fijos si aciertas la pregunta de esta ronda!"
+    },
+    "ru": {
+      "name": "Быстрый клик",
+      "attributeLabel": "Знания",
+      "description": "Дает фиксированные +75 бонусных очков при верном ответе на вопрос раунда!"
+    },
+    "ja": {
+      "name": "電光石火",
+      "attributeLabel": "知識",
+      "description": "このラウンドで正解すると、確定でボーナス+75ポイントを獲得！"
+    },
+    "ko": {
+      "name": "빛의 반사신경",
+      "attributeLabel": "지식",
+      "description": "이번 라운드에서 정답을 맞히면 추가 보너스 +75점을 확정 지급합니다!"
+    },
+    "zh": {
+      "name": "神速奖励",
+      "attributeLabel": "知识",
+      "description": "在本轮只要答对题目，立即保底获得额外 +75 奖励积分！"
+    },
+    "fr": {
+      "name": "Réflexe Éclair",
+      "attributeLabel": "Connaissance",
+      "description": "Accorde +75 points bonus garantis si vous trouvez la bonne réponse ce tour-ci !"
+    },
+    "de": {
+      "name": "Schnellster Finger",
+      "attributeLabel": "Wissen",
+      "description": "Sichert dir garantierte +75 Bonuspunkte, wenn du in dieser Runde richtig antwortest!"
+    },
+    "tr": {
+      "name": "En Hızlı Parmak",
+      "attributeLabel": "Bilgi",
+      "description": "Bu turda soruyu doğru bilirsen fazladan +75 sabit puan kazanırsın!"
+    },
+    "ar": {
+      "name": "الإصبع الأسرع",
+      "attributeLabel": "معرفة",
+      "description": "يمنحك +75 نقطة إضافية مضمونة إذا أجبت بشكل صحيح في هذه الجولة!"
+    }
+  },
+  "nerd_peek": {
+    "pt": {
+      "name": "Cola do Nerd",
+      "attributeLabel": "Conhecimento",
+      "description": "Mostra em tempo real a porcentagem anônima do que a sala já votou nesta pergunta!"
+    },
+    "en": {
+      "name": "Nerd's Peek",
+      "attributeLabel": "Knowledge",
+      "description": "Shows in real time the anonymous percentage of what the room has already voted on this question!"
+    },
+    "es": {
+      "name": "Chivatazo del Empollón",
+      "attributeLabel": "Conocimiento",
+      "description": "¡Muestra en tiempo real el porcentaje anónimo de lo que ya ha votado la sala!"
+    },
+    "ru": {
+      "name": "Шпаргалка ботаника",
+      "attributeLabel": "Знания",
+      "description": "В реальном времени показывает анонимную статистику уже отданных голосов в комнате!"
+    },
+    "ja": {
+      "name": "ガリ勉のカンニング",
+      "attributeLabel": "知識",
+      "description": "この問題でルームのみんながすでに投票した割合を匿名でリアルタイム表示！"
+    },
+    "ko": {
+      "name": "모범생 커닝",
+      "attributeLabel": "지식",
+      "description": "이 문제에서 방 안의 다른 사람들이 이미 투표한 비율을 익명으로 실시간 표시합니다!"
+    },
+    "zh": {
+      "name": "学霸偷窥",
+      "attributeLabel": "知识",
+      "description": "实时匿名显示当前房间内其他玩家各选项的已投票百分比！"
+    },
+    "fr": {
+      "name": "Copie du Premier de Classe",
+      "attributeLabel": "Connaissance",
+      "description": "Affiche en temps réel le pourcentage anonyme des votes déjà envoyés dans la salle !"
+    },
+    "de": {
+      "name": "Streber-Spickzettel",
+      "attributeLabel": "Wissen",
+      "description": "Zeigt in Echtzeit anonym die bisherigen Abstimmungsprozente des Raums!"
+    },
+    "tr": {
+      "name": "İnek Öğrenci Kopyası",
+      "attributeLabel": "Bilgi",
+      "description": "Odadakilerin bu soruda o ana kadar verdiği oyların anonim yüzdesini canlı gösterir!"
+    },
+    "ar": {
+      "name": "غش الطالب المتفوق",
+      "attributeLabel": "معرفة",
+      "description": "يعرض في الوقت الفعلي النسبة المئوية المجهولة لتصويت الغرفة على هذا السؤال!"
+    }
+  },
+  "extra_time": {
+    "pt": {
+      "name": "Tempo Extra",
+      "attributeLabel": "Conhecimento",
+      "description": "Adiciona +8 segundos extras ao seu cronômetro nesta pergunta!"
+    },
+    "en": {
+      "name": "Extra Time",
+      "attributeLabel": "Knowledge",
+      "description": "Adds +8 extra seconds to your timer for this question!"
+    },
+    "es": {
+      "name": "Tiempo Extra",
+      "attributeLabel": "Conocimiento",
+      "description": "¡Añade +8 segundos extra a tu cronómetro en esta pregunta!"
+    },
+    "ru": {
+      "name": "Дополнительное время",
+      "attributeLabel": "Знания",
+      "description": "Добавляет +8 лишних секунд на ваш таймер в этом вопросе!"
+    },
+    "ja": {
+      "name": "延長タイム",
+      "attributeLabel": "知識",
+      "description": "この問題の自分のタイマーに+8秒の猶予を追加する！"
+    },
+    "ko": {
+      "name": "추가 시간",
+      "attributeLabel": "지식",
+      "description": "이번 문제에서 내 타이머에 +8초의 여유 시간을 추가합니다!"
+    },
+    "zh": {
+      "name": "加时卡",
+      "attributeLabel": "知识",
+      "description": "为你在本题的计时器额外增加 +8 秒作答时间！"
+    },
+    "fr": {
+      "name": "Temps Supplémentaire",
+      "attributeLabel": "Connaissance",
+      "description": "Ajoute +8 secondes bonus à votre chronomètre pour cette question !"
+    },
+    "de": {
+      "name": "Verlängerung",
+      "attributeLabel": "Wissen",
+      "description": "Fügt deinem Timer bei dieser Frage +8 zusätzliche Sekunden hinzu!"
+    },
+    "tr": {
+      "name": "Ekstra Süre",
+      "attributeLabel": "Bilgi",
+      "description": "Bu soruda kendi sayacına +8 saniye ekler!"
+    },
+    "ar": {
+      "name": "وقت إضافي",
+      "attributeLabel": "معرفة",
+      "description": "يضيف +8 ثوانٍ إضافية إلى مؤقتك في هذا السؤال!"
+    }
+  },
+  "second_chance": {
+    "pt": {
+      "name": "Segunda Chance",
+      "attributeLabel": "Conhecimento",
+      "description": "Se você clicar numa opção errada, ela apaga com \"ops!\" e libera mais 1 tentativa!"
+    },
+    "en": {
+      "name": "Second Chance",
+      "attributeLabel": "Knowledge",
+      "description": "If you tap a wrong option, it vanishes with an \"oops!\" and gives you 1 more try!"
+    },
+    "es": {
+      "name": "Segunda Oportunidad",
+      "attributeLabel": "Conocimiento",
+      "description": "¡Si pulsas una opción errónea, se borra con un \"¡ups!\" y te da 1 intento más!"
+    },
+    "ru": {
+      "name": "Второй шанс",
+      "attributeLabel": "Знания",
+      "description": "Если нажмете неверный ответ, он исчезнет со словами «ой!» и даст еще 1 попытку!"
+    },
+    "ja": {
+      "name": "セカンドチャンス",
+      "attributeLabel": "知識",
+      "description": "不正解を選んでも「おっと！」と消えて、もう1回だけ選び直せる！"
+    },
+    "ko": {
+      "name": "세컨드 찬스",
+      "attributeLabel": "지식",
+      "description": "오답을 누르면 \"앗!\" 하며 지워지고 1번 더 고를 수 있는 기회를 줍니다!"
+    },
+    "zh": {
+      "name": "第二次机会",
+      "attributeLabel": "知识",
+      "description": "如果你点错了选项，它会提示“哎呀！”并消失，让你再选一次！"
+    },
+    "fr": {
+      "name": "Seconde Chance",
+      "attributeLabel": "Connaissance",
+      "description": "Si vous cliquez sur une mauvaise réponse, elle s'efface avec « oups ! » et offre 1 autre essai !"
+    },
+    "de": {
+      "name": "Zweite Chance",
+      "attributeLabel": "Wissen",
+      "description": "Tippst du falsch, verschwindet die Option mit „Ups!“ und du hast 1 weiteren Versuch!"
+    },
+    "tr": {
+      "name": "İkinci Şans",
+      "attributeLabel": "Bilgi",
+      "description": "Yanlış şıkka basarsan \"ups!\" diyerek silinir ve 1 hak daha verir!"
+    },
+    "ar": {
+      "name": "فرصة ثانية",
+      "attributeLabel": "معرفة",
+      "description": "إذا نقرت على خيار خاطئ، يختفي بعبارة \"عفواً!\" ويمنحك محاولة أخرى!"
+    }
+  },
+  "xray_scan": {
+    "pt": {
+      "name": "Raio-X",
+      "attributeLabel": "Conhecimento",
+      "description": "Revela e apaga 1 alternativa errada na hora em que a pergunta abrir!"
+    },
+    "en": {
+      "name": "X-Ray Scan",
+      "attributeLabel": "Knowledge",
+      "description": "Reveals and erases 1 wrong answer the moment the question opens!"
+    },
+    "es": {
+      "name": "Rayos X",
+      "attributeLabel": "Conocimiento",
+      "description": "¡Revela y borra 1 opción incorrecta en cuanto se abre la pregunta!"
+    },
+    "ru": {
+      "name": "Рентген",
+      "attributeLabel": "Знания",
+      "description": "Выявляет и убирает 1 неверный вариант, как только откроется вопрос!"
+    },
+    "ja": {
+      "name": "X線スキャン",
+      "attributeLabel": "知識",
+      "description": "問題が開いた瞬間に不正解の選択肢を1つ見抜いて消去する！"
+    },
+    "ko": {
+      "name": "엑스레이 스캔",
+      "attributeLabel": "지식",
+      "description": "문제가 열리자마자 오답 1개를 즉시 찾아내 지워줍니다!"
+    },
+    "zh": {
+      "name": "X光透视",
+      "attributeLabel": "知识",
+      "description": "题目一开启立即透视并消除1个错误选项！"
+    },
+    "fr": {
+      "name": "Rayons X",
+      "attributeLabel": "Connaissance",
+      "description": "Révèle et efface 1 mauvaise réponse dès l'ouverture de la question !"
+    },
+    "de": {
+      "name": "Röntgenblick",
+      "attributeLabel": "Wissen",
+      "description": "Enttarnt und löscht sofort 1 falsche Antwort, sobald die Frage erscheint!"
+    },
+    "tr": {
+      "name": "Röntgen Taraması",
+      "attributeLabel": "Bilgi",
+      "description": "Soru açıldığı anda yanlış 1 şıkkı tespit edip siler!"
+    },
+    "ar": {
+      "name": "أشعة إكس",
+      "attributeLabel": "معرفة",
+      "description": "يكشف ويحذف خياراً خاطئاً واحداً فور ظهور السؤال!"
+    }
+  },
+  "high_roller": {
+    "pt": {
+      "name": "Aposta Alta",
+      "attributeLabel": "Conhecimento",
+      "description": "Se acertar em menos de 4 segundos no servidor, explode +150 PTS extras!"
+    },
+    "en": {
+      "name": "High Roller",
+      "attributeLabel": "Knowledge",
+      "description": "If you answer correctly in under 4 seconds server-side, it bursts +150 extra PTS!"
+    },
+    "es": {
+      "name": "Apuesta Fuerte",
+      "attributeLabel": "Conocimiento",
+      "description": "¡Si aciertas en menos de 4 segundos en el servidor, explota +150 PTS extra!"
+    },
+    "ru": {
+      "name": "Крупная ставка",
+      "attributeLabel": "Знания",
+      "description": "Если ответите верно быстрее 4 секунд по серверу, получите взрывные +150 очков!"
+    },
+    "ja": {
+      "name": "ハイローラー",
+      "attributeLabel": "知識",
+      "description": "サーバー計測4秒未満で正解すると、追加で+150 PTSが炸裂！"
+    },
+    "ko": {
+      "name": "하이 롤러",
+      "attributeLabel": "지식",
+      "description": "서버 기준 4초 미만으로 정답을 맞히면 보너스 +150 PTS가 폭발합니다!"
+    },
+    "zh": {
+      "name": "豪赌一把",
+      "attributeLabel": "知识",
+      "description": "若在服务端判定4秒内答对，立即爆出额外 +150 PTS！"
+    },
+    "fr": {
+      "name": "Gros Parieur",
+      "attributeLabel": "Connaissance",
+      "description": "Si vous répondez juste en moins de 4 secondes côté serveur, +150 PTS bonus explosent !"
+    },
+    "de": {
+      "name": "High Roller",
+      "attributeLabel": "Wissen",
+      "description": "Antwortest du laut Server in unter 4 Sekunden richtig, gibt es +150 Extra-PTS!"
+    },
+    "tr": {
+      "name": "Büyük Oyna",
+      "attributeLabel": "Bilgi",
+      "description": "Sunucu süresine göre 4 saniyenin altında doğru bilirsen +150 ekstra PTS patlar!"
+    },
+    "ar": {
+      "name": "المراهن الكبير",
+      "attributeLabel": "معرفة",
+      "description": "إذا أجبت بشكل صحيح في أقل من 4 ثوانٍ على الخادم، تنفجر +150 نقطة إضافية!"
+    }
+  },
+  "host_whisper": {
+    "pt": {
+      "name": "Sopro do Apresentador",
+      "attributeLabel": "Conhecimento",
+      "description": "Exibe no topo uma pista secreta calculada (inicial/final e tamanho) da resposta certa!"
+    },
+    "en": {
+      "name": "Host's Whisper",
+      "attributeLabel": "Knowledge",
+      "description": "Displays a secret computed clue at the top (first/last character and length) of the right answer!"
+    },
+    "es": {
+      "name": "Soplo del Presentador",
+      "attributeLabel": "Conocimiento",
+      "description": "¡Muestra arriba una pista secreta calculada (inicial/final y longitud) de la respuesta correcta!"
+    },
+    "ru": {
+      "name": "Подсказка ведущего",
+      "attributeLabel": "Знания",
+      "description": "Показывает вверху секретную подсказку (первая/последняя буква и длина) верного ответа!"
+    },
+    "ja": {
+      "name": "司会者のささやき",
+      "attributeLabel": "知識",
+      "description": "画面上部に正解の秘密のヒント（最初・最後の文字と文字数）をこっそり表示！"
+    },
+    "ko": {
+      "name": "진행자의 귓속말",
+      "attributeLabel": "지식",
+      "description": "화면 상단에 정답의 비밀 힌트(첫/끝 글자와 길이)를 슬쩍 띄워줍니다!"
+    },
+    "zh": {
+      "name": "主持人的耳语",
+      "attributeLabel": "知识",
+      "description": "在屏幕顶部展示正确答案的秘密线索（首尾字符及长度）！"
+    },
+    "fr": {
+      "name": "Souffle du Présentateur",
+      "attributeLabel": "Connaissance",
+      "description": "Affiche en haut un indice secret calculé (initiale/finale et longueur) de la bonne réponse !"
+    },
+    "de": {
+      "name": "Flüstern des Moderators",
+      "attributeLabel": "Wissen",
+      "description": "Zeigt oben einen geheimen Hinweis (Anfangs-/Endzeichen und Länge) der richtigen Antwort!"
+    },
+    "tr": {
+      "name": "Sunucunun Fısıltısı",
+      "attributeLabel": "Bilgi",
+      "description": "Üstte doğru cevabın gizli ipucunu (ilk/son harf ve uzunluk) gösterir!"
+    },
+    "ar": {
+      "name": "همسة المذيع",
+      "attributeLabel": "معرفة",
+      "description": "يعرض في الأعلى تلميحاً سرياً محسوباً (الحرف الأول/الأخير والطول) للإجابة الصحيحة!"
+    }
+  },
+  "hot_streak": {
+    "pt": {
+      "name": "Combo Quente",
+      "attributeLabel": "Conhecimento",
+      "description": "Se você acertou a rodada anterior, multiplica seus pontos desta rodada em 1,5x (1,25x no Chefe)!"
+    },
+    "en": {
+      "name": "Hot Streak",
+      "attributeLabel": "Knowledge",
+      "description": "If you answered the previous round correctly, multiplies your points this round by 1.5x (1.25x vs Boss)!"
+    },
+    "es": {
+      "name": "Racha Ardiente",
+      "attributeLabel": "Conocimiento",
+      "description": "¡Si acertaste la ronda anterior, multiplica tus puntos de esta ronda por 1,5x (1,25x en Jefe)!"
+    },
+    "ru": {
+      "name": "Горячая серия",
+      "attributeLabel": "Знания",
+      "description": "Если вы верно ответили в прошлом раунде, умножает очки этого раунда на 1,5x (1,25x на Боссе)!"
+    },
+    "ja": {
+      "name": "ホットコンボ",
+      "attributeLabel": "知識",
+      "description": "前のラウンドに正解していれば、このラウンドの獲得ポイントが1.5倍（ボス戦は1.25倍）！"
+    },
+    "ko": {
+      "name": "열정의 콤보",
+      "attributeLabel": "지식",
+      "description": "이전 라운드에서 정답을 맞혔다면 이번 라운드 점수가 1.5배(보스전은 1.25배)가 됩니다!"
+    },
+    "zh": {
+      "name": "连击狂热",
+      "attributeLabel": "知识",
+      "description": "若上一轮答对，本轮积分乘以 1.5 倍（Boss 战为 1.25 倍）！"
+    },
+    "fr": {
+      "name": "Série Brûlante",
+      "attributeLabel": "Connaissance",
+      "description": "Si vous avez réussi la manche précédente, multiplie vos points ce tour-ci par 1,5x (1,25x sur Boss) !"
+    },
+    "de": {
+      "name": "Heiße Serie",
+      "attributeLabel": "Wissen",
+      "description": "Hast du die Vorrunde richtig gehabt, werden deine Punkte diese Runde mit 1,5x (1,25x beim Boss) multipliziert!"
+    },
+    "tr": {
+      "name": "Ateşli Seri",
+      "attributeLabel": "Bilgi",
+      "description": "Önceki turu doğru bildiysen bu turdaki puanların 1,5x (Patron turunda 1,25x) ile çarpılır!"
+    },
+    "ar": {
+      "name": "سلسلة مشتعلة",
+      "attributeLabel": "معرفة",
+      "description": "إذا أجبت بشكل صحيح في الجولة السابقة، تضرب نقاطك هذه الجولة في 1.5x (و1.25x ضد الزعيم)!"
+    }
+  },
+  "merchant_coupon": {
+    "pt": {
+      "name": "Vale-Desconto",
+      "attributeLabel": "Conhecimento",
+      "description": "Corta em 50% todos os preços da sua próxima visita (ou visita atual) ao Mercador!"
+    },
+    "en": {
+      "name": "Discount Coupon",
+      "attributeLabel": "Knowledge",
+      "description": "Cuts all prices in half during your next (or current) visit to the Merchant!"
+    },
+    "es": {
+      "name": "Vale de Descuento",
+      "attributeLabel": "Conocimiento",
+      "description": "¡Reduce a la mitad todos los precios en tu próxima visita (o visita actual) al Mercader!"
+    },
+    "ru": {
+      "name": "Скидочный купон",
+      "attributeLabel": "Знания",
+      "description": "Снижает все цены на 50% при следующем (или текущем) визите к Торговцу!"
+    },
+    "ja": {
+      "name": "割引クーポン",
+      "attributeLabel": "知識",
+      "description": "次回（または開催中）の闇商人ショップの全商品価格を50%オフにする！"
+    },
+    "ko": {
+      "name": "할인 쿠폰",
+      "attributeLabel": "지식",
+      "description": "다음(또는 현재) 상인 방문 시 모든 상품 가격을 50% 깎아줍니다!"
+    },
+    "zh": {
+      "name": "五折优惠券",
+      "attributeLabel": "知识",
+      "description": "在下一次（或当前）商人商店中将所有商品价格砍半！"
+    },
+    "fr": {
+      "name": "Bon de Réduction",
+      "attributeLabel": "Connaissance",
+      "description": "Réduit de 50% tous les prix de votre prochaine visite (ou visite en cours) chez le Marchand !"
+    },
+    "de": {
+      "name": "Rabattgutschein",
+      "attributeLabel": "Wissen",
+      "description": "Halbiert alle Preise bei deinem nächsten (oder aktuellen) Besuch beim Händler!"
+    },
+    "tr": {
+      "name": "İndirim Kuponu",
+      "attributeLabel": "Bilgi",
+      "description": "Bir sonraki (veya mevcut) Tüccar ziyaretindeki tüm fiyatları %50 düşürür!"
+    },
+    "ar": {
+      "name": "قسيمة خصم",
+      "attributeLabel": "معرفة",
+      "description": "يخفض جميع الأسعار بنسبة 50% في زيارتك القادمة (أو الحالية) للتاجر!"
+    }
+  },
+  "teflon_shield": {
+    "pt": {
+      "name": "Escudo de Teflon",
+      "attributeLabel": "Defesa",
+      "description": "Bloqueia a próxima sabotagem direcionada a você nesta rodada!"
+    },
+    "en": {
+      "name": "Teflon Shield",
+      "attributeLabel": "Defense",
+      "description": "Blocks the next sabotage aimed at you during this round!"
+    },
+    "es": {
+      "name": "Escudo de Teflón",
+      "attributeLabel": "Defensa",
+      "description": "¡Bloquea el próximo sabotaje dirigido contra ti en esta ronda!"
+    },
+    "ru": {
+      "name": "Тефлоновый щит",
+      "attributeLabel": "Защита",
+      "description": "Блокирует следующую направленную на вас диверсию в этом раунде!"
+    },
+    "ja": {
+      "name": "テフロンシールド",
+      "attributeLabel": "防御",
+      "description": "このラウンド中、次に自分へ飛んでくる妨害をブロックする！"
+    },
+    "ko": {
+      "name": "테플론 방패",
+      "attributeLabel": "방어",
+      "description": "이번 라운드에 자신을 겨냥한 다음 방해 공작을 막아냅니다!"
+    },
+    "zh": {
+      "name": "特氟龙护盾",
+      "attributeLabel": "防御",
+      "description": "本轮抵挡下一次专门针对你的恶意干扰！"
+    },
+    "fr": {
+      "name": "Bouclier Téflon",
+      "attributeLabel": "Défense",
+      "description": "Bloque le prochain sabotage dirigé contre vous pendant cette manche !"
+    },
+    "de": {
+      "name": "Teflonschild",
+      "attributeLabel": "Verteidigung",
+      "description": "Blockt die nächste gegen dich gerichtete Sabotage in dieser Runde!"
+    },
+    "tr": {
+      "name": "Teflon Kalkan",
+      "attributeLabel": "Savunma",
+      "description": "Bu turda sana yöneltilen bir sonraki sabotajı engeller!"
+    },
+    "ar": {
+      "name": "درع التيفلون",
+      "attributeLabel": "دفاع",
+      "description": "يصد المكيدة القادمة الموجهة ضدك في هذه الجولة!"
+    }
+  },
+  "magic_mirror": {
+    "pt": {
+      "name": "Espelho Mágico",
+      "attributeLabel": "Defesa",
+      "description": "Reflete a primeira sabotagem recebida nesta rodada DE VOLTA para quem atacou!"
+    },
+    "en": {
+      "name": "Magic Mirror",
+      "attributeLabel": "Defense",
+      "description": "Reflects the first sabotage received this round BACK at the attacker!"
+    },
+    "es": {
+      "name": "Espejo Mágico",
+      "attributeLabel": "Defensa",
+      "description": "¡Devuelve el primer sabotaje recibido en esta ronda DIRECTO al atacante!"
+    },
+    "ru": {
+      "name": "Магическое зеркало",
+      "attributeLabel": "Защита",
+      "description": "Отражает первую направленную против вас диверсию ОБРАТНО на обидчика!"
+    },
+    "ja": {
+      "name": "魔法の鏡",
+      "attributeLabel": "防御",
+      "description": "このラウンドで受けた最初の妨害攻撃を、そのまま相手に跳ね返す！"
+    },
+    "ko": {
+      "name": "마법의 거울",
+      "attributeLabel": "방어",
+      "description": "이번 라운드에 처음으로 받은 방해 효과를 공격자에게 그대로 반사합니다!"
+    },
+    "zh": {
+      "name": "魔镜反弹",
+      "attributeLabel": "防御",
+      "description": "将本轮受到的第一次恶意干扰原封不动反弹给攻击者！"
+    },
+    "fr": {
+      "name": "Miroir Magique",
+      "attributeLabel": "Défense",
+      "description": "Renvoie le premier sabotage reçu lors de cette manche DIRECTEMENT sur son auteur !"
+    },
+    "de": {
+      "name": "Magischer Spiegel",
+      "attributeLabel": "Verteidigung",
+      "description": "Reflektiert die erste Sabotage dieser Runde ZURÜCK auf den Angreifer!"
+    },
+    "tr": {
+      "name": "Sihirli Ayna",
+      "attributeLabel": "Savunma",
+      "description": "Bu turda sana yapılan ilk sabotajı saldırgana GERİ yansıtır!"
+    },
+    "ar": {
+      "name": "المرآة السحرية",
+      "attributeLabel": "دفاع",
+      "description": "تعكس أول مكيدة تتلقاها في هذه الجولة وتوجهها إلى المهاجم مباشرة!"
+    }
+  },
+  "diplomatic_immunity": {
+    "pt": {
+      "name": "Imunidade Diplomática",
+      "attributeLabel": "Defesa",
+      "description": "Torna você imune a efeitos negativos de Caos Global e poderes globais de Chefe nesta rodada!"
+    },
+    "en": {
+      "name": "Diplomatic Immunity",
+      "attributeLabel": "Defense",
+      "description": "Makes you immune to negative Global Chaos effects and global Boss powers during this round!"
+    },
+    "es": {
+      "name": "Inmunidad Diplomática",
+      "attributeLabel": "Defensa",
+      "description": "¡Te hace inmune a efectos negativos de Caos Global y poderes globales de Jefe en esta ronda!"
+    },
+    "ru": {
+      "name": "Дипломатический иммунитет",
+      "attributeLabel": "Защита",
+      "description": "Защищает вас от негативных эффектов Глобального хаоса и глобальных сил Босса в этом раунде!"
+    },
+    "ja": {
+      "name": "外交特権",
+      "attributeLabel": "防御",
+      "description": "このラウンド中、全体カオスとボスの全体デバフ効果を完全に無効化する！"
+    },
+    "ko": {
+      "name": "외교적 면책특권",
+      "attributeLabel": "방어",
+      "description": "이번 라운드 동안 글로벌 카오스와 보스의 광역 부정 효과에 면역이 됩니다!"
+    },
+    "zh": {
+      "name": "外交豁免权",
+      "attributeLabel": "防御",
+      "description": "使你在本轮完全免疫全场混乱的负面效果以及 Boss 的全局技能！"
+    },
+    "fr": {
+      "name": "Immunité Diplomatique",
+      "attributeLabel": "Défense",
+      "description": "Vous immunise contre les effets négatifs du Chaos Global et les pouvoirs globaux de Boss ce tour-ci !"
+    },
+    "de": {
+      "name": "Diplomatische Immunität",
+      "attributeLabel": "Verteidigung",
+      "description": "Macht dich diese Runde immun gegen negative Effekte des Globalen Chaos und globale Boss-Kräfte!"
+    },
+    "tr": {
+      "name": "Diplomatik Dokunulmazlık",
+      "attributeLabel": "Savunma",
+      "description": "Bu turda seni Küresel Kaos etkilerine ve Patronun genel güçlerine karşı bağışık kılar!"
+    },
+    "ar": {
+      "name": "الحصانة الدبلوماسية",
+      "attributeLabel": "دفاع",
+      "description": "تمنحك حصانة ضد التأثيرات السلبية للفوضى العامة وقوى الزعيم الجماعية في هذه الجولة!"
+    }
+  },
+  "clean_wipe": {
+    "pt": {
+      "name": "Pano de Microfibra",
+      "attributeLabel": "Defesa",
+      "description": "Limpa na hora todos os debuffs visuais, táteis e de idioma da sua tela (inclusive Chefes)!"
+    },
+    "en": {
+      "name": "Microfiber Cloth",
+      "attributeLabel": "Defense",
+      "description": "Instantly wipes away all visual, tactile, and language debuffs from your screen (even Bosses)!"
+    },
+    "es": {
+      "name": "Paño de Microfibra",
+      "attributeLabel": "Defensa",
+      "description": "¡Limpia al instante todos los debuffs visuales, táctiles y de idioma de tu pantalla (incluso Jefes)!"
+    },
+    "ru": {
+      "name": "Тряпочка из микрофибры",
+      "attributeLabel": "Защита",
+      "description": "Мгновенно стирает с экрана все визуальные, тактильные и языковые дебаффы (даже от Боссов)!"
+    },
+    "ja": {
+      "name": "マイクロファイバークロス",
+      "attributeLabel": "防御",
+      "description": "画面の視覚・操作・翻訳デバフを（ボス効果も含めて）一瞬で拭き取る！"
+    },
+    "ko": {
+      "name": "초극세사 융",
+      "attributeLabel": "방어",
+      "description": "보스 효과를 포함한 화면의 모든 시각·조작·언어 디버프를 즉시 닦아냅니다!"
+    },
+    "zh": {
+      "name": "超细纤维擦布",
+      "attributeLabel": "防御",
+      "description": "立即清除屏幕上的所有视觉、触控和语言负面效果（包括 Boss 效果）！"
+    },
+    "fr": {
+      "name": "Chiffon Microfibre",
+      "attributeLabel": "Défense",
+      "description": "Efface instantanément tous les malus visuels, tactiles et de langue de votre écran (même les Boss) !"
+    },
+    "de": {
+      "name": "Mikrofasertuch",
+      "attributeLabel": "Verteidigung",
+      "description": "Wischt sofort alle visuellen, taktilen und sprachlichen Debuffs vom Bildschirm (auch von Bossen)!"
+    },
+    "tr": {
+      "name": "Mikrofiber Bez",
+      "attributeLabel": "Savunma",
+      "description": "Ekranındaki tüm görsel, dokunsal ve dil engellerini (Patronlar dahil) anında siler!"
+    },
+    "ar": {
+      "name": "منديل المايكروفايبر",
+      "attributeLabel": "دفاع",
+      "description": "يمسح فوراً جميع المؤثرات البصرية واللمسية واللغوية الضارة عن شاشتك (حتى الزعماء)!"
+    }
+  },
+  "lightning_rod": {
+    "pt": {
+      "name": "Para-Raios",
+      "attributeLabel": "Defesa",
+      "description": "Absorve a próxima sabotagem recebida (ou Fúria de Zeus) e gera +60 PTS pra você!"
+    },
+    "en": {
+      "name": "Lightning Rod",
+      "attributeLabel": "Defense",
+      "description": "Absorbs the next sabotage received (or Fury of Zeus) and generates +60 PTS for you!"
+    },
+    "es": {
+      "name": "Pararrayos",
+      "attributeLabel": "Defensa",
+      "description": "¡Absorbe el próximo sabotaje recibido (o Furia de Zeus) y te da +60 PTS!"
+    },
+    "ru": {
+      "name": "Громоотвод",
+      "attributeLabel": "Защита",
+      "description": "Поглощает следующую диверсию (или Гнев Зевса) и приносит вам +60 очков!"
+    },
+    "ja": {
+      "name": "避雷針",
+      "attributeLabel": "防御",
+      "description": "次に受ける妨害（またはゼウスの怒り）を吸収し、自分に+60 PTSをもたらす！"
+    },
+    "ko": {
+      "name": "피뢰침",
+      "attributeLabel": "방어",
+      "description": "다음에 받는 방해 공작(또는 제우스의 분노)을 흡수해 +60 PTS를 얻습니다!"
+    },
+    "zh": {
+      "name": "避雷针",
+      "attributeLabel": "防御",
+      "description": "吸收下一次针对你的干扰（或宙斯之怒）并为你转化 +60 PTS！"
+    },
+    "fr": {
+      "name": "Paratonnerre",
+      "attributeLabel": "Défense",
+      "description": "Absorbe le prochain sabotage reçu (ou Fureur de Zeus) et vous rapporte +60 PTS !"
+    },
+    "de": {
+      "name": "Blitzableiter",
+      "attributeLabel": "Verteidigung",
+      "description": "Absorbiert die nächste Sabotage (oder Zorn des Zeus) und bringt dir +60 PTS ein!"
+    },
+    "tr": {
+      "name": "Paratoner",
+      "attributeLabel": "Savunma",
+      "description": "Gelen bir sonraki sabotajı (veya Zeus'un Öfkesini) emer ve sana +60 PTS kazandırır!"
+    },
+    "ar": {
+      "name": "مانعة الصواعق",
+      "attributeLabel": "دفاع",
+      "description": "يمتص المكيدة القادمة ضدك (أو غضب زيوس) ويمنحك +60 نقطة!"
+    }
+  },
+  "shady_lawyer": {
+    "pt": {
+      "name": "Advogado de Porta de Cadeia",
+      "attributeLabel": "Defesa",
+      "description": "Anula roubos e impostos contra você na rodada e ainda multa o ladrão em -50 PTS!"
+    },
+    "en": {
+      "name": "Shady Lawyer",
+      "attributeLabel": "Defense",
+      "description": "Nullifies steals and taxes against you this round and fines the thief -50 PTS!"
+    },
+    "es": {
+      "name": "Abogado Picapleitos",
+      "attributeLabel": "Defensa",
+      "description": "¡Anula robos e impuestos contra ti en la ronda y multa al ladrón con -50 PTS!"
+    },
+    "ru": {
+      "name": "Ушлый адвокат",
+      "attributeLabel": "Защита",
+      "description": "Аннулирует кражи и налоги против вас в этом раунде и штрафует вора на -50 очков!"
+    },
+    "ja": {
+      "name": "悪徳弁護士",
+      "attributeLabel": "防御",
+      "description": "このラウンドの自分への盗みと課税を無効化し、犯人に-50 PTSの罰金を科す！"
+    },
+    "ko": {
+      "name": "악덕 변호사",
+      "attributeLabel": "방어",
+      "description": "이번 라운드에 나에게 걸린 강탈과 세금을 무효화하고 범인에게 -50 PTS 벌금을 먹입니다!"
+    },
+    "zh": {
+      "name": "黑心律师",
+      "attributeLabel": "防御",
+      "description": "本轮使所有针对你的偷分和征税失效，并反罚袭击者 -50 PTS！"
+    },
+    "fr": {
+      "name": "Avocat Véreux",
+      "attributeLabel": "Défense",
+      "description": "Annule vols et taxes contre vous ce tour-ci et inflige -50 PTS d'amende au voleur !"
+    },
+    "de": {
+      "name": "Zwielichtiger Anwalt",
+      "attributeLabel": "Verteidigung",
+      "description": "Hebt Diebstähle und Steuern gegen dich diese Runde auf und straft den Dieb mit -50 PTS!"
+    },
+    "tr": {
+      "name": "Kurnaz Avukat",
+      "attributeLabel": "Savunma",
+      "description": "Bu turda sana karşı hırsızlık ve vergileri iptal eder, hırsıza -50 PTS ceza keser!"
+    },
+    "ar": {
+      "name": "المحامي الملتوي",
+      "attributeLabel": "دفاع",
+      "description": "يبطل السرقات والضرائب ضدك في هذه الجولة ويغرّم السارق -50 نقطة!"
+    }
+  },
+  "vip_bunker": {
+    "pt": {
+      "name": "Bunker VIP",
+      "attributeLabel": "Defesa",
+      "description": "Blindagem total contra todas as sabotagens diretas e roubos globais de placar (trava seus ataques single)."
+    },
+    "en": {
+      "name": "VIP Bunker",
+      "attributeLabel": "Defense",
+      "description": "Full armor against all direct sabotages and global score steals (locks your single-target attacks)."
+    },
+    "es": {
+      "name": "Búnker VIP",
+      "attributeLabel": "Defensa",
+      "description": "Blindaje total contra todos los sabotajes directos y robos globales de puntos (bloquea tus ataques individuales)."
+    },
+    "ru": {
+      "name": "VIP-бункер",
+      "attributeLabel": "Защита",
+      "description": "Полная броня от всех прямых диверсий и глобальных краж очков (блокирует ваши одиночные атаки)."
+    },
+    "ja": {
+      "name": "VIPバンカー",
+      "attributeLabel": "防御",
+      "description": "あらゆる単体妨害と全体ポイント奪取を完全防御（自身の単体攻撃も封印される）。"
+    },
+    "ko": {
+      "name": "VIP 벙커",
+      "attributeLabel": "방어",
+      "description": "모든 직접 방해와 광역 점수 강탈을 완벽 차단합니다(단일 공격 카드 사용 불가)."
+    },
+    "zh": {
+      "name": "VIP 避难所",
+      "attributeLabel": "防御",
+      "description": "全面免疫所有单体干扰与全局抢分效果（使用后本轮锁定你的单体攻击卡）。"
+    },
+    "fr": {
+      "name": "Bunker VIP",
+      "attributeLabel": "Défense",
+      "description": "Blindage total contre tout sabotage direct et vol global de score (bloque vos attaques ciblées)."
+    },
+    "de": {
+      "name": "VIP-Bunker",
+      "attributeLabel": "Verteidigung",
+      "description": "Volle Panzerung gegen alle direkten Sabotagen und globalen Punktediebstähle (sperrt eigene Einzelangriffe)."
+    },
+    "tr": {
+      "name": "VIP Sığınağı",
+      "attributeLabel": "Savunma",
+      "description": "Tüm doğrudan sabotajlara ve küresel puan hırsızlıklarına tam koruma (tekli saldırılarını kilitler)."
+    },
+    "ar": {
+      "name": "المخبأ الملكي VIP",
+      "attributeLabel": "دفاع",
+      "description": "تحصين كامل ضد جميع المكائد المباشرة وسرقات النقاط الجماعية (يقفل هجماتك الفردية)."
+    }
+  },
+  "decoy_card": {
+    "pt": {
+      "name": "Carta-Isca",
+      "attributeLabel": "Defesa",
+      "description": "Se tentarem trocar ou roubar sua mão, entrega só confete falso! Também bloqueia 1 ataque armada."
+    },
+    "en": {
+      "name": "Decoy Card",
+      "attributeLabel": "Defense",
+      "description": "If someone tries to swap or steal your hand, they only get fake confetti! Also blocks 1 attack when armed."
+    },
+    "es": {
+      "name": "Carta Señuelo",
+      "attributeLabel": "Defensa",
+      "description": "¡Si intentan cambiar o robar tu mano, entrega solo confeti falso! También bloquea 1 ataque si está armada."
+    },
+    "ru": {
+      "name": "Карта-приманка",
+      "attributeLabel": "Защита",
+      "description": "Если руку попытаются обменять или украсть, отдаст лишь фальшивое конфетти! Также блокирует 1 атаку."
+    },
+    "ja": {
+      "name": "デコイカード",
+      "attributeLabel": "防御",
+      "description": "手札の交換や強奪を受けると偽の紙吹雪だけを押し付ける！セット時は攻撃を1回防ぐ。"
+    },
+    "ko": {
+      "name": "미끼 카드",
+      "attributeLabel": "방어",
+      "description": "손패 교환이나 강탈을 당하면 가짜 색종이만 넘겨줍니다! 장착 시 공격 1회도 막습니다."
+    },
+    "zh": {
+      "name": "诱饵卡",
+      "attributeLabel": "防御",
+      "description": "若有人试图交换或偷走你的手牌，只会拿到假彩带！主动部署时也可格挡1次攻击。"
+    },
+    "fr": {
+      "name": "Carte Leurre",
+      "attributeLabel": "Défense",
+      "description": "Si on tente d'échanger ou voler votre main, ne livre que de faux confettis ! Bloque aussi 1 attaque armée."
+    },
+    "de": {
+      "name": "Köder-Karte",
+      "attributeLabel": "Verteidigung",
+      "description": "Bei Handtausch oder -diebstahl liefert sie nur falsches Konfetti! Blockt aktiviert auch 1 Angriff."
+    },
+    "tr": {
+      "name": "Yem Kart",
+      "attributeLabel": "Savunma",
+      "description": "Elini takas etmeye veya çalmaya çalışırlarsa sadece sahte konfeti verir! Kuruluyken 1 saldırıyı da engeller."
+    },
+    "ar": {
+      "name": "بطاقة الطُعم",
+      "attributeLabel": "دفاع",
+      "description": "إذا حاول أحد تبديل يدك أو سرقتها، يحصل على قصاصات ورق زائفة فقط! وتصد هجوماً واحداً عند تجهيزها."
+    }
+  },
+  "hand_lock": {
+    "pt": {
+      "name": "Selo Anti-Caos",
+      "attributeLabel": "Defesa",
+      "description": "Tranca sua mão contra Troca-Troca, Buraco Negro e descarte do Magnata!"
+    },
+    "en": {
+      "name": "Anti-Chaos Seal",
+      "attributeLabel": "Defense",
+      "description": "Locks your hand against Card Swap Carousel, Black Hole, and the Tycoon's discard!"
+    },
+    "es": {
+      "name": "Sello Anti-Caos",
+      "attributeLabel": "Defensa",
+      "description": "¡Bloquea tu mano contra Intercambio en Cadena, Agujero Negro y el descarte del Magnate!"
+    },
+    "ru": {
+      "name": "Печать Анти-Хаос",
+      "attributeLabel": "Защита",
+      "description": "Запирает вашу руку от Круговорота карт, Черной дыры и сброса Магнатом!"
+    },
+    "ja": {
+      "name": "アンチカオス封印",
+      "attributeLabel": "防御",
+      "description": "カードスワップ、ブラックホール、カジノ大富豪のカード破棄から手札を完全保護！"
+    },
+    "ko": {
+      "name": "혼돈 방지 봉인",
+      "attributeLabel": "방어",
+      "description": "카드 릴레이 교환, 블랙홀, 카지노 거물의 카드 버리기로부터 내 손패를 잠급니다!"
+    },
+    "zh": {
+      "name": "反混乱封印",
+      "attributeLabel": "防御",
+      "description": "彻底锁定你的手牌，抵御全员手牌互换、黑洞吞噬和赌场大亨的弃牌！"
+    },
+    "fr": {
+      "name": "Sceau Anti-Chaos",
+      "attributeLabel": "Défense",
+      "description": "Verrouille votre main contre Chassé-Croisé, Trou Noir et la défausse du Magnat !"
+    },
+    "de": {
+      "name": "Anti-Chaos-Siegel",
+      "attributeLabel": "Verteidigung",
+      "description": "Sichert deine Hand gegen Karten-Ringtausch, Schwarzes Loch und den Abwurf des Tycoons!"
+    },
+    "tr": {
+      "name": "Kaos Önleyici Mühür",
+      "attributeLabel": "Savunma",
+      "description": "Elini El Değişimi, Kara Delik ve Kumarhane Patronunun kart attırmasına karşı kilitler!"
+    },
+    "ar": {
+      "name": "ختم مكافحة الفوضى",
+      "attributeLabel": "دفاع",
+      "description": "يُؤمّن يدك ضد تبادل البطاقات الجماعي والثقب الأسود وإسقاط البطاقات من قطب الكازينو!"
+    }
+  },
+  "sudden_death": {
+    "pt": {
+      "name": "Morte Súbita",
+      "attributeLabel": "Caos Global",
+      "description": "CAOS NA SALA! Todo mundo que errar a próxima pergunta perde 150 pontos!"
+    },
+    "en": {
+      "name": "Sudden Death",
+      "attributeLabel": "Global Chaos",
+      "description": "CHAOS IN THE ROOM! Anyone who misses the next question loses 150 points!"
+    },
+    "es": {
+      "name": "Muerte Súbita",
+      "attributeLabel": "Caos Global",
+      "description": "¡CAOS EN LA SALA! ¡Cualquiera que falle la próxima pregunta pierde 150 puntos!"
+    },
+    "ru": {
+      "name": "Внезапная смерть",
+      "attributeLabel": "Глобальный хаос",
+      "description": "ХАОС В ЗАЛЕ! Каждый, кто ошибется в следующем вопросе, потеряет 150 очков!"
+    },
+    "ja": {
+      "name": "サドンデス",
+      "attributeLabel": "全体カオス",
+      "description": "ルーム全体が大パニック！次の問題を間違えたプレイヤー全員が150ポイント失点！"
+    },
+    "ko": {
+      "name": "서든 데스",
+      "attributeLabel": "글로벌 카오스",
+      "description": "모두에게 혼돈을! 다음 문제를 틀리는 모든 플레이어는 150점을 감점당합니다!"
+    },
+    "zh": {
+      "name": "猝死狂欢",
+      "attributeLabel": "全场混乱",
+      "description": "全场混乱时刻！下一题凡是答错的玩家一律扣除 150 积分！"
+    },
+    "fr": {
+      "name": "Mort Subite",
+      "attributeLabel": "Chaos Global",
+      "description": "CHAOS GÉNÉRAL ! Quiconque rate la prochaine question perd 150 points !"
+    },
+    "de": {
+      "name": "Plötzlicher Tod",
+      "attributeLabel": "Globales Chaos",
+      "description": "CHAOS IM RAUM! Jeder, der die nächste Frage falsch beantwortet, verliert 150 Punkte!"
+    },
+    "tr": {
+      "name": "Ani Ölüm",
+      "attributeLabel": "Küresel Kaos",
+      "description": "ODADA KAOS! Sonraki soruyu yanlış cevaplayan herkes 150 puan kaybeder!"
+    },
+    "ar": {
+      "name": "الموت المفاجئ",
+      "attributeLabel": "فوضى عامة",
+      "description": "فوضى في الغرفة! كل من يخطئ في السؤال التالي يخسر 150 نقطة فوراً!"
+    }
+  },
+  "robin_hood": {
+    "pt": {
+      "name": "Robin Hood",
+      "attributeLabel": "Caos Global",
+      "description": "Tira 100 pontos do 1º colocado e entrega diretamente para o último colocado da sala!"
+    },
+    "en": {
+      "name": "Robin Hood",
+      "attributeLabel": "Global Chaos",
+      "description": "Steals 100 points from 1st place and gives them straight to the player in last place!"
+    },
+    "es": {
+      "name": "Robin Hood",
+      "attributeLabel": "Caos Global",
+      "description": "¡Quita 100 puntos al líder del ranking y se los regala directamente al último puesto!"
+    },
+    "ru": {
+      "name": "Робин Гуд",
+      "attributeLabel": "Глобальный хаос",
+      "description": "Забирает 100 очков у лидера комнаты и отдает их игроку на последнем месте!"
+    },
+    "ja": {
+      "name": "ロビン・フッド",
+      "attributeLabel": "全体カオス",
+      "description": "1位のプレイヤーから100ポイントを没収し、最下位のプレイヤーにプレゼント！"
+    },
+    "ko": {
+      "name": "로빈 후드",
+      "attributeLabel": "글로벌 카오스",
+      "description": "1위 플레이어의 100점을 빼앗아 꼴찌 플레이어에게 전달합니다!"
+    },
+    "zh": {
+      "name": "罗宾汉",
+      "attributeLabel": "全场混乱",
+      "description": "劫富济贫！从第一名扣除100分，并直接赠送给房间垫底的玩家！"
+    },
+    "fr": {
+      "name": "Robin des Bois",
+      "attributeLabel": "Chaos Global",
+      "description": "Prend 100 points au premier du classement pour les offrir directement au dernier !"
+    },
+    "de": {
+      "name": "Robin Hood",
+      "attributeLabel": "Globales Chaos",
+      "description": "Nimmt dem Erstplatzierten 100 Punkte ab und schenkt sie dem Letztplatzierten!"
+    },
+    "tr": {
+      "name": "Robin Hood",
+      "attributeLabel": "Küresel Kaos",
+      "description": "Liderden 100 puan alıp doğrudan odadaki sonuncu oyuncuya hediye eder!"
+    },
+    "ar": {
+      "name": "روبن هود",
+      "attributeLabel": "فوضى عامة",
+      "description": "يسلب 100 نقطة من صاحب المركز الأول ويمنحها لصاحب المركز الأخير!"
+    }
+  },
+  "hand_swap": {
+    "pt": {
+      "name": "Troca-Troca",
+      "attributeLabel": "Caos Global",
+      "description": "Todos os jogadores não-imunes passam 1 carta normal aleatória para o próximo jogador!"
+    },
+    "en": {
+      "name": "Card Swap Carousel",
+      "attributeLabel": "Global Chaos",
+      "description": "All non-immune players pass 1 random normal card to the next player!"
+    },
+    "es": {
+      "name": "Intercambio en Cadena",
+      "attributeLabel": "Caos Global",
+      "description": "¡Todos los jugadores no inmunes pasan 1 carta normal aleatoria al siguiente jugador!"
+    },
+    "ru": {
+      "name": "Круговорот карт",
+      "attributeLabel": "Глобальный хаос",
+      "description": "Все неуязвимости не имеющие игроки передают по 1 случайной обычной карте следующему игроку!"
+    },
+    "ja": {
+      "name": "カードスワップ",
+      "attributeLabel": "全体カオス",
+      "description": "無効化されていない全員が、通常カード1枚をランダムで次のプレイヤーへ渡す！"
+    },
+    "ko": {
+      "name": "카드 릴레이 교환",
+      "attributeLabel": "글로벌 카오스",
+      "description": "면역이 없는 모든 플레이어가 일반 카드 1장을 무작위로 다음 플레이어에게 넘깁니다!"
+    },
+    "zh": {
+      "name": "全员手牌互换",
+      "attributeLabel": "全场混乱",
+      "description": "所有未获免疫的玩家将随机1张普通卡传给下一位玩家！"
+    },
+    "fr": {
+      "name": "Chassé-Croisé",
+      "attributeLabel": "Chaos Global",
+      "description": "Tous les joueurs non immunisés passent 1 carte normale aléatoire au joueur suivant !"
+    },
+    "de": {
+      "name": "Karten-Ringtausch",
+      "attributeLabel": "Globales Chaos",
+      "description": "Alle nicht-immunen Spieler geben 1 zufällige normale Karte an den nächsten weiter!"
+    },
+    "tr": {
+      "name": "El Değişimi",
+      "attributeLabel": "Küresel Kaos",
+      "description": "Bağışıklığı olmayan tüm oyuncular rastgele 1 normal kartı sonraki oyuncuya geçirir!"
+    },
+    "ar": {
+      "name": "تبادل البطاقات الجماعي",
+      "attributeLabel": "فوضى عامة",
+      "description": "يمرر جميع اللاعبين غير المحصنين بطاقة عادية عشوائية إلى اللاعب التالي!"
+    }
+  },
+  "studio_blackout": {
+    "pt": {
+      "name": "Apagão no Estúdio",
+      "attributeLabel": "Caos Global",
+      "description": "Apaga as luzes do estúdio! Todos sem imunidade usam lanterna por 4 segundos."
+    },
+    "en": {
+      "name": "Studio Blackout",
+      "attributeLabel": "Global Chaos",
+      "description": "Turns off the studio lights! Everyone without immunity uses a flashlight for 4 seconds."
+    },
+    "es": {
+      "name": "Apagón en el Estudio",
+      "attributeLabel": "Caos Global",
+      "description": "¡Apaga las luces del estudio! Todos sin inmunidad usan linterna durante 4 segundos."
+    },
+    "ru": {
+      "name": "Блэкаут в студии",
+      "attributeLabel": "Глобальный хаос",
+      "description": "Выключает свет в студии! Все без иммунитета пользуются фонариком 4 секунды."
+    },
+    "ja": {
+      "name": "スタジオ停電",
+      "attributeLabel": "全体カオス",
+      "description": "スタジオの照明が全消灯！免疫のない全員が4秒間懐中電灯で戦うハメに！"
+    },
+    "ko": {
+      "name": "스튜디오 대정전",
+      "attributeLabel": "글로벌 카오스",
+      "description": "스튜디오 조명이 꺼집니다! 면역이 없는 모두가 4초간 손전등에 의존해야 합니다."
+    },
+    "zh": {
+      "name": "演播室大停电",
+      "attributeLabel": "全场混乱",
+      "description": "关闭演播室灯光！所有无免疫玩家需使用手电筒照明4秒！"
+    },
+    "fr": {
+      "name": "Blackout en Studio",
+      "attributeLabel": "Chaos Global",
+      "description": "Coupe les lumières du studio ! Tous ceux sans immunité utilisent une lampe torche pendant 4 secondes."
+    },
+    "de": {
+      "name": "Studio-Blackout",
+      "attributeLabel": "Globales Chaos",
+      "description": "Schaltet das Studiolicht aus! Alle ohne Immunität brauchen 4 Sekunden lang eine Taschenlampe."
+    },
+    "tr": {
+      "name": "Stüdyoda Elektrik Kesintisi",
+      "attributeLabel": "Küresel Kaos",
+      "description": "Stüdyo ışıklarını kapatır! Bağışıklığı olmayan herkes 4 saniye el feneri kullanır."
+    },
+    "ar": {
+      "name": "انقطاع الكهرباء في الاستوديو",
+      "attributeLabel": "فوضى عامة",
+      "description": "يطفئ أضواء الاستوديو! يستخدم كل غير محصن الكشاف لمدة 4 ثوانٍ."
+    }
+  },
+  "money_rain": {
+    "pt": {
+      "name": "Chuva de Dinheiro",
+      "attributeLabel": "Caos Global",
+      "description": "Festa no auditório! Todo mundo que acertar esta pergunta ganha +100 PTS extras!"
+    },
+    "en": {
+      "name": "Money Rain",
+      "attributeLabel": "Global Chaos",
+      "description": "Party in the studio! Everyone who answers this question correctly gets +100 extra PTS!"
+    },
+    "es": {
+      "name": "Lluvia de Dinero",
+      "attributeLabel": "Caos Global",
+      "description": "¡Fiesta en el plató! ¡Todos los que acierten esta pregunta ganan +100 PTS extra!"
+    },
+    "ru": {
+      "name": "Денежный дождь",
+      "attributeLabel": "Глобальный хаос",
+      "description": "Праздник в зале! Каждый, кто верно ответит на этот вопрос, получит +100 бонусных очков!"
+    },
+    "ja": {
+      "name": "マネーレイン",
+      "attributeLabel": "全体カオス",
+      "description": "スタジオ大盛り上がり！この問題に正解した全員に+100 PTSのボーナス！"
+    },
+    "ko": {
+      "name": "돈벼락 파티",
+      "attributeLabel": "글로벌 카오스",
+      "description": "스튜디오 축제! 이번 문제를 맞히는 모든 플레이어에게 +100 PTS를 추가 지급합니다!"
+    },
+    "zh": {
+      "name": "钞票雨",
+      "attributeLabel": "全场混乱",
+      "description": "演播室狂欢！本轮所有答对题目的玩家额外获得 +100 PTS！"
+    },
+    "fr": {
+      "name": "Pluie d'Argent",
+      "attributeLabel": "Chaos Global",
+      "description": "La fête sur le plateau ! Tous ceux qui répondent juste gagnent +100 PTS bonus !"
+    },
+    "de": {
+      "name": "Geldregen",
+      "attributeLabel": "Globales Chaos",
+      "description": "Party im Studio! Alle, die diese Frage richtig beantworten, erhalten +100 Extra-PTS!"
+    },
+    "tr": {
+      "name": "Para Yağmuru",
+      "attributeLabel": "Küresel Kaos",
+      "description": "Stüdyoda parti! Bu soruyu doğru bilen herkes fazladan +100 PTS kazanır!"
+    },
+    "ar": {
+      "name": "مطر الأموال",
+      "attributeLabel": "فوضى عامة",
+      "description": "احتفال في الاستوديو! كل من يجيب عن هذا السؤال بشكل صحيح يكسب +100 نقطة إضافية!"
+    }
+  },
+  "musical_chairs": {
+    "pt": {
+      "name": "Cadeira Musical",
+      "attributeLabel": "Caos Global",
+      "description": "No Reveal, os ganhos/deltas desta rodada deslizam 1 pódio para o lado entre os não-imunes!"
+    },
+    "en": {
+      "name": "Musical Chairs",
+      "attributeLabel": "Global Chaos",
+      "description": "At Reveal, this round's score deltas shift 1 seat sideways among non-immune players!"
+    },
+    "es": {
+      "name": "Sillas Musicales",
+      "attributeLabel": "Caos Global",
+      "description": "¡En la Revelación, las ganancias/cambios de esta ronda se desplazan 1 puesto entre los no inmunes!"
+    },
+    "ru": {
+      "name": "Музыкальные стулья",
+      "attributeLabel": "Глобальный хаос",
+      "description": "На вскрытии итоги раунда сдвигаются на 1 место вбок среди игроков без иммунитета!"
+    },
+    "ja": {
+      "name": "イス取りゲーム",
+      "attributeLabel": "全体カオス",
+      "description": "結果発表時、免疫のない全員のこのラウンドの増減ポイントが1つ隣にスライドする！"
+    },
+    "ko": {
+      "name": "의자 뺏기",
+      "attributeLabel": "글로벌 카오스",
+      "description": "결과 공개 시 면역이 없는 플레이어들 사이에서 이번 라운드 점수 변동이 한 칸씩 옆으로 밀립니다!"
+    },
+    "zh": {
+      "name": "抢椅子",
+      "attributeLabel": "全场混乱",
+      "description": "揭晓答案时，所有非免疫玩家的本轮得分变化将依次向旁移位1名！"
+    },
+    "fr": {
+      "name": "Chaise Musicale",
+      "attributeLabel": "Chaos Global",
+      "description": "Lors de la Révélation, les gains de cette manche glissent d'un rang entre les joueurs non immunisés !"
+    },
+    "de": {
+      "name": "Reise nach Jerusalem",
+      "attributeLabel": "Globales Chaos",
+      "description": "Bei der Auflösung rutschen die Rundenpunkte aller Nicht-Immunen um 1 Platz seitwärts!"
+    },
+    "tr": {
+      "name": "Müzikli Sandalye",
+      "attributeLabel": "Küresel Kaos",
+      "description": "Sonuçta bağışıklığı olmayan oyuncuların bu turdaki puan değişimleri 1 sıra yana kayar!"
+    },
+    "ar": {
+      "name": "الكراسي الموسيقية",
+      "attributeLabel": "فوضى عامة",
+      "description": "عند الكشف، تنزاح مكاسب وخسائر هذه الجولة مقعداً واحداً بين غير المحصنين!"
+    }
+  },
+  "hyper_inflation": {
+    "pt": {
+      "name": "Inflação Galopante",
+      "attributeLabel": "Caos Global",
+      "description": "Dobra os preços das cartas na próxima loja do Mercador (INFLAÇÃO 2X)!"
+    },
+    "en": {
+      "name": "Hyperinflation",
+      "attributeLabel": "Global Chaos",
+      "description": "Doubles all card prices in the next Merchant shop (2X INFLATION)!"
+    },
+    "es": {
+      "name": "Hiperinflación",
+      "attributeLabel": "Caos Global",
+      "description": "¡Duplica los precios de las cartas en la próxima tienda del Mercader (INFLACIÓN 2X)!"
+    },
+    "ru": {
+      "name": "Гиперинфляция",
+      "attributeLabel": "Глобальный хаос",
+      "description": "Удваивает цены на карты в следующем магазине Торговца (ИНФЛЯЦИЯ 2X)!"
+    },
+    "ja": {
+      "name": "ハイパーインフレ",
+      "attributeLabel": "全体カオス",
+      "description": "次の闇商人ショップのカード価格がすべて2倍になる（インフレ2X）！"
+    },
+    "ko": {
+      "name": "초인플레이션",
+      "attributeLabel": "글로벌 카오스",
+      "description": "다음 상인 상점의 모든 카드 가격이 2배로 폭등합니다 (인플레이션 2X)!"
+    },
+    "zh": {
+      "name": "恶性通胀",
+      "attributeLabel": "全场混乱",
+      "description": "使下一次商人商店的所有卡牌价格翻倍（2倍通胀）！"
+    },
+    "fr": {
+      "name": "Hyperinflation",
+      "attributeLabel": "Chaos Global",
+      "description": "Double les prix des cartes dans la prochaine boutique du Marchand (INFLATION 2X) !"
+    },
+    "de": {
+      "name": "Hyperinflation",
+      "attributeLabel": "Globales Chaos",
+      "description": "Verdoppelt die Kartenpreise im nächsten Händler-Shop (2X INFLATION)!"
+    },
+    "tr": {
+      "name": "Hiper Enflasyon",
+      "attributeLabel": "Küresel Kaos",
+      "description": "Bir sonraki Tüccar dükkanındaki kart fiyatlarını ikiye katlar (2X ENFLASYON)!"
+    },
+    "ar": {
+      "name": "التضخم الجامح",
+      "attributeLabel": "فوضى عامة",
+      "description": "يضاعف أسعار البطاقات في متجر التاجر القادم (تضخم 2X)!"
+    }
+  },
+  "mirror_room": {
+    "pt": {
+      "name": "Modo Espelho",
+      "attributeLabel": "Caos Global",
+      "description": "Espelha horizontalmente o painel de opções de toda a sala (exceto imunes) por até 7s!"
+    },
+    "en": {
+      "name": "Mirror Room",
+      "attributeLabel": "Global Chaos",
+      "description": "Horizontally mirrors the options panel for the whole room (except immune players) for up to 7s!"
+    },
+    "es": {
+      "name": "Sala de Espejos",
+      "attributeLabel": "Caos Global",
+      "description": "¡Refleja horizontalmente el panel de opciones de toda la sala (salvo inmunes) hasta por 7s!"
+    },
+    "ru": {
+      "name": "Зеркальная комната",
+      "attributeLabel": "Глобальный хаос",
+      "description": "Зеркально отражает панель вариантов по горизонтали для всех (кроме иммунных) до 7 секунд!"
+    },
+    "ja": {
+      "name": "ミラーハウス",
+      "attributeLabel": "全体カオス",
+      "description": "免疫者を除くルーム全員の選択肢パネルを最大7秒間左右反転させる！"
+    },
+    "ko": {
+      "name": "거울의 방",
+      "attributeLabel": "글로벌 카오스",
+      "description": "면역자를 제외한 방 전체의 보기 패널을 최대 7초 동안 좌우 반전시킵니다!"
+    },
+    "zh": {
+      "name": "镜面房间",
+      "attributeLabel": "全场混乱",
+      "description": "将全场（免疫者除外）的选项面板水平镜像翻转最多7秒！"
+    },
+    "fr": {
+      "name": "Salle des Miroirs",
+      "attributeLabel": "Chaos Global",
+      "description": "Inverse horizontalement le panneau des choix pour toute la salle (sauf immunisés) jusqu'à 7s !"
+    },
+    "de": {
+      "name": "Spiegelkabinett",
+      "attributeLabel": "Globales Chaos",
+      "description": "Spiegelt das Antwortfeld für den ganzen Raum (außer Immune) bis zu 7s lang horizontal!"
+    },
+    "tr": {
+      "name": "Ayna Odası",
+      "attributeLabel": "Küresel Kaos",
+      "description": "Bağışıklığı olanlar hariç tüm odanın şık panelini 7 sn kadar yatay aynalar!"
+    },
+    "ar": {
+      "name": "غرفة المرايا",
+      "attributeLabel": "فوضى عامة",
+      "description": "يعكس لوحة الخيارات أفقياً للغرفة كلها (باستثناء المحصنين) لمدة تصل إلى 7 ثوانٍ!"
+    }
+  },
+  "time_bomb": {
+    "pt": {
+      "name": "Bomba-Relógio",
+      "attributeLabel": "Caos Global",
+      "description": "Corta o tempo da sala pela metade (mín. 7s), mas a rodada passa a valer 2x pontos (1,5x no Chefe)!"
+    },
+    "en": {
+      "name": "Time Bomb",
+      "attributeLabel": "Global Chaos",
+      "description": "Cuts the room's timer in half (min 7s), but the round becomes worth 2x points (1.5x vs Boss)!"
+    },
+    "es": {
+      "name": "Bomba de Tiempo",
+      "attributeLabel": "Caos Global",
+      "description": "¡Reduce a la mitad el tiempo de la sala (mín. 7s), pero la ronda pasa a valer 2x puntos (1,5x en Jefe)!"
+    },
+    "ru": {
+      "name": "Бомба с таймером",
+      "attributeLabel": "Глобальный хаос",
+      "description": "Сокращает время комнаты вдвое (мин. 7с), но раунд дает 2x очков (1,5x на Боссе)!"
+    },
+    "ja": {
+      "name": "時限爆弾",
+      "attributeLabel": "全体カオス",
+      "description": "ルーム全員の解答時間が半分（最低7秒）になるが、獲得ポイントが2倍（ボス戦は1.5倍）に！"
+    },
+    "ko": {
+      "name": "시한폭탄",
+      "attributeLabel": "글로벌 카오스",
+      "description": "방 전체 제한 시간을 절반(최소 7초)으로 줄이는 대신, 이번 라운드 점수가 2배(보스전 1.5배)가 됩니다!"
+    },
+    "zh": {
+      "name": "定时炸弹",
+      "attributeLabel": "全场混乱",
+      "description": "将全场计时器减半（最少7秒），但本轮积分翻至 2 倍（Boss 战为 1.5 倍）！"
+    },
+    "fr": {
+      "name": "Bombe à Retardement",
+      "attributeLabel": "Chaos Global",
+      "description": "Réduit le temps de la salle de moitié (min. 7s), mais la manche vaut 2x points (1,5x sur Boss) !"
+    },
+    "de": {
+      "name": "Zeitbombe",
+      "attributeLabel": "Globales Chaos",
+      "description": "Halbiert das Raum-Zeitlimit (mind. 7s), aber die Runde zählt 2x Punkte (1,5x beim Boss)!"
+    },
+    "tr": {
+      "name": "Saatli Bomba",
+      "attributeLabel": "Küresel Kaos",
+      "description": "Odanın süresini yarıya indirir (en az 7sn), ancak tur 2x puan (Patron turunda 1,5x) değerinde olur!"
+    },
+    "ar": {
+      "name": "القنبلة الموقوتة",
+      "attributeLabel": "فوضى عامة",
+      "description": "يقلص وقت الغرفة إلى النصف (7 ثوانٍ كحد أدنى)، لكن الجولة تصبح بقيمة 2x نقاط (1.5x ضد الزعيم)!"
+    }
+  },
+  "legend_divine_armor": {
+    "pt": {
+      "name": "Armadura Divina",
+      "attributeLabel": "✨ Lendária",
+      "description": "LENDÁRIA! Imune a TODAS sabotagens, Caos Global e Chefes + reflete a 1ª sabotagem recebida!"
+    },
+    "en": {
+      "name": "Divine Armor",
+      "attributeLabel": "✨ Legendary",
+      "description": "LEGENDARY! Immune to ALL sabotages, Global Chaos, and Bosses + reflects the 1st sabotage received!"
+    },
+    "es": {
+      "name": "Armadura Divina",
+      "attributeLabel": "✨ Legendaria",
+      "description": "¡LEGENDARIA! ¡Inmune a TODOS los sabotajes, Caos Global y Jefes + refleja el 1.er sabotaje recibido!"
+    },
+    "ru": {
+      "name": "Божественная броня",
+      "attributeLabel": "✨ Легендарная",
+      "description": "ЛЕГЕНДАРНАЯ! Иммунитет ко ВСЕМ диверсиям, Глобальному хаосу и Боссам + отражает 1-ю диверсию!"
+    },
+    "ja": {
+      "name": "神聖なる鎧",
+      "attributeLabel": "✨ レジェンド",
+      "description": "レジェンド！あらゆる妨害・全体カオス・ボス効果を無効化し、最初の妨害を跳ね返す！"
+    },
+    "ko": {
+      "name": "신성한 갑옷",
+      "attributeLabel": "✨ 전설",
+      "description": "전설! 모든 방해, 글로벌 카오스, 보스 효과에 면역 + 처음 받은 방해를 반사합니다!"
+    },
+    "zh": {
+      "name": "神圣铠甲",
+      "attributeLabel": "✨ 传说",
+      "description": "传说！免疫一切干扰、全场混乱和 Boss 技能，并反弹受到的第1次干扰！"
+    },
+    "fr": {
+      "name": "Armure Divine",
+      "attributeLabel": "✨ Légendaire",
+      "description": "LÉGENDAIRE ! Immunisé à TOUS les sabotages, Chaos Global et Boss + renvoie le 1er sabotage reçu !"
+    },
+    "de": {
+      "name": "Göttliche Rüstung",
+      "attributeLabel": "✨ Legendär",
+      "description": "LEGENDÄR! Immun gegen ALLE Sabotagen, Globales Chaos und Bosse + reflektiert die 1. Sabotage!"
+    },
+    "tr": {
+      "name": "İlahi Zırh",
+      "attributeLabel": "✨ Efsanevi",
+      "description": "EFSANEVİ! TÜM sabotajlara, Küresel Kaosa ve Patronlara bağışık + ilk gelen sabotajı yansıtır!"
+    },
+    "ar": {
+      "name": "الدرع الإلهي",
+      "attributeLabel": "✨ أسطورية",
+      "description": "أسطورية! حصانة ضد جميع المكائد والفوضى العامة والزعماء + تعكس أول مكيدة تتلقاها!"
+    }
+  },
+  "legend_supreme_oracle": {
+    "pt": {
+      "name": "Oráculo Supremo",
+      "attributeLabel": "✨ Lendária",
+      "description": "LENDÁRIA! Elimina 3 alternativas erradas (deixa só a certa!). Não acumula com 2x/3x/Combo."
+    },
+    "en": {
+      "name": "Supreme Oracle",
+      "attributeLabel": "✨ Legendary",
+      "description": "LEGENDARY! Eliminates 3 wrong options (leaving only the right one!). Doesn't stack with 2x/3x/Streak."
+    },
+    "es": {
+      "name": "Oráculo Supremo",
+      "attributeLabel": "✨ Legendaria",
+      "description": "¡LEGENDARIA! ¡Elimina 3 opciones erróneas (deja solo la correcta!). No se acumula con 2x/3x/Racha."
+    },
+    "ru": {
+      "name": "Верховный оракул",
+      "attributeLabel": "✨ Легендарная",
+      "description": "ЛЕГЕНДАРНАЯ! Убирает 3 неверных варианта (оставляя только верный!). Не сочетается с 2x/3x/Серией."
+    },
+    "ja": {
+      "name": "至高のオラクル",
+      "attributeLabel": "✨ レジェンド",
+      "description": "レジェンド！不正解を3つ消して正解だけを残す！2倍/3倍/コンボ系とは併用不可。"
+    },
+    "ko": {
+      "name": "최고의 오라클",
+      "attributeLabel": "✨ 전설",
+      "description": "전설! 오답 3개를 지워 정답만 남깁니다! 2x/3x/콤보 배수와 중복 적용되지 않습니다."
+    },
+    "zh": {
+      "name": "至高神谕",
+      "attributeLabel": "✨ 传说",
+      "description": "传说！直接排除3个错误选项（只留唯一正确答案！）。不与 2x/3x/连击叠加。"
+    },
+    "fr": {
+      "name": "Oracle Suprême",
+      "attributeLabel": "✨ Légendaire",
+      "description": "LÉGENDAIRE ! Élimine 3 mauvaises réponses (ne laisse que la bonne !). Non cumulable avec 2x/3x/Série."
+    },
+    "de": {
+      "name": "Oberstes Orakel",
+      "attributeLabel": "✨ Legendär",
+      "description": "LEGENDÄR! Entfernt 3 falsche Optionen (lässt nur die richtige übrig!). Nicht kombinierbar mit 2x/3x/Serie."
+    },
+    "tr": {
+      "name": "Yüce Kahin",
+      "attributeLabel": "✨ Efsanevi",
+      "description": "EFSANEVİ! Yanlış 3 şıkkı eler (sadece doğruyu bırakır!). 2x/3x/Seri ile birleşmez."
+    },
+    "ar": {
+      "name": "العراف الأعظم",
+      "attributeLabel": "✨ أسطورية",
+      "description": "أسطورية! يحذف 3 خيارات خاطئة (ويبقي الصحيح فقط!). لا يتراكم مع المضاعفات 2x/3x/السلسلة."
+    }
+  },
+  "legend_zeus_fury": {
+    "pt": {
+      "name": "Fúria de Zeus",
+      "attributeLabel": "✨ Lendária",
+      "description": "LENDÁRIA! Aplica Gelo Ártico ou Tinta de Lula em TODOS os rivais (respeita defesas)!"
+    },
+    "en": {
+      "name": "Fury of Zeus",
+      "attributeLabel": "✨ Legendary",
+      "description": "LEGENDARY! Strikes ALL rivals with Arctic Ice or Squid Ink (respects defenses)!"
+    },
+    "es": {
+      "name": "Furia de Zeus",
+      "attributeLabel": "✨ Legendaria",
+      "description": "¡LEGENDARIA! ¡Aplica Hielo Ártico o Tinta de Calamar a TODOS los rivales (respeta defensas)!"
+    },
+    "ru": {
+      "name": "Гнев Зевса",
+      "attributeLabel": "✨ Легендарная",
+      "description": "ЛЕГЕНДАРНАЯ! Накладывает Арктический лед или Чернила каракатицы на ВСЕХ соперников (с учетом защиты)!"
+    },
+    "ja": {
+      "name": "ゼウスの怒り",
+      "attributeLabel": "✨ レジェンド",
+      "description": "レジェンド！すべてのライバルに極寒の氷またはイカスミを叩き込む（防御効果は有効）！"
+    },
+    "ko": {
+      "name": "제우스의 분노",
+      "attributeLabel": "✨ 전설",
+      "description": "전설! 모든 라이벌에게 북극 얼음 또는 오징어 먹물을 내리꽂습니다 (방어 효과 적용)!"
+    },
+    "zh": {
+      "name": "宙斯之怒",
+      "attributeLabel": "✨ 传说",
+      "description": "传说！对所有对手施加极地寒冰或墨鱼汁（遵循防御结算）！"
+    },
+    "fr": {
+      "name": "Fureur de Zeus",
+      "attributeLabel": "✨ Légendaire",
+      "description": "LÉGENDAIRE ! Frappe TOUS les rivaux avec Glace Arctique ou Encre de Seiche (défenses respectées) !"
+    },
+    "de": {
+      "name": "Zorn des Zeus",
+      "attributeLabel": "✨ Legendär",
+      "description": "LEGENDÄR! Trifft ALLE Rivalen mit Arktischem Eis oder Tintenfischtinte (beachtet Verteidigungen)!"
+    },
+    "tr": {
+      "name": "Zeus'un Öfkesi",
+      "attributeLabel": "✨ Efsanevi",
+      "description": "EFSANEVİ! TÜM rakiplere Kutup Buzu veya Mürekkep Balığı uygular (savunmaları dikkate alır)!"
+    },
+    "ar": {
+      "name": "غضب زيوس",
+      "attributeLabel": "✨ أسطورية",
+      "description": "أسطورية! يضرب جميع المنافسين بالجليد القطبي أو حبر الحبار (يحترم الدفاعات)!"
+    }
+  },
+  "legend_bank_heist": {
+    "pt": {
+      "name": "Assalto ao Banco",
+      "attributeLabel": "✨ Lendária",
+      "description": "LENDÁRIA! Rouba 20% dos pontos do alvo (mín. 100, teto 15% da meta; ou 100 da Casa se zerado)!"
+    },
+    "en": {
+      "name": "Bank Heist",
+      "attributeLabel": "✨ Legendary",
+      "description": "LEGENDARY! Steals 20% of the target's points (min 100, cap 15% of goal; or 100 from the House if broke)!"
+    },
+    "es": {
+      "name": "Atraco al Banco",
+      "attributeLabel": "✨ Legendaria",
+      "description": "¡LEGENDARIA! ¡Roba el 20% de los puntos del objetivo (mín. 100, tope 15% de la meta; o 100 de la Casa si está en cero)!"
+    },
+    "ru": {
+      "name": "Ограбление банка",
+      "attributeLabel": "✨ Легендарная",
+      "description": "ЛЕГЕНДАРНАЯ! Крадет 20% очков цели (мин. 100, лимит 15% цели игры; или 100 у Банка, если цель пуста)!"
+    },
+    "ja": {
+      "name": "銀行強盗",
+      "attributeLabel": "✨ レジェンド",
+      "description": "レジェンド！ターゲットの得点20%を強奪（最低100、上限目標の15%；相手が0以下なら胴元から100獲得）！"
+    },
+    "ko": {
+      "name": "은행 털이",
+      "attributeLabel": "✨ 전설",
+      "description": "전설! 대상 점수의 20%를 강탈합니다 (최소 100, 목표의 15% 상한; 0점 이하면 하우스에서 100 획득)!"
+    },
+    "zh": {
+      "name": "银行大劫案",
+      "attributeLabel": "✨ 传说",
+      "description": "传说！抢走目标 20% 积分（保底100，上限目标分15%；若目标没分则从庄家拿100）！"
+    },
+    "fr": {
+      "name": "Braquage de Banque",
+      "attributeLabel": "✨ Légendaire",
+      "description": "LÉGENDAIRE ! Vole 20% des points de la cible (min. 100, plafond 15% du but ; ou 100 à la Banque si à sec) !"
+    },
+    "de": {
+      "name": "Bankraub",
+      "attributeLabel": "✨ Legendär",
+      "description": "LEGENDÄR! Stiehlt 20% der Zielpunkte (mind. 100, max. 15% des Ziels; oder 100 von der Bank bei Pleite)!"
+    },
+    "tr": {
+      "name": "Banka Soygunu",
+      "attributeLabel": "✨ Efsanevi",
+      "description": "EFSANEVİ! Hedefin puanlarının %20'sini çalar (en az 100, sınır hedefin %15'i; sıfırsa Kasadan 100)!"
+    },
+    "ar": {
+      "name": "سطو على البنك",
+      "attributeLabel": "✨ أسطورية",
+      "description": "أسطورية! يسرق 20% من نقاط الخصم (بحد أدنى 100 وسقف 15% من الهدف؛ أو 100 من الخزانة إذا كان مفلساً)!"
+    }
+  },
+  "legend_royal_leech": {
+    "pt": {
+      "name": "Sanguessuga Real",
+      "attributeLabel": "✨ Lendária",
+      "description": "LENDÁRIA! Drena 100% dos pontos ganhos pelo alvo se ele acertar (+50 PTS garantidos se ele errar)!"
+    },
+    "en": {
+      "name": "Royal Leech",
+      "attributeLabel": "✨ Legendary",
+      "description": "LEGENDARY! Drains 100% of the points earned by the target if they get it right (+50 PTS guaranteed if they miss)!"
+    },
+    "es": {
+      "name": "Sanguijuela Real",
+      "attributeLabel": "✨ Legendaria",
+      "description": "¡LEGENDARIA! ¡Drena el 100% de los puntos ganados por el objetivo si acierta (+50 PTS garantizados si falla)!"
+    },
+    "ru": {
+      "name": "Королевская пиявка",
+      "attributeLabel": "✨ Легендарная",
+      "description": "ЛЕГЕНДАРНАЯ! Высасывает 100% очков цели при верном ответе (и гарантирует +50 очков, если она ошибется)!"
+    },
+    "ja": {
+      "name": "王家のヒル",
+      "attributeLabel": "✨ レジェンド",
+      "description": "レジェンド！ターゲットが正解したら獲得点を100%吸い取る（不正解でも+50 PTS確定）！"
+    },
+    "ko": {
+      "name": "왕실 거머리",
+      "attributeLabel": "✨ 전설",
+      "description": "전설! 대상이 맞히면 획득 점수의 100%를 흡수합니다 (틀려도 +50 PTS 보장)!"
+    },
+    "zh": {
+      "name": "皇家水蛭",
+      "attributeLabel": "✨ 传说",
+      "description": "传说！若目标答对，吸干其本轮获得的全部100%积分（若其答错也保底得 +50 PTS）！"
+    },
+    "fr": {
+      "name": "Sangsue Royale",
+      "attributeLabel": "✨ Légendaire",
+      "description": "LÉGENDAIRE ! Draine 100% des points gagnés par la cible si elle réussit (+50 PTS garantis si elle échoue) !"
+    },
+    "de": {
+      "name": "Königlicher Blutegel",
+      "attributeLabel": "✨ Legendär",
+      "description": "LEGENDÄR! Saugt 100% der gewonnenen Punkte des Ziels ab, wenn es richtig liegt (+50 PTS garantiert bei Fehler)!"
+    },
+    "tr": {
+      "name": "Kraliyet Sülüğü",
+      "attributeLabel": "✨ Efsanevi",
+      "description": "EFSANEVİ! Hedef doğru bilirse kazandığı puanın %100'ünü emer (yanlış yaparsa +50 PTS garanti)!"
+    },
+    "ar": {
+      "name": "العلقة الملكية",
+      "attributeLabel": "✨ أسطورية",
+      "description": "أسطورية! يمتص 100% من نقاط الخصم إذا أجاب صحيحاً (أو +50 نقطة مضمونة إذا أخطأ)!"
+    }
+  },
+  "legend_director_remote": {
+    "pt": {
+      "name": "Controle Remoto do Diretor",
+      "attributeLabel": "✨ Lendária",
+      "description": "LENDÁRIA! Troca o tema da pergunta atual por outro à sua escolha e dá +50 PTS se você acertar!"
+    },
+    "en": {
+      "name": "Director's Remote",
+      "attributeLabel": "✨ Legendary",
+      "description": "LEGENDARY! Switches the current question's topic to one of your choice and grants +50 PTS if you get it right!"
+    },
+    "es": {
+      "name": "Mando del Director",
+      "attributeLabel": "✨ Legendaria",
+      "description": "¡LEGENDARIA! ¡Cambia el tema de la pregunta actual por otro a tu elección y da +50 PTS si aciertas!"
+    },
+    "ru": {
+      "name": "Пульт режиссера",
+      "attributeLabel": "✨ Легендарная",
+      "description": "ЛЕГЕНДАРНАЯ! Меняет тему текущего вопроса на любую по выбору и дает +50 очков при верном ответе!"
+    },
+    "ja": {
+      "name": "ディレクターのリモコン",
+      "attributeLabel": "✨ レジェンド",
+      "description": "レジェンド！今の問題のテーマを好きなものに変更し、自分が正解すれば+50 PTS獲得！"
+    },
+    "ko": {
+      "name": "감독의 리모컨",
+      "attributeLabel": "✨ 전설",
+      "description": "전설! 현재 문제의 주제를 원하는 것으로 바꾸고, 정답 시 +50 PTS를 추가 획득합니다!"
+    },
+    "zh": {
+      "name": "导演遥控器",
+      "attributeLabel": "✨ 传说",
+      "description": "传说！将当前题目更换为你自选的其他主题，若你答对再加 +50 PTS！"
+    },
+    "fr": {
+      "name": "Télécommande du Directeur",
+      "attributeLabel": "✨ Légendaire",
+      "description": "LÉGENDAIRE ! Change le thème de la question actuelle selon votre choix et donne +50 PTS si vous réussissez !"
+    },
+    "de": {
+      "name": "Regie-Fernbedienung",
+      "attributeLabel": "✨ Legendär",
+      "description": "LEGENDÄR! Wechselt das aktuelle Fragenthema nach deiner Wahl und gibt +50 PTS bei richtiger Antwort!"
+    },
+    "tr": {
+      "name": "Yönetmenin Kumandası",
+      "attributeLabel": "✨ Efsanevi",
+      "description": "EFSANEVİ! Mevcut sorunun konusunu seçtiğin başka bir konuyla değiştirir ve bilirsen +50 PTS verir!"
+    },
+    "ar": {
+      "name": "جهاز تحكم المخرج",
+      "attributeLabel": "✨ أسطورية",
+      "description": "أسطورية! يبدّل موضوع السؤال الحالي بموضوع من اختيارك ويمنحك +50 نقطة إذا أجبت بشكل صحيح!"
+    }
+  },
+  "legend_triple_or_nothing": {
+    "pt": {
+      "name": "Triplo ou Nada",
+      "attributeLabel": "✨ Lendária",
+      "description": "LENDÁRIA! Acertou = 3x pontos (2x no Chefe)! Errou = -150 PTS (Seguro protege)!"
+    },
+    "en": {
+      "name": "Triple or Nothing",
+      "attributeLabel": "✨ Legendary",
+      "description": "LEGENDARY! Right = 3x points (2x vs Boss)! Wrong = -150 PTS (Mistake Shield protects)!"
+    },
+    "es": {
+      "name": "Triple o Nada",
+      "attributeLabel": "✨ Legendaria",
+      "description": "¡LEGENDARIA! ¡Acierto = 3x puntos (2x en Jefe)! ¡Fallo = -150 PTS (Seguro de Error protege)!"
+    },
+    "ru": {
+      "name": "Тройной куш или провал",
+      "attributeLabel": "✨ Легендарная",
+      "description": "ЛЕГЕНДАРНАЯ! Верно = 3x очков (2x на Боссе)! Ошибка = -150 очков (Страховка защищает)!"
+    },
+    "ja": {
+      "name": "トリプルか無か",
+      "attributeLabel": "✨ レジェンド",
+      "description": "レジェンド！正解＝3倍ポイント（ボス戦は2倍）！不正解＝-150 PTS（ミス保険で防げる）！"
+    },
+    "ko": {
+      "name": "트리플 오어 낫띵",
+      "attributeLabel": "✨ 전설",
+      "description": "전설! 정답 = 3배 점수(보스전 2배)! 오답 = -150 PTS (오답 보험으로 방어 가능)!"
+    },
+    "zh": {
+      "name": "三倍豪赌",
+      "attributeLabel": "✨ 传说",
+      "description": "传说！答对得 3 倍积分（Boss 战 2 倍）！答错扣 150 PTS（免错保险可护体）！"
+    },
+    "fr": {
+      "name": "Triple ou Rien",
+      "attributeLabel": "✨ Légendaire",
+      "description": "LÉGENDAIRE ! Juste = 3x points (2x sur Boss) ! Faux = -150 PTS (Assurance Erreur protège) !"
+    },
+    "de": {
+      "name": "Dreifach oder Nichts",
+      "attributeLabel": "✨ Legendär",
+      "description": "LEGENDÄR! Richtig = 3x Punkte (2x beim Boss)! Falsch = -150 PTS (Fehler-Versicherung schützt)!"
+    },
+    "tr": {
+      "name": "Üç Katı ya da Hiç",
+      "attributeLabel": "✨ Efsanevi",
+      "description": "EFSANEVİ! Doğru = 3x puan (Patronda 2x)! Yanlış = -150 PTS (Hata Sigortası korur)!"
+    },
+    "ar": {
+      "name": "ثلاثة أضعاف أو لا شيء",
+      "attributeLabel": "✨ أسطورية",
+      "description": "أسطورية! إجابة صحيحة = 3x نقاط (2x ضد الزعيم)! خطأ = -150 نقطة (تأمين الأخطاء يحميك)!"
+    }
+  },
+  "legend_leader_meteor": {
+    "pt": {
+      "name": "Meteoro no Líder",
+      "attributeLabel": "✨ Lendária",
+      "description": "LENDÁRIA! Esmaga o 1º colocado (-15% pts, mín. 100, teto 15% meta) + Gelo Ártico (atinge o 2º se você for o líder)!"
+    },
+    "en": {
+      "name": "Leader Meteor",
+      "attributeLabel": "✨ Legendary",
+      "description": "LEGENDARY! Crushes 1st place (-15% pts, min 100, cap 15% goal) + Arctic Ice (hits 2nd if you lead)!"
+    },
+    "es": {
+      "name": "Meteorito al Líder",
+      "attributeLabel": "✨ Legendaria",
+      "description": "¡LEGENDARIA! ¡Aplasta al 1.º (-15% pts, mín. 100, tope 15% meta) + Hielo Ártico (golpea al 2.º si eres líder)!"
+    },
+    "ru": {
+      "name": "Метеор в лидера",
+      "attributeLabel": "✨ Легендарная",
+      "description": "ЛЕГЕНДАРНАЯ! Сокрушает 1-е место (-15% очков, мин. 100, макс. 15% цели) + Арктический лед (бьет по 2-му, если лидер вы)!"
+    },
+    "ja": {
+      "name": "首位直撃メテオ",
+      "attributeLabel": "✨ レジェンド",
+      "description": "レジェンド！1位を粉砕（-15%点、最低100、上限目標15%）＋極寒の氷（自分が1位なら2位を直撃）！"
+    },
+    "ko": {
+      "name": "선두 타격 메테오",
+      "attributeLabel": "✨ 전설",
+      "description": "전설! 1위를 강타(-15% 점수, 최소 100, 목표 15% 상한) + 북극 얼음 (내가 1위면 2위 타격)!"
+    },
+    "zh": {
+      "name": "领袖陨石",
+      "attributeLabel": "✨ 传说",
+      "description": "传说！重创第一名（-15%分，保底100，上限目标15%）外加极地寒冰（若你是第一则砸向第二名）！"
+    },
+    "fr": {
+      "name": "Météore sur le Leader",
+      "attributeLabel": "✨ Légendaire",
+      "description": "LÉGENDAIRE ! Écrase le 1er (-15% pts, min. 100, max. 15% but) + Glace Arctique (frappe le 2e si vous menez) !"
+    },
+    "de": {
+      "name": "Anführer-Meteor",
+      "attributeLabel": "✨ Legendär",
+      "description": "LEGENDÄR! Zerschmettert Platz 1 (-15% Pkt., mind. 100, max. 15% Ziel) + Arktisches Eis (trifft Platz 2, falls du führst)!"
+    },
+    "tr": {
+      "name": "Lidere Meteor",
+      "attributeLabel": "✨ Efsanevi",
+      "description": "EFSANEVİ! 1. sırayı ezer (-%15 puan, en az 100, tavan hedefin %15'i) + Kutup Buzu (lider sensen 2.'yi vurur)!"
+    },
+    "ar": {
+      "name": "نيزك المتصدر",
+      "attributeLabel": "✨ أسطورية",
+      "description": "أسطورية! يسحق المركز الأول (-15% نقاط، بحد أدنى 100 وسقف 15% من الهدف) + الجليد القطبي (يضرب الثاني إذا كنت المتصدر)!"
+    }
+  },
+  "legend_midas_touch": {
+    "pt": {
+      "name": "Mão de Midas",
+      "attributeLabel": "✨ Lendária",
+      "description": "LENDÁRIA! Dá +30 PTS por carta normal na mão (60..150 PTS) e deixa 1 carta GRÁTIS (0 PTS) no Mercador!"
+    },
+    "en": {
+      "name": "Midas Touch",
+      "attributeLabel": "✨ Legendary",
+      "description": "LEGENDARY! Grants +30 PTS per normal card in hand (60..150 PTS) and makes 1 card FREE (0 PTS) at the Merchant!"
+    },
+    "es": {
+      "name": "Toque de Midas",
+      "attributeLabel": "✨ Legendaria",
+      "description": "¡LEGENDARIA! ¡Da +30 PTS por cada carta normal en mano (60..150 PTS) y deja 1 carta GRATIS (0 PTS) en el Mercader!"
+    },
+    "ru": {
+      "name": "Прикосновение Мидаса",
+      "attributeLabel": "✨ Легендарная",
+      "description": "ЛЕГЕНДАРНАЯ! Дает +30 очков за каждую обычную карту в руке (60..150 очков) и 1 БЕСПЛАТНУЮ карту (0 очков) у Торговца!"
+    },
+    "ja": {
+      "name": "ミダスの黄金手",
+      "attributeLabel": "✨ レジェンド",
+      "description": "レジェンド！手札の通常カード1枚につき+30 PTS（60〜150 PTS）獲得＆闇商人で1枚無料（0 PTS）！"
+    },
+    "ko": {
+      "name": "미다스의 손",
+      "attributeLabel": "✨ 전설",
+      "description": "전설! 손패의 일반 카드당 +30 PTS (60~150 PTS)를 얻고 상인에서 1장을 무료(0 PTS)로 구매합니다!"
+    },
+    "zh": {
+      "name": "点金手",
+      "attributeLabel": "✨ 传说",
+      "description": "传说！手牌中每张普通卡奖励 +30 PTS（60~150 PTS），并使商人商店中 1 张卡免费（0 PTS）！"
+    },
+    "fr": {
+      "name": "Main de Midas",
+      "attributeLabel": "✨ Légendaire",
+      "description": "LÉGENDAIRE ! Donne +30 PTS par carte normale en main (60..150 PTS) et rend 1 carte GRATUITE (0 PTS) chez le Marchand !"
+    },
+    "de": {
+      "name": "Midas-Berührung",
+      "attributeLabel": "✨ Legendär",
+      "description": "LEGENDÄR! Bringt +30 PTS pro normale Handkarte (60..150 PTS) und macht 1 Karte beim Händler GRATIS (0 PTS)!"
+    },
+    "tr": {
+      "name": "Midas'ın Dokunuşu",
+      "attributeLabel": "✨ Efsanevi",
+      "description": "EFSANEVİ! Eldeki her normal kart için +30 PTS (60..150 PTS) verir ve Tüccarda 1 kartı ÜCRETSİZ (0 PTS) yapar!"
+    },
+    "ar": {
+      "name": "لمسة ميداس",
+      "attributeLabel": "✨ أسطورية",
+      "description": "أسطورية! يمنحك +30 نقطة عن كل بطاقة عادية بيدك (60..150 نقطة) ويجعل بطاقة واحدة مجانية (0 نقطة) عند التاجر!"
+    }
+  },
+  "legend_clone_card": {
+    "pt": {
+      "name": "Clonagem",
+      "attributeLabel": "✨ Lendária",
+      "description": "LENDÁRIA! Duplica 1 carta normal da sua mão com cópia exata (nunca clona Lendária)!"
+    },
+    "en": {
+      "name": "Cloning",
+      "attributeLabel": "✨ Legendary",
+      "description": "LEGENDARY! Duplicates 1 normal card in your hand into an exact copy (never clones Legendary)!"
+    },
+    "es": {
+      "name": "Clonación",
+      "attributeLabel": "✨ Legendaria",
+      "description": "¡LEGENDARIA! ¡Duplica 1 carta normal de tu mano con una copia exacta (nunca clona Legendarias)!"
+    },
+    "ru": {
+      "name": "Клонирование",
+      "attributeLabel": "✨ Легендарная",
+      "description": "ЛЕГЕНДАРНАЯ! Дублирует 1 обычную карту в вашей руке в точную копию (никогда не клонирует Легендарную)!"
+    },
+    "ja": {
+      "name": "クローニング",
+      "attributeLabel": "✨ レジェンド",
+      "description": "レジェンド！手札の通常カード1枚を完全コピーで複製する（レジェンドは複製不可）！"
+    },
+    "ko": {
+      "name": "카드 복제",
+      "attributeLabel": "✨ 전설",
+      "description": "전설! 내 손패의 일반 카드 1장을 똑같이 복제합니다 (전설 카드는 복제 불가)!"
+    },
+    "zh": {
+      "name": "卡牌克隆",
+      "attributeLabel": "✨ 传说",
+      "description": "传说！将你手牌中的 1 张普通卡完美复制（不可复制传说卡）！"
+    },
+    "fr": {
+      "name": "Clonage",
+      "attributeLabel": "✨ Légendaire",
+      "description": "LÉGENDAIRE ! Duplique 1 carte normale de votre main en copie exacte (ne clone jamais de Légendaire) !"
+    },
+    "de": {
+      "name": "Klonen",
+      "attributeLabel": "✨ Legendär",
+      "description": "LEGENDÄR! Dupliziert 1 normale Karte auf deiner Hand als exakte Kopie (klont niemals Legendäre)!"
+    },
+    "tr": {
+      "name": "Klonlama",
+      "attributeLabel": "✨ Efsanevi",
+      "description": "EFSANEVİ! Elindeki 1 normal kartı birebir kopyalar (asla Efsanevi kartı klonlamaz)!"
+    },
+    "ar": {
+      "name": "الاستنساخ",
+      "attributeLabel": "✨ أسطورية",
+      "description": "أسطورية! ينسخ بطاقة عادية واحدة من يدك بنسخة طبق الأصل (لا يستنسخ الأسطورية أبداً)!"
+    }
+  },
+  "legend_rigged_judge": {
+    "pt": {
+      "name": "Juiz Comprado",
+      "attributeLabel": "✨ Lendária",
+      "description": "LENDÁRIA! Se você errar a pergunta, o juiz anula a multa e transforma o erro em meio-acerto (50% base)!"
+    },
+    "en": {
+      "name": "Rigged Judge",
+      "attributeLabel": "✨ Legendary",
+      "description": "LEGENDARY! If you miss the question, the judge voids penalties and turns the miss into half-credit (50% base)!"
+    },
+    "es": {
+      "name": "Juez Comprado",
+      "attributeLabel": "✨ Legendaria",
+      "description": "¡LEGENDARIA! ¡Si fallas la pregunta, el juez anula la multa y convierte el fallo en medio acierto (50% base)!"
+    },
+    "ru": {
+      "name": "Купленный судья",
+      "attributeLabel": "✨ Легендарная",
+      "description": "ЛЕГЕНДАРНАЯ! При ошибке судья отменяет штраф и превращает промах в пол-ответа (50% базы)!"
+    },
+    "ja": {
+      "name": "買収された審判",
+      "attributeLabel": "✨ レジェンド",
+      "description": "レジェンド！不正解でもペナルティを帳消しにし、基本点の50%をもらえる温情判定に！"
+    },
+    "ko": {
+      "name": "매수된 심판",
+      "attributeLabel": "✨ 전설",
+      "description": "전설! 틀리더라도 심판이 벌점을 무효화하고 오답을 절반 정답(기본 점수의 50%)으로 처리합니다!"
+    },
+    "zh": {
+      "name": "黑哨裁判",
+      "attributeLabel": "✨ 传说",
+      "description": "传说！即使答错，裁判也会免除惩罚并将失误判为半对（基础分的 50%）！"
+    },
+    "fr": {
+      "name": "Juge Acheté",
+      "attributeLabel": "✨ Légendaire",
+      "description": "LÉGENDAIRE ! Si vous vous trompez, le juge annule la pénalité et transforme l'erreur en demi-réussite (50% de base) !"
+    },
+    "de": {
+      "name": "Gekaufter Richter",
+      "attributeLabel": "✨ Legendär",
+      "description": "LEGENDÄR! Bei falscher Antwort streicht der Richter Strafen und macht daraus einen halben Treffer (50% Basis)!"
+    },
+    "tr": {
+      "name": "Satın Alınmış Hakem",
+      "attributeLabel": "✨ Efsanevi",
+      "description": "EFSANEVİ! Yanlış yaparsan hakem cezayı siler ve hatayı yarı doğruya (%50 taban puan) çevirir!"
+    },
+    "ar": {
+      "name": "الحكم المرتشي",
+      "attributeLabel": "✨ أسطورية",
+      "description": "أسطورية! إذا أخطأت في السؤال، يلغي الحكم الغرامة ويحول الخطأ إلى نصف إجابة صحيحة (50% من الأساس)!"
+    }
+  },
+  "legend_black_hole": {
+    "pt": {
+      "name": "Buraco Negro",
+      "attributeLabel": "✨ Lendária",
+      "description": "LENDÁRIA! Suga 1 carta normal aleatória de cada rival não-imune (excedente acima de 5 vira +35 PTS)!"
+    },
+    "en": {
+      "name": "Black Hole",
+      "attributeLabel": "✨ Legendary",
+      "description": "LEGENDARY! Pulls 1 random normal card from every non-immune rival (overflow past 5 turns into +35 PTS)!"
+    },
+    "es": {
+      "name": "Agujero Negro",
+      "attributeLabel": "✨ Legendaria",
+      "description": "¡LEGENDARIA! ¡Absorbe 1 carta normal aleatoria de cada rival no inmune (el exceso sobre 5 da +35 PTS)!"
+    },
+    "ru": {
+      "name": "Черная дыра",
+      "attributeLabel": "✨ Легендарная",
+      "description": "ЛЕГЕНДАРНАЯ! Засасывает по 1 случайной обычной карте у каждого неимунного соперника (излишек свыше 5 дает +35 очков)!"
+    },
+    "ja": {
+      "name": "ブラックホール",
+      "attributeLabel": "✨ レジェンド",
+      "description": "レジェンド！免疫のない各ライバルから通常カード1枚を吸引（手札5枚超過分は+35 PTSに変換）！"
+    },
+    "ko": {
+      "name": "블랙홀",
+      "attributeLabel": "✨ 전설",
+      "description": "전설! 면역이 없는 모든 라이벌에게서 무작위 일반 카드 1장을 빨아들입니다 (5장 초과분은 +35 PTS)!"
+    },
+    "zh": {
+      "name": "黑洞吞噬",
+      "attributeLabel": "✨ 传说",
+      "description": "传说！吸走每位无免疫对手的 1 张随机普通卡（超出 5 张上限的每张化为 +35 PTS）！"
+    },
+    "fr": {
+      "name": "Trou Noir",
+      "attributeLabel": "✨ Légendaire",
+      "description": "LÉGENDAIRE ! Aspire 1 carte normale aléatoire de chaque rival non immunisé (le surplus au-delà de 5 devient +35 PTS) !"
+    },
+    "de": {
+      "name": "Schwarzes Loch",
+      "attributeLabel": "✨ Legendär",
+      "description": "LEGENDÄR! Saugt 1 zufällige normale Karte von jedem nicht-immunen Rivalen auf (Überschuss über 5 wird zu +35 PTS)!"
+    },
+    "tr": {
+      "name": "Kara Delik",
+      "attributeLabel": "✨ Efsanevi",
+      "description": "EFSANEVİ! Bağışıklığı olmayan her rakipten rastgele 1 normal kart çeker (5'i aşanlar +35 PTS olur)!"
+    },
+    "ar": {
+      "name": "الثقب الأسود",
+      "attributeLabel": "✨ أسطورية",
+      "description": "أسطورية! يمتص بطاقة عادية عشوائية من كل منافس غير محصن (الزائد عن 5 يتحول إلى +35 نقطة)!"
+    }
+  },
+  "legend_time_freeze": {
+    "pt": {
+      "name": "Tempo Congelado",
+      "attributeLabel": "✨ Lendária",
+      "description": "LENDÁRIA! Congela seu cronômetro nos primeiros 8s da pergunta (anula Pressão Extrema e garante velocidade máxima)!"
+    },
+    "en": {
+      "name": "Time Freeze",
+      "attributeLabel": "✨ Legendary",
+      "description": "LEGENDARY! Freezes your clock for the first 8s of the question (cancels Time Crunch and locks max speed)!"
+    },
+    "es": {
+      "name": "Tiempo Congelado",
+      "attributeLabel": "✨ Legendaria",
+      "description": "¡LEGENDARIA! ¡Congela tu cronómetro los primeros 8s de la pregunta (anula Presión Extrema y da velocidad máxima)!"
+    },
+    "ru": {
+      "name": "Заморозка времени",
+      "attributeLabel": "✨ Легендарная",
+      "description": "ЛЕГЕНДАРНАЯ! Замораживает ваш таймер на первые 8с вопроса (снимает Цейтнот и гарантирует макс. скорость)!"
+    },
+    "ja": {
+      "name": "時間停止",
+      "attributeLabel": "✨ レジェンド",
+      "description": "レジェンド！出題後の最初の8秒間タイマーを凍結（タイムプレッシャー無効＆最速ボーナス確定）！"
+    },
+    "ko": {
+      "name": "시간 정지",
+      "attributeLabel": "✨ 전설",
+      "description": "전설! 문제 시작 후 처음 8초 동안 타이머를 멈춥니다 (극한의 압박 무효화 & 최고 속도 보너스 보장)!"
+    },
+    "zh": {
+      "name": "时间冻结",
+      "attributeLabel": "✨ 传说",
+      "description": "传说！答题前8秒冻结你的计时器（抵消极限倒数并锁定满额速度分）！"
+    },
+    "fr": {
+      "name": "Temps Figé",
+      "attributeLabel": "✨ Légendaire",
+      "description": "LÉGENDAIRE ! Gèle votre chrono pendant les 8 premières secondes (annule Pression Extrême et garantit vitesse max) !"
+    },
+    "de": {
+      "name": "Zeitstopp",
+      "attributeLabel": "✨ Legendär",
+      "description": "LEGENDÄR! Friert deine Uhr die ersten 8s lang ein (hebt Extremen Zeitdruck auf und sichert Max-Tempo)!"
+    },
+    "tr": {
+      "name": "Zaman Dondurma",
+      "attributeLabel": "✨ Efsanevi",
+      "description": "EFSANEVİ! Sorunun ilk 8 saniyesinde sayacını dondurur (Zaman Baskısını siler ve tam hız garantiler)!"
+    },
+    "ar": {
+      "name": "تجميد الزمن",
+      "attributeLabel": "✨ أسطورية",
+      "description": "أسطورية! يجمّد مؤقتك في أول 8 ثوانٍ من السؤال (يلغي ضغط الوقت ويضمن أقصى سرعة)!"
+    }
+  },
+  "legend_private_show": {
+    "pt": {
+      "name": "Show Privado",
+      "attributeLabel": "✨ Lendária",
+      "description": "LENDÁRIA! Holofotes só em você: +75 PTS se acertar e 2x velocidade, enquanto rivais não-imunes ficam sem bônus de velocidade e streak!"
+    },
+    "en": {
+      "name": "Private Show",
+      "attributeLabel": "✨ Legendary",
+      "description": "LEGENDARY! Spotlight solely on you: +75 PTS on hit and 2x speed, while non-immune rivals lose speed and streak bonuses!"
+    },
+    "es": {
+      "name": "Show Privado",
+      "attributeLabel": "✨ Legendaria",
+      "description": "¡LEGENDARIA! ¡Focos solo para ti: +75 PTS al acertar y 2x velocidad, mientras los rivales no inmunes pierden velocidad y racha!"
+    },
+    "ru": {
+      "name": "Частное шоу",
+      "attributeLabel": "✨ Легендарная",
+      "description": "ЛЕГЕНДАРНАЯ! Софиты только на вас: +75 очков и 2x скорость при верном ответе, а соперники без иммунитета теряют бонусы скорости и серии!"
+    },
+    "ja": {
+      "name": "プライベートショー",
+      "attributeLabel": "✨ レジェンド",
+      "description": "レジェンド！主役は自分だけ：正解で+75 PTS＆速度ボーナス2倍、免疫のないライバルは速度・連続ボーナスが0に！"
+    },
+    "ko": {
+      "name": "프라이빗 쇼",
+      "attributeLabel": "✨ 전설",
+      "description": "전설! 나만의 독무대: 정답 시 +75 PTS & 속도 보너스 2배, 면역 없는 라이벌은 속도·연속 보너스 상실!"
+    },
+    "zh": {
+      "name": "个人专场",
+      "attributeLabel": "✨ 传说",
+      "description": "传说！聚光灯只照向你：答对加 +75 PTS 且速度分翻倍，无免疫对手本轮失去速度与连胜加成！"
+    },
+    "fr": {
+      "name": "Show Privé",
+      "attributeLabel": "✨ Légendaire",
+      "description": "LÉGENDAIRE ! Projecteurs sur vous seul : +75 PTS et vitesse 2x si juste, tandis que les rivaux non immunisés perdent vitesse et série !"
+    },
+    "de": {
+      "name": "Privatshow",
+      "attributeLabel": "✨ Legendär",
+      "description": "LEGENDÄR! Scheinwerfer nur auf dich: +75 PTS und 2x Tempo bei Treffer, während nicht-immune Rivalen Tempo- & Serienboni verlieren!"
+    },
+    "tr": {
+      "name": "Özel Şov",
+      "attributeLabel": "✨ Efsanevi",
+      "description": "EFSANEVİ! Spotlar sadece sende: bilirsen +75 PTS ve 2x hız, bağışıklığı olmayan rakipler hız ve seri bonusunu kaybeder!"
+    },
+    "ar": {
+      "name": "عرض خاص",
+      "attributeLabel": "✨ أسطورية",
+      "description": "أسطورية! الأضواء عليك وحدك: +75 نقطة وسرعة 2x عند الإصابة، بينما يخسر المنافسون غير المحصنين مكافآت السرعة والسلسلة!"
+    }
+  },
+  "legend_chaos_button": {
+    "pt": {
+      "name": "Botão Vermelho do Caos",
+      "attributeLabel": "✨ Lendária",
+      "description": "LENDÁRIA! Aperta o botão proibido e dispara 2 cartas de Caos Global distintas em sequência na sala!"
+    },
+    "en": {
+      "name": "Red Chaos Button",
+      "attributeLabel": "✨ Legendary",
+      "description": "LEGENDARY! Presses the forbidden button and fires 2 distinct Global Chaos cards in a row across the room!"
+    },
+    "es": {
+      "name": "Botón Rojo del Caos",
+      "attributeLabel": "✨ Legendaria",
+      "description": "¡LEGENDARIA! ¡Pulsa el botón prohibido y dispara 2 cartas de Caos Global distintas seguidas en la sala!"
+    },
+    "ru": {
+      "name": "Красная кнопка хаоса",
+      "attributeLabel": "✨ Легендарная",
+      "description": "ЛЕГЕНДАРНАЯ! Нажимает запретную кнопку и запускает 2 разные карты Глобального хаоса подряд на весь зал!"
+    },
+    "ja": {
+      "name": "カオスの赤いボタン",
+      "attributeLabel": "✨ レジェンド",
+      "description": "レジェンド！禁断のボタンを押して、異なる2枚の全体カオスカードをルームに連続発動！"
+    },
+    "ko": {
+      "name": "혼돈의 빨간 버튼",
+      "attributeLabel": "✨ 전설",
+      "description": "전설! 금지된 버튼을 눌러 서로 다른 글로벌 카오스 카드 2장을 방 전체에 연속 발동합니다!"
+    },
+    "zh": {
+      "name": "混乱红按钮",
+      "attributeLabel": "✨ 传说",
+      "description": "传说！按下禁忌按钮，连续在全场触发 2 张不同的全场混乱卡！"
+    },
+    "fr": {
+      "name": "Bouton Rouge du Chaos",
+      "attributeLabel": "✨ Légendaire",
+      "description": "LÉGENDAIRE ! Appuie sur le bouton interdit et déclenche 2 cartes de Chaos Global distinctes à la suite !"
+    },
+    "de": {
+      "name": "Roter Chaos-Knopf",
+      "attributeLabel": "✨ Legendär",
+      "description": "LEGENDÄR! Drückt den verbotenen Knopf und zündet 2 verschiedene Globales-Chaos-Karten nacheinander!"
+    },
+    "tr": {
+      "name": "Kırmızı Kaos Düğmesi",
+      "attributeLabel": "✨ Efsanevi",
+      "description": "EFSANEVİ! Yasak düğmeye basar ve odada art arda 2 farklı Küresel Kaos kartı patlatır!"
+    },
+    "ar": {
+      "name": "زر الفوضى الأحمر",
+      "attributeLabel": "✨ أسطورية",
+      "description": "أسطورية! يضغط الزر المحظور ويُطلق بطاقتَي فوضى عامة مختلفتين على التوالي في الغرفة!"
+    }
+  }
+}

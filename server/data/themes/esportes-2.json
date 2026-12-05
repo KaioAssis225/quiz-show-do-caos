@@ -1,0 +1,1442 @@
+[
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Em qual esporte sobre gelo os jogadores utilizam patins, tacos curvados e um disco de borracha preto?",
+    "options": [
+      "Hóquei no gelo",
+      "Curling",
+      "Bobsled",
+      "Patinação artística"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Quantos jogadores de cada equipe participam de uma partida de vôlei de praia em competições oficiais?",
+    "options": [
+      "2 jogadores",
+      "4 jogadores",
+      "6 jogadores",
+      "3 jogadores"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Qual é a distância oficial da prova clássica da Maratona no atletismo moderno?",
+    "options": [
+      "42,195 km",
+      "21,097 km",
+      "50 km",
+      "35,5 km"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Em qual esporte aquático os atletas executam saltos ornamentais de plataformas e trampolins em direção à piscina?",
+    "options": [
+      "Saltos ornamentais",
+      "Polo aquático",
+      "Nado artístico",
+      "Canoagem slalom"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Qual é o nome da modalidade de corrida automobilística mais famosa e prestigiosa do planeta?",
+    "options": [
+      "Fórmula 1",
+      "NASCAR",
+      "Rally Dakar",
+      "IndyCar"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Em qual esporte de taco e bola o jogador busca percorrer quatro bases para marcar uma corrida?",
+    "options": [
+      "Beisebol",
+      "Críquete",
+      "Rugby",
+      "Lacrosse"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Qual lenda do basquete americano é amplamente associada à camisa 23 do Chicago Bulls e à marca Air Jordan?",
+    "options": [
+      "LeBron James",
+      "Michael Jordan",
+      "Kobe Bryant",
+      "Shaquille O'Neal"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Quantos pontos são atribuídos a uma cesta convertida em lance livre no basquetebol?",
+    "options": [
+      "2 pontos",
+      "1 ponto",
+      "3 pontos",
+      "4 pontos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Qual atleta velocista jamaicano é o recordista mundial dos 100m e 200m rasos no atletismo?",
+    "options": [
+      "Tyson Gay",
+      "Usain Bolt",
+      "Yohan Blake",
+      "Carl Lewis"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Qual acessório de proteção acolchoado é obrigatório nas mãos dos pugilistas durante uma luta de boxe?",
+    "options": [
+      "Capacete",
+      "Luvas de boxe",
+      "Caneleiras",
+      "Munhequeiras rígidas"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Em qual esporte de montanha e neve os competidores deslizam sobre uma única prancha larga fixada nos pés?",
+    "options": [
+      "Esqui alpino",
+      "Snowboard",
+      "Skeleton",
+      "Luge"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Qual é o peso aproximado da bola de boliche padrão expresso em libras, variando geralmente até o limite máximo de:",
+    "options": [
+      "10 libras",
+      "16 libras",
+      "25 libras",
+      "30 libras"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Qual destes estilos clássicos faz parte das provas individuais da natação olímpica?",
+    "options": [
+      "Nado cachorrinho",
+      "Nado submarino",
+      "Nado borboleta",
+      "Nado espaldar duplo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Qual famoso torneio de tênis disputado em Londres é tradicionalmente jogado em quadras de grama natural?",
+    "options": [
+      "Roland Garros",
+      "US Open",
+      "Wimbledon",
+      "Australian Open"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Em qual esporte de contato os atletas disputam a posse de uma bola oval e marcam pontos através do 'try'?",
+    "options": [
+      "Beisebol",
+      "Críquete",
+      "Rugby",
+      "Handebol"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Qual ginasta brasileira foi campeã mundial individual geral e ouro no solo nos Jogos Olímpicos de Paris 2024?",
+    "options": [
+      "Daniele Hypolito",
+      "Jade Barbosa",
+      "Rebeca Andrade",
+      "Daiane dos Santos"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Qual é o número total de jogadores titulares que compõem uma equipe de handebol em quadra durante o jogo?",
+    "options": [
+      "5 jogadores",
+      "6 jogadores",
+      "7 jogadores",
+      "9 jogadores"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Em qual esporte com pedras pesadas de granito e vassouras os competidores deslizam no gelo em direção ao alvo?",
+    "options": [
+      "Bobsled",
+      "Skeleton",
+      "Curling",
+      "Hóquei"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Qual arte marcial de origem coreana é caracterizada pela grande ênfase em chutes rápidos e altos na cabeça?",
+    "options": [
+      "Judô",
+      "Caratê",
+      "Aikido",
+      "Taekwondo"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Quantos períodos (quarters) de 15 minutos compõem o tempo regulamentar de um jogo de futebol americano da NFL?",
+    "options": [
+      "2 quartos",
+      "3 quartos",
+      "5 quartos",
+      "4 quartos"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Qual nadador norte-americano é o maior medalhista olímpico da história dos esportes com 28 medalhas no total?",
+    "options": [
+      "Ian Thorpe",
+      "Caeleb Dressel",
+      "Ryan Lochte",
+      "Michael Phelps"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Em qual esporte sobre rodas de madeira ou asfalto os atletas realizam manobras como ollie, kickflip e grind?",
+    "options": [
+      "Patins in-line",
+      "Ciclismo BMX",
+      "Scooter",
+      "Skate (Skateboarding)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Qual é a pontuação máxima possível em uma partida perfeita de boliche com 12 strikes consecutivos?",
+    "options": [
+      "100 pontos",
+      "200 pontos",
+      "250 pontos",
+      "300 pontos"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 1,
+    "question": "Qual piloto brasileiro de Fórmula 1 foi tricampeão mundial em 1988, 1990 e 1991 pela equipe McLaren?",
+    "options": [
+      "Nelson Piquet",
+      "Emerson Fittipaldi",
+      "Rubens Barrichello",
+      "Ayrton Senna"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Qual é a pontuação necessária para vencer um game regular no tênis após atingir 40-40 (iguais)?",
+    "options": [
+      "Vantagem e o ponto seguinte",
+      "Dois saques diretos",
+      "Um ponto simples",
+      "Três trocas de bola"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "No vôlei de quadra moderno, qual jogador veste um uniforme de cor diferente e atua exclusivamente na defesa?",
+    "options": [
+      "Líbero",
+      "Levantador",
+      "Oposto",
+      "Central"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Em qual cidade francesa ocorre anualmente o prestigioso torneio de Grand Slam de tênis em saibro vermelho?",
+    "options": [
+      "Paris",
+      "Lyon",
+      "Marselha",
+      "Nice"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Qual pontuação é atribuída a um touchdown no futebol americano sem considerar a pontuação extra?",
+    "options": [
+      "6 pontos",
+      "3 pontos",
+      "7 pontos",
+      "2 pontos"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "No judô tradicional, qual pontuação encerra o combate instantaneamente com a vitória perfeita?",
+    "options": [
+      "Ippon",
+      "Waza-ari",
+      "Yuko",
+      "Koka"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Em qual país asiático tiveram origem histórica os Jogos Paralímpicos de Verão de 2020 realizados em 2021?",
+    "options": [
+      "Japão",
+      "China",
+      "Coreia do Sul",
+      "Singapura"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Qual é o tempo limite de posse de bola regulamentar que uma equipe tem para arremessar na NBA?",
+    "options": [
+      "14 segundos",
+      "24 segundos",
+      "30 segundos",
+      "35 segundos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Qual piloto britânico detém o recorde de mais de 100 vitórias e 7 títulos mundiais na história da Fórmula 1?",
+    "options": [
+      "Nico Rosberg",
+      "Lewis Hamilton",
+      "Lando Norris",
+      "Jenson Button"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Quantas faixas coloridas básicas precedem a faixa preta no sistema padrão de graduação do Judô moderno?",
+    "options": [
+      "3 faixas",
+      "6 faixas",
+      "10 faixas",
+      "12 faixas"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Em qual esporte náutico individual com prancha e vela o vento impulsiona o atleta sobre as ondas?",
+    "options": [
+      "Surfe de remada",
+      "Windsurf",
+      "Bodyboard",
+      "Wakeboard"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Qual é a principal competição ciclística por etapas de três semanas disputada anualmente nas estradas da França?",
+    "options": [
+      "Giro d'Italia",
+      "Tour de France",
+      "Vuelta a España",
+      "Paris-Roubaix"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Qual lendário jogador brasileiro de futebol de salão (futsal) foi eleito múltiplas vezes o melhor do mundo pela FIFA?",
+    "options": [
+      "Manoel Tobias",
+      "Falcão (Alessandro Rosa Vieira)",
+      "Lenísio",
+      "Ferrão"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "No basquete profissional, qual é a altura regulamentar da cesta (aro) em relação ao chão?",
+    "options": [
+      "2,85 metros",
+      "2,95 metros",
+      "3,05 metros",
+      "3,20 metros"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Em qual evento poliesportivo de elite os atletas competem em natação, ciclismo e corrida consecutivamente?",
+    "options": [
+      "Decatlo",
+      "Pentatlo moderno",
+      "Triatlo",
+      "Heptatlo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Qual é o país natal do tenista Rafael Nadal, conhecido como o 'Rei do Saibro' por seus 14 títulos em Roland Garros?",
+    "options": [
+      "Argentina",
+      "Itália",
+      "Espanha",
+      "Portugal"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "No polo aquático, quantos jogadores titulares de cada equipe participam simultaneamente dentro d'água?",
+    "options": [
+      "5 jogadores",
+      "6 jogadores",
+      "7 jogadores",
+      "8 jogadores"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Qual manobra aérea lendária de skate de 900 graus em rampa vertical foi completada pela primeira vez por Tony Hawk em 1999?",
+    "options": [
+      "720 Spin",
+      "McTwist",
+      "The 900",
+      "Indy 1080"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Em qual estilo de luta olímpica é expressamente proibido aos atletas golpear ou agarrar abaixo da cintura?",
+    "options": [
+      "Luta Livre",
+      "Catch Wrestling",
+      "Luta Greco-Romana",
+      "Sambo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Quantos rounds de 3 minutos de duração compõem uma luta pelo cinturão mundial no boxe profissional masculino?",
+    "options": [
+      "8 rounds",
+      "10 rounds",
+      "15 rounds",
+      "12 rounds"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Qual país sediou os Jogos Olímpicos de Verão de 2008, famosos pelo Estádio Nacional conhecido como Ninho de Pássaro?",
+    "options": [
+      "Austrália",
+      "Grécia",
+      "Reino Unido",
+      "China"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "No golfe, como é chamado o resultado quando um jogador completa um buraco com uma tacada abaixo do par?",
+    "options": [
+      "Bogey",
+      "Eagle",
+      "Albatross",
+      "Birdie"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Qual skatista brasileiro consagrou-se campeão mundial de skate street masculino e medalhista de prata olímpico em Tóquio 2020?",
+    "options": [
+      "Bob Burnquist",
+      "Sandro Dias",
+      "Pedro Barros",
+      "Kelvin Hoefler"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Quantas substituições livres de jogadores uma equipe de futsal pode realizar durante uma partida oficial?",
+    "options": [
+      "3 substituições",
+      "5 substituições",
+      "7 substituições",
+      "Ilimitadas substituições"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 2,
+    "question": "Qual é a cidade australiana que sediará os Jogos Olímpicos de Verão de 2032?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Perth",
+      "Brisbane"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Qual foi a primeira mulher brasileira a conquistar uma medalha de ouro olímpica individual em qualquer modalidade esportiva?",
+    "options": [
+      "Maurren Maggi (Pequim 2008)",
+      "Sarah Menezes (Londres 2012)",
+      "Rafaela Silva (Rio 2016)",
+      "Sandra Pires (Atlanta 1996)"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "No beisebol profissional da MLB, quantas costuras vermelhas feitas à mão possui uma bola de jogo oficial?",
+    "options": [
+      "108 costuras",
+      "88 costuras",
+      "120 costuras",
+      "144 costuras"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Em qual cidade norte-americana foram realizados os Jogos Olímpicos de Verão de 1996, marcados pelo atentado no Centennial Park?",
+    "options": [
+      "Atlanta",
+      "Los Angeles",
+      "Salt Lake City",
+      "St. Louis"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Qual tenista suíço detém 20 títulos de Grand Slam e venceu o torneio de Wimbledon um recorde de 8 vezes no masculino?",
+    "options": [
+      "Roger Federer",
+      "Stan Wawrinka",
+      "Stefan Edberg",
+      "Boris Becker"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "No atletismo de pista, quantas barreiras fixas cada atleta precisa saltar na prova olímpica dos 400 metros com barreiras?",
+    "options": [
+      "10 barreiras",
+      "8 barreiras",
+      "12 barreiras",
+      "14 barreiras"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Em que ano foi realizada a primeira edição histórica dos Jogos Olímpicos da Era Moderna, sediada em Atenas?",
+    "options": [
+      "1896",
+      "1900",
+      "1892",
+      "1904"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Qual nadador brasileiro conquistou a medalha de ouro nos 50 metros livre nos Jogos Olímpicos de Pequim 2008?",
+    "options": [
+      "Gustavo Borges",
+      "César Cielo",
+      "Fernando Scherer",
+      "Thiago Pereira"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Quantos pontos são atribuídos a um field goal convertido com chute entre as traves no futebol americano da NFL?",
+    "options": [
+      "2 pontos",
+      "3 pontos",
+      "1 ponto",
+      "4 pontos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Qual equipe da NBA conquistou o campeonato da temporada 2023-2024 alcançando o seu 18º título e tornando-se o maior vencedor isolado?",
+    "options": [
+      "Los Angeles Lakers",
+      "Boston Celtics",
+      "Golden State Warriors",
+      "Miami Heat"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "No automobilismo de endurance, em qual circuito histórico da França é realizada a mais famosa corrida de 24 Horas do mundo?",
+    "options": [
+      "Circuit Paul Ricard",
+      "Circuit de la Sarthe (Le Mans)",
+      "Magny-Cours",
+      "Spa-Francorchamps"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Qual tenista sérvio estabeleceu o recorde histórico com mais de 24 títulos masculinos de Grand Slam de simples?",
+    "options": [
+      "Daniil Medvedev",
+      "Novak Djokovic",
+      "Carlos Alcaraz",
+      "Marat Safin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Quantos jogadores compõem o scrum inicial de cada time para a disputa de posse no rugby union de 15 atletas?",
+    "options": [
+      "6 jogadores",
+      "8 jogadores",
+      "10 jogadores",
+      "12 jogadores"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Qual é o nome da linha de largada e chegada de um percurso de esqui cross-country ou tiro com carabina no biatlo de inverno?",
+    "options": [
+      "Fase de salto",
+      "Zona de impacto",
+      "Estádio de biatlo",
+      "Linha alpina"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "No basquetebol da FIBA, a partir de quantas faltas coletivas de equipe em um mesmo quarto os lances livres são concedidos em qualquer falta?",
+    "options": [
+      "3 faltas",
+      "4 faltas",
+      "5 faltas",
+      "6 faltas"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Qual país liderou o quadro geral de medalhas de ouro nos Jogos Olímpicos de Inverno de Pequim 2022 com 16 ouros?",
+    "options": [
+      "Alemanha",
+      "Estados Unidos",
+      "Noruega",
+      "Áustria"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Qual atleta brasileira foi a primeira medalhista de ouro do judô feminino do Brasil nos Jogos Olímpicos de Londres 2012?",
+    "options": [
+      "Mayra Aguiar",
+      "Rafaela Silva",
+      "Sarah Menezes",
+      "Ketleyn Quadros"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "No golfe tradicional, qual termo técnico indica que um buraco foi finalizado exatamente duas tacadas abaixo do par estabelecido?",
+    "options": [
+      "Birdie",
+      "Albatross",
+      "Eagle",
+      "Bogey"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Em qual esporte de inverno os atletas descem em duplas ou quartetos em trenós aerodinâmicos por uma pista de gelo sinuosa?",
+    "options": [
+      "Luge",
+      "Skeleton",
+      "Bobsled",
+      "Nordic Combined"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Qual piloto alemão igualou o recorde de Juan Manuel Fangio e conquistou 7 títulos mundiais de Fórmula 1, sendo 5 pela Ferrari?",
+    "options": [
+      "Sebastian Vettel",
+      "Nico Rosberg",
+      "Mick Schumacher",
+      "Michael Schumacher"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "No tênis de mesa oficial da ITTF, qual é a altura regulamentar da rede que divide a mesa ao meio?",
+    "options": [
+      "12,25 cm",
+      "14,50 cm",
+      "17,75 cm",
+      "15,25 cm"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Quantas provas distintas compõem a tradicional competição do decatlo masculino no atletismo olímpico ao longo de dois dias?",
+    "options": [
+      "7 provas",
+      "8 provas",
+      "12 provas",
+      "10 provas"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Qual lendária velocista norte-americana estabeleceu em 1988 os recordes mundiais dos 100m e 200m que permanecem até hoje?",
+    "options": [
+      "Marion Jones",
+      "Allyson Felix",
+      "Sha'Carri Richardson",
+      "Florence Griffith-Joyner"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "No boxe profissional, quantos segundos um lutador derrubado no tablado tem para se levantar e demonstrar que pode continuar a luta?",
+    "options": [
+      "5 segundos",
+      "8 segundos",
+      "12 segundos",
+      "10 segundos"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 3,
+    "question": "Em qual prova de atletismo o atleta salta sobre uma barra horizontal elevada impulsionando-se com o auxílio de uma vara flexível?",
+    "options": [
+      "Salto em altura",
+      "Salto triplo",
+      "Salto em distância",
+      "Salto com vara"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Qual piloto de Fórmula 1 conquistou o Campeonato Mundial de 1976 após superar Niki Lauda em uma temporada histórica retratada no filme 'Rush'?",
+    "options": [
+      "James Hunt",
+      "Mario Andretti",
+      "Jody Scheckter",
+      "Clay Regazzoni"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "No beisebol profissional, como é chamado o feito extremamente raro em que um arremessador elimina todos os 27 rebatedores sem que nenhum chegue em base?",
+    "options": [
+      "Jogo Perfeito",
+      "No-Hitter",
+      "Shutout",
+      "Grand Slam"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Qual ginasta romena de 14 anos foi a primeira da história a receber uma nota dez perfeita (10.0) na ginástica olímpica em Montreal 1976?",
+    "options": [
+      "Nadia Comăneci",
+      "Olga Korbut",
+      "Simona Amânar",
+      "Lavinia Miloșovici"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Qual velejador brasileiro detém 5 medalhas olímpicas (2 ouros, 2 pratas e 1 bronze) na história da vela?",
+    "options": [
+      "Robert Scheidt",
+      "Torben Grael",
+      "Marcelo Ferreira",
+      "Lars Grael"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "No ciclismo de pista velódromo, qual é o nome da prova em que os ciclistas seguem atrás de uma moto guia (derny) antes do sprint final?",
+    "options": [
+      "Keirin",
+      "Omnium",
+      "Madison",
+      "Scratch"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Em qual edição dos Jogos Olímpicos de Inverno a patinadora norte-americana Kristi Yamaguchi conquistou a medalha de ouro no individual?",
+    "options": [
+      "Albertville 1992",
+      "Lillehammer 1994",
+      "Nagano 1998",
+      "Calgary 1988"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Qual jogador da NBA detém o recorde de maior número de pontos anotados em uma única partida da liga, com 100 pontos em 1962?",
+    "options": [
+      "Kareem Abdul-Jabbar",
+      "Wilt Chamberlain",
+      "Elgin Baylor",
+      "Bill Russell"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Qual piloto argentino dominou a década de 1950 na Fórmula 1 conquistando cinco títulos mundiais por quatro equipes diferentes?",
+    "options": [
+      "Carlos Reutemann",
+      "Juan Manuel Fangio",
+      "José Froilán González",
+      "Ayrton Senna"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "No salto triplo masculino, qual lendário atleta brasileiro foi bicampeão olímpico em Helsinque 1952 e Melbourne 1956?",
+    "options": [
+      "Nelson Prudêncio",
+      "Adhemar Ferreira da Silva",
+      "João Carlos de Oliveira",
+      "Jadel Gregório"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Qual país venceu a primeira edição da Copa do Mundo de Rugby realizada em 1987 organizada pela World Rugby?",
+    "options": [
+      "Austrália",
+      "Nova Zelândia (All Blacks)",
+      "África do Sul",
+      "Inglaterra"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Qual jogador de hóquei no gelo canadense é apelidado de 'The Great One' e detém os principais recordes de pontos da história da NHL?",
+    "options": [
+      "Mario Lemieux",
+      "Wayne Gretzky",
+      "Bobby Orr",
+      "Sidney Crosby"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "No boxe peso-pesado, qual lendário combate em 1974 no Zaire reuniu Muhammad Ali e George Foreman sob o nome de 'Rumble in the Jungle'?",
+    "options": [
+      "Thrilla in Manila",
+      "The Rumble in the Jungle",
+      "Fight of the Century",
+      "The War"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Quantos pontos são atribuídos a uma falta técnica executada na linha de lance livre no basquete da NBA?",
+    "options": [
+      "2 lances livres",
+      "3 lances livres",
+      "1 lance livre",
+      "Posse de bola direta sem arremesso"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Em qual cidade russa foram disputados os controversos Jogos Olímpicos de Inverno de 2014, os mais caros da história na época?",
+    "options": [
+      "Moscou",
+      "São Petersburgo",
+      "Sochi",
+      "Kazan"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Qual atleta checoslovaco venceu as provas de 5.000m, 10.000m e a Maratona em uma mesma edição histórica dos Jogos Olímpicos (Helsinque 1952)?",
+    "options": [
+      "Paavo Nurmi",
+      "Abebe Bikila",
+      "Emil Zátopek",
+      "Lasse Virén"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "No beisebol profissional, qual jogador estabeleceu o recorde histórico de 73 home runs rebatidos em uma única temporada da MLB (2001)?",
+    "options": [
+      "Mark McGwire",
+      "Sammy Sosa",
+      "Barry Bonds",
+      "Babe Ruth"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "No hipismo clássico, qual das seguintes disciplinas olímpicas avalia a harmonia, elegância e obediência precisa entre cavalo e cavaleiro?",
+    "options": [
+      "Concurso Completo",
+      "Salto de obstáculos",
+      "Adestramento (Dressage)",
+      "Volteio acrobático"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Qual seleção de voleibol masculino derrotou o Brasil na final olímpica de Londres 2012 em uma virada histórica de 3 sets a 2?",
+    "options": [
+      "Itália",
+      "Estados Unidos",
+      "Rússia",
+      "Polônia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "No golfe profissional masculino, qual é o único dos quatro torneios Major que é disputado anualmente sempre no mesmo campo (Augusta National)?",
+    "options": [
+      "PGA Championship",
+      "U.S. Open",
+      "The Open Championship",
+      "The Masters"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Qual nadador norte-americano conquistou 7 medalhas de ouro em uma única edição dos Jogos Olímpicos (Munique 1972), recorde que durou 36 anos?",
+    "options": [
+      "Matt Biondi",
+      "Ian Thorpe",
+      "Caeleb Dressel",
+      "Mark Spitz"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Em qual prova clássica da ginástica artística masculina os ginastas utilizam dois anéis suspensos a quase 3 metros do solo?",
+    "options": [
+      "Cavalo com alças",
+      "Barras paralelas",
+      "Barra fixa",
+      "Argolas"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Qual piloto de Fórmula 1 foi o mais jovem bicampeão mundial de sua época em 2005 e 2006 correndo pela equipe Renault?",
+    "options": [
+      "Kimi Räikkönen",
+      "Jenson Button",
+      "Felipe Massa",
+      "Fernando Alonso"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "No futebol americano universitário e profissional, qual troféu anual prestigioso é concedido ao jogador mais destacado da NCAA?",
+    "options": [
+      "Lombardi Award",
+      "Walter Camp Trophy",
+      "Maxwell Award",
+      "Heisman Trophy"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 4,
+    "question": "Qual atleta jamaicana bicampeã olímpica dos 100m e 200m rasos detém o apelido de 'Pocket Rocket' por sua baixa estatura e velocidade fulminante?",
+    "options": [
+      "Elaine Thompson-Herah",
+      "Shericka Jackson",
+      "Merlene Ottey",
+      "Shelly-Ann Fraser-Pryce"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Qual corredor etíope correu descalço pelas ruas de Roma em 1960 para conquistar a medalha de ouro na Maratona olímpica?",
+    "options": [
+      "Abebe Bikila",
+      "Haile Gebrselassie",
+      "Kenenisa Bekele",
+      "Mamo Wolde"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "No xadrez clássico, qual match histórico pelo título mundial em 1972 em Reykjavík colocou frente a frente Bobby Fischer e Boris Spassky?",
+    "options": [
+      "Match do Século",
+      "Batalha dos Mestres",
+      "Duelo das Guerras",
+      "Guerra das 64 Casas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Qual atleta finlandês lendário dos anos 1920, conhecido como 'Finlandês Voador', conquistou 9 medalhas de ouro olímpicas no atletismo de fundo?",
+    "options": [
+      "Paavo Nurmi",
+      "Ville Ritola",
+      "Hannes Kolehmainen",
+      "Lasse Virén"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Qual era o limite regulamentar máximo de cilindrada dos motores aspirados de Fórmula 1 durante a era dos icônicos V10 entre 1995 e 2005?",
+    "options": [
+      "3.0 litros",
+      "3.5 litros",
+      "2.4 litros",
+      "1.5 litros turbo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Em qual edição dos Jogos Olímpicos de Verão a tocha olímpica foi acesa por uma flecha flamejante disparada pelo arqueiro paralímpico Antonio Rebollo?",
+    "options": [
+      "Barcelona 1992",
+      "Seul 1988",
+      "Atlanta 1996",
+      "Atenas 2004"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "No rúgbi internacional, qual troféu anual é disputado exclusivamente no confronto direto entre as seleções da Austrália e da Nova Zelândia?",
+    "options": [
+      "Bledisloe Cup",
+      "Calcutta Cup",
+      "Webb Ellis Cup",
+      "Mandela Challenge Plate"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Qual piloto de testes e lenda das corridas venceu as 24 Horas de Le Mans em 1966 com o famoso Ford GT40 ao lado de Bruce McLaren?",
+    "options": [
+      "Ken Miles",
+      "Chris Amon",
+      "Carroll Shelby",
+      "Dan Gurney"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "No críquete internacional, qual tradicional série de testes entre a Inglaterra e a Austrália é disputada por uma minúscula urna de cinzas?",
+    "options": [
+      "The Border-Gavaskar Trophy",
+      "The Ashes",
+      "The Frank Worrell Trophy",
+      "The Wisden Trophy"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Qual tenista australiano é o único na era moderna a ter conquistado o Golden/Calendar Grand Slam (os 4 no mesmo ano) por duas vezes (1962 e 1969)?",
+    "options": [
+      "Ken Rosewall",
+      "Rod Laver",
+      "Roy Emerson",
+      "John Newcombe"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Em qual ano a equipe do Dream Team original dos Estados Unidos encantou o mundo do basquete nas Olimpíadas de Barcelona?",
+    "options": [
+      "1988",
+      "1992",
+      "1996",
+      "2000"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Qual halterofilista turco de baixa estatura conhecido como 'Pocket Hercules' conquistou três ouros olímpicos consecutivos (1988, 1992 e 1996)?",
+    "options": [
+      "Halil Mutlu",
+      "Naim Süleymanoğlu",
+      "Taner Sağır",
+      "Pyrros Dimas"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "No beisebol da MLB, qual lendário rebatedor do New York Yankees teve uma sequência recorde e inigualável de 56 jogos consecutivos rebatendo com segurança em 1941?",
+    "options": [
+      "Lou Gehrig",
+      "Joe DiMaggio",
+      "Mickey Mantle",
+      "Ted Williams"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Qual esporte olímpico ancestral combina esgrima em espada, natação estilo livre, hipismo com salto, e uma prova combinada de corrida e tiro a laser?",
+    "options": [
+      "Triatlo militar",
+      "Biatlo olímpico",
+      "Pentatlo moderno",
+      "Decatlo moderno"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Qual piloto austríaco de Fórmula 1 foi o único na história da categoria a ser coroado campeão mundial postumamente, em 1970?",
+    "options": [
+      "Ronnie Peterson",
+      "Wolfgang von Trips",
+      "Jochen Rindt",
+      "François Cevert"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Nas regras oficiais do jogo de polo a cavalo, qual é a duração em minutos de cada período regulamentar conhecido como 'chukker'?",
+    "options": [
+      "5 minutos",
+      "10 minutos",
+      "7 minutos (ou 7m30s)",
+      "12 minutos"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Qual velejador britânico é o mais laureado da história olímpica com 4 medalhas de ouro consecutivas nas classes Finn e Laser entre 1996 e 2012?",
+    "options": [
+      "Paul Elvstrøm",
+      "Valentin Mankin",
+      "Ben Ainslie",
+      "Iain Percy"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Em qual pista alemã sinistra de quase 23 km apelidada de 'Inferno Verde' por Jackie Stewart ocorriam as etapas mais perigosas do GP da Alemanha?",
+    "options": [
+      "Hockenheimring",
+      "Sachsenring",
+      "Nürburgring Nordschleife",
+      "AVUS"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Qual patinador artístico norte-americano realizou em competição oficial em 2022 o primeiro salto quádruplo axel (4A) ratificado pela ISU?",
+    "options": [
+      "Nathan Chen",
+      "Yuzuru Hanyu",
+      "Ilia Malinin",
+      "Shoma Uno"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Em qual edição dos Jogos Olímpicos de Verão ocorreu a famosa fotografia de protesto Black Power com os punhos erguidos de Tommie Smith e John Carlos?",
+    "options": [
+      "Tóquio 1964",
+      "Munique 1972",
+      "Roma 1960",
+      "Cidade do México 1968"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Qual lenda do judô peso-pesado francês tornou-se o maior campeão olímpico da história do esporte ao conquistar seu terceiro ouro individual em Paris 2024?",
+    "options": [
+      "David Douillet",
+      "Yasuhiro Yamashita",
+      "Shohei Ono",
+      "Teddy Riner"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "No beisebol profissional, qual jogador do Boston Red Sox foi o último na história das Grandes Ligas a terminar uma temporada completa com média de rebatida acima de .400 (.406 em 1941)?",
+    "options": [
+      "Stan Musial",
+      "Ty Cobb",
+      "Rogers Hornsby",
+      "Ted Williams"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Qual nadador brasileiro conquistou o primeiro ouro olímpico de maratona aquática (10 km) do Brasil nas águas de Tóquio 2020?",
+    "options": [
+      "Poliana Okimoto",
+      "Fernando Scheirer",
+      "Henrique Rodrigues",
+      "Ana Marcela Cunha"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "No jogo de curling, qual é o termo técnico dado à última pedra lançada em cada 'end', considerada uma grande vantagem estratégica?",
+    "options": [
+      "Biter",
+      "Blank end",
+      "Button",
+      "Hammer (Martelo)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Esportes",
+    "difficulty": 5,
+    "question": "Qual remador britânico lendário conquistou medalhas de ouro olímpicas em 5 edições consecutivas dos Jogos entre Los Angeles 1984 e Sydney 2000?",
+    "options": [
+      "Matthew Pinsent",
+      "James Cracknell",
+      "Jack Beresford",
+      "Steve Redgrave"
+    ],
+    "correctIndex": 3
+  }
+]

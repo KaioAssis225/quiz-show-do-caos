@@ -1,0 +1,278 @@
+{
+  "presets": {
+    "fast": {
+      "name": "Partida Rápida",
+      "targetScore": 1000,
+      "questionTime": 15,
+      "prepTime": 12,
+      "merchantInterval": 2,
+      "bossInterval": 4,
+      "duelInitial": 3,
+      "duelInterval": 3
+    },
+    "standard": {
+      "name": "Padrão de Luxo",
+      "targetScore": 2000,
+      "questionTime": 20,
+      "prepTime": 15,
+      "merchantInterval": 3,
+      "bossInterval": 5,
+      "duelInitial": 2,
+      "duelInterval": 3
+    },
+    "marathon": {
+      "name": "Maratona Caótica",
+      "targetScore": 3500,
+      "questionTime": 25,
+      "prepTime": 15,
+      "merchantInterval": 4,
+      "bossInterval": 6,
+      "duelInitial": 2,
+      "duelInterval": 4
+    }
+  },
+  "prepTime": {
+    "emptyHandSeconds": 3,
+    "min": 5,
+    "max": 30
+  },
+  "merchant": {
+    "durationSeconds": 25,
+    "stockCount": 4,
+    "autoCloseSeconds": 2,
+    "creditFee": 25,
+    "couponMultiplier": 0.5,
+    "inflationMultiplier": 2
+  },
+  "tigrinho": {
+    "rtp": 0.88,
+    "minMultiplier": 1.5,
+    "maxMultiplier": 8.0,
+    "minBet": 50,
+    "maxBetTargetRatio": 0.1,
+    "maxNetProfitTargetRatio": 0.7,
+    "spinDurationMs": 3200,
+    "tiers": [
+      {
+        "id": "conservative",
+        "name": "Tigrinho Manso",
+        "emoji": "🐱",
+        "minP": 35,
+        "maxP": 45,
+        "color": "from-emerald-500 to-green-700 border-emerald-300"
+      },
+      {
+        "id": "classic",
+        "name": "Clássico Tigrinho",
+        "emoji": "🐯",
+        "minP": 20,
+        "maxP": 28,
+        "color": "from-amber-500 to-orange-700 border-yellow-300"
+      },
+      {
+        "id": "golden",
+        "name": "Tigre Dourado",
+        "emoji": "👑",
+        "minP": 12,
+        "maxP": 18,
+        "color": "from-rose-600 to-red-900 border-yellow-400"
+      }
+    ]
+  },
+  "boss": {
+    "fastPoolRatio": 0.25,
+    "fastInflationPoolRatio": 0.3,
+    "standardPoolRatio": 0.35,
+    "inflationPoolRatio": 0.4,
+    "soloShareCapRatio": 0.15,
+    "defeatedShareCapRatio": 0.22,
+    "penaltyRatio": 0.075,
+    "inflationPenaltyRatio": 0.1,
+    "quorumRatio": 0.5,
+    "maxQuorum": 3
+  },
+  "focusFireCap": {
+    "default": 2,
+    "min": 0,
+    "max": 5
+  },
+  "actThresholds": {
+    "act2Round": 4,
+    "act2ScoreRatio": 0.35,
+    "act3Round": 7,
+    "act3ScoreRatio": 0.7,
+    "ladderInitialHandSize": 1,
+    "freeHandCap": 4,
+    "fullHandSize": 5,
+    "byPreset": {
+      "fast": {
+        "act2Round": 3,
+        "act3Round": 6
+      },
+      "standard": {
+        "act2Round": 4,
+        "act3Round": 7
+      },
+      "marathon": {
+        "act2Round": 7,
+        "act3Round": 14
+      }
+    }
+  },
+  "handProgression": {
+    "ladder": {
+      "fast": {
+        "initialHandSize": 2,
+        "cardsPerRound": 1,
+        "freeHandCap": 4,
+        "maxNormalHandSize": 5
+      },
+      "standard": {
+        "initialHandSize": 1,
+        "cardsPerRound": 1,
+        "freeHandCap": 4,
+        "maxNormalHandSize": 5
+      },
+      "marathon": {
+        "initialHandSize": 1,
+        "cardsPerRound": 1,
+        "freeHandCap": 4,
+        "maxNormalHandSize": 5
+      }
+    },
+    "classic_18": {
+      "fast": {
+        "initialHandSize": 2,
+        "cardsPerRound": 1,
+        "freeHandCap": 4,
+        "maxNormalHandSize": 5
+      },
+      "standard": {
+        "initialHandSize": 2,
+        "cardsPerRound": 1,
+        "freeHandCap": 4,
+        "maxNormalHandSize": 5
+      },
+      "marathon": {
+        "initialHandSize": 1,
+        "cardsPerRound": 1,
+        "freeHandCap": 4,
+        "maxNormalHandSize": 5
+      }
+    },
+    "chaos_total_63": {
+      "fast": {
+        "initialHandSize": 5,
+        "cardsPerRound": 0,
+        "freeHandCap": 5,
+        "maxNormalHandSize": 5,
+        "emergencyRefillThreshold": 2,
+        "emergencyRefillInterval": 2
+      },
+      "standard": {
+        "initialHandSize": 5,
+        "cardsPerRound": 0,
+        "freeHandCap": 5,
+        "maxNormalHandSize": 5,
+        "emergencyRefillThreshold": 2,
+        "emergencyRefillInterval": 2
+      },
+      "marathon": {
+        "initialHandSize": 5,
+        "cardsPerRound": 0,
+        "freeHandCap": 5,
+        "maxNormalHandSize": 5,
+        "emergencyRefillThreshold": 2,
+        "emergencyRefillInterval": 2
+      }
+    }
+  },
+  "streakBonus": {
+    "thresholds": [2, 3, 4],
+    "bonuses": [10, 20, 30]
+  },
+  "lateGameAcceleration": {
+    "fast": {
+      "startRound": 14,
+      "flatBonus": 50,
+      "escalateRound": 18,
+      "escalatedBonus": 100
+    },
+    "standard": {
+      "startRound": 22,
+      "flatBonus": 50,
+      "escalateRound": 28,
+      "escalatedBonus": 100
+    },
+    "marathon": {
+      "startRound": 28,
+      "flatBonus": 75,
+      "escalateRound": 34,
+      "escalatedBonus": 150
+    }
+  },
+  "veto": {
+    "defaultPoolSize": 8,
+    "minPoolSize": 0,
+    "maxPoolSize": 20,
+    "durationSeconds": 20
+  },
+  "underdog": {
+    "defaultEnabled": true,
+    "missStreakThreshold": 2,
+    "leaderScoreRatio": 0.5,
+    "merchantDiscount": 0.25,
+    "correctBonus": 30,
+    "progressiveLowHandThreshold": 2
+  },
+  "botArchetypes": {
+    "caotico": {
+      "accuracy": 0.55,
+      "cardPlayProb": 0.85,
+      "tigrinhoProb": 0.5,
+      "prefersBuffs": false,
+      "prefersDefense": false,
+      "duelBias": 0.1
+    },
+    "cranio": {
+      "accuracy": 0.68,
+      "cardPlayProb": 0.4,
+      "tigrinhoProb": 0.1,
+      "prefersBuffs": true,
+      "prefersDefense": false,
+      "duelBias": -0.1
+    },
+    "apostador": {
+      "accuracy": 0.6,
+      "cardPlayProb": 0.5,
+      "tigrinhoProb": 0.8,
+      "prefersBuffs": false,
+      "prefersDefense": false,
+      "duelBias": 0.3
+    },
+    "defensor": {
+      "accuracy": 0.62,
+      "cardPlayProb": 0.5,
+      "tigrinhoProb": 0.2,
+      "prefersBuffs": false,
+      "prefersDefense": true,
+      "duelBias": -0.1
+    }
+  },
+  "adaptiveDifficulty": {
+    "windowRounds": 5,
+    "highAccuracyThreshold": 0.8,
+    "lowAccuracyThreshold": 0.35,
+    "maxDelta": 1
+  },
+  "leagues": {
+    "enabled": true,
+    "maxLeagueSize": 20,
+    "promoteCount": 5,
+    "relegateCount": 5,
+    "tiers": ["bronze", "silver", "gold", "platinum", "diamond"],
+    "pointsPerMatch": 100,
+    "pointsPerRematch": 50,
+    "pointsPerBossDefeated": 25
+  }
+}

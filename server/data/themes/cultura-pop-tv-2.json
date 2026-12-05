@@ -1,0 +1,1442 @@
+[
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Na série 'Stranger Things', qual é a comida favorita da personagem Eleven?",
+    "options": [
+      "Waffles Eggo",
+      "Hambúrguer",
+      "Pizza de queijo",
+      "Batata frita"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Qual famosa família amarela dos desenhos animados mora na cidade de Springfield?",
+    "options": [
+      "Os Flintstones",
+      "Os Simpsons",
+      "Uma Família da Pesada",
+      "Os Jetsons"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Qual vilão com cabeça de caveira cinzenta é o grande arqui-inimigo de He-Man?",
+    "options": [
+      "Hordak",
+      "Triclope",
+      "Esqueleto",
+      "Mandíbula"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Na série 'Todo Mundo Odeia o Chris', qual é o nome do melhor amigo nerd do Chris?",
+    "options": [
+      "Drew",
+      "Malvo",
+      "Caruso",
+      "Greg"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Qual o nome do famoso boneco de madeira que sonhava em ser um menino de verdade?",
+    "options": [
+      "Pinóquio",
+      "Gepeto",
+      "Grumete",
+      "Pequeno Polegar"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "No programa infantil 'Castelo Rá-Tim-Bum', quem era o garoto aprendiz de feiticeiro de 300 anos?",
+    "options": [
+      "Zeca",
+      "Nino",
+      "Pedro",
+      "Tíbio"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Qual é a profissão do Sr. Madruga no clássico seriado mexicano 'Chaves'?",
+    "options": [
+      "Carpinteiro",
+      "Sapateiro",
+      "Desempregado faz-tudo",
+      "Carteiro"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "No seriado 'Breaking Bad', qual substância ilícita azul Walter White e Jesse Pinkman fabricam?",
+    "options": [
+      "Cocaína",
+      "LSD",
+      "Maconha",
+      "Metanfetamina"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Qual o nome do papagaio de fantoche companheiro de Ana Maria Braga no programa 'Mais Você' original?",
+    "options": [
+      "Louro José",
+      "Zé Carioca",
+      "Louro Mané",
+      "Papagaio Louro"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Na série 'The Big Bang Theory', qual palavra de efeito Sheldon Cooper usa quando faz uma pegadinha?",
+    "options": [
+      "Eureka!",
+      "Bazinga!",
+      "Bingo!",
+      "Kapow!"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Qual super-heroína da DC Comics é uma princesa amazona que usa os braceletes da vitória e o Laço da Verdade?",
+    "options": [
+      "Supergirl",
+      "Batgirl",
+      "Mulher-Maravilha",
+      "Zatanna"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "No desenho 'Bob Esponja', qual animal é o Gary, animal de estimação de Bob Esponja que mia como gato?",
+    "options": [
+      "Estrela-do-mar",
+      "Água-viva",
+      "Caranguejo",
+      "Caracol"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Qual é a cor do gato comilão e preguiçoso chamado Garfield nos quadrinhos e TV?",
+    "options": [
+      "Laranja",
+      "Cinza",
+      "Branco",
+      "Preto"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Qual famoso apresentador brasileiro comandava o 'Domingo Legal' e a gincana 'Passa ou Repassa' nos anos 90?",
+    "options": [
+      "Faustão",
+      "Gugu Liberato",
+      "Luciano Huck",
+      "Ratinho"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "No seriado da Netflix 'Wandinha' (Wednesday), qual membro da Família Addams é uma mão sem corpo que ajuda a protagonista?",
+    "options": [
+      "Tio Chico",
+      "Tropeço",
+      "Mãozinha (Coisa)",
+      "Primo Coisa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Qual emissora de televisão brasileira exibiu novelas clássicas como 'Avenida Brasil' e 'Senhora do Destino'?",
+    "options": [
+      "SBT",
+      "Record",
+      "Band",
+      "TV Globo"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Qual série médica da televisão estrelada por Ellen Pompeo no papel de Meredith se passa no hospital de Seattle?",
+    "options": [
+      "Grey's Anatomy",
+      "House",
+      "Plantão Médico",
+      "The Good Doctor"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Qual desenho animado mostra três garotinhas criadas em laboratório com açúcar, tempero e Elemento X?",
+    "options": [
+      "Três Espiãs Demais",
+      "As Meninas Superpoderosas",
+      "Winx Club",
+      "Monster High"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "No reality show musical 'The Voice Brasil', o que os jurados fazem quando gostam da apresentação de um candidato?",
+    "options": [
+      "Apertam um gongo",
+      "Levantam uma placa de 10",
+      "Apertam o botão para virar a cadeira",
+      "Entram no palco para dançar"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Qual o nome do famoso rato mascote da The Walt Disney Company?",
+    "options": [
+      "Pateta",
+      "Pato Donald",
+      "Mickey Mouse",
+      "Minnie Mouse"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Qual vila mágica medieval do folclore infantil brasileiro criada por Monteiro Lobato tinha Dona Benta e a boneca Emília?",
+    "options": [
+      "Sítio do Picapau Amarelo",
+      "Castelo Encantado",
+      "Vila Esperança",
+      "Mundo da Criança"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Qual detetive canino viaja em uma van chamada Máquina do Mistério com Fred, Velma, Daphne e Salsicha?",
+    "options": [
+      "Muttley",
+      "Scooby-Doo",
+      "Bidu",
+      "Coragem, o Cão Covarde"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Na série 'Game of Thrones', qual família nobre do Norte tem como lema a célebre frase 'O Inverno Está Chegando'?",
+    "options": [
+      "Lannister",
+      "Targaryen",
+      "Stark",
+      "Baratheon"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 1,
+    "question": "Qual o nome da assistente virtual de inteligência artificial da Amazon que responde comandos por voz na caixa Echo?",
+    "options": [
+      "Siri",
+      "Cortana",
+      "Bixby",
+      "Alexa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Na série de animação 'Avatar: A Lenda de Aang', qual das quatro dobras elementais Aang já dominava no início de sua jornada?",
+    "options": [
+      "Dobra de Ar",
+      "Dobra de Água",
+      "Dobra de Fogo",
+      "Dobra de Terra"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "No sitcom 'Brooklyn Nine-Nine', qual detetive novaiorquino é imaturo, adora 'Duro de Matar' e é casado com Amy Santiago?",
+    "options": [
+      "Charles Boyle",
+      "Jake Peralta",
+      "Terry Jeffords",
+      "Raymond Holt"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Qual é o nome da nave estelar lendária capitaneada por James T. Kirk na série clássica 'Star Trek'?",
+    "options": [
+      "Millennium Falcon",
+      "Galactica",
+      "USS Enterprise",
+      "Discovery"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Em 'The Mandalorian', qual é o nome verdadeiro da pequena criatura sensível à Força conhecida pelos fãs como Baby Yoda?",
+    "options": [
+      "Yaddle",
+      "Din Djarin",
+      "Boba Fett",
+      "Grogu"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Qual personagem da série 'The Office' americana é o gerente regional da filial de Scranton da Dunder Mifflin?",
+    "options": [
+      "Michael Scott",
+      "Dwight Schrute",
+      "Jim Halpert",
+      "Ryan Howard"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "No programa 'MasterChef Brasil', qual chefe de cozinha francês é famoso pela exigência e pelo sotaque marcante?",
+    "options": [
+      "Henrique Fogaça",
+      "Érick Jacquin",
+      "Claude Troisgros",
+      "Olivier Anquier"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Qual é a cidade fictícia onde ocorrem os acontecimentos paranormais da série da Netflix 'Dark'?",
+    "options": [
+      "Hawkins",
+      "Riverdale",
+      "Winden",
+      "Sunnydale"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "No universo de Harry Potter, qual doce mágico pula e pode fugir se o bruxo não for rápido ao abrir a caixinha?",
+    "options": [
+      "Feijõezinhos de Todos os Sabores",
+      "Varinha de Alcaçuz",
+      "Caldeirão de Chocolate",
+      "Sapo de Chocolate"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Em 'Supernatural', qual é o modelo exato do carro preto clássico dirigido pelos irmãos Sam e Dean Winchester?",
+    "options": [
+      "Chevrolet Impala 1967",
+      "Ford Mustang 1969",
+      "Dodge Charger 1970",
+      "Pontiac GTO 1968"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Na série de quadrinhos e série da Amazon 'The Boys', qual super-herói sociopata lidera o grupo Os Sete?",
+    "options": [
+      "Trem-Bala",
+      "Capitão Pátria (Homelander)",
+      "Profundo",
+      "Black Noir"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "No desenho 'Hora de Aventura', qual é a espécie do leal companheiro mágico de Finn, o Humano?",
+    "options": [
+      "Gato falante",
+      "Raposa mística",
+      "Cão elástico",
+      "Pônei arco-íris"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Qual famosa novela brasileira da TV Globo de 2003 tinha as personagens Heloísa, Raquel e o drama de Santana contra o alcoolismo?",
+    "options": [
+      "Laços de Família",
+      "Por Amor",
+      "Páginas da Vida",
+      "Mulheres Apaixonadas"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Na novela 'O Clone' (2001), qual expressão em árabe o personagem Tio Ali e a família de Jade costumavam falar frequentemente?",
+    "options": [
+      "Inshallah",
+      "Al Salam Alaikum",
+      "Habibi",
+      "Maktub"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Qual canal de animações clássico exibiu desenhos icônicos como 'Laboratório de Dexter', 'Johnny Bravo' e 'Coragem, o Cão Covarde'?",
+    "options": [
+      "Nickelodeon",
+      "Cartoon Network",
+      "Disney Channel",
+      "Fox Kids"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Na comédia 'How I Met Your Mother', qual amigo de Ted Mosby é obcecado por usar ternos e seguir o 'Bro Code'?",
+    "options": [
+      "Marshall Eriksen",
+      "Robin Scherbatsky",
+      "Barney Stinson",
+      "Ranjit"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Qual vilão de quadrinhos do Batman é conhecido por deixar enigmas e charadas em cenas de crime na cidade de Gotham?",
+    "options": [
+      "Pinguim",
+      "Espantalho",
+      "Duas-Caras",
+      "Charada"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "No desenho 'Os Padrinhos Mágicos', quais são os nomes dos dois padrinhos mágicos de Timmy Turner?",
+    "options": [
+      "Cosmo e Wanda",
+      "Poof e Foop",
+      "Jorgen e Vicky",
+      "Chester e AJ"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Qual clássico programa humorístico de esquetes da TV Globo reuniu grandes veteranos do humor como Agildo Ribeiro, Chico Anysio e Paulo Silvino a partir de 1999?",
+    "options": [
+      "A Praça é Nossa",
+      "Zorra Total",
+      "TV Pirata",
+      "Casseta & Planeta"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Na série distópica 'Black Mirror', qual dispositivo futurista é frequentemente tema central dos episódios?",
+    "options": [
+      "Carros voadores",
+      "Viagem interestelar",
+      "Implantes de memória e tecnologia digital",
+      "Mutação genética"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Na série 'Lúcifer', qual é o nome da boate de luxo em Los Angeles gerenciada pelo próprio Diabo?",
+    "options": [
+      "Hell's Gate",
+      "Pandemonium",
+      "Inferno",
+      "Lux"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "No seriado mexicano 'Chapolin Colorado', qual é o bordão usado pelo herói quando alguém pede socorro?",
+    "options": [
+      "Não contavam com minha astúcia!",
+      "Sigam-me os bons!",
+      "Suspeitei desde o princípio!",
+      "Calma, calma, não priemos pânico!"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Qual famosa apresentadora brasileira foi apelidada carinhosamente de 'Rainha da Televisão Brasileira' e apresentava seu programa sentada em um sofá?",
+    "options": [
+      "Hebe Camargo",
+      "Xuxa Meneghel",
+      "Dercy Gonçalves",
+      "Palmirinha"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "Em 'Doctor Who', qual é o disfarce exterior da TARDIS, a máquina de viajar no tempo e no espaço?",
+    "options": [
+      "Um carro esportivo",
+      "Uma cabine telefônica policial britânica azul",
+      "Um relógio cuco antigo",
+      "Uma cabine telefônica vermelha"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 2,
+    "question": "No desenho animado 'Phineas e Ferb', qual é o animal de estimação dos irmãos que secretamente é o Agente P?",
+    "options": [
+      "Um esquilo",
+      "Um hamster",
+      "Um ornitorrinco",
+      "Um furão"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Na aclamada série 'Mad Men', em qual agência de publicidade na Madison Avenue Don Draper trabalha nas primeiras temporadas?",
+    "options": [
+      "Sterling Cooper",
+      "McCann Erickson",
+      "BBDO",
+      "Cutler Gleason Chaough"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Na série 'Peaky Blinders', em qual cidade industrial da Inglaterra a família criminosa Shelby estabeleceu sua base de poder?",
+    "options": [
+      "Londres",
+      "Birmingham",
+      "Manchester",
+      "Liverpool"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Qual famosa minissérie da HBO retratou detalhadamente o desastre nuclear de 1986 na Ucrânia Soviética?",
+    "options": [
+      "Band of Brothers",
+      "The Pacific",
+      "Chernobyl",
+      "Generation Kill"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Na série de espionagem e guerra fria 'The Americans', qual é a identidade civil americana do casal de espiões da KGB Philip e Elizabeth Jennings?",
+    "options": [
+      "Jornalistas investigativos",
+      "Professores de história",
+      "Donos de restaurante",
+      "Agentes de viagem"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Na série dramática 'Succession', qual é o nome da megacorporação global de mídia e entretenimento da família Roy?",
+    "options": [
+      "Waystar Royco",
+      "E Corp",
+      "Massive Dynamic",
+      "Vought International"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "No universo de 'Star Trek: A Nova Geração', qual é o nome do androide que atua como segundo oficial a bordo da Enterprise-D?",
+    "options": [
+      "Lore",
+      "Data",
+      "Geordi La Forge",
+      "Spock"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Na série 'Lost', qual é a sequência de números misteriosos que Hurley joga na loteria e que precisa ser digitada no computador da escotilha?",
+    "options": [
+      "1, 2, 3, 4, 5, 6",
+      "7, 14, 21, 28, 35, 42",
+      "4, 8, 15, 16, 23, 42",
+      "9, 18, 27, 36, 45, 54"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Qual famosa novela brasileira escrita por Dias Gomes em 1973 introduziu o lendário prefeito corrupto Odorico Paraguaçu?",
+    "options": [
+      "Roque Santeiro",
+      "Saramandaia",
+      "O Bem-Amado",
+      "Tieta"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "No drama policial 'The Wire' (A Escuta), em qual cidade norte-americana a trama se passa, expondo a relação entre tráfico, polícia e poder público?",
+    "options": [
+      "Filadélfia",
+      "Detroit",
+      "Chicago",
+      "Baltimore"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Na série de fantasia 'The Witcher', qual é o nome do bardo e amigo fiel de Geralt de Rívia que compôs 'Toss a Coin to Your Witcher'?",
+    "options": [
+      "Jaskier (Dandelion)",
+      "Cahir",
+      "Stregobor",
+      "Vilgefortz"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Na comédia de animação 'BoJack Horseman', que animal antropomórfico é a melhor amiga e agente de BoJack, Princesa Carolyn?",
+    "options": [
+      "Uma cadela golden retriever",
+      "Uma gata persa rosa",
+      "Uma coruja",
+      "Uma raposa"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Na sitcom 'Parks and Recreation', qual personagem ama carne vermelha, odeia o governo e gerencia o departamento de parques com rigor estoico?",
+    "options": [
+      "Tom Haverford",
+      "Andy Dwyer",
+      "Ron Swanson",
+      "Ben Wyatt"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Qual é o nome do reino fictício onde se passa a maior parte da trama de 'Game of Thrones' governada a partir de Porto Real?",
+    "options": [
+      "Essos",
+      "Sothoryos",
+      "Ulthos",
+      "Westeros"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Na clássica série de suspense 'Arquivo X' (The X-Files), quais são os nomes completos dos dois agentes especiais do FBI protagonistas?",
+    "options": [
+      "Fox Mulder e Dana Scully",
+      "John Doggett e Monica Reyes",
+      "Walter Skinner e Alex Krycek",
+      "Dale Cooper e Harry Truman"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Na novela brasileira 'Vale Tudo' (1988), qual pergunta parou o Brasil no último capítulo sobre o assassinato de uma das vilãs mais célebres?",
+    "options": [
+      "Quem sequestrou Tonho da Lua?",
+      "Quem matou Odete Roitman?",
+      "Onde está Bebeto?",
+      "Quem matou Lineu Vasconcelos?"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "No reality show de competição culinária 'Bake Off Brasil', qual é a especialidade gastronômica disputada pelos confeiteiros?",
+    "options": [
+      "Churrasco e carnes",
+      "Massas e pizzas",
+      "Confeitaria e panificação",
+      "Comida de boteco"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Em 'Fargo' (série antológica inspirada no filme dos irmãos Coen), qual estado e região dos EUA ambienta os bizarros crimes na neve?",
+    "options": [
+      "Texas",
+      "Flórida",
+      "Califórnia",
+      "Minnesota e Dakota do Norte"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Qual famosa série dramática criada por David Chase explorou a vida de um chefe da máfia de Nova Jersey que fazia terapia?",
+    "options": [
+      "Família Soprano (The Sopranos)",
+      "Boardwalk Empire",
+      "Gomorra",
+      "Sons of Anarchy"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Na websérie e animação brasileira 'Irmão do Jorel', qual é a relação de parentesco da terrível Vovó Gigi e da Vovó Juju com o protagonista?",
+    "options": [
+      "Tias maternas",
+      "Avós paterna e materna",
+      "Vizinhas de condomínio",
+      "Mães adotivas"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "No universo de animação 'Rick and Morty', qual elemento ou substância alimenta a icônica arma de portais interdimensionais de Rick?",
+    "options": [
+      "Antimatéria pura",
+      "Cristais de dilítio",
+      "Fluido verde de portal",
+      "Matéria escura concentrada"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Qual foi o primeiro programa infantil exibido na TV brasileira a apresentar o palhaço Bozo, importado dos Estados Unidos pela TVS/SBT?",
+    "options": [
+      "1970",
+      "1975",
+      "1988",
+      "1980"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Na série medieval viking 'Vikings', qual lendário herói nórdico lidera o ataque a Lindisfarne nos primeiros episódios?",
+    "options": [
+      "Ragnar Lothbrok",
+      "Bjorn Ironside",
+      "Ivar, o Desossado",
+      "Floki"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Em 'Twin Peaks', clássico cult de David Lynch, a investigação do agente especial Dale Cooper começa com o assassinato de quem?",
+    "options": [
+      "Audrey Horne",
+      "Laura Palmer",
+      "Donna Hayward",
+      "Shelly Johnson"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 3,
+    "question": "Na novela 'O Rei do Gado' (1996), quais eram os sobrenomes das duas famílias de imigrantes italianos rivais?",
+    "options": [
+      "Menezes e Albuquerque",
+      "Silva e Santos",
+      "Mezenga e Berdinazzi",
+      "Montesco e Capuleto"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Na aclamada série de época 'Downton Abbey', qual conde inglês é o patriarca e dono da propriedade rural de Yorkshire?",
+    "options": [
+      "Robert Crawley, Conde de Grantham",
+      "Matthew Crawley",
+      "Charles Carson",
+      "Lord Gillingham"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Qual ator interpretou o ardiloso vilão Gustavo Fring tanto em 'Breaking Bad' quanto no spin-off 'Better Call Saul'?",
+    "options": [
+      "Tony Dalton",
+      "Giancarlo Esposito",
+      "Jonathan Banks",
+      "Michael Mando"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Na minissérie 'Band of Brothers' da HBO, qual companhia de paraquedistas do 506º Regimento da 101ª Divisão Aerotransportada é retratada?",
+    "options": [
+      "Companhia Able",
+      "Companhia Baker",
+      "Companhia Easy",
+      "Companhia Dog"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "No drama distópico 'The Handmaid's Tale', baseado na obra de Margaret Atwood, qual nome é dado à nação teocrática totalitária que tomou os EUA?",
+    "options": [
+      "Pangaea",
+      "Panem",
+      "Oceânia",
+      "República de Gilead"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Qual foi a primeira telenovela brasileira exibida em cores na história da TV Globo, no ano de 1973?",
+    "options": [
+      "O Bem-Amado",
+      "Selva de Pedra",
+      "Irmãos Coragem",
+      "Gabriela"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Na série 'Battlestar Galactica' (reboot de 2004), quantos modelos de Cylons com forma humana foram criados pelos Cylons?",
+    "options": [
+      "Sete",
+      "Doze",
+      "Nove",
+      "Treze"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Qual famosa sitcom britânica dos anos 90, estrelada por Rowan Atkinson, se passava em uma delegacia de polícia e se chamava 'The Thin Blue Line'?",
+    "options": [
+      "Fawlty Towers",
+      "Blackadder",
+      "The Thin Blue Line (Uma Loura de Farda)",
+      "Father Ted"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Na série animada 'Gravity Falls', qual é o nome do demônio triangular interdimensional com cartola e um único olho que atormenta a cidade?",
+    "options": [
+      "Gideon Gleeful",
+      "Blendin Blandin",
+      "Tad Strange",
+      "Bill Cipher"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Em 'Severance' (Ruptura) da Apple TV+, qual é a empresa misteriosa onde os funcionários têm suas memórias profissionais e pessoais separadas cirurgicamente?",
+    "options": [
+      "Lumon Industries",
+      "Initech",
+      "Veridian Dynamics",
+      "Omni Consumer Products"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Na série de espionagem britânica 'Slow Horses', qual é o nome da ala de descarte do MI5 chefiada por Jackson Lamb (Gary Oldman)?",
+    "options": [
+      "The Pit",
+      "Slough House",
+      "The Boneyard",
+      "Baker Street Station"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Qual famosa novela de Janete Clair de 1977 teve como tema central a ascensão social e o amor em meio aos operários da tecelagem?",
+    "options": [
+      "Pecado Capital",
+      "Dancin' Days",
+      "Espelho Mágico",
+      "Duas Vidas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Na série antológica 'True Detective' (1ª temporada), qual enigmática figura mística de contos de Robert W. Chambers é referenciada como o Rei de Amarelo?",
+    "options": [
+      "Cthulhu",
+      "Nyarlathotep",
+      "Hastur / Carcosa",
+      "Azathoth"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Na lendária série 'The Twilight Zone' (Além da Imaginação), criada em 1959, quem era o criador, narrador e principal roteirista?",
+    "options": [
+      "Ray Bradbury",
+      "Alfred Hitchcock",
+      "Richard Matheson",
+      "Rod Serling"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "No drama da HBO 'Boardwalk Empire', qual político e mafioso de Atlantic City foi interpretado por Steve Buscemi durante a Lei Seca?",
+    "options": [
+      "Enoch 'Nucky' Thompson",
+      "Lucky Luciano",
+      "Al Capone",
+      "Chalky White"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Em 'Buffy, a Caça-Vampiros', qual é o nome da livraria / biblioteca do colégio onde o 'Watcher' Giles treinava Buffy Summers?",
+    "options": [
+      "The Bronze",
+      "Sunnydale High Library",
+      "The Magic Box",
+      "Restfield Cemetery"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Qual ator viveu o inesquecível coronel Artur da Távola / Sinhozinho Malta na novela 'Roque Santeiro' (1985)?",
+    "options": [
+      "Tarcísio Meira",
+      "Ary Fontoura",
+      "Lima Duarte",
+      "José Wilker"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Na ficção científica 'Fringe', qual cientista excêntrico e viciado em doces foi mantido em um hospital psiquiátrico por 17 anos?",
+    "options": [
+      "Peter Bishop",
+      "William Bell",
+      "Philip Broyles",
+      "Dr. Walter Bishop"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Na série 'Deadwood' da HBO, qual personagem histórico brutal dono do saloon Gem Theater foi interpretado magistralmente por Ian McShane?",
+    "options": [
+      "Al Swearengen",
+      "Seth Bullock",
+      "Wild Bill Hickok",
+      "Cy Tolliver"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "No desenho animado cult 'Cowboy Bebop' de Shinichiro Watanabe, qual é o nome do corgi galês superinteligente tripulante da Bebop?",
+    "options": [
+      "Spike",
+      "Ein",
+      "Jet",
+      "Zwei"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Na minissérie brasileira 'Hoje é Dia de Maria' (2005), dirigida por Luiz Fernando Carvalho, qual atriz interpretou a pequena Maria criança?",
+    "options": [
+      "Bruna Marquezine",
+      "Carla Diaz",
+      "Carolina Oliveira",
+      "Klara Castanho"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Qual famosa série dramática de tribunais dos anos 80 e 90, criada por Steven Bochco, se passava em um prestigioso escritório de advocacia em Los Angeles?",
+    "options": [
+      "The Practice",
+      "Ally McBeal",
+      "Boston Legal",
+      "L.A. Law"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Em 'Community', qual é o nome da faculdade comunitária caótica onde os protagonistas formam o grupo de estudos de espanhol?",
+    "options": [
+      "Greendale Community College",
+      "City College",
+      "Pawnee College",
+      "Scranton State"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Qual é o nome do programa de auditório dos anos 60 apresentado por Chacrinha que lançou o famoso bordão 'Quem não se comunica, se trumbica'?",
+    "options": [
+      "Cassino do Chacrinha",
+      "Discoteca do Chacrinha / Buzina do Chacrinha",
+      "Hora da Buzina",
+      "Show da Tarde"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 4,
+    "question": "Na série antológica 'American Horror Story', qual foi o subtítulo temático da segunda temporada, ambientada em uma instituição psiquiátrica em 1964?",
+    "options": [
+      "Murder House",
+      "Coven",
+      "Asylum",
+      "Freak Show"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Em 'Twin Peaks', qual entidade maligna do Black Lodge possui Leland Palmer para cometer assassinatos e se alimenta de 'garmonbozia'?",
+    "options": [
+      "Killer BOB",
+      "The Arm (O Homem de Outro Lugar)",
+      "MIKE",
+      "Windom Earle"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Qual foi a primeira transmissão televisiva ao vivo via satélite intercontinental da história, realizada em 25 de junho de 1967 com a participação dos Beatles?",
+    "options": [
+      "Apollo 11 Feed",
+      "Our World",
+      "Mundo em Foco",
+      "Eurovision Gala"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Na série 'The Wire', qual era o código numérico secreto que a quadrilha de Barksdale usava nos pagers para despistar os grampos policiais?",
+    "options": [
+      "Cifra de César invertida",
+      "Código morse telefônico",
+      "Substituição de teclas no teclado telefônico (cifra do 'jump')",
+      "Dígitos binários de 4 bits"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Na série clássica 'The Prisoner' (O Prisioneiro, 1967), qual número foi atribuído ao ex-espião britânico preso na enigmática vila isolada?",
+    "options": [
+      "Número 1",
+      "Número 2",
+      "Número 10",
+      "Número 6"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Em 'The Leftovers', qual porcentagem exata da população global desapareceu repentinamente no evento inexplicável de 14 de outubro conhecido como a Partida Súbita?",
+    "options": [
+      "2%",
+      "5%",
+      "10%",
+      "14%"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Qual clássica série de comédia dos anos 70, criada por Larry Gelbart e inspirada na Guerra da Coreia, teve o episódio final mais assistido da história da TV americana?",
+    "options": [
+      "All in the Family",
+      "M*A*S*H",
+      "The Mary Tyler Moore Show",
+      "Sanford and Son"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Na novela 'Beto Rockfeller' (Tupi, 1968), que revolucionou a teledramaturgia brasileira com linguagem coloquial e externa, quem interpretava o protagonista bicão?",
+    "options": [
+      "Plínio Marcos",
+      "Lima Duarte",
+      "Luiz Gustavo",
+      "Juca de Oliveira"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Em 'Babylon 5', qual é o nome da misteriosa e antiquíssima raça alienígena representada pelo embaixador Kosh Naranek?",
+    "options": [
+      "Minbari",
+      "Narn",
+      "Centauri",
+      "Vorlons"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "No drama 'Halt and Catch Fire', qual empresa de computadores de Dallas os protagonistas fundam na 1ª temporada para clonar a arquitetura da IBM?",
+    "options": [
+      "Cardiff Electric",
+      "Mutiny",
+      "Compaq Systems",
+      "Westgroup Energy"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Na comédia satírica 'The Thick of It' de Armando Iannucci, qual é o nome do temido diretor de comunicações do governo britânico famoso por insultos devastadores?",
+    "options": [
+      "Peter Mannion",
+      "Malcolm Tucker",
+      "Glenn Cullen",
+      "Oliver Reeder"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Qual foi a primeira minissérie de ficção produzida e exibida pela TV Globo em 1982, escrita por Aguinaldo Silva e Doc Comparato?",
+    "options": [
+      "Quem Ama Não Mata",
+      "O Tempo e o Vento",
+      "Lampião e Maria Bonita",
+      "Avenida Paulista"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Na série de espionagem alemã 'Deutschland 83', qual era o codinome de agente secreto na Alemanha Ocidental atribuído ao jovem soldado Martin Rauch?",
+    "options": [
+      "Phoenix",
+      "Gryphon",
+      "Stasi-One",
+      "Kolibri (Colibri)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Em 'Doctor Who', qual foi o nome do primeiro planeta natal dos Senhores do Tempo, onde fica a Cidadela de Gallifrey?",
+    "options": [
+      "Gallifrey",
+      "Skaro",
+      "Mondas",
+      "Trenzalore"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Na série 'Dark', qual organização secreta de viajantes temporais é liderada por Adam na linha do tempo pós-apocalíptica de 1921?",
+    "options": [
+      "Hermetic Order",
+      "Sic Mundus Creatus Est",
+      "The White Lotus",
+      "Lumen Mundi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Qual ator interpretou o capitão Jean-Luc Picard jovem no episódio clássico 'Tapestry' de 'Star Trek: The Next Generation'?",
+    "options": [
+      "James McAvoy",
+      "Tom Hardy",
+      "Marcus Nash",
+      "David Birney"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Qual lendário dramaturgo e escritor brasileiro escreveu a peça 'Vestido de Noiva' e depois o clássico teleteatro da TV Tupi 'A Vida Como Ela É'?",
+    "options": [
+      "Ariano Suassuna",
+      "Dias Gomes",
+      "Jorge Andrade",
+      "Nelson Rodrigues"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "No clássico sitcom 'Cheers', qual era o emprego diurno do garçom ranzinza Ernie 'Coach' Pantusso antes de trabalhar no bar?",
+    "options": [
+      "Treinador de beisebol das ligas menores",
+      "Marinheiro reformado",
+      "Policial rodoviário",
+      "Contador público"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Na novela 'Saramandaia' (1976), qual personagem folclórica criada por Dias Gomes comia compulsivamente até finalmente explodir diante dos moradores de Bole-Bole?",
+    "options": [
+      "Marcina",
+      "Dona Redonda",
+      "Candinha",
+      "Dora"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Em 'Succession', qual é o título do poema de John Berryman que dá nome ao episódio final de quase todas as temporadas da série?",
+    "options": [
+      "The Waste Land",
+      "Homage to Mistress Bradstreet",
+      "The Dream Songs",
+      "Delusions, Etc."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Qual foi a célebre apresentadora de TV pioneira no Brasil que inaugurou a televisão brasileira na TV Tupi em 18 de setembro de 1950 exclamando 'Está no ar a televisão no Brasil'?",
+    "options": [
+      "Lolita Rodrigues",
+      "Vida Alves",
+      "Inezita Barroso",
+      "Sônia Maria Dorce"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Na série antológica 'Fargo' (3ª temporada), qual é o nome da corporação fantasma usada pelo sinistro V.M. Varga para lavar dinheiro através da empresa de estacionamentos dos irmãos Stussy?",
+    "options": [
+      "Narwhal",
+      "Goldfarb Holdings",
+      "Sun Mountain Capital",
+      "Titan Worldwide"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Em 'Arquivo X', qual é a lendária organização conspiratória secreta nas sombras do governo dos EUA que negociava com os colonizadores alienígenas?",
+    "options": [
+      "The Majestic 12",
+      "The Syndicate (O Sindicato)",
+      "The Trust",
+      "The Millennium Group"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Na animação 'Neon Genesis Evangelion', qual organização secreta patrocinadora da NERV busca o Plano de Instrumentalidade Humana guiada pelos Manuscritos do Mar Morto?",
+    "options": [
+      "Gehirn",
+      "Marduk Institute",
+      "SEELE",
+      "Section Two"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Cultura Pop & TV",
+    "difficulty": 5,
+    "question": "Qual diretor de televisão brasileiro foi o pioneiro responsável pelo padrão de qualidade visual ('Padrão Globo de Qualidade') e pela direção de 'Malu Mulher' e 'Carga Pesada'?",
+    "options": [
+      "Walter Avancini",
+      "Dennis Carvalho",
+      "Wolf Maya",
+      "Daniel Filho"
+    ],
+    "correctIndex": 3
+  }
+]

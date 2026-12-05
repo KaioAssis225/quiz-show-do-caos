@@ -1,0 +1,1382 @@
+[
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o único alimento natural conhecido que praticamente não estraga se armazenado em recipiente fechado?",
+    "options": [
+      "Mel puro",
+      "Arroz branco",
+      "Azeite de oliva",
+      "Vinagre de maçã"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual animal terrestre de grande porte é famoso por ser incapaz de pular?",
+    "options": [
+      "Hipopótamo",
+      "Elefante",
+      "Rinoceronte",
+      "Girafa"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é a cor real da caixa-preta de um avião comercial na vida real para facilitar sua localização em acidentes?",
+    "options": [
+      "Preta",
+      "Amarela",
+      "Laranja fluorescente / brilhante",
+      "Prateada"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o termo médico dado ao medo fóbico e irracional de permanecer em espaços fechados e apertados?",
+    "options": [
+      "Agorafobia",
+      "Acrofobia",
+      "Aracnofobia",
+      "Claustrofobia"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o maior mamífero existente e o maior animal que já viveu em todo o planeta Terra?",
+    "options": [
+      "Baleia-azul",
+      "Tubarão-baleia",
+      "Elefante-africano",
+      "Cachalote"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Quantos corações tem um polvo comum no fundo do mar?",
+    "options": [
+      "1 coração",
+      "3 corações",
+      "2 corações",
+      "4 corações"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é a única ave no reino animal capaz de voar para trás com facilidade?",
+    "options": [
+      "Andorinha",
+      "Pica-pau",
+      "Beija-flor (colibri)",
+      "Gavião"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é a cor natural do sangue dos mamíferos quando em contato com o oxigênio?",
+    "options": [
+      "Azul",
+      "Verde",
+      "Amarelo",
+      "Vermelho"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o metal líquido em temperatura ambiente que já foi comumente utilizado em termômetros clínicos antigos?",
+    "options": [
+      "Mercúrio",
+      "Chumbo",
+      "Prata",
+      "Cálcio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual animal marinho é famoso pelo fato de ser o macho que engravida e carrega os ovos até o nascimento dos filhotes?",
+    "options": [
+      "Polvo",
+      "Cavalo-marinho",
+      "Estrela-do-mar",
+      "Baleia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o nome da torre inclinada mais famosa do mundo localizada na Itália?",
+    "options": [
+      "Torre Eiffel",
+      "Big Ben",
+      "Torre de Pisa",
+      "Torre de Belém"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Por que as folhas da maioria esmagadora das plantas têm coloração verde?",
+    "options": [
+      "Pela presença de ferro",
+      "Pela absorção de nitrogênio",
+      "Pela água acumulada",
+      "Pela presença de clorofila"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Quantas patas tem uma aranha adulta padrão?",
+    "options": [
+      "8 patas",
+      "6 patas",
+      "10 patas",
+      "12 patas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o órgão mais pesado e extenso do corpo humano adulto?",
+    "options": [
+      "Fígado",
+      "Pele",
+      "Cérebro",
+      "Intestino grosso"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Em qual polo geográfico da Terra vivem os pinguins no ambiente selvagem (com exceção dos pinguins das Ilhas Galápagos)?",
+    "options": [
+      "Polo Norte (Ártico)",
+      "Polo Magnético Norte",
+      "Polo Sul (Hemisfério Sul / Antártica)",
+      "Groenlândia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Quantos dentes permanentes possui um ser humano adulto completo (incluindo os quatro dentes do siso)?",
+    "options": [
+      "28 dentes",
+      "30 dentes",
+      "36 dentes",
+      "32 dentes"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual animal é popularmente conhecido como o mais lento do planeta Terra?",
+    "options": [
+      "Caramujo de jardim",
+      "Bicho-preguiça",
+      "Tartaruga-gigante",
+      "Coala"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual fruta possui sementes visíveis do lado de fora de sua estrutura carnosa?",
+    "options": [
+      "Maçã",
+      "Morango",
+      "Melancia",
+      "Uva"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o osso mais longo e resistente do esqueleto do corpo humano, localizado na coxa?",
+    "options": [
+      "Úmero",
+      "Tíbia",
+      "Fêmur",
+      "Fíbula"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual gás compõe cerca de 78% da atmosfera do planeta Terra, sendo o mais abundante no ar que respiramos?",
+    "options": [
+      "Oxigênio",
+      "Gás Carbônico",
+      "Hidrogênio",
+      "Nitrogênio"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "O que os camelos e dromedários armazenam primariamente no interior de suas corcovas?",
+    "options": [
+      "Gordura (energia)",
+      "Água potável pura",
+      "Massa muscular",
+      "Minerais"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o único continente do planeta Terra onde não existem cobras (serpentes) nativas nem formigas?",
+    "options": [
+      "Oceania",
+      "Antártica",
+      "Europa",
+      "Ásia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Em qual país asiático o papel-moeda, a pólvora, a bússola e o macarrão foram originalmente criados?",
+    "options": [
+      "Japão",
+      "Índia",
+      "China",
+      "Coreia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é a velocidade aproximada com que a luz viaja no vácuo no universo?",
+    "options": [
+      "100.000 km/s",
+      "500.000 km/s",
+      "1.000.000 km/s",
+      "300.000 km/s (aprox. 299.792 km/s)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é o animal marinho cujo sangue é azul devido à presença de hemocianina à base de cobre em vez de hemoglobina?",
+    "options": [
+      "Polvo (e lula)",
+      "Tubarão-branco",
+      "Baleia-jubarte",
+      "Golfinho"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual monumento histórico mundial pode crescer até cerca de 15 centímetros de altura durante o verão devido à dilatação térmica do ferro?",
+    "options": [
+      "Estátua da Liberdade",
+      "Torre Eiffel",
+      "Big Ben",
+      "Cristo Redentor"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Por que as maçãs e peras flutuam quando colocadas em uma bacia cheia de água?",
+    "options": [
+      "Por causa da sua casca impermeável",
+      "Porque possuem pouca fibra",
+      "Cerca de 25% do seu volume é composto por ar",
+      "Por terem alta concentração de açúcar"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é o menor osso de todo o corpo humano localizado na orelha média?",
+    "options": [
+      "Martelo",
+      "Bigorna",
+      "Falange",
+      "Estribo"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Quantos anos dura aproximadamente um dia inteiro no planeta Vênus (que gira tão devagar que seu dia é mais longo que seu ano)?",
+    "options": [
+      "243 dias terrestres",
+      "100 dias terrestres",
+      "365 dias terrestres",
+      "500 dias terrestres"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é a única letra do alfabeto que não aparece em nenhuma abreviação de elementos químicos da Tabela Periódica moderna?",
+    "options": [
+      "Letra X",
+      "Letra J (e Q)",
+      "Letra Z",
+      "Letra K"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Quantos tentáculos tem uma lula gigante comum (distinguindo entre 8 braços e tentáculos especializados)?",
+    "options": [
+      "6 tentáculos",
+      "10 braços idênticos",
+      "8 braços e 2 tentáculos longos de caça",
+      "12 tentáculos"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é a temperatura mais baixa possível no universo conhecida como 'Zero Absoluto'?",
+    "options": [
+      "-100 °C",
+      "-459 °C",
+      "-1000 °C",
+      "-273,15 °C (0 Kelvin)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual animal mamífero bizarro da Austrália põe ovos e possui bico achatado semelhante ao de um pato?",
+    "options": [
+      "Ornitorrinco",
+      "Equidna",
+      "Canguru",
+      "Diabo-da-tasmânia"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Em média, quanto tempo a luz emitida pelo Sol leva para percorrer o espaço e alcançar a superfície da Terra?",
+    "options": [
+      "Cerca de 1 minuto e meio",
+      "Cerca de 8 minutos e 20 segundos",
+      "Cerca de 30 minutos",
+      "Menos de 1 segundo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é o único mamífero no reino animal verdadeiramente capaz de voar de forma contínua e ativa batendo asas?",
+    "options": [
+      "Esquilo-voador",
+      "Lêmure-voador",
+      "Morcego",
+      "Pato"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual famoso filósofo grego da Antiguidade foi o tutor e professor particular de Alexandre, o Grande?",
+    "options": [
+      "Sócrates",
+      "Platão",
+      "Pitágoras",
+      "Aristóteles"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é a cidade habitada mais antiga do mundo com ocupação contínua comprovada há milhares de anos?",
+    "options": [
+      "Damasco",
+      "Atenas",
+      "Roma",
+      "Cairo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "O que mede a escala de Mohs no estudo da mineralogia e geologia?",
+    "options": [
+      "A temperatura de fusão dos metais",
+      "A dureza relativa dos minerais ao risco",
+      "A densidade das rochas",
+      "A pureza do ouro"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual alimento industrializado em pó foi criado originalmente no século XIX pelo químico Henri Nestlé para combater a desnutrição infantil?",
+    "options": [
+      "Achocolatado em pó",
+      "Leite condensado",
+      "Farinha Láctea",
+      "Café solúvel"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é o país do mundo que abriga a maior quantidade de ilhas dentro de suas fronteiras soberanas (mais de 260.000 ilhas)?",
+    "options": [
+      "Indonésia",
+      "Filipinas",
+      "Canadá",
+      "Suécia"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Por que as lágrimas causam ardor nos olhos ao cortar cebolas cruas?",
+    "options": [
+      "Pela liberação de um gás contendo enxofre que forma ácido sulfúrico em contato com a água dos olhos",
+      "Pelo cheiro forte que irrita o nervo olfativo",
+      "Pela poeira microscópica da casca",
+      "Por bactérias naturais da cebola"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual invenção culinária tem o nome em homenagem ao conde inglês John Montagu, que não queria sujar as mãos enquanto jogava cartas?",
+    "options": [
+      "O Bife à Milanesa",
+      "O Sanduíche (Sandwich)",
+      "A Torta de Maçã",
+      "O Croissant"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Quantos fusos horários oficiais atravessam o gigantesco território continental da Rússia?",
+    "options": [
+      "5 fusos",
+      "7 fusos",
+      "11 fusos horários",
+      "15 fusos"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é a substância natural mais dura conhecida na Terra de acordo com a escala mineral de Mohs (nível 10)?",
+    "options": [
+      "Titânio",
+      "Quartzo",
+      "Grafeno",
+      "Diamante"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual árvore lendária da Califórnia (General Sherman) é considerada o maior ser vivo individual em volume de madeira do planeta?",
+    "options": [
+      "Sequóia-gigante",
+      "Baobá",
+      "Pinheiro-de-bristlecone",
+      "Eucalipto-arco-íris"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Por qual razão biológica os flamingos selvagens apresentam aquela coloração rosa e avermelhada tão viva nas penas?",
+    "options": [
+      "Pela radiação solar intensa nos lagos",
+      "Por pigmentos carotenoides presentes em sua dieta à base de algas e pequenos crustáceos",
+      "Por um hormônio de acasalamento exclusivo",
+      "Pelo salitre mineral da água"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é o tempo de gestação mais longo entre todos os mamíferos terrestres viventes, durando cerca de 22 meses consecutivos?",
+    "options": [
+      "Baleia-azul",
+      "Rinoceronte-branco",
+      "Elefante-africano",
+      "Girafa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual foi o primeiro produto comercial vendido na história a ter seu código de barras lido por um scanner a laser em um supermercado em 1974?",
+    "options": [
+      "Uma lata de sopa Campbell's",
+      "Uma garrafa de Coca-Cola",
+      "Um pacote de cigarros",
+      "Um pacote de chicletes Wrigley's Juicy Fruit"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é o único órgão interno do corpo humano capaz de se regenerar quase totalmente mesmo após ter até 70% de sua massa removida?",
+    "options": [
+      "Fígado",
+      "Pulmão",
+      "Baço",
+      "Pâncreas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual país do mundo possui a maior quantidade de pirâmides antigas erguidas em seu território (mais de 200 pirâmides no reino de Cuxe)?",
+    "options": [
+      "Egito",
+      "Sudão",
+      "México",
+      "Peru"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual árvore é considerada a espécie vegetal com os indivíduos vivos não clonais mais antigos do mundo, superando 4.800 anos de idade na Califórnia?",
+    "options": [
+      "Sequóia-gigante",
+      "Baobá africano",
+      "Pinheiro-de-bristlecone (Pinus longaeva)",
+      "Cedro-do-líbano"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual fenômeno sonoro ocorre quando um objeto, como um jato supersônico ou a ponta de um chicote estalando, ultrapassa a barreira do som no ar?",
+    "options": [
+      "Ressonância acústica",
+      "Efeito Doppler reverso",
+      "Cavitação aérea",
+      "Estrondo sônico (Sonic boom)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual animal marinho invertebrado é considerado biologicamente imortal (Turritopsis dohrnii) por ser capaz de reverter seu ciclo de vida para o estado jovem de pólipo?",
+    "options": [
+      "Água-viva imortal",
+      "Anêmona-do-mar",
+      "Coral-de-fogo",
+      "Esponja-do-mar"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é a verdadeira função evolutiva e biológica das listras pretas e brancas no corpo das zebras comprovada por estudos modernos?",
+    "options": [
+      "Camuflar os animais contra leões no deserto",
+      "Espantar moscas sugadoras de sangue (tabanídeos) e auxiliar na termorregulação",
+      "Permitir que os filhotes reconheçam a mãe pela pegada",
+      "Intimidar predadores parecendo animais gigantes"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual foi o primeiro animal mamífero clonado com sucesso a partir de uma célula somática adulta em 1996 pelo Instituto Roslin na Escócia?",
+    "options": [
+      "Uma gata chamada CC",
+      "Uma cadela chamada Snuppy",
+      "A ovelha Dolly",
+      "A macaca Tetra"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é a camada mais profunda conhecida dos oceanos da Terra, situada na Fossa das Marianas a cerca de 11.000 metros de profundidade?",
+    "options": [
+      "Fossa de Porto Rico",
+      "Depressão Abissal de Java",
+      "Fossa de Tonga",
+      "Depressão Challenger (Challenger Deep)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Em qual cidade da Europa os cidadãos jogam anualmente toneladas de tomates maduros uns nos outros na festa popular de 'La Tomatina'?",
+    "options": [
+      "Buñol (Espanha)",
+      "Pamplona (Espanha)",
+      "Nápoles (Itália)",
+      "Nice (França)"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é a velocidade aproximada com que o sistema solar inteiro viaja na sua órbita ao redor do centro da Via Láctea?",
+    "options": [
+      "Cerca de 50 km/h",
+      "Cerca de 828.000 km/h (aprox. 230 km/s)",
+      "Cerca de 3.000.000 km/h",
+      "Cerca de 10.000 km/h"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual inseto produz mel e é responsável pela polinização de mais de 70% das principais culturas agrícolas que alimentam a humanidade?",
+    "options": [
+      "Vespa",
+      "Borboleta",
+      "Abelha (Apis mellifera)",
+      "Formiga-cortadeira"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual pássaro nativo da Nova Zelândia não possui cauda visível, não voa, possui narinas na ponta do bico e virou o símbolo nacional do país?",
+    "options": [
+      "Dodô",
+      "Kakapo",
+      "Moa",
+      "Kiwi"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual povo da Antiguidade inventou o sistema de saneamento e esgoto subterrâneo complexo com cloacas como a Cloaca Maxima?",
+    "options": [
+      "Romanos",
+      "Gregos",
+      "Egípcios",
+      "Babilônios"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual animal invertebrado venenoso possui veneno suficiente em um único indivíduo para paralisar e matar até 60 pessoas adultas em minutos na costa da Austrália?",
+    "options": [
+      "Polvo-de-anéis-azuis",
+      "Vespa-do-mar (Chironex fleckeri - cubozoário)",
+      "Caracol-do-cone (Conus)",
+      "Peixe-pedra"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Quantos anos viveu a pessoa mais velha com longevidade documentalmente confirmada na história da humanidade (Jeanne Calment)?",
+    "options": [
+      "116 anos",
+      "128 anos",
+      "122 anos e 164 dias",
+      "130 anos"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Por qual motivo científico a água da chuva no mar e em lagos não tem sabor salgado, ao contrário da água do oceano?",
+    "options": [
+      "O sal é neutralizado pelo ar",
+      "O vento empurra o sal para o fundo do mar",
+      "A atmosfera adiciona açúcar à água da chuva",
+      "Apenas a água pura evapora sob o calor do Sol, deixando os minerais e sais para trás no oceano"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é o único músculo do corpo humano que está preso por apenas uma de suas extremidades?",
+    "options": [
+      "Língua",
+      "Diafragma",
+      "Coração",
+      "Bíceps"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual invenção bélica e recreativa surgiu na China antiga após alquimistas misturarem salitre, carvão vegetal e enxofre em busca do elixir da vida eterna?",
+    "options": [
+      "Dinamite",
+      "Pólvora",
+      "Gás mostarda",
+      "Napalm"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é o planeta do nosso Sistema Solar que possui ventos supersônicos que ultrapassam os 2.000 km/h, os mais rápidos registrados?",
+    "options": [
+      "Júpiter",
+      "Saturno",
+      "Netuno",
+      "Urano"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Por que as unhas das mãos humanas crescem aproximadamente de 3 a 4 vezes mais rápido do que as unhas dos pés?",
+    "options": [
+      "Pela maior exposição à luz solar",
+      "Porque as unhas dos pés não têm queratina",
+      "Pelos sapatos que impedem a respiração da unha",
+      "Pelo maior fluxo sanguíneo e uso constante dos dedos nas atividades diárias"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual metal precioso é tão maleável que uma única grama dele pode ser esticada em um fio fino de quase 3 quilômetros de comprimento?",
+    "options": [
+      "Ouro",
+      "Prata",
+      "Cobre",
+      "Platina"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Na lendária 'Guerra das Correntes' no final do século XIX, quais duas mentes brilhantes disputaram a hegemonia entre a Corrente Contínua (CC) e a Corrente Alternada (CA)?",
+    "options": [
+      "Alexander Graham Bell e Guglielmo Marconi",
+      "Thomas Edison e Nikola Tesla",
+      "Benjamin Franklin e Michael Faraday",
+      "James Watt e Alessandro Volta"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual foi o primeiro vírus de computador conhecido a se espalhar por computadores pessoais fora do laboratório em disquetes de Apple II em 1982?",
+    "options": [
+      "Brain",
+      "Creeper",
+      "Elk Cloner",
+      "ILOVEYOU"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual substância tóxica radioativa foi inadvertidamente consumida em tônicos energéticos (como o infame Radithor) e cosméticos na década de 1920 antes de seus perigos serem compreendidos?",
+    "options": [
+      "Urânio",
+      "Polônio",
+      "Tório",
+      "Rádio"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual animal marinho tem a mordida mais potente medida em relação à força absoluta no reino animal moderno superando 3.700 psi de pressão?",
+    "options": [
+      "Crocodilo-de-água-salgada",
+      "Tubarão-branco",
+      "Hipopótamo",
+      "Orca"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual era o uso primário e original das esteiras rolantes quando foram patenteadas na Inglaterra no início do século XIX pelo engenheiro William Cubitt?",
+    "options": [
+      "Exercícios para atletas olímpicos",
+      "Punição e trabalho forçado disciplinar para prisioneiros em cadeias",
+      "Transporte de malas em navios a vapor",
+      "Moagem industrial de grãos em fazendas"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual foi o primeiro ser vivo multicelular terrestre a viajar ao espaço e orbitar a Terra a bordo da nave soviética Sputnik 2 em 1957?",
+    "options": [
+      "O chimpanzé Ham",
+      "Os cães Belka e Strelka",
+      "A cadela Laika",
+      "O macaco Albert II"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Por que a cidade de Londres enfrentou o catastrófico evento de saúde pública conhecido como 'O Grande Fedor' (The Great Stink) no quente verão de 1858?",
+    "options": [
+      "Pelo apodrecimento de carcaças animais em curtumes",
+      "Pelo vazamento de fábricas de carvão",
+      "Por um surto de peste bubônica",
+      "Pela poluição extrema do Rio Tâmisa onde eram despejados os esgotos da metrópole sem tratamento"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é o único veneno natural de origem botânica que bloqueia a transmissão de impulsos na placa motora e foi utilizado por séculos por indígenas em flechas de caça?",
+    "options": [
+      "Curare (tubocurarina)",
+      "Estricnina",
+      "Cicuta",
+      "Beladona"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual evento bizarro na história da Austrália em 1932 envolveu o exército australiano armado com metralhadoras Lewis travando uma batalha oficial contra bandos de aves selvagens?",
+    "options": [
+      "A Guerra dos Cangurus",
+      "A Guerra das Emas (Great Emu War)",
+      "A Batalha dos Dingoes",
+      "O Extermínio dos Camelos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual elemento químico foi descoberto pela primeira vez no espectro de luz do Sol durante um eclipse solar total em 1868 antes de ser detectado na Terra?",
+    "options": [
+      "Hidrogênio",
+      "Neônio",
+      "Hélio",
+      "Lítio"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Em qual cidade dos Estados Unidos ocorreu o bizarro 'Desastre do Melaço de Boston' em 1919 quando um tanque estourou liberando uma onda de melaço a 56 km/h pelas ruas?",
+    "options": [
+      "Nova York",
+      "Filadélfia",
+      "Chicago",
+      "Boston (Massachusetts)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual cientista mulher foi a primeira pessoa na história a ganhar dois prêmios Nobel em duas categorias científicas diferentes (Física e Química)?",
+    "options": [
+      "Marie Curie",
+      "Rosalind Franklin",
+      "Lise Meitner",
+      "Dorothy Crowfoot Hodgkin"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é a razão pela qual as corujas conseguem girar o pescoço em impressionantes 270 graus sem romper seus vasos sanguíneos nem interromper o fluxo cerebral?",
+    "options": [
+      "Elas não têm ossos no pescoço",
+      "Elas possuem 14 vértebras cervicais e artérias carótidas com bolsas dilatáveis que garantem fluxo de reserva",
+      "Elas giram o corpo inteiro junto",
+      "Seus olhos giram dentro das órbitas"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual civilização antiga desenvolveu o mecanismo de Anticítera, considerado o computador analógico mecânico mais antigo da história humana?",
+    "options": [
+      "Egípcios",
+      "Babilônios",
+      "Gregos antigos (período helenístico)",
+      "Persas"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual espécie de fungo parasita (Ophiocordyceps unilateralis) infecta formigas carpinteiras, manipula seu sistema nervoso e as força a morder folhas altas antes de matá-las?",
+    "options": [
+      "Fungo da Ferrugem",
+      "Penicillium",
+      "Aspergillus",
+      "Cordyceps (Ophiocordyceps)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual foi o motivo pelo qual o imperador romano Calígula teria supostamente ordenado que seus legionários marchassem até a praia e atacassem as ondas com lanças recolhendo conchas?",
+    "options": [
+      "Para humilhar Netuno, o deus do mar, após uma campanha militar frustrada",
+      "Um ritual sagrado para construir templos",
+      "Para coletar pérolas raras para o tesouro",
+      "Para abastecer o mercado de mariscos de Roma"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual fenômeno de ilusão de ótica no deserto ou no asfalto quente faz com que o céu pareça refletido como uma poça d'água no chão?",
+    "options": [
+      "Halô solar",
+      "Miragem inferior (refração da luz por camadas de ar aquecido)",
+      "Espectro de Brocken",
+      "Fata Morgana"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual famoso pirata inglês do século XVIII amarrava pavios de canhão acesos e fumegantes sob o chapéu para criar uma aura aterrorizante de fogo e fumaça durante as abordagens?",
+    "options": [
+      "Capitão Kidd",
+      "Henry Morgan",
+      "Barba Negra (Edward Teach)",
+      "Calico Jack"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Em que ano a erupção do vulcão Krakatoa na Indonésia gerou o som mais alto já registrado na história moderna, ouvido a quase 5.000 km de distância?",
+    "options": [
+      "1815",
+      "1902",
+      "1927",
+      "1883"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual objeto do cotidiano foi inventado pelo engenheiro naval norte-americano Richard James em 1943 quando uma mola de torção caiu da mesa e continuou 'andando' pelo chão?",
+    "options": [
+      "A mola maluca (Slinky)",
+      "O ioiô moderno",
+      "O trampolim de mola",
+      "O clipe de papel"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é o nome do paradoxo temporal em física teórica que questiona o que aconteceria se você viajasse no tempo e impedisse seus próprios avós de se conhecerem?",
+    "options": [
+      "Paradoxo de Fermi",
+      "Paradoxo do Avô",
+      "Paradoxo de Olbers",
+      "Paradoxo dos Gêmeos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é a velocidade aproximada de saída de um espirro humano expelido pelas vias respiratórias superiores?",
+    "options": [
+      "Cerca de 20 km/h",
+      "Cerca de 300 km/h",
+      "Até 160 km/h",
+      "Cerca de 500 km/h"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual animal invertebrado marinho é conhecido como camarão-louva-a-deus (Mantis shrimp) e possui um soco com velocidade de disparo de bala que ferve a água ao redor por cavitação?",
+    "options": [
+      "Caranguejo-fantasma",
+      "Camarão-pistola",
+      "Craca-gigante",
+      "Lagosta-boxeadora (Stomatopoda)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual foi o misterioso evento ocorrido na Sibéria em 30 de junho de 1908 que devastou mais de 2.000 km² de floresta e derrubou 80 milhões de árvores sem deixar cratera de impacto direta?",
+    "options": [
+      "O Evento de Tunguska (explosão aérea de meteoroide/cometa)",
+      "A Cratera de Popigai",
+      "O Meteorito de Chelyabinsk",
+      "O Incidente do Passo Dyatlov"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual é o tempo de meia-vida aproximado do isótopo Carbono-14 amplamente utilizado para datação de materiais arqueológicos e fósseis de origem biológica?",
+    "options": [
+      "Cerca de 1.250 anos",
+      "Cerca de 5.730 anos",
+      "Cerca de 12.000 anos",
+      "Cerca de 50.000 anos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual foi a 'Guerra do Falso Fim' (ou Guerra dos 335 Anos) entre a Holanda e as Ilhas Scilly, que durou de 1651 a 1986 sem disparar um único tiro?",
+    "options": [
+      "A Guerra da Orelha de Jenkins",
+      "A Guerra dos Três Dias",
+      "A Guerra dos 335 Anos",
+      "A Guerra do Porco"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual bizarro ingrediente perfumado e aromático muito cobiçado na alta perfumaria clássica consiste em uma secreção biliar endurecida expelida no mar pelo estômago de cachalotes?",
+    "options": [
+      "Almíscar vegetal",
+      "Civetona",
+      "Castóreo",
+      "Âmbar-cinzento (Ambreína)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual é a única substância pura que atinge o chamado 'Ponto Triplo' a 0,01 °C e 611,65 Pa de pressão, coexistindo perfeitamente em estado sólido, líquido e gasoso ao mesmo tempo?",
+    "options": [
+      "Água pura (H2O)",
+      "Álcool etílico",
+      "Dióxido de carbono",
+      "Metano"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual foi o sinal de rádio de banda estreita captado em 15 de agosto de 1977 pelo radiotelescópio 'Big Ear' da Universidade de Ohio que durou 72 segundos e nunca mais foi detectado?",
+    "options": [
+      "O Sinal Arecibo",
+      "O Sinal 'Wow!'",
+      "A Mensagem de Metis",
+      "O Pulsar CP 1919"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "No clássico conto da ciência medieval, qual imperador romano germânico teria realizado um experimento cruel isolando bebês de qualquer contato linguístico para descobrir a 'língua original' da humanidade?",
+    "options": [
+      "Carlos Magno",
+      "Otão I",
+      "Frederico II Hohenstaufen",
+      "Henrique IV"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual foi a causa da bizarra epidemia de riso que acometeu centenas de alunos em uma escola missionária perto do Lago Vitória em 1962, durando meses e forçando o fechamento de colégios?",
+    "options": [
+      "Envenenamento por fungo do centeio (ergotismo)",
+      "Infecção viral por encefalite",
+      "Vazamento de gás do pântano",
+      "Doença psicogênica de massa (histeria coletiva de Tanganyika)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual é a mais profunda perfuração mecânica feita pelo homem na crosta terrestre, atingindo 12.262 metros na península de Kola na antiga União Soviética?",
+    "options": [
+      "Poço Superprofundo de Kola (SG-3)",
+      "Projeto Mohole",
+      "Poço de Chayvo",
+      "Fossa de Bertha Rogers"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual animal microscópico extremófilo (filo Tardigrada) é capaz de sobreviver ao vácuo do espaço, a pressões seis vezes maiores que o fundo do oceano e a radiação extrema em estado de criptobiose?",
+    "options": [
+      "Rotífero",
+      "Tardígrado (Urso-d'água)",
+      "Nematódeo",
+      "Dáfnia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Em qual ano e cidade ocorreu a bizarra 'Epidemia da Dança' (Dancing Plague), quando centenas de pessoas dançaram compulsivamente nas ruas por semanas até a exaustão?",
+    "options": [
+      "Paris em 1450",
+      "Londres em 1666",
+      "Estrasburgo em 1518",
+      "Colônia em 1374"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual é a toxina biológica de origem natural mais potente e letal conhecida pela ciência, produzida pela bactéria anaeróbica Clostridium botulinum?",
+    "options": [
+      "Ricina",
+      "Veneno de Taipan",
+      "Aconitina",
+      "Toxina Botulínica"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual manuscrito ilustrado do início do século XV escrito em um sistema de escrita desconhecido e língua indecifrada é considerado o livro mais misterioso do mundo?",
+    "options": [
+      "Manuscrito Voynich",
+      "Codex Gigas (Bíblia do Diabo)",
+      "Codex Rohonc",
+      "Papiro de Turim"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual lago africano em Camarões sofreu uma catastrófica 'erupção límnica' em agosto de 1986, liberando subitamente uma nuvem de 1,6 milhão de toneladas de CO2 que sufocou mais de 1.700 pessoas?",
+    "options": [
+      "Lago Victoria",
+      "Lago Nyos",
+      "Lago Tanganica",
+      "Lago Kivu"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual elemento químico foi batizado em homenagem à pequena vila sueca de Ytterby, que deu nome direta ou indiretamente a nada menos que 4 elementos da Tabela Periódica?",
+    "options": [
+      "Urânio, Netúnio, Plutônio e Cúrio",
+      "Gálio, Germânio, Escândio e Polônio",
+      "Ítrio, Itérbio, Térbio e Érbio",
+      "Cobalto, Níquel, Cobre e Zinco"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual é a estrela mais densa e compacta conhecida que pode existir sem colapsar em um buraco negro, onde uma colher de chá de sua matéria pesaria bilhões de toneladas na Terra?",
+    "options": [
+      "Anã Branca",
+      "Hipergigante Azul",
+      "Anã Marrom",
+      "Estrela de Nêutrons (Pulsar)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual arquiteto e inventor grego da Antiguidade teria concebido espelhos ustórios de bronze polido para concentrar os raios solares e incendiar a frota romana durante o cerco de Siracusa?",
+    "options": [
+      "Arquimedes",
+      "Pitágoras",
+      "Heron de Alexandria",
+      "Eratóstenes"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual imperador chinês da dinastia Qin foi sepultado em 210 a.C. cercado por um lendário exército de mais de 8.000 guerreiros de terracota em tamanho real e rios de mercúrio líquido?",
+    "options": [
+      "Han Wudi",
+      "Qin Shi Huang",
+      "Kublai Khan",
+      "Sun Tzu"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "No estranho 'Incidente de Goiânia' em 1987, qual isótopo radioativo brilhante em pó azul contido em um aparelho de radioterapia abandonado contaminou centenas de pessoas?",
+    "options": [
+      "Cobalto-60",
+      "Estrôncio-90",
+      "Césio-137",
+      "Amerício-241"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual foi o animal que foi formalmente condenado e enforcado em praça pública por 'assassinato e bruxaria' em diversos julgamentos de animais na Europa na Idade Média e Moderna?",
+    "options": [
+      "Gatos pretos exclusivamente",
+      "Corvos",
+      "Sapos venenosos",
+      "Porcos e javalis"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Em qual oceano se encontra o 'Ponto Nemo', o polo de inacessibilidade oceânica mais distante de qualquer terra firme no planeta, usado como cemitério de espaçonaves desativadas?",
+    "options": [
+      "Oceano Pacífico Sul",
+      "Oceano Índico Sul",
+      "Oceano Atlântico Norte",
+      "Oceano Glacial Ártico"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual famoso filósofo e matemático francês do século XVII inventou a primeira calculadora mecânica funcional da história (a Pascalina) para ajudar seu pai coletor de impostos?",
+    "options": [
+      "René Descartes",
+      "Blaise Pascal",
+      "Gottfried Wilhelm Leibniz",
+      "Pierre de Fermat"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual é o único número inteiro que não pode ser representado pelos algarismos do sistema de numeração romano tradicional?",
+    "options": [
+      "Um",
+      "Milhão",
+      "Zero",
+      "Fração"
+    ],
+    "correctIndex": 2
+  }
+]

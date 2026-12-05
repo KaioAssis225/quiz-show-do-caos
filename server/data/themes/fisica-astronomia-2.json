@@ -1,0 +1,1442 @@
+[
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual astro é o centro gravitacional ao redor do qual a Lua gira?",
+    "options": [
+      "Terra",
+      "Marte",
+      "Sol",
+      "Júpiter"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual destes planetas do Sistema Solar é o mais afastado do Sol desde a reclassificação de Plutão em 2006?",
+    "options": [
+      "Urano",
+      "Netuno",
+      "Saturno",
+      "Mercúrio"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual estado físico a água assume quando evapora ao ser aquecida a 100°C ao nível do mar?",
+    "options": [
+      "Sólido",
+      "Plasma",
+      "Gasoso (vapor de água)",
+      "Líquido"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "O que um velocímetro em um automóvel em movimento registra em tempo real?",
+    "options": [
+      "Aceleração",
+      "Massa",
+      "Distância total",
+      "Velocidade instantânea"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual polo magnético de um ímã atrai o polo sul de outro ímã?",
+    "options": [
+      "Polo norte",
+      "Polo leste",
+      "Polo oeste",
+      "Polo neutro"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual é a principal fonte natural primária de luz e calor para o planeta Terra?",
+    "options": [
+      "A Lua",
+      "O Sol",
+      "A Via Láctea",
+      "Júpiter"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Como é chamada a trajetória curva que um planeta descreve ao redor de sua estrela?",
+    "options": [
+      "Rotação",
+      "Precessão",
+      "Órbita",
+      "Nutação"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual destes instrumentos usa lentes para aproximar visualmente objetos distantes na superfície terrestre ou no céu?",
+    "options": [
+      "Barômetro",
+      "Microscópio",
+      "Termômetro",
+      "Luneta astronômica"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual força resistiva atua contra o movimento quando dois corpos sólidos deslizam em contato um contra o outro?",
+    "options": [
+      "Força de atrito",
+      "Força nuclear forte",
+      "Força centrífuga",
+      "Empuxo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "O que acontece com o gelo quando ele absorve calor suficiente para derreter?",
+    "options": [
+      "Solidificação",
+      "Fusão",
+      "Sublimação",
+      "Condensação"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual dos seguintes corpos celestes é classificado pela astronomia moderna como planeta anão?",
+    "options": [
+      "Mercúrio",
+      "Vênus",
+      "Plutão",
+      "Marte"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual é a unidade padrão de comprimento no Sistema Internacional de Unidades (SI)?",
+    "options": [
+      "Polegada",
+      "Milha",
+      "Pé",
+      "Metro"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "O que os pulmões humanos utilizam da atmosfera terrestre para sustentar a combustão celular da respiração?",
+    "options": [
+      "Gás oxigênio",
+      "Gás hidrogênio",
+      "Gás hélio",
+      "Gás carbônico"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual é o menor planeta rochoso em diâmetro do Sistema Solar?",
+    "options": [
+      "Marte",
+      "Mercúrio",
+      "Vênus",
+      "Terra"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual cor da luz solar visível possui o maior comprimento de onda no espectro óptico humano?",
+    "options": [
+      "Violeta",
+      "Azul",
+      "Vermelho",
+      "Verde"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual é o nome dado aos pedaços de rocha espacial que sobrevivem à entrada atmosférica e atingem o solo da Terra?",
+    "options": [
+      "Cometas",
+      "Asteroides",
+      "Meteoros",
+      "Meteoritos"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual instrumento simples é utilizado para medir a massa de objetos comparando forças peso?",
+    "options": [
+      "Balança",
+      "Dinamômetro",
+      "Manômetro",
+      "Anemômetro"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual movimento da Terra em torno de seu próprio eixo é responsável pela sucessão dos dias e das noites?",
+    "options": [
+      "Translação",
+      "Rotação",
+      "Precessão dos equinócios",
+      "Nutação"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual é o principal gás que compõe a maior porcentagem da atmosfera do planeta Terra?",
+    "options": [
+      "Oxigênio",
+      "Gás carbônico",
+      "Nitrogênio",
+      "Argônio"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual fenômeno físico luminoso gera uma região escura projetada atrás de um corpo opaco iluminado?",
+    "options": [
+      "Refração",
+      "Difração",
+      "Polarização",
+      "Sombra"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual tipo de energia está diretamente associado ao movimento de um corpo ou partícula?",
+    "options": [
+      "Energia cinética",
+      "Energia potencial elástica",
+      "Energia nuclear",
+      "Energia química"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual é a forma aproximada do planeta Terra devido à sua rotação?",
+    "options": [
+      "Esfera perfeita",
+      "Esferoide oblato (achatado nos polos)",
+      "Disco plano",
+      "Toroide"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "O que os astrônomos chamam popularmente de 'estrela cadente' cruzando a atmosfera?",
+    "options": [
+      "Uma estrela em colapso",
+      "Um cometa gigante",
+      "O traço luminoso de um meteoroide queimando no ar (meteoro)",
+      "Um planeta anão"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual propriedade dos corpos físicos faz com que eles resistam a qualquer alteração no seu estado de repouso ou movimento retilíneo?",
+    "options": [
+      "Densidade",
+      "Maleabilidade",
+      "Viscosidade",
+      "Inércia"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual é a unidade de medida de potência elétrica no Sistema Internacional de Unidades (SI)?",
+    "options": [
+      "Watt (W)",
+      "Joule (J)",
+      "Volt (V)",
+      "Ampère (A)"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual tipo de espelho óptico produz sempre imagens virtuais, direitas e menores do que o objeto real, muito usado em retrovisores?",
+    "options": [
+      "Espelho côncavo",
+      "Espelho convexo",
+      "Espelho parabólico",
+      "Espelho plano duplo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual planeta gasoso do Sistema Solar tem o eixo de rotação tão inclinado que parece girar 'deitado' em sua órbita?",
+    "options": [
+      "Saturno",
+      "Netuno",
+      "Urano",
+      "Júpiter"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual grandeza expressa a quantidade de matéria contida em um corpo, medida em quilogramas (kg)?",
+    "options": [
+      "Peso",
+      "Volume",
+      "Densidade",
+      "Massa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual camada gasosa de ozônio na estratosfera protege a superfície da Terra contra o excesso de radiação solar perigosa?",
+    "options": [
+      "Camada de ozônio",
+      "Troposfera",
+      "Termosfera",
+      "Mesosfera"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual é o nome dado à força de sustentação ascendente exercida por um fluido sobre um corpo submerso nele?",
+    "options": [
+      "Tensão superficial",
+      "Empuxo hidrostático",
+      "Pressão hidrostática",
+      "Viscosidade dinâmica"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual lua de Saturno é famosa por seus gêiseres de vapor de água e gelo que emergem de um oceano subterrâneo?",
+    "options": [
+      "Titã",
+      "Mimas",
+      "Encélado",
+      "Reia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Como é chamada a transferência de calor que ocorre através da propagação de ondas eletromagnéticas no vácuo?",
+    "options": [
+      "Condução térmica",
+      "Convecção térmica",
+      "Advecção térmica",
+      "Irradiação térmica"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual é o nome do ponto fixo sobre o qual uma alavanca mecânica gira para multiplicar força?",
+    "options": [
+      "Ponto de apoio (ou fulcro)",
+      "Braço de potência",
+      "Eixo de inércia",
+      "Centro de gravidade"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual lei da reflexão luminosa estabelece a relação entre o ângulo de incidência e o ângulo de reflexão em uma superfície plana?",
+    "options": [
+      "O ângulo incidente é o dobro do refletido",
+      "O ângulo de reflexão é igual ao ângulo de incidência",
+      "A soma dos ângulos é sempre 90 graus",
+      "O ângulo de reflexão independe do de incidência"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual astrônomo do século XVI foi o principal pioneiro moderno ao defender o modelo heliocêntrico com o Sol no centro do Sistema Solar?",
+    "options": [
+      "Ptolomeu",
+      "Johannes Kepler",
+      "Nicolau Copérnico",
+      "Tycho Brahe"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual é a constante física universal que relaciona a força elétrica de atração ou repulsão entre duas cargas puntiformes no vácuo (Lei de Coulomb)?",
+    "options": [
+      "Constante de Planck",
+      "Constante de Gravitação",
+      "Constante dos Gases",
+      "Constante eletrostática do vácuo (k0)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual instrumento meteorológico é utilizado especificamente para medir a pressão atmosférica do ar?",
+    "options": [
+      "Barômetro",
+      "Higrômetro",
+      "Pluviômetro",
+      "Termômetro de mercúrio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual planeta telúrico possui uma atmosfera densa composta por mais de 96% de dióxido de carbono com nuvens de ácido sulfúrico?",
+    "options": [
+      "Marte",
+      "Vênus",
+      "Mercúrio",
+      "Terra"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual é o tipo de lente oftálmica utilizada para corrigir o erro refrativo da miopia em óculos de grau?",
+    "options": [
+      "Lente convergente (biconvexa)",
+      "Lente cilíndrica pura",
+      "Lente divergente (bicôncava)",
+      "Lente bifocal plana"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual unidade mede a frequência de repetição de ciclos periódicos de uma onda por segundo?",
+    "options": [
+      "Decibel",
+      "Lúmen",
+      "Newton",
+      "Hertz (Hz)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual é a estrela visível mais brilhante no céu noturno da Terra vista da Terra, localizada na constelação do Cão Maior?",
+    "options": [
+      "Sirius",
+      "Canopus",
+      "Betelgeuse",
+      "Rigel"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Como se chama o movimento circular de correntes térmicas ascendentes de fluidos quentes e descendentes de fluidos frios?",
+    "options": [
+      "Condução",
+      "Convecção",
+      "Radiação",
+      "Difusão"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual é a região do espaço que abriga centenas de milhares de asteroides rochosos situada entre as órbitas de Marte e Júpiter?",
+    "options": [
+      "Nuvem de Oort",
+      "Cinturão de Kuiper",
+      "Cinturão de Asteroides principal",
+      "Espaço intergaláctico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual grandeza vetorial é definida pela taxa com que uma força realiza trabalho mecânico no tempo?",
+    "options": [
+      "Torque",
+      "Momento linear",
+      "Impulso",
+      "Potência mecânica"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual é a principal causa da ocorrência das quatro estações do ano na Terra?",
+    "options": [
+      "Inclinação do eixo de rotação da Terra e o movimento de translação",
+      "Variação da distância da Terra ao Sol na órbita",
+      "Atividade das manchas solares",
+      "Movimento das marés oceânicas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual tipo de onda física necessita de um meio material (sólido, líquido ou gasoso) para se propagar?",
+    "options": [
+      "Onda luminosa",
+      "Onda mecânica (como o som)",
+      "Onda de rádio",
+      "Raio X"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual dos seguintes materiais é um exemplo clássico de bom condutor elétrico e térmico?",
+    "options": [
+      "Borracha",
+      "Madeira seca",
+      "Cobre",
+      "Vidro"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual fenômeno explica a curvatura da trajetória da luz quando ela passa de um meio transparente para outro com índice de refração diferente?",
+    "options": [
+      "Reflexão total",
+      "Interferência",
+      "Dispersão pura",
+      "Refração luminosa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual é a velocidade aproximada de propagação do som no ar atmosférico seco ao nível do mar a 20°C?",
+    "options": [
+      "Aproximadamente 343 m/s",
+      "Aproximadamente 1500 m/s",
+      "Aproximadamente 3000 m/s",
+      "Aproximadamente 300.000 km/s"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual lei fundamental estabelece que a força de empuxo sobre um corpo submerso é igual ao peso do volume de fluido deslocado?",
+    "options": [
+      "Lei de Pascal",
+      "Princípio de Arquimedes",
+      "Lei de Bernoulli",
+      "Lei de Stevin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual é o nome da galáxia espiral mais próxima da nossa Via Láctea, com a qual ela colidirá em bilhões de anos?",
+    "options": [
+      "Galáxia do Triângulo",
+      "Grande Nuvem de Magalhães",
+      "Galáxia de Andrômeda (M31)",
+      "Galáxia do Sombrero"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual elemento gasoso nobre foi descoberto primeiro no espectro solar antes de ser isolado na Terra?",
+    "options": [
+      "Neônio",
+      "Argônio",
+      "Criptônio",
+      "Hélio"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual tipo de circuito elétrico mantém a mesma diferença de potencial (tensão) aplicada sobre todas as suas cargas conectadas?",
+    "options": [
+      "Circuito em paralelo",
+      "Circuito em série",
+      "Circuito RLC ressonante",
+      "Circuito puramente indutivo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual princípio físico descreve que um acréscimo de pressão exercido em um fluido incompressível confinado se transmite integralmente a todos os pontos do fluido?",
+    "options": [
+      "Princípio de Torricelli",
+      "Princípio de Pascal",
+      "Princípio de Huygens",
+      "Princípio de Bernoulli"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual é o reservatório esférico gigantesco e remoto de cometas e corpos gelados nos confins externos do Sistema Solar?",
+    "options": [
+      "Cinturão de Van Allen",
+      "Cinturão de Gould",
+      "Nuvem de Oort",
+      "Zona de Habitabilidade"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual grandeza é calculada pelo produto do momento de inércia pela velocidade angular em sistemas em rotação?",
+    "options": [
+      "Energia rotacional",
+      "Torque estático",
+      "Impulso angular",
+      "Momento angular"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual propriedade dos fluidos em movimento estabelece que o aumento da velocidade de escoamento é acompanhado pela diminuição da pressão estática?",
+    "options": [
+      "Teorema de Bernoulli",
+      "Lei de Poiseuille",
+      "Equação da continuidade",
+      "Lei de Stokes"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual tipo de colapso estelar origina um objeto tão compacto que a gravidade vence até a pressão de degenerescência eletrônica, unindo elétrons e prótons?",
+    "options": [
+      "Anã branca",
+      "Estrela de nêutrons (ou pulsar)",
+      "Gigante azul",
+      "Anã marrom"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual efeito térmico consiste na conversão direta de uma diferença de temperatura em voltagem elétrica através da junção de dois condutores distintos?",
+    "options": [
+      "Efeito Hall",
+      "Efeito Joule",
+      "Efeito Seebeck (termoelétrico)",
+      "Efeito Fotoelétrico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual é a unidade de medida do fluxo magnético no Sistema Internacional de Unidades?",
+    "options": [
+      "Tesla (T)",
+      "Gauss (G)",
+      "Henry (H)",
+      "Weber (Wb)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual lei da radiação estipula que a intensidade total de energia irradiada por um corpo negro é proporcional à quarta potência de sua temperatura absoluta?",
+    "options": [
+      "Lei de Stefan-Boltzmann",
+      "Lei do Deslocamento de Wien",
+      "Lei de Rayleigh-Jeans",
+      "Lei de Planck"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual é o nome dado aos pontos orbitais onde a atração gravitacional combinada de dois corpos maciços neutraliza a força centrífuga de um terceiro corpo pequeno?",
+    "options": [
+      "Pontos de Kepler",
+      "Pontos de Lagrange (L1 a L5)",
+      "Pontos focais orbitais",
+      "Pontos nodais"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual instrumento interferométrico histórico dividiu um feixe de luz em dois caminhos perpendiculares para tentar medir a velocidade do éter luminoso?",
+    "options": [
+      "Espectrômetro de massa",
+      "Telescópio de Galileu",
+      "Interferômetro de Michelson-Morley",
+      "Prisma de Newton"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual é o nome do ciclo termodinâmico ideal composto por duas transformações isotérmicas e duas adiabáticas que atinge o rendimento térmico teórico máximo?",
+    "options": [
+      "Ciclo Otto",
+      "Ciclo Diesel",
+      "Ciclo Rankine",
+      "Ciclo de Carnot"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual fenômeno óptico ondulatório provoca a formação de anéis coloridos ou padrões de franjas quando duas ondas luminosas se superpõem em fase ou antifase?",
+    "options": [
+      "Interferência luminosa",
+      "Polarização linear",
+      "Reflexão interna total",
+      "Refração anômala"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual grandeza física vetorial é calculada pelo produto vetorial do vetor posição pela força aplicada (r x F)?",
+    "options": [
+      "Momento linear",
+      "Torque (ou momento de uma força)",
+      "Trabalho mecânico",
+      "Empuxo rotacional"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual efeito da física de partículas e óptica demonstra a natureza corpuscular da luz através da colisão elástica de fótons com elétrons, aumentando o comprimento de onda do fóton?",
+    "options": [
+      "Efeito Zeeman",
+      "Efeito Raman",
+      "Efeito Compton",
+      "Efeito Casimir"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Como é denominado o horizonte esférico ou disco de matéria superaquecida que gira e cai em espiral em torno de um buraco negro ou objeto compacto?",
+    "options": [
+      "Esfera de Dyson",
+      "Anel de Einstein",
+      "Buble de Fermi",
+      "Disco de acreção"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual lei da física dos gases ideais estabelece que, a temperatura constante, a pressão de um gás é inversamente proporcional ao volume que ele ocupa?",
+    "options": [
+      "Lei de Boyle-Mariotte",
+      "Lei de Charles",
+      "Lei de Gay-Lussac",
+      "Lei de Avogadro"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual parâmetro estelar cíclico foi descoberto por Henrietta Leavitt ao relacionar período de pulsação e luminosidade, servindo como vela padrão para distâncias cósmicas?",
+    "options": [
+      "Estrelas de nêutrons",
+      "Variáveis Cefeidas",
+      "Anãs brancas binárias",
+      "Gigantes azuis"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual é a unidade do SI que mede a capacitância de um condutor ou capacitor elétrico?",
+    "options": [
+      "Ohm",
+      "Siemens",
+      "Farad (F)",
+      "Henry"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual tipo de decaimento radioativo nuclear consiste na emissão espontânea de um núcleo de hélio-4 contendo 2 prótons e 2 nêutrons?",
+    "options": [
+      "Decaimento beta menos",
+      "Decaimento gama",
+      "Fissão induzida",
+      "Decaimento alfa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual equação diferencial fundamental da termodinâmica governa a taxa de condução do calor em um meio sólido isotrópico (Lei de Fourier)?",
+    "options": [
+      "Fluxo de calor proporcional ao gradiente negativo de temperatura",
+      "Equação da convecção laminar de Navier",
+      "Equação de estado de Van der Waals",
+      "Equação da radiação radiativa de Kirchoff"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual efeito da relatividade geral causa o avanço anômalo do periélio da órbita de um planeta em torno de uma massa central, observado com precisão em Mercúrio?",
+    "options": [
+      "Efeito Lense-Thirring",
+      "Precessão relativística do periélio",
+      "Desvio gravitacional para o vermelho",
+      "Arrasto de referenciais inerciais"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual classe de quasares e núcleos ativos de galáxias aponta jatos relativísticos de plasma diretamente na linha de visada da Terra?",
+    "options": [
+      "Radiogaláxia Seyfert",
+      "Pulsar de milissegundo",
+      "Blazar",
+      "Magnetar"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual equação diferencial relaciona a variação da pressão atmosférica com a altitude em um fluido isotérmico em equilíbrio hidrostático sob a gravidade?",
+    "options": [
+      "Equação de Navier-Stokes",
+      "Equação de Bernoulli",
+      "Equação de continuidade",
+      "Equação barométrica (ou hidrostática)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual princípio óptico afirma que cada ponto de uma frente de onda primária atua como uma fonte secundária de pequenas ondas esféricas?",
+    "options": [
+      "Princípio de Huygens-Fresnel",
+      "Princípio de Fermat do tempo mínimo",
+      "Lei da refração de Snell-Descartes",
+      "Postulado de Malus"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual é a relação matemática que estabelece o comprimento de onda associado a uma partícula massiva com momento linear p (dualidade onda-partícula)?",
+    "options": [
+      "E = m * c^2",
+      "lambda = h / p (Relação de De Broglie)",
+      "Delta x * Delta p >= h-barra / 2",
+      "F = dp / dt"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual tipo de estrela de nêutrons possui campos magnéticos colossais da ordem de 10^10 a 10^11 Teslas, gerando rajadas repentinas de raios gama e raios X?",
+    "options": [
+      "Anã negra",
+      "Supergigante vermelha",
+      "Magnetar",
+      "Pulsar óptico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual é a velocidade com que se propaga uma perturbação eletromagnética em um cabo coaxial ou guia de onda dielétrico com permissividade relativa epsilon_r?",
+    "options": [
+      "v = c * epsilon_r",
+      "v = c * sqrt(epsilon_r)",
+      "v = c / epsilon_r",
+      "v = c / sqrt(epsilon_r * mu_r)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual das equações fundamentais de Maxwell descreve que um campo elétrico variável no tempo ou uma corrente de condução gera um campo magnético induzido?",
+    "options": [
+      "Lei de Ampère-Maxwell",
+      "Lei de Gauss para o campo elétrico",
+      "Lei de Gauss para o magnetismo",
+      "Lei de Faraday-Lenz"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual é o nome do efeito quântico em que a divisão dos níveis de energia atômicos ocorre sob a influência de um campo elétrico estático externo?",
+    "options": [
+      "Efeito Zeeman anômalo",
+      "Efeito Stark",
+      "Efeito Paschen-Back",
+      "Efeito Kondo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual estrutura cosmológica filamentosa gigante delimita os enormes vazios cósmicos no Universo em grande escala?",
+    "options": [
+      "Aglomerados globulares",
+      "Braços espirais galácticos",
+      "Muralhas galácticas e filamentos cósmicos",
+      "Halos de matéria bariônica"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual parâmetro adimensional na mecânica dos fluidos expressa a razão entre as forças inerciais e as forças viscosas de um escoamento?",
+    "options": [
+      "Número de Mach",
+      "Número de Froude",
+      "Número de Knudsen",
+      "Número de Reynolds"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual experimento de física atômica realizado por James Franck e Gustav Hertz comprovou experimentalmente a quantização dos níveis de energia dos átomos?",
+    "options": [
+      "Experimento de Franck-Hertz",
+      "Experimento da gota de óleo de Millikan",
+      "Experimento de Rutherford",
+      "Experimento de Davisson-Germer"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual efeito relativístico causa a dilatação do comprimento de onda de um fóton à medida que ele se afasta de um forte campo gravitacional?",
+    "options": [
+      "Desvio Doppler óptico",
+      "Desvio para o vermelho gravitacional (redshift gravitacional)",
+      "Aberração relativística da luz",
+      "Efeito Cherenkov gravitacional"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual é a frequência de precessão do momento magnético de uma partícula de spin (como um próton) ao redor de um campo magnético estático em ressonância magnética?",
+    "options": [
+      "Frequência de Debye",
+      "Frequência de plasma",
+      "Frequência de Larmor",
+      "Frequência de cyclotron"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual é a forma da função matemática que descreve a distribuição de velocidades moleculares em um gás ideal em equilíbrio térmico clássico?",
+    "options": [
+      "Distribuição de Fermi-Dirac",
+      "Distribuição de Bose-Einstein",
+      "Distribuição Poissoniana",
+      "Distribuição de Maxwell-Boltzmann"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual relação matemática na termodinâmica expressa como a pressão de vapor de saturação de uma substância pura varia com a temperatura durante uma transição de fase?",
+    "options": [
+      "Equação de Clapeyron (Clausius-Clapeyron)",
+      "Equação de Van der Waals",
+      "Relação de Gibbs-Duhem",
+      "Potencial de Helmholtz"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual é a denominação física dada ao arrasto do referencial espaço-temporal provocado pela rotação contínua de um corpo celeste massivo?",
+    "options": [
+      "Ondas gravitacionais primordiais",
+      "Efeito Lense-Thirring (frame-dragging)",
+      "Precessão geodésica pura",
+      "Singularidade nua"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual método cosmológico utiliza a flutuação acústica de bárions congelada na época da recombinação como régua padrão para mapear a expansão do Universo?",
+    "options": [
+      "Supernovas Tipo II",
+      "Lentes microgravitacionais",
+      "Oscilações Acústicas de Bárions (BAO)",
+      "Paralaxe trigonométrica"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual tipo de condensação de férmions ocorre no interior de estrelas de nêutrons permitindo superfluidez e ausência de viscosidade no núcleo interno?",
+    "options": [
+      "Condensação fermiônica com pares de Cooper nucleares",
+      "Condensação de bósons de Higgs",
+      "Pares de Majorana quirais",
+      "Condensação de fótons térmicos"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual é a transformação geométrica no espaço-tempo de Minkowski de 4 dimensões que preserva o intervalo invariante entre referenciais inerciais?",
+    "options": [
+      "Transformação Galileana",
+      "Transformação de Lorentz",
+      "Transformação conforme simplética",
+      "Transformação afim não holonômica"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual efeito astrofísico distorce o espectro da Radiação Cósmica de Fundo quando seus fótons colidem com elétrons de alta energia no gás quente de aglomerados de galáxias?",
+    "options": [
+      "Efeito Sachs-Wolfe",
+      "Efeito Oort-Spitzer",
+      "Efeito Sunyaev-Zeldovich",
+      "Efeito Rees-Sciama"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual grandeza em mecânica analítica hamiltoniana permanece constante ao longo da trajetória de um sistema mecânico com hamiltoniano independente do tempo?",
+    "options": [
+      "Momento generalizado conjugado",
+      "Ação de Maupertuis",
+      "Colchete de Poisson nulo",
+      "Energia total do sistema (Hamiltoniana H)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual lei cinemática estabelece a proporcionalidade direta entre o torque mecânico resultante aplicado e a derivada temporal do vetor momento angular?",
+    "options": [
+      "Segunda Lei de Newton para rotações (tau = dL/dt)",
+      "Teorema de Steiner dos eixos paralelos",
+      "Conservação do tensor de inércia",
+      "Teorema do trabalho rotacional"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual é a equação de onda quântica relativística formulada para partículas escalares neutras ou carregadas com spin nulo (como o bóson de Higgs)?",
+    "options": [
+      "Equação de Klein-Gordon",
+      "Equação de Proca",
+      "Equação de Weyl",
+      "Equação de Majorana"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Na teoria quântica de campos, qual identidade de simetria relaciona as derivadas das funções de correlação para garantir a conservação de correntes associadas a simetrias de calibre?",
+    "options": [
+      "Teorema de Goldstone",
+      "Identidades de Ward-Takahashi",
+      "Relações de Kramers-Kronig",
+      "Fórmula de redução LSZ"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Em teoria de cordas e cosmologia de branas, qual é o número exato de dimensões do espaço-tempo exigido pela teoria das supercordas crítica para consistência cuántica?",
+    "options": [
+      "10 dimensões",
+      "11 dimensões",
+      "26 dimensões",
+      "4 dimensões"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual tensor métrico exato das equações de Einstein descreve um Universo homogêneo, isotrópico e em expansão temporal constante ou desacelerada?",
+    "options": [
+      "Métrica de Schwarzschild",
+      "Métrica de Kerr-Newman",
+      "Métrica de Reissner-Nordström",
+      "Métrica de Friedmann-Lemaître-Robertson-Walker (FLRW)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual coeficiente de transporte termoelétrico estabelece a razão entre a condutividade térmica e a condutividade elétrica de um metal proporcional à temperatura absoluta?",
+    "options": [
+      "Lei de Wiedemann-Franz",
+      "Relação de Onsager",
+      "Lei de Dulong-Petit",
+      "Constante de Richardson-Dushman"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual fenômeno em cromodinâmica quântica (QCD) estabelece que a constante de acoplamento da força forte diminui logaritmicamente em distâncias extremamente curtas?",
+    "options": [
+      "Confinamento de cor",
+      "Liberdade assintótica",
+      "Quebra espontânea de simetria quiral",
+      "Condensado de glúons"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual é a solução analítica exata das equações de Einstein linearizadas que descreve ondas gravitacionais puras polarizadas no referencial transversal sem traço (TT)?",
+    "options": [
+      "Ondas escalares de Yukawa",
+      "Modos monopolos estáticos",
+      "Modos quadrupolar cruzado e plus (h+ e hx)",
+      "Vórtices de Chern-Simons"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual parâmetro fundamental na relatividade geral quantifica o desvio geodésico sofrido por partículas vizinhas em queda livre devido à curvatura da variedade espaço-temporal?",
+    "options": [
+      "Tensor métrico g_uv",
+      "Símbolos de Christoffel",
+      "Tensor de Ricci",
+      "Tensor de curvatura de Riemann (R^a_bcd)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual efeito macroscópico da mecânica quântica em sistemas mesoscópicos exibe quantização exata da condutância elétrica Hall em múltiplos inteiros de e^2/h?",
+    "options": [
+      "Efeito Hall Quântico Inteiro (IQHE)",
+      "Efeito Josephson AC",
+      "Efeito Aharonov-Bohm",
+      "Resistência de Kondo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual processo termonuclear dominante queima hidrogênio em hélio no interior de estrelas com massas consideravelmente superiores à do nosso Sol?",
+    "options": [
+      "Cadeia próton-próton (p-p)",
+      "Ciclo CNO (Carbono-Nitrogênio-Oxigênio)",
+      "Processo triplo-alfa",
+      "Queima do neônio"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Na termodinâmica de buracos negros de Bekenstein, a Primeira Lei relaciona a variação de massa dM à gravidade de superfície kappa e qual outra grandeza geométrica?",
+    "options": [
+      "Volume do horizonte",
+      "Comprimento ergocêntrico",
+      "Variação da área do horizonte de eventos (dA)",
+      "Momento de quadrupolo de Weyl"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual é a denominação dada às partículas hipotéticas de férmions que são suas próprias antipartículas, investigadas no decaimento beta duplo sem emissão de neutrinos?",
+    "options": [
+      "Férmions de Dirac",
+      "Férmions de Weyl",
+      "Éxicitons topológicos",
+      "Férmions de Majorana"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual operador matemático hamiltoniano na teoria de campos de muitos corpos quantifica a energia de ponto zero das flutuações de vácuo do campo eletromagnético?",
+    "options": [
+      "Ordenamento normal de operadores de criação e aniquilação",
+      "Transformação de Bogoliubov-Valatin",
+      "Produto cronológico T de Dyson",
+      "Integral de trajetória de Feynman"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual horizonte em cosmologia relativística representa a distância máxima a partir da qual partículas puderam emitir sinais luminosos que alcançaram o observador na idade do Universo?",
+    "options": [
+      "Horizonte de eventos futuro",
+      "Horizonte de partículas (ou cósmico)",
+      "Raio de Schwarzschild",
+      "Esfera de Hubble"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual é o estado topológico da matéria caracterizado por condutividade elétrica balística protegida por simetria em sua superfície externa e isolamento dielétrico em seu interior volumétrico?",
+    "options": [
+      "Supercondutor tipo II",
+      "Ferromagneto de Heisenberg",
+      "Isolante topológico",
+      "Líquido de spin quântico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual invariante adiabático na dinâmica de partículas carregadas presas em campos magnéticos intensos permanece constante ao longo de órbitas cíclicas lentas?",
+    "options": [
+      "Momento canônico de Landau",
+      "Fase geométrica de Berry",
+      "Momento quadripolar elétrico",
+      "Momento magnético orbital da partícula (mu = p_perp^2 / 2mB)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual é o nome do princípio variacional da mecânica clássica que estabelece que a trajetória real percorrida por um sistema conservativo estacionariza a integral da ação de Hamilton?",
+    "options": [
+      "Princípio da Mínima Ação (de Hamilton)",
+      "Princípio de D'Alembert",
+      "Teorema de Liouville de espaço de fase",
+      "Condição de integrabilidade de Frobenius"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Em cosmologia inflacionária, qual espectro primordial de perturbações escalares quase invariante de escala prevê a inclinação do índice espectral n_s ligeiramente inferior a 1?",
+    "options": [
+      "Espectro de Peebles",
+      "Espectro de Harrison-Zeldovich-Peebles",
+      "Espectro de Sakharov",
+      "Espectro de Jeans"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual anomalia quântica na teoria eletrofraca quebra a conservação do número bariônico e leptônico (B + L) através de transições não perturbativas de vácuo em altas energias?",
+    "options": [
+      "Instanton de Yang-Mills",
+      "Sóliton de Korteweg-de Vries",
+      "Esfáleron eletrofraco",
+      "Monopolo de 't Hooft-Polyakov"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual teorema físico proíbe a clonagem perfeita e arbitrária de um estado quântico desconhecido e superposto (No-Cloning Theorem)?",
+    "options": [
+      "Teorema CPT",
+      "Teorema de Bell",
+      "Teorema de Goldstone",
+      "Teorema da Não Clonagem Quântica (Wootters e Zurek)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual mecanismo dinâmico explica a geração da massa dos bósons vetoriais intermediários W+, W- e Z0 preservando a massa nula do fóton?",
+    "options": [
+      "Mecanismo de Brout-Englert-Higgs",
+      "Quebra dinâmica de tecnicolor",
+      "Confinamento quântico de Yukawa",
+      "Interação de corrente neutra fraca"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual é a matriz unitária que descreve o fenômeno de oscilação e mistura quântica entre os três diferentes sabores de neutrinos (elétron, múon e tau)?",
+    "options": [
+      "Matriz CKM (Cabibbo-Kobayashi-Maskawa)",
+      "Matriz PMNS (Pontecorvo-Maki-Nakagawa-Sakata)",
+      "Matriz de Pauli sigma",
+      "Matriz S de espalhamento de Heisenberg"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Em teoria de buracos negros, qual propriedade estipula que um buraco negro estacionário isolado pode ser completamente caracterizado por apenas três grandezas físicas observáveis?",
+    "options": [
+      "Teorema da Calvície de Carter",
+      "Teorema da Singularidade de Penrose-Hawking",
+      "Teorema do Não Cabelo (No-Hair Theorem)",
+      "Censura Cósmica de Penrose"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual grandeza geométrica calculada pela integral de superfície fechada da curvatura gaussiana é um invariante topológico de acordo com o Teorema de Gauss-Bonnet?",
+    "options": [
+      "Característica de Euler (chi)",
+      "Número de Chern",
+      "Invariante de Pontryagin",
+      "Índice de Maslov"
+    ],
+    "correctIndex": 0
+  }
+]

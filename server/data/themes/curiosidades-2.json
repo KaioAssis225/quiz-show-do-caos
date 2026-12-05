@@ -1,0 +1,1442 @@
+[
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o único mamífero que possui a capacidade de voar ativamente?",
+    "options": [
+      "Morcego",
+      "Esquilo-voador",
+      "Pato",
+      "Lêmure"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o planeta mais próximo do Sol no nosso Sistema Solar?",
+    "options": [
+      "Mercúrio",
+      "Vênus",
+      "Marte",
+      "Terra"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Quantos dias tem um ano bissexto no calendário gregoriano?",
+    "options": [
+      "366 dias",
+      "365 dias",
+      "364 dias",
+      "367 dias"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é a cor predominante da clorofila encontrada nas folhas das plantas?",
+    "options": [
+      "Verde",
+      "Azul",
+      "Vermelha",
+      "Amarela"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual animal é popularmente conhecido como o 'Rei da Selva' na cultura popular?",
+    "options": [
+      "Leão",
+      "Tigre",
+      "Elefante",
+      "Gorila"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o principal gás expelido pelos pulmões humanos durante a expiração normal?",
+    "options": [
+      "Dióxido de carbono",
+      "Hélio",
+      "Metano",
+      "Ozônio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é a capital oficial do Brasil, inaugurada em 1960?",
+    "options": [
+      "Rio de Janeiro",
+      "Brasília",
+      "São Paulo",
+      "Salvador"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é a substância líquida transparente essencial para a vida que cobre a maior parte da Terra?",
+    "options": [
+      "Petróleo",
+      "Água",
+      "Etanol",
+      "Glicose"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Quantos minutos tem uma hora completa?",
+    "options": [
+      "50 minutos",
+      "60 minutos",
+      "70 minutos",
+      "100 minutos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual animal marinho gigante com tentáculos possui bico semelhante ao de um papagaio?",
+    "options": [
+      "Tubarão",
+      "Polvo",
+      "Baleia",
+      "Foca"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o nome do satélite natural que orbita o planeta Terra?",
+    "options": [
+      "Fobos",
+      "Lua",
+      "Europa",
+      "Titã"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é a estação do ano que sucede a primavera e traz os dias mais quentes do ano?",
+    "options": [
+      "Inverno",
+      "Verão",
+      "Outono",
+      "Geada"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Quantas cores compõem tradicionalmente as faixas de um arco-íris visível?",
+    "options": [
+      "5 cores",
+      "6 cores",
+      "7 cores",
+      "8 cores"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o maior mamífero aquático existente nos oceanos do planeta Terra?",
+    "options": [
+      "Tubarão-baleia",
+      "Orca",
+      "Baleia-azul",
+      "Cachalote"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o nome da estrela que fica no centro do nosso Sistema Solar e nos fornece luz?",
+    "options": [
+      "Próxima Centauri",
+      "Estrela Polar",
+      "Sol",
+      "Sírius"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é a moeda oficial utilizada em circulação corrente no Brasil desde 1994?",
+    "options": [
+      "Cruzeiro",
+      "Cruzado Novo",
+      "Real",
+      "Peso Brasileiro"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Quantos lados possui uma figura geométrica plana chamada triângulo?",
+    "options": [
+      "4 lados",
+      "5 lados",
+      "3 lados",
+      "6 lados"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual destes animais é um réptil conhecido por sua carapaça óssea e passos lentos?",
+    "options": [
+      "Sapo",
+      "Camaleão",
+      "Tartaruga",
+      "Salamandra"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Quantos continentes são tradicionalmente reconhecidos nos modelos geográficos mais comuns?",
+    "options": [
+      "3 continentes",
+      "4 continentes",
+      "8 continentes",
+      "6 continentes"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o maior oceano do planeta Terra em extensão e volume de água?",
+    "options": [
+      "Atlântico",
+      "Índico",
+      "Ártico",
+      "Pacífico"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o sentido humano responsável pela audição e percepção de sons?",
+    "options": [
+      "Olfato",
+      "Tato",
+      "Paladar",
+      "Audição"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual animal herbívoro é o mamífero terrestre mais alto do planeta devido ao seu longo pescoço?",
+    "options": [
+      "Elefante",
+      "Zebra",
+      "Rinoceronte",
+      "Girafa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual é o resultado da soma matemática simples de 15 mais 25?",
+    "options": [
+      "30",
+      "35",
+      "45",
+      "40"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 1,
+    "question": "Qual destes doces clássicos é produzido a partir da semente do fruto do cacaueiro?",
+    "options": [
+      "Caramelo",
+      "Gelatina",
+      "Doce de leite",
+      "Chocolate"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é a velocidade aproximada da propagação da luz no vácuo em quilômetros por segundo?",
+    "options": [
+      "300.000 km/s",
+      "150.000 km/s",
+      "50.000 km/s",
+      "1.000.000 km/s"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é o metal mais maleável do mundo, capaz de ser esticado em lâminas finíssimas translúcidas?",
+    "options": [
+      "Ouro",
+      "Ferro",
+      "Chumbo",
+      "Cobre"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual animal possui a mordida proporcionalmente mais forte do reino animal em relação ao seu peso corporal?",
+    "options": [
+      "Crocodilo-de-água-salgada",
+      "Leão",
+      "Hiena",
+      "Urso-polar"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é o estado mais populoso de todo o Brasil segundo os dados do IBGE?",
+    "options": [
+      "São Paulo",
+      "Minas Gerais",
+      "Rio de Janeiro",
+      "Bahia"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é o nome da substância produzida pelas abelhas operárias utilizada para alimentar a Abelha Rainha?",
+    "options": [
+      "Geleia real",
+      "Própolis",
+      "Pólen concentrado",
+      "Néctar destilado"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é o único planeta do Sistema Solar conhecido por girar deitado de lado em seu eixo orbital?",
+    "options": [
+      "Urano",
+      "Netuno",
+      "Saturno",
+      "Marte"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Quantos dentes de leite uma criança saudável desenvolve na primeira dentição?",
+    "options": [
+      "16 dentes",
+      "20 dentes",
+      "24 dentes",
+      "28 dentes"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é o maior deserto quente do planeta Terra em área contínua?",
+    "options": [
+      "Deserto de Gobi",
+      "Deserto do Saara",
+      "Deserto de Atacama",
+      "Deserto do Kalahari"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual réptil é famoso por sua capacidade de mudar de cor para se camuflar e expressar humor?",
+    "options": [
+      "Iguana",
+      "Camaleão",
+      "Gecko",
+      "Dragão-de-komodo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Em que país fica localizada a lendária estrutura megalítica circular de pedras chamada Stonehenge?",
+    "options": [
+      "Irlanda",
+      "Inglaterra",
+      "Escócia",
+      "França"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é o elemento químico mais abundante em toda a crosta terrestre da Terra?",
+    "options": [
+      "Silício",
+      "Oxigênio",
+      "Alumínio",
+      "Ferro"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é a única ave do planeta que põe os maiores ovos em proporção absoluta de peso?",
+    "options": [
+      "Emu",
+      "Avestruz",
+      "Condor",
+      "Águia-real"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é o menor país soberano e independente do mundo em área e população?",
+    "options": [
+      "Mônaco",
+      "Nauru",
+      "Vaticano",
+      "San Marino"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Quantas cordas tem um violão acústico clássico padrão em sua afinação comum?",
+    "options": [
+      "4 cordas",
+      "5 cordas",
+      "6 cordas",
+      "7 cordas"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é o mineral mais duro existente na escala de dureza de Mohs, com valor de referência 10?",
+    "options": [
+      "Topázio",
+      "Coríndon",
+      "Diamante",
+      "Quartzo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual felino selvagem é o animal terrestre mais veloz do mundo em arrancadas curtas?",
+    "options": [
+      "Leopardo",
+      "Onça-pintada",
+      "Guepardo (Chita)",
+      "Lince"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Em que continente fica localizado o Monte Kilimanjaro, a montanha isolada mais alta do planeta?",
+    "options": [
+      "Ásia",
+      "América do Sul",
+      "África",
+      "Oceania"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual fruta tropical é conhecida por conter a enzima bromelina que amacia carnes e queima a língua?",
+    "options": [
+      "Manga",
+      "Mamão",
+      "Abacaxi",
+      "Maracujá"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Quantos pares de costelas o ser humano típico possui em sua caixa torácica?",
+    "options": [
+      "8 pares",
+      "10 pares",
+      "14 pares",
+      "12 pares"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é a capital histórica e mais populosa do Japão localizada na ilha de Honshu?",
+    "options": [
+      "Osaka",
+      "Quioto",
+      "Hiroshima",
+      "Tóquio"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual animal marinho inteligente dorme com apenas metade do cérebro de cada vez para respirar?",
+    "options": [
+      "Foca",
+      "Lontra",
+      "Tubarão-branco",
+      "Golfinho"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual invenção de Johannes Gutenberg no século XV revolucionou a reprodução em massa de livros?",
+    "options": [
+      "Bússola",
+      "Telégrafo",
+      "Máquina a vapor",
+      "Prensa de tipos móveis"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é o nome dado ao satélite natural gigante de Saturno que possui uma densa atmosfera e lagos de metano?",
+    "options": [
+      "Ganimedes",
+      "Calixto",
+      "Tritão",
+      "Titã"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 2,
+    "question": "Qual é o osso mais longo do corpo humano, localizado na coxa?",
+    "options": [
+      "Tíbia",
+      "Fíbula",
+      "Úmero",
+      "Fêmur"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é o nome da fossa oceânica mais profunda do planeta, com quase 11 mil metros de profundidade?",
+    "options": [
+      "Fossa das Marianas",
+      "Fossa de Porto Rico",
+      "Fossa de Java",
+      "Fossa das Filipinas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é o único mamífero que bota ovos e possui ferrões venenosos nas patas traseiras dos machos?",
+    "options": [
+      "Ornitorrinco",
+      "Equidna",
+      "Pangolim",
+      "Tamanduá"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Em qual país da América do Sul está localizado o Salar de Uyuni, o maior deserto de sal do mundo?",
+    "options": [
+      "Bolívia",
+      "Chile",
+      "Argentina",
+      "Peru"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Quantos tentáculos (braços e tentáculos combinados) possui uma lula comum?",
+    "options": [
+      "10 apêndices",
+      "8 apêndices",
+      "6 apêndices",
+      "12 apêndices"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual cientista desenvolveu a Teoria da Relatividade Geral publicada no início do século XX?",
+    "options": [
+      "Albert Einstein",
+      "Isaac Newton",
+      "Niels Bohr",
+      "Max Planck"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é a cidade habitada mais alta do mundo, localizada nos Andes peruanos a mais de 5.100 metros de altitude?",
+    "options": [
+      "La Rinconada",
+      "Potosí",
+      "El Alto",
+      "Cusco"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual árvore milenar é considerada um dos seres vivos individuais mais velhos da Terra, podendo viver mais de 4.000 anos?",
+    "options": [
+      "Sequoia-gigante",
+      "Pinheiro-da-califórnia (Bristlecone)",
+      "Baobá",
+      "Carvalho-europeu"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual elemento químico é líquido em temperatura ambiente além do mercúrio sob pressão normal?",
+    "options": [
+      "Gálio",
+      "Bromo",
+      "Césio",
+      "Frâncio"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é o país que possui a maior quantidade de fusos horários diferentes em seus territórios e possessões ultramarinas?",
+    "options": [
+      "Rússia",
+      "França",
+      "Estados Unidos",
+      "China"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Em que ano o homem pisou pela primeira vez na superfície da Lua durante a missão Apollo 11?",
+    "options": [
+      "1965",
+      "1969",
+      "1972",
+      "1961"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual órgão do corpo humano é capaz de se regenerar quase completamente a partir de apenas 25% de sua massa original?",
+    "options": [
+      "Rim",
+      "Fígado",
+      "Pâncreas",
+      "Baço"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual pássaro nativo da Nova Zelândia não possui cauda, quase não tem asas e dá nome a uma fruta?",
+    "options": [
+      "Kakapo",
+      "Kiwi",
+      "Takahe",
+      "Moa"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é o nome da estrutura arquitetônica funerária em mármore branco construída pelo imperador Shah Jahan na Índia?",
+    "options": [
+      "Hawa Mahal",
+      "Forte Vermelho",
+      "Taj Mahal",
+      "Qutb Minar"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é a temperatura aproximada de congelamento da água na escala Fahrenheit (°F)?",
+    "options": [
+      "0 °F",
+      "100 °F",
+      "32 °F",
+      "212 °F"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é o maior lago de água doce do mundo em volume total de água, contendo 20% da água doce não congelada do planeta?",
+    "options": [
+      "Lago Superior",
+      "Lago Vitória",
+      "Lago Baikal",
+      "Lago Tanganica"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual animal vertebrado possui a expectativa de vida comprovada mais longa da Terra, podendo viver mais de 400 anos?",
+    "options": [
+      "Tartaruga-das-galápagos",
+      "Baleia-da-groenlândia",
+      "Tubarão-da-groenlândia",
+      "Carpa koi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Em qual órgão das plantas ocorre a maior parte do processo de fotossíntese?",
+    "options": [
+      "Raiz",
+      "Caule",
+      "Folha",
+      "Flor"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é a cidade mais populosa de todo o continente africano?",
+    "options": [
+      "Joanesburgo",
+      "Nairóbi",
+      "Cairo",
+      "Cidade do Cabo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é a velocidade de rotação aproximada da Terra na linha do Equador em quilômetros por hora?",
+    "options": [
+      "800 km/h",
+      "1.200 km/h",
+      "2.500 km/h",
+      "1.670 km/h"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual canal marítimo artificial inaugurado em 1914 conecta o Oceano Atlântico ao Oceano Pacífico?",
+    "options": [
+      "Canal de Suez",
+      "Canal de Corinto",
+      "Canal de Kiel",
+      "Canal do Panamá"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual mamífero marinho é conhecido por usar pedras chatas no peito como bigornas para abrir moluscos duros?",
+    "options": [
+      "Lontra-marinha",
+      "Leão-marinho",
+      "Morsa",
+      "Foca-comum"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é o nome da substância escura presente no sangue dos crustáceos e polvos à base de cobre para transportar oxigênio?",
+    "options": [
+      "Hemoglobina",
+      "Mioglobina",
+      "Clorocruorina",
+      "Hemocianina"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Qual é a cordilheira montanhosa contínua mais extensa do planeta em extensão superficial terrestre?",
+    "options": [
+      "Himalaia",
+      "Montanhas Rochosas",
+      "Montes Urais",
+      "Cordilheira dos Andes"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 3,
+    "question": "Em qual cidade fica a famosa torre de sino com o lendário relógio conhecido popularmente como Big Ben?",
+    "options": [
+      "Paris",
+      "Nova York",
+      "Berlim",
+      "Londres"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual gás nobre foi o primeiro a ser descoberto no espectro solar antes de ser isolado na Terra em 1895?",
+    "options": [
+      "Hélio",
+      "Neônio",
+      "Argônio",
+      "Criptônio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual vulcão submarino ou estratovulcão na Indonésia gerou em 1883 a explosão sonora mais ensurdecedora registrada na história moderna?",
+    "options": [
+      "Krakatoa",
+      "Monte Tambora",
+      "Monte Merapi",
+      "Toba"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é o nome do efeito físico pelo qual a trajetória de objetos em movimento em um sistema giratório é desviada devido à rotação da Terra?",
+    "options": [
+      "Efeito Coriolis",
+      "Efeito Doppler",
+      "Efeito Magnus",
+      "Efeito Bernoulli"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual peixe ósseo marinho detém o recorde de ser o mais pesado do mundo, podendo atingir mais de duas toneladas?",
+    "options": [
+      "Peixe-lua (Mola mola)",
+      "Marlim-azul",
+      "Atum-rabilho",
+      "Esturjão-beluga"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é a única letra do alfabeto latino moderno que não aparece na Tabela Periódica dos Elementos Químicos oficial?",
+    "options": [
+      "J",
+      "Q",
+      "X",
+      "Z"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Em qual expedição espanhola histórica Fernão de Magalhães e Juan Sebastián Elcano realizaram a primeira viagem de circum-navegação da Terra?",
+    "options": [
+      "Expedição de Magalhães-Elcano (1519-1522)",
+      "Viagem das Molucas de Cortés",
+      "Armada das Especiarias de Colombo",
+      "Expedição de Drake"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é a criatura microscópica de oito patas famosa por sobreviver ao vácuo do espaço, radiação extrema e temperaturas próximas ao zero absoluto?",
+    "options": [
+      "Rotífero",
+      "Tardígrado",
+      "Nematódeo",
+      "Ácaro-d'água"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é o único país africano que nunca foi colonizado por potências europeias em sua história, mantendo sua soberania milenar?",
+    "options": [
+      "Libéria",
+      "Etiópia",
+      "Gana",
+      "Egito"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual constante física universal fundamental é simbolizada pela letra grega 'c' nas equações da relatividade?",
+    "options": [
+      "Constante de Planck",
+      "Velocidade da luz",
+      "Constante gravitacional",
+      "Constante de Boltzmann"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é a maior ilha do planeta Terra que não é considerada um continente por si só?",
+    "options": [
+      "Madagáscar",
+      "Groenlândia",
+      "Nova Guiné",
+      "Bornéu"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual cientista polonesa-francesa foi a primeira pessoa a receber dois prêmios Nobel em duas ciências diferentes (Física e Química)?",
+    "options": [
+      "Rosalind Franklin",
+      "Marie Curie",
+      "Lise Meitner",
+      "Dorothy Hodgkin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é o único mamífero carnívoro exclusivamente adaptado a uma dieta composta quase que inteiramente por formigas e cupins com língua de 60 cm?",
+    "options": [
+      "Tatu-bola",
+      "Tamanduá-bandeira",
+      "Aardvark",
+      "Pangolim-gigante"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Em qual país europeu fica localizada a misteriosa caverna de Postojna e o castelo de Predjama esculpido em uma rocha?",
+    "options": [
+      "Croácia",
+      "Áustria",
+      "Eslovênia",
+      "Hungria"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual espécie de água-viva marinha é apelidada de 'medusa imortal' por sua incrível habilidade de reverter suas células ao estágio de pólipo jovem?",
+    "options": [
+      "Aurelia aurita",
+      "Chironex fleckeri",
+      "Turritopsis dohrnii",
+      "Cyanea capillata"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é o nome da fronteira do espaço sideral aceita internacionalmente pela FAI, situada a 100 km acima do nível do mar?",
+    "options": [
+      "Camada de Ozônio",
+      "Termosfera",
+      "Linha de Kármán",
+      "Exobase"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é o lago mais salgado do mundo em termos de saturação de sais dissolvidos, superando até mesmo o Mar Morto?",
+    "options": [
+      "Lago Retba",
+      "Lago Assal",
+      "Lago Don Juan (Antártida)",
+      "Grande Lago Salgado"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual órgão minúsculo no cérebro humano é o responsável pela produção da melatonina, o hormônio que regula o ciclo do sono?",
+    "options": [
+      "Hipocampo",
+      "Amígdala",
+      "Glândula pineal",
+      "Hipotálamo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é o nome do manuscrito medieval ilustrado do século XV indecifrado até hoje, escrito em um sistema de escrita desconhecido?",
+    "options": [
+      "Códice Gigas",
+      "Livro de Kells",
+      "Manuscrito Voynich",
+      "Códice Leicester"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é o tempo aproximado que a luz emitida pelo Sol leva para viajar pelo espaço e atingir os olhos de um observador na Terra?",
+    "options": [
+      "30 segundos",
+      "2 minutos",
+      "1 hora",
+      "8 minutos e 20 segundos"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é o único osso do corpo humano que não está articulado diretamente com nenhum outro osso adjacente?",
+    "options": [
+      "Estribo",
+      "Patela",
+      "Cóccix",
+      "Hioide"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é a cidade mais fria e permanentemente habitada do planeta Terra, localizada na Sibéria russa com recorde de -71,2 °C?",
+    "options": [
+      "Yakutsk",
+      "Norilsk",
+      "Verkhoyansk",
+      "Oymyakon"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual mineral radioativo amarelo é o principal minério bruto extraído comercialmente para a produção de combustível de usinas nucleares?",
+    "options": [
+      "Torita",
+      "Monazita",
+      "Carnotita",
+      "Uraninita (Pitchblenda)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual fenômeno astronômico ocorre quando a Lua passa exatamente entre a Terra e o Sol bloqueando parcial ou totalmente sua luz?",
+    "options": [
+      "Eclipse lunar",
+      "Superlua",
+      "Trânsito de Vênus",
+      "Eclipse solar"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 4,
+    "question": "Qual é o maior arquipélago em número total de ilhas do planeta, compreendendo mais de 220.000 ilhas?",
+    "options": [
+      "Indonésia",
+      "Filipinas",
+      "Japão",
+      "Arquipélago da Suécia"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual é o ponto mais remoto e inacessível do planeta no Oceano Pacífico, mais distante de qualquer terra firme do que a órbita da ISS?",
+    "options": [
+      "Ponto Nemo",
+      "Fossa de Kermadec",
+      "Ponto de Inacessibilidade Ártico",
+      "Atol de Tristão da Cunha"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual fungo parasita zumbificador que inspirou o jogo 'The Last of Us' manipula o comportamento de formigas para dispersar esporos na vegetação?",
+    "options": [
+      "Ophiocordyceps unilateralis",
+      "Cordyceps militaris",
+      "Beauveria bassiana",
+      "Entomophthora muscae"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual anomalia quântica impede que dois férmions idênticos ocupem simultaneamente o mesmo estado quântico em um sistema atômico?",
+    "options": [
+      "Princípio de Exclusão de Pauli",
+      "Princípio da Incerteza de Heisenberg",
+      "Efeito Fotoelétrico",
+      "Salto Quântico de Bohr"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual árvore viva individual na Floresta Nacional de Inyo, na Califórnia, possui mais de 4.850 anos e é apelidada de 'Matusalém'?",
+    "options": [
+      "Pinus longaeva (Pinheiro Bristlecone)",
+      "Sequoiadendron giganteum",
+      "Taxodium distichum",
+      "Ginkgo biloba"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual foi o primeiro elemento químico radioativo produzido inteiramente de forma artificial pela humanidade em ciclotron em 1937?",
+    "options": [
+      "Tecnécio (Tc)",
+      "Promécio (Pm)",
+      "Astato (At)",
+      "Francium (Fr)"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual é a menor escala de comprimento com significado físico teoricamente possível no Universo, equivalente a cerca de 1,6 x 10^-35 metros?",
+    "options": [
+      "Comprimento de Planck",
+      "Raio de Bohr",
+      "Comprimento de onda Compton",
+      "Escala de Fermi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual mecanismo de navegação biológica sofisticado permite que pombos-correio e tartarugas-marinhas usem as linhas do campo magnético da Terra?",
+    "options": [
+      "Ecolocalização",
+      "Magnetorrecepção",
+      "Termorrecepção",
+      "Barorrecepção"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Em qual antiga biblioteca e museu da Mesopotâmia do século VII a.C. foram descobertas as tabuletas com o épico cuneiforme de Gilgamesh?",
+    "options": [
+      "Biblioteca de Alexandria",
+      "Biblioteca Real de Assurbanípal",
+      "Biblioteca de Pérgamo",
+      "Biblioteca de Celso"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual reação química endotérmica entre o hidróxido de sódio e compostos halogenados foi elucidada pelo químico Victor Grignard no início do século XX?",
+    "options": [
+      "Reação de Diels-Alder",
+      "Reagentes organometálicos de Grignard",
+      "Reação de Friedel-Crafts",
+      "Síntese de Fischer"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual foi o primeiro vírus microscópico biológico a ser descoberto e cristalizado em laboratório na história da ciência (em 1898)?",
+    "options": [
+      "Vírus da Varíola",
+      "Vírus do Mosaico do Tabaco (TMV)",
+      "Vírus da Raiva",
+      "Bacteriófago T4"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual é a velocidade exata do tempo de meia-vida do Carbono-14 utilizado em arqueologia para datação radiométrica de restos orgânicos?",
+    "options": [
+      "1.200 anos",
+      "5.730 anos",
+      "10.500 anos",
+      "24.100 anos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual estrutura anatômica nos olhos de felinos e predadores noturnos reflete a luz incidente aumentando a visão no escuro?",
+    "options": [
+      "Fóvea central",
+      "Tapetum lucidum",
+      "Mácula lútea",
+      "Córnea hiperbólica"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual é o metal nobre mais raro e caro da crosta terrestre pertencente ao grupo da platina, amplamente usado em catalisadores e galvanoplastia?",
+    "options": [
+      "Paládio",
+      "Irmídio",
+      "Ródio",
+      "Rutênio"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Em qual cratera de impacto na Península de Iucatã caiu o asteroide de 10 km que causou a extinção dos dinossauros há 66 milhões de anos?",
+    "options": [
+      "Cratera de Manicouagan",
+      "Cratera de Vredefort",
+      "Cratera de Chicxulub",
+      "Cratera de Sudbury"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual fenômeno térmico prevê a morte térmica do Universo após todas as estrelas se esgotarem e os buracos negros evaporarem por Radiação Hawking?",
+    "options": [
+      "Big Crunch",
+      "Big Rip",
+      "Big Freeze (Morte Térmica)",
+      "Falso Vácuo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual mineral cristalino extremamente raro e azul-violeta é encontrado comercialmente em uma única faixa geológica estreita nas colinas de Mererani?",
+    "options": [
+      "Benitoíta",
+      "Safira de Caxemira",
+      "Tanzanita",
+      "Alexandrita"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual foi a primeira sonda espacial humana a cruzar a heliopausa e entrar oficialmente no espaço interestelar profundo em agosto de 2012?",
+    "options": [
+      "Pioneer 10",
+      "New Horizons",
+      "Voyager 1",
+      "Voyager 2"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual gás venenoso e extremamente reativo descoberto por Henri Moissan em 1886 após vários químicos falecerem tentando isolá-lo?",
+    "options": [
+      "Cloro líquido",
+      "Fosgênio",
+      "Flúor elementar (F2)",
+      "Cianeto de hidrogênio"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual é o nome da anomalia no fundo do oceano perto do arquipélago de Svalbard onde fontes hidrotermais emitem fluidos alcalinos e minerais?",
+    "options": [
+      "Fossa de Porto Rico",
+      "Dorsal Mesoatlântica Central",
+      "Chaminés Negras do Pacífico",
+      "Campo Hidrotermal Castelo de Loki"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual é o tempo estimado para que um buraco negro supermassivo evapore completamente pela emissão contínua de Radiação Hawking?",
+    "options": [
+      "1 bilhão de anos",
+      "1 trilhão de anos",
+      "10 elevado a 50 anos",
+      "10 elevado a 100 anos (Um Googol de anos)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual substância supercondutora natural presente na glândula do caracol marinho Conus geographus bloqueia canais de cálcio com potência extrema?",
+    "options": [
+      "Tetrodotoxina",
+      "Batracotoxina",
+      "Conotoxina Ziconotide",
+      "Conotoxina ômega"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Em qual missão espacial soviética a cadela Laika foi colocada em órbita tornando-se o primeiro ser vivo a orbitar o planeta Terra em novembro de 1957?",
+    "options": [
+      "Vostok 1",
+      "Luna 2",
+      "Sputnik 1",
+      "Sputnik 2"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual cientista escocês formulou as quatro equações unificadas clássicas do eletromagnetismo demonstrando que a luz é uma onda eletromagnética?",
+    "options": [
+      "Michael Faraday",
+      "André-Marie Ampère",
+      "Heinrich Hertz",
+      "James Clerk Maxwell"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Curiosidades",
+    "difficulty": 5,
+    "question": "Qual fóssil transicional clássico do período Jurássico descoberto na Alemanha em 1861 apresentou penas de ave e dentes com cauda de réptil?",
+    "options": [
+      "Microraptor",
+      "Pterodáctilo",
+      "Confuciusornis",
+      "Archaeopteryx"
+    ],
+    "correctIndex": 3
+  }
+]

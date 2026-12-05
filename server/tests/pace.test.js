@@ -1,0 +1,333 @@
+process.env.TELEMETRY = 'off';
+import assert from 'node:assert/strict';
+import { EventEmitter } from 'node:events';
+import { test } from 'node:test';
+import { nextSegments, PRESETS } from '../game/GameRoom.js';
+import { RoomManager } from '../game/RoomManager.js';
+import { attachSocketHandlers, roomManager as serverRoomManager } from '../server.js';
+
+function createMockSocket(id) {
+  const emitter = new EventEmitter();
+  emitter.id = id;
+  emitter.data = {};
+  emitter.join = () => {};
+  return emitter;
+}
+
+test('botão Pronto (player:ready) ignora bots e encerra PREPARATION e MERCHANT ao último humano ficar pronto', (t) => {
+  const manager = new RoomManager(null);
+  const room = manager.createRoom('host');
+  t.after(() => manager.destroyRoom(room.code));
+
+  room.updateSettings({ preset: 'standard', deckMode: 'chaos_total_63' });
+  const p1 = room.addPlayer({ socketId: 's1', name: 'P1', avatar: 'supla' }).player;
+  const p2 = room.addPlayer({ socketId: 's2', name: 'P2', avatar: 'xuxu' }).player;
+  const bot = room.addBot();
+
+  room.startVetoPhase();
+  room.finishVetoPhase();
+  assert.strictEqual(room.phase, 'PREPARATION');
+
+  // Bot não pode marcar pronto
+  assert.ok(room.markReady(bot.id).error);
+  assert.strictEqual(room.getPublicState().readyTotal, 2);
+  assert.strictEqual(room.getPublicState().readyCount, 0);
+
+  assert.strictEqual(room.markReady(p1.id).ok, true);
+  assert.strictEqual(room.phase, 'PREPARATION');
+  assert.strictEqual(room.getPublicState().readyCount, 1);
+
+  assert.strictEqual(room.markReady(p2.id).ok, true);
+  assert.strictEqual(room.phase, 'QUESTION_READING', 'Último humano pronto encerra PREPARATION imediatamente');
+
+  // Também funciona em MERCHANT
+  room.startMerchantPhase();
+  assert.strictEqual(room.phase, 'MERCHANT');
+  assert.strictEqual(room.markReady(p1.id).ok, true);
+  assert.strictEqual(room.phase, 'MERCHANT');
+  assert.strictEqual(room.markReady(p2.id).ok, true);
+  assert.strictEqual(room.phase, 'PREPARATION', 'Último humano pronto encerra MERCHANT imediatamente');
+});
+
+test('PREPARATION usa 3s quando nenhum humano conectado tem cartas jogáveis', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] });
+  t.after(() => t.mock.timers.reset());
+
+  const manager = new RoomManager(null);
+  const room = manager.createRoom('host');
+  t.after(() => manager.destroyRoom(room.code));
+
+  room.updateSettings({ preset: 'standard', prepTime: 15, bossInterval: 0, merchantInterval: 0 });
+  const p1 = room.addPlayer({ socketId: 's1', name: 'P1', avatar: 'supla' }).player;
+  const p2 = room.addPlayer({ socketId: 's2', name: 'P2', avatar: 'xuxu' }).player;
+  room.startVetoPhase();
+  room.finishVetoPhase();
+
+  // Esvazia mãos (e testa carta não-jogável hot_streak com streak=0)
+  p1.hand = [];
+  p2.hand = [room.deck.createInstance(room.deck.getCardDef('hot_streak'))];
+  p2.correctStreak = 0;
+
+  room.startPreparationPhase();
+  assert.strictEqual(room.phase, 'PREPARATION');
+  const remaining = room.phaseEndTime - Date.now();
+  assert.strictEqual(remaining, 3000, 'prepTime efetivo cai para 3s sem cartas jogáveis');
+
+  t.mock.timers.tick(3050);
+  assert.strictEqual(room.phase, 'QUESTION_READING');
+});
+
+test('MERCHANT fecha em 2s após estoque vendido e respeita giro do Tigrinho pendente', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] });
+  t.after(() => t.mock.timers.reset());
+
+  const manager = new RoomManager(null);
+  const room = manager.createRoom('host');
+  t.after(() => manager.destroyRoom(room.code));
+
+  room.updateSettings({ preset: 'standard', bossInterval: 0 });
+  const p1 = room.addPlayer({ socketId: 's1', name: 'P1', avatar: 'supla' }).player;
+  const p2 = room.addPlayer({ socketId: 's2', name: 'P2', avatar: 'xuxu' }).player;
+  room.startVetoPhase();
+  room.finishVetoPhase();
+
+  // Caso 1: sem Tigrinho pendente -> fecha em 2s ao vender tudo
+  room.startMerchantPhase();
+  p1.score = 1000;
+  p2.score = 1000;
+  p1.hand = [];
+  p2.hand = [];
+  for (const item of room.merchantStock) {
+    assert.strictEqual(room.buyMerchantCard(p1.id, item.stockId).ok, true);
+  }
+  assert.strictEqual(room.phase, 'MERCHANT');
+  t.mock.timers.tick(2050);
+  assert.strictEqual(room.phase, 'PREPARATION', 'Loja fechou 2s após esgotar estoque');
+
+  // Caso 2: Tigrinho girando -> espera giro (3.2s) antes de fechar 2s depois
+  room.startMerchantPhase();
+  p1.score = 1000;
+  p2.score = 1000;
+  p1.hand = [];
+  p2.hand = [];
+  assert.strictEqual(room.spinTigrinho(p1.id, 1, 50).ok, true);
+  for (const item of room.merchantStock) {
+    assert.strictEqual(room.buyMerchantCard(p2.id, item.stockId).ok, true);
+  }
+  t.mock.timers.tick(2500);
+  assert.strictEqual(room.phase, 'MERCHANT', 'Não fecha enquanto roleta do Tigrinho ainda gira');
+  t.mock.timers.tick(1000); // 3500ms -> spin terminou -> agenda 2s
+  assert.strictEqual(room.phase, 'MERCHANT');
+  t.mock.timers.tick(2100);
+  assert.strictEqual(room.phase, 'PREPARATION', 'Fecha 2s após fim do giro do Tigrinho');
+});
+
+test('MINIGAME_BET em duelos 1v1 encerra imediatamente ao duelBetLocked + todos espectadores elegíveis', (t) => {
+  const manager = new RoomManager(null);
+  const room = manager.createRoom('host');
+  t.after(() => manager.destroyRoom(room.code));
+
+  const c = room.addPlayer({ socketId: 's1', name: 'C', avatar: 'supla' }).player;
+  const d = room.addPlayer({ socketId: 's2', name: 'D', avatar: 'xuxu' }).player;
+  const spec = room.addPlayer({ socketId: 's3', name: 'Spec', avatar: 'samurai' }).player;
+
+  // Caso A: 0 espectadores elegíveis -> encerra assim que desafiante trava aposta
+  c.score = 300;
+  d.score = 300;
+  spec.score = 0; // < 50 -> inelegível
+  room.miniGame.startMiniGame({
+    type: 'odd_or_even',
+    challengerId: c.id,
+    defenderId: d.id,
+    nextPhase: 'PREPARATION',
+    triggeredBy: 'DUEL_MOMENT'
+  });
+  assert.strictEqual(room.phase, 'MINIGAME_BET');
+  assert.strictEqual(room.placeMiniGameBet(c.id, { amount: 100 }).ok, true);
+  assert.strictEqual(room.phase, 'MINIGAME_PLAY', 'Encerra imediatamente com 0 espectadores elegíveis');
+
+  // Caso B: 1 espectador elegível -> aguarda ele apostar
+  spec.score = 200;
+  room.miniGame.startMiniGame({
+    type: 'tic_tac_toe',
+    challengerId: c.id,
+    defenderId: d.id,
+    nextPhase: 'PREPARATION',
+    triggeredBy: 'DUEL_MOMENT'
+  });
+  assert.strictEqual(room.placeMiniGameBet(c.id, { amount: 100 }).ok, true);
+  assert.strictEqual(room.phase, 'MINIGAME_BET');
+  assert.strictEqual(room.placeMiniGameBet(spec.id, { pick: 'draw' }).ok, true);
+  assert.strictEqual(room.phase, 'MINIGAME_PLAY', 'Encerra imediatamente após último espectador elegível apostar');
+});
+
+test('pause/resume congela timer preservando tempo e readySet, bloqueia submitAnswer/playCard e skipPhase cobre REVEAL e tic_tac_toe', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] });
+  t.after(() => t.mock.timers.reset());
+
+  const hostSock = createMockSocket('host_pace_1');
+  const p1Sock = createMockSocket('p1_pace_1');
+  const p2Sock = createMockSocket('p2_pace_1');
+  attachSocketHandlers(hostSock);
+  attachSocketHandlers(p1Sock);
+  attachSocketHandlers(p2Sock);
+
+  let created;
+  hostSock.emit('host:createRoom', {}, (res) => { created = res; });
+  const room = serverRoomManager.getRoom(created.code);
+  t.after(() => serverRoomManager.destroyRoom(created.code, 'manual'));
+
+  room.updateSettings({ preset: 'standard', bossInterval: 0, merchantInterval: 0, deckMode: 'chaos_total_63' });
+
+  let j1; let j2;
+  p1Sock.emit('player:join', { code: created.code, name: 'P1', avatar: 'supla' }, (r) => { j1 = r; });
+  p2Sock.emit('player:join', { code: created.code, name: 'P2', avatar: 'xuxu' }, (r) => { j2 = r; });
+  const p1 = room.players.get(j1.playerId);
+  const p2 = room.players.get(j2.playerId);
+
+  // Não pode pausar no LOBBY
+  assert.ok(room.pause().error);
+
+  room.startVetoPhase();
+  room.finishVetoPhase();
+  assert.strictEqual(room.phase, 'PREPARATION');
+
+  // P1 marca pronto antes de pausar
+  p1Sock.emit('player:ready');
+  assert.strictEqual(room.getPublicState().readyCount, 1);
+
+  t.mock.timers.tick(5000); // restam ~10000ms de 15s
+  let pauseRes;
+  hostSock.emit('host:pause', {}, (r) => { pauseRes = r; });
+  assert.strictEqual(pauseRes.ok, true);
+  assert.strictEqual(room.getPublicState().paused, true);
+  assert.ok(Math.abs(room.getPublicState().pausedRemainingMs - 10000) <= 250);
+
+  // Enquanto pausado, playCard e submitAnswer retornam { error: 'paused' }
+  const card = p1.hand[0];
+  assert.deepStrictEqual(room.playCard(p1.id, card.instanceId, p2.id), { error: 'paused' });
+
+  // Mesmo avançando o relógio, fase não avança enquanto pausada
+  t.mock.timers.tick(20000);
+  assert.strictEqual(room.phase, 'PREPARATION');
+
+  // Retoma: readySet preservado e tempo restante ~10000ms
+  let resumeRes;
+  hostSock.emit('host:resume', {}, (r) => { resumeRes = r; });
+  assert.strictEqual(resumeRes.ok, true);
+  assert.strictEqual(room.getPublicState().paused, false);
+  assert.strictEqual(room.getPublicState().readyCount, 1, 'readySet preservado após resume');
+
+  t.mock.timers.tick(9000);
+  assert.strictEqual(room.phase, 'PREPARATION');
+  t.mock.timers.tick(1200);
+  assert.strictEqual(room.phase, 'QUESTION_READING');
+
+  // skipPhase até QUESTION, testa pause/submitAnswer, vai para REVEAL e skipPhase pula REVEAL!
+  hostSock.emit('host:skipPhase'); // -> QUESTION
+  assert.strictEqual(room.phase, 'QUESTION');
+  hostSock.emit('host:pause');
+  assert.deepStrictEqual(room.submitAnswer(p1.id, 0), { error: 'paused' });
+  hostSock.emit('host:resume');
+  hostSock.emit('host:skipPhase'); // -> REVEAL
+  assert.strictEqual(room.phase, 'REVEAL');
+  assert.strictEqual(typeof room.revealContinuation, 'function');
+  hostSock.emit('host:skipPhase'); // pula REVEAL via revealContinuation!
+  assert.strictEqual(room.phase, 'PREPARATION');
+
+  // skipPhase em tic_tac_toe resolve duelo sem travar
+  room.miniGame.startMiniGame({
+    type: 'tic_tac_toe',
+    challengerId: p1.id,
+    defenderId: p2.id,
+    nextPhase: 'PREPARATION',
+    triggeredBy: 'DUEL_MOMENT'
+  });
+  room.miniGame.startPlaySubphase();
+  assert.strictEqual(room.phase, 'MINIGAME_PLAY');
+  hostSock.emit('host:skipPhase');
+  assert.strictEqual(room.phase, 'MINIGAME_REVEAL', 'skipPhase resolve tic_tac_toe para MINIGAME_REVEAL');
+});
+
+test('nextSegments bate 100% com resolveRoundSegment em 50 rodadas por preset e respeita orçamento <= 1', (t) => {
+  for (const preset of ['fast', 'standard', 'marathon']) {
+    const manager = new RoomManager(null);
+    const room = manager.createRoom('host');
+    t.after(() => manager.destroyRoom(room.code));
+
+    room.updateSettings({ preset, deckMode: 'chaos_total_63' });
+    room.addPlayer({ socketId: 's1', name: 'P1', avatar: 'supla' });
+    room.addPlayer({ socketId: 's2', name: 'P2', avatar: 'xuxu' });
+    room.startVetoPhase();
+    room.finishVetoPhase();
+
+    const predicted = nextSegments(0, { ...PRESETS[preset], preset, deckMode: 'chaos_total_63' }, 50);
+    assert.strictEqual(predicted.length, 50);
+
+    for (let r = 1; r <= 50; r++) {
+      room.round = r;
+      room.isBossRound = room.settings.bossInterval > 0 && r % room.settings.bossInterval === 0;
+      const postSeg = room.resolveRoundSegment(r);
+      const actualKind = room.isBossRound ? 'boss' : postSeg === 'none' ? 'normal' : postSeg;
+      assert.strictEqual(
+        actualKind,
+        predicted[r - 1].kind,
+        `Preset ${preset} rodada ${r}: esperado ${predicted[r - 1].kind}, obteve ${actualKind}`
+      );
+      if (room.isBossRound) {
+        assert.strictEqual(postSeg, 'none', 'Rodada de Boss não executa segmento paralelo pós-REVEAL');
+      }
+      // Garante fila sem duplicatas
+      assert.strictEqual(new Set(room.pendingSegments).size, room.pendingSegments.length);
+    }
+  }
+});
+
+test('bônus de correctStreak (+10/+20/+30 flat, desligado com hot_streak) e publicState.upcomingSegments', (t) => {
+  const manager = new RoomManager(null);
+  const room = manager.createRoom('host');
+  t.after(() => manager.destroyRoom(room.code));
+
+  room.updateSettings({ preset: 'standard', bossInterval: 0, merchantInterval: 0, deckMode: 'chaos_total_63' });
+  const p1 = room.addPlayer({ socketId: 's1', name: 'P1', avatar: 'supla' }).player;
+  const p2 = room.addPlayer({ socketId: 's2', name: 'P2', avatar: 'xuxu' }).player;
+  room.startVetoPhase();
+  room.finishVetoPhase();
+
+  assert.strictEqual(room.getPublicState().upcomingSegments.length, 3);
+
+  const runRound = (playHotStreak = false) => {
+    room.startPreparationPhase();
+    if (playHotStreak) {
+      const hs = room.deck.createInstance(room.deck.getCardDef('hot_streak'));
+      p1.hand.push(hs);
+      assert.strictEqual(room.playCard(p1.id, hs.instanceId).ok, true);
+    }
+    room.startQuestionReadingPhase();
+    room.startQuestionPhase();
+    const correct = room.currentQuestion.correctIndex;
+    const before = p1.score;
+    room.submitAnswer(p1.id, correct);
+    room.answers.get(p1.id).elapsedMs = 20000; // speedBonus = 0 -> base 100
+    room.submitAnswer(p2.id, (correct + 1) % 4);
+    assert.strictEqual(room.phase, 'REVEAL');
+    return p1.score - before;
+  };
+
+  assert.strictEqual(runRound(), 100); // 1º acerto -> +0
+  p1.winStreak = 0; // isola correctStreak de winStreak
+  assert.strictEqual(runRound(), 100); // 2º acerto -> +0
+  p1.winStreak = 0;
+  assert.strictEqual(runRound(), 110); // 3º acerto -> 100 + 10
+  p1.winStreak = 0;
+  assert.strictEqual(runRound(), 120); // 4º acerto -> 100 + 20
+  p1.winStreak = 0;
+  assert.strictEqual(runRound(), 130); // 5º acerto -> 100 + 30
+  p1.winStreak = 0;
+  assert.strictEqual(runRound(), 130); // 6º acerto -> teto 100 + 30
+  assert.strictEqual(room.getPublicState().players.find(pl => pl.id === p1.id).correctStreak, 6);
+
+  // Com hot_streak ativo, bônus flat de correctStreak é desligado (100 * 1.5 = 150, não 180)
+  p1.winStreak = 0;
+  assert.strictEqual(runRound(true), 150);
+});

@@ -1,0 +1,1382 @@
+[
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual estrela está localizada no centro do nosso Sistema Solar?",
+    "options": [
+      "Sol",
+      "Próxima Centauri",
+      "Betelgeuse",
+      "Sirius"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual é a força invisível que puxa os objetos em direção ao centro da Terra?",
+    "options": [
+      "Magnetismo",
+      "Gravidade",
+      "Atrito",
+      "Tensão"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual planeta do Sistema Solar é mundialmente conhecido por seus anéis brilhantes e exuberantes?",
+    "options": [
+      "Marte",
+      "Júpiter",
+      "Saturno",
+      "Vênus"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual é o único satélite natural da Terra?",
+    "options": [
+      "Europa",
+      "Fobos",
+      "Titã",
+      "Lua"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual planeta é conhecido como o 'Planeta Vermelho'?",
+    "options": [
+      "Marte",
+      "Mercúrio",
+      "Júpiter",
+      "Urano"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "O que a bússola utiliza para orientar sua agulha para o norte geográfico?",
+    "options": [
+      "Campo gravitacional",
+      "Campo magnético da Terra",
+      "Pressão atmosférica",
+      "Luz solar"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual é o maior planeta de todo o Sistema Solar?",
+    "options": [
+      "Saturno",
+      "Terra",
+      "Júpiter",
+      "Netuno"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual estado físico da matéria a água adquire quando atinge 0°C ao nível do mar?",
+    "options": [
+      "Gasoso",
+      "Líquido",
+      "Plasma",
+      "Sólido (gelo)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual instrumento óptico é tradicionalmente usado por astrônomos para observar estrelas e planetas distantes?",
+    "options": [
+      "Telescópio",
+      "Microscópio",
+      "Periscópio",
+      "Estetoscópio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual é a forma aproximada do trajeto da Terra ao redor do Sol?",
+    "options": [
+      "Triangular",
+      "Elíptica (quase circular)",
+      "Linha reta",
+      "Espiral contínua"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual das seguintes fontes produz energia luminosa primária?",
+    "options": [
+      "A Lua",
+      "Um espelho plano",
+      "O Sol",
+      "O planeta Marte"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Como se chama o fenômeno em que a Lua se posiciona exatamente entre a Terra e o Sol, bloqueando a luz solar?",
+    "options": [
+      "Eclipse lunar",
+      "Solstício de inverno",
+      "Aurora boreal",
+      "Eclipse solar"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "O que mede um termômetro comum?",
+    "options": [
+      "Temperatura",
+      "Pressão",
+      "Velocidade",
+      "Massa"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "O arco-íris se forma principalmente devido a qual fenômeno sofrido pela luz solar nas gotas de chuva?",
+    "options": [
+      "Gravitação",
+      "Refração e dispersão",
+      "Fusão nuclear",
+      "Combustão"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual é a unidade de medida padrão de tempo no Sistema Internacional (SI)?",
+    "options": [
+      "Hora",
+      "Minuto",
+      "Segundo",
+      "Dia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual é o planeta mais próximo do Sol?",
+    "options": [
+      "Vênus",
+      "Terra",
+      "Marte",
+      "Mercúrio"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "O que acontece com a velocidade de um objeto quando nenhuma força resultante atua sobre ele, segundo a Primeira Lei de Newton?",
+    "options": [
+      "Permanece em repouso ou em movimento retilíneo uniforme",
+      "Ele para imediatamente",
+      "Sua velocidade aumenta constantemente",
+      "Ele entra em rotação caótica"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual é o nome da nossa galáxia?",
+    "options": [
+      "Andrômeda",
+      "Via Láctea",
+      "Sombrero",
+      "Triângulo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "O que mede um velocímetro em um automóvel?",
+    "options": [
+      "Distância total percorrida",
+      "Aceleração angular",
+      "Velocidade instantânea",
+      "Consumo de combustível"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "O que é um relâmpago durante uma tempestade?",
+    "options": [
+      "Um meteorito caindo",
+      "Uma onda sonora condensada",
+      "Fumaça incandescente",
+      "Uma descarga elétrica gigante"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Em que direção a agulha de uma bússola magnética costuma apontar naturalmente na Terra?",
+    "options": [
+      "Norte",
+      "Leste",
+      "Oeste",
+      "Sul geográfico exato"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Quantos planetas principais existem no Sistema Solar segundo a classificação astronômica atual?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 1,
+    "question": "Qual elemento químico é o mais abundante e leve em todo o Universo?",
+    "options": [
+      "Oxigênio",
+      "Hélio",
+      "Hidrogênio",
+      "Carbono"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual é a velocidade aproximada da luz no vácuo?",
+    "options": [
+      "3.000 km/s",
+      "30.000 km/s",
+      "1.000.000 km/s",
+      "300.000 km/s"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual cientista é célebre por formular as três leis do movimento e a lei da gravitação universal?",
+    "options": [
+      "Isaac Newton",
+      "Galileu Galilei",
+      "Albert Einstein",
+      "Johannes Kepler"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Por que não podemos ouvir som no vácuo do espaço sideral?",
+    "options": [
+      "Porque o som viaja rápido demais",
+      "Porque o som é uma onda mecânica e precisa de um meio material para se propagar",
+      "Porque as estrelas absorvem frequências sonoras",
+      "Porque a gravidade do espaço cancela o som"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual é a unidade de força no Sistema Internacional de Unidades (SI)?",
+    "options": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "O que é um ano-luz na astronomia?",
+    "options": [
+      "Uma medida de tempo de uma viagem espacial",
+      "O tempo que a Terra leva para orbitar o Sol",
+      "O brilho emitido por uma supernova em um ano",
+      "A distância percorrida pela luz no vácuo durante um ano terrestre"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual é a famosa equação de Albert Einstein que estabelece a equivalência entre massa e energia?",
+    "options": [
+      "E = m * c²",
+      "F = m * a",
+      "V = I * R",
+      "P = F / A"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual planeta do Sistema Solar possui a temperatura superficial média mais quente, devido ao efeito estufa descontrolado?",
+    "options": [
+      "Mercúrio",
+      "Vênus",
+      "Marte",
+      "Júpiter"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "O que gera as marés oceânicas na Terra primariamente?",
+    "options": [
+      "Os ventos polares",
+      "O calor interno do magma terrestre",
+      "A atração gravitacional combinada da Lua e do Sol",
+      "A corrente do Golfo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual é a terceira lei de Newton?",
+    "options": [
+      "Inércia",
+      "Conservação de Massa",
+      "Gravitação proporcional",
+      "Ação e Reação"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual tipo de lente é mais espessa no centro do que nas bordas e converge os raios de luz para um ponto focal?",
+    "options": [
+      "Lente convergente",
+      "Lente divergente",
+      "Lente côncava",
+      "Lente cilíndrica neutra"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "O que é uma supernova?",
+    "options": [
+      "O nascimento de um novo cometa",
+      "A explosão catastrófica e brilhante de uma estrela maciça no final de sua vida",
+      "Uma colisão entre dois asteroides",
+      "Um planeta em formação"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual tipo de onda eletromagnética possui frequência ligeiramente superior à da luz visível e pode causar queimaduras solares?",
+    "options": [
+      "Infravermelho",
+      "Ondas de rádio",
+      "Ultravioleta",
+      "Micro-ondas"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual grandeza física é calculada pela razão entre a massa de um corpo e o seu volume (d = m / V)?",
+    "options": [
+      "Pressão",
+      "Peso",
+      "Potência",
+      "Densidade"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Em que ano o homem pisou na Lua pela primeira vez com a missão Apollo 11?",
+    "options": [
+      "1969",
+      "1959",
+      "1975",
+      "1981"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual é a unidade de medida de energia e trabalho mecânico no SI?",
+    "options": [
+      "Watt",
+      "Joule",
+      "Ampère",
+      "Volt"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Como é chamado o ponto de um circuito ou corpo condutor por onde a corrente elétrica flui com facilidade?",
+    "options": [
+      "Isolante",
+      "Dielétrico",
+      "Condutor elétrico",
+      "Resistor cerâmico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "O que é a 'mancha vermelha' visível na atmosfera de Júpiter?",
+    "options": [
+      "Um vulcão gigante ativo",
+      "Uma cratera de impacto meteórico",
+      "Uma placa de óxido de ferro sólida",
+      "Uma colossal tempestade anticiclônica que dura séculos"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual lei física afirma que a energia total de um sistema isolado não pode ser criada nem destruída, apenas transformada?",
+    "options": [
+      "Princípio da Conservação da Energia",
+      "Lei de Boyle",
+      "Segunda Lei da Termodinâmica",
+      "Lei de Ohm"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual é a temperatura teórica correspondente ao Zero Absoluto na escala Celsius?",
+    "options": [
+      "-100 °C",
+      "-273,15 °C",
+      "-459,67 °C",
+      "0 °C"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "O que mantém os planetas em órbita contínua em torno do Sol?",
+    "options": [
+      "A pressão dos ventos solares",
+      "A rotação magnética dos polos",
+      "A força gravitacional exercida pelo Sol",
+      "O atrito do éter cósmico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual é o nome do efeito acústico em que o tom de uma sirene parece mais agudo quando se aproxima e mais grave ao se afastar?",
+    "options": [
+      "Efeito Joule",
+      "Efeito Fotoelétrico",
+      "Efeito Tyndall",
+      "Efeito Doppler"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Qual telescópio espacial lançado em 1990 revolucionou a astronomia com imagens nítidas do espaço profundo?",
+    "options": [
+      "Hubble",
+      "James Webb",
+      "Spitzer",
+      "Kepler"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 2,
+    "question": "Como se chama a mudança direta do estado sólido para o estado gasoso sem passar pelo estado líquido?",
+    "options": [
+      "Evaporação",
+      "Sublimação",
+      "Fusão",
+      "Condensação"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "De acordo com as Leis de Kepler, qual forma geométrica descreve as órbitas dos planetas ao redor do Sol?",
+    "options": [
+      "Círculo perfeito",
+      "Parábola aberta",
+      "Elipse com o Sol em um dos focos",
+      "Hipérbole gravitacional"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual é o processo termonuclear primário que gera energia no núcleo do Sol e da maioria das estrelas da sequência principal?",
+    "options": [
+      "Fissão nuclear de urânio",
+      "Decaimento alfa radioativo",
+      "Combustão química de carbono",
+      "Fusão nuclear de hidrogênio em hélio"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "A Primeira Lei da Termodinâmica é essencialmente uma aplicação de qual princípio físico geral?",
+    "options": [
+      "Princípio da Conservação da Energia",
+      "Princípio da Conservação da Quantidade de Movimento",
+      "Princípio da Incerteza de Heisenberg",
+      "Entropia crescente"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual grandeza física expressa a taxa de variação da velocidade em relação ao tempo?",
+    "options": [
+      "Deslocamento",
+      "Aceleração",
+      "Momento linear",
+      "Força centrípeta"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual é a fronteira ao redor de um buraco negro a partir da qual nada, nem mesmo a luz, pode escapar?",
+    "options": [
+      "Disco de acreção",
+      "Esfera de fótons",
+      "Horizonte de eventos",
+      "Esgotamento bariônico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Na Lei de Ohm para condutores ôhmicos ideais, qual fórmula relaciona tensão (V), corrente (I) e resistência (R)?",
+    "options": [
+      "V = R / I",
+      "I = V * R",
+      "R = V * I",
+      "V = I * R"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual cientista propôs em 1900 que a energia é emitida ou absorvida em pacotes discretos chamados 'quanta'?",
+    "options": [
+      "Max Planck",
+      "Niels Bohr",
+      "Werner Heisenberg",
+      "Louis de Broglie"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual fenômeno ondulatório explica a capacidade de uma onda contornar obstáculos ou se espalhar ao passar por fendas estreitas?",
+    "options": [
+      "Reflexão",
+      "Difração",
+      "Polarização",
+      "Dispersão cromática"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual é a velocidade de escape aproximada necessária para um projétil deixar a superfície da Terra sem propulsão adicional?",
+    "options": [
+      "5 km/s",
+      "25,4 km/s",
+      "11,2 km/s",
+      "42 km/s"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual tipo de estrela remanescente, densa e compacta, é suportada pela pressão de degenerescência eletrônica?",
+    "options": [
+      "Estrela de nêutrons",
+      "Buraco negro estelar",
+      "Magnetar",
+      "Anã branca"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "O que afirma o Princípio de Arquimedes sobre um corpo imerso em um fluido?",
+    "options": [
+      "Ele sofre um empuxo vertical para cima igual ao peso do fluido deslocado",
+      "A pressão depende apenas da área de contato",
+      "O volume do corpo diminui linearmente com a profundidade",
+      "A viscosidade neutraliza a força da gravidade"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual radiação cósmica descoberta em 1965 por Penzias e Wilson fornece forte evidência empírica para a teoria do Big Bang?",
+    "options": [
+      "Radiação gama estelar",
+      "Radiação Cósmica de Fundo em Micro-ondas",
+      "Vento solar coronal",
+      "Raios cósmicos ultraenergéticos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Em óptica física, como se chama a separação da luz branca em suas diferentes cores componentes ao atravessar um prisma de vidro?",
+    "options": [
+      "Difração difusa",
+      "Interferência destrutiva",
+      "Dispersão",
+      "Reflexão interna total"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual grandeza física vetorial é definida pelo produto da massa de um corpo pela sua velocidade (p = m * v)?",
+    "options": [
+      "Força resultante",
+      "Energia cinética",
+      "Torque",
+      "Quantidade de movimento (ou momento linear)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual é a lua de Júpiter famosa por possuir dezenas de vulcões ativos e erupções contínuas de enxofre?",
+    "options": [
+      "Ío",
+      "Europa",
+      "Ganimedes",
+      "Calisto"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual grandeza termodinâmica mede o grau de desordem ou a indisponibilidade de energia de um sistema físico isolado?",
+    "options": [
+      "Entalpia",
+      "Entropia",
+      "Energia livre de Gibbs",
+      "Calor latente"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual propriedade mecânica mede a oposição de um fluido ao seu próprio escoamento ou deformação?",
+    "options": [
+      "Tensão superficial",
+      "Capilaridade",
+      "Viscosidade",
+      "Elasticidade"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual astrônomo formulou em 1929 a lei empírica que demonstra que galáxias distantes estão se afastando com velocidade proporcional à distância?",
+    "options": [
+      "Carl Sagan",
+      "Arno Penzias",
+      "Arthur Eddington",
+      "Edwin Hubble"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "O que estabelece a Lei de Faraday da indução eletromagnética?",
+    "options": [
+      "A variação temporal de fluxo magnético induz uma força eletromotriz em uma espira",
+      "Cargas estáticas geram campos magnéticos estacionários",
+      "A resistência de um condutor varia com o quadrado da corrente",
+      "O campo elétrico é sempre perpendicular ao vetor velocidade"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual é a maior lua de Saturno, conhecida por possuir uma atmosfera densa de nitrogênio e lagos de metano líquido?",
+    "options": [
+      "Encélado",
+      "Titã",
+      "Mimas",
+      "Reia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "O que descreve o 'desvio para o vermelho' (redshift) cosmológico observado nas galáxias remotas?",
+    "options": [
+      "As galáxias estão esfriando rapidamente",
+      "A poeira cósmica absorve comprimentos de onda azuis",
+      "O comprimento de onda da luz emitida é esticado pela expansão do espaço cósmico",
+      "As galáxias possuem alta concentração de hidrogênio incandescente"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Qual é o valor aproximado da aceleração da gravidade na superfície da Terra ao nível do mar?",
+    "options": [
+      "6,67 m/s²",
+      "12,4 m/s²",
+      "3,14 m/s²",
+      "9,8 m/s²"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 3,
+    "question": "Em uma colisão perfeitamente elástica entre dois corpos isolados, quais grandezas físicas são rigorosamente conservadas?",
+    "options": [
+      "Tanto a quantidade de movimento quanto a energia cinética total",
+      "Apenas a quantidade de movimento",
+      "Apenas a energia potencial gravitacional",
+      "Apenas a velocidade escalar relativa"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual é o valor numérico aproximado do Limite de Chandrasekhar, a massa máxima teórica que uma anã branca estável pode suportar?",
+    "options": [
+      "0,8 massas solares",
+      "1,44 massas solares",
+      "3,0 massas solares",
+      "5,2 massas solares"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "O que afirma o Princípio da Incerteza formulado por Werner Heisenberg na mecânica quântica?",
+    "options": [
+      "A velocidade da luz varia conforme a direção no espaço",
+      "Partículas subatômicas decaem em intervalos de tempo estritamente determinísticos",
+      "É impossível determinar simultaneamente e com precisão arbitrária a posição e o momento linear de uma partícula",
+      "A energia de um fóton é inversamente proporcional à sua frequência"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Na relatividade restrita de Einstein, qual efeito ocorre com a passagem do tempo para um relógio que se desloca a velocidades próximas à da luz em relação a um observador em repouso?",
+    "options": [
+      "O tempo passa mais rápido",
+      "O tempo inverte seu fluxo causal",
+      "O tempo não sofre alteração alguma",
+      "Ocorre a dilatação temporal (o relógio em movimento passa mais devagar)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual diagrama fundamental da astrofísica correlaciona a luminosidade das estrelas com sua temperatura efetiva ou tipo espectral?",
+    "options": [
+      "Diagrama de Hertzsprung-Russell (H-R)",
+      "Diagrama de Feynman",
+      "Diagrama de Penrose",
+      "Diagrama de Bode"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual equação fundamental da mecânica quântica não relativística governa a evolução temporal da função de onda de uma partícula?",
+    "options": [
+      "Equação de Dirac",
+      "Equação de Schrödinger",
+      "Equação de Klein-Gordon",
+      "Equação de Maxwell"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "O que postula o Teorema de Noether na física teórica moderna?",
+    "options": [
+      "Toda partícula possui uma antipartícula simétrica",
+      "Campos magnéticos não podem possuir monopolos isolados",
+      "Toda simetria contínua diferenciável na ação de um sistema físico implica uma lei de conservação correspondente",
+      "A entropia do vácuo quântico é estritamente nula"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual é o raio esférico que define o horizonte de eventos de um buraco negro estático e sem carga (massa M)?",
+    "options": [
+      "Raio de Bohr",
+      "Raio de Hubble",
+      "Raio de Compton",
+      "Raio de Schwarzschild"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual partícula mediadora (bóson de calibre) é responsável pela interação forte que une os quarks dentro dos prótons e nêutrons?",
+    "options": [
+      "Glúon",
+      "Fóton",
+      "Bóson W",
+      "Graviton hipotético"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "O que descreve a radiação térmica emitida teoricamente por buracos negros devido a efeitos quânticos próximos ao horizonte de eventos?",
+    "options": [
+      "Radiação Sincrotron",
+      "Radiação Hawking",
+      "Radiação Cherenkov",
+      "Bremsstrahlung"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual é o nome do brilho eletromagnético azulado emitido quando uma partícula carregada viaja através de um meio dielétrico com velocidade superior à da luz naquele meio?",
+    "options": [
+      "Efeito Raman",
+      "Efeito Zeeman",
+      "Radiação Cherenkov",
+      "Fosforescência"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual componente hipotético compõe cerca de 68% do balanço total de massa-energia do Universo acelerando sua expansão atual?",
+    "options": [
+      "Matéria escura fria",
+      "Radiação bariônica",
+      "Plasma de quarks e glúons",
+      "Energia escura"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual experiência histórica em 1887 demonstrou conclusivamente a não existência do éter luminífero estacionário?",
+    "options": [
+      "Experimento de Michelson-Morley",
+      "Experimento de Rutherford",
+      "Experimento de Stern-Gerlach",
+      "Experimento de Davisson-Germer"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual é o período de tempo aproximado em que a Terra completa uma rotação completa em relação às estrelas fixas (dia sideral)?",
+    "options": [
+      "Aproximadamente 24 horas",
+      "Aproximadamente 23 horas, 56 minutos e 4 segundos",
+      "Exatamente 24 horas e 4 minutos",
+      "23 horas exatas"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "O que afirma o Princípio de Exclusão de Pauli?",
+    "options": [
+      "Fótons não podem colidir no vácuo",
+      "A velocidade da luz é invariante para todos os referenciais inerciais",
+      "Dois férmions idênticos não podem ocupar o mesmo estado quântico simultaneamente",
+      "A energia no vácuo oscila em torno de zero"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual é a temperatura aproximada medida atualmente para a Radiação Cósmica de Fundo em Micro-ondas?",
+    "options": [
+      "0 Kelvin",
+      "15,5 Kelvin",
+      "77 Kelvin",
+      "2,73 Kelvin"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual fenômeno quântico permite que partículas atravessem barreiras de potencial com energia maior do que a energia cinética da própria partícula?",
+    "options": [
+      "Tunelamento quântico",
+      "Efeito Fotoelétrico",
+      "Emissão estimulada",
+      "Supercondutividade"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual parâmetro astronômico indica a distância na qual o raio angular da órbita da Terra subtende um segundo de arco (aproximadamente 3,26 anos-luz)?",
+    "options": [
+      "Unidade Astronômica (UA)",
+      "Parsec",
+      "Ano-luz",
+      "Quiloparsec"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual das equações de Maxwell expressa a inexistência empírica de monopolos magnéticos isolados na natureza (divergente de B nulo)?",
+    "options": [
+      "Lei de Gauss para o campo elétrico",
+      "Lei de Faraday-Neumann",
+      "Lei de Gauss para o magnetismo",
+      "Lei de Ampère-Maxwell"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Como se denomina a distância mínima de aproximação orbital em que um satélite coeso apenas pela gravidade é desintegrado pelas forças de maré do planeta primário?",
+    "options": [
+      "Raio de Hill",
+      "Esfera de influência",
+      "Ponto de Lagrange L1",
+      "Limite de Roche"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual efeito relativístico causa a curvatura da trajetória da luz ao passar nas proximidades de corpos massivos, funcionando como lente gravitacional?",
+    "options": [
+      "Distorção do espaço-tempo pela massa descrita pela Relatividade Geral",
+      "Refração atmosférica",
+      "Arrasto de éter estelar",
+      "Magneto-óptica interestelar"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual estado exótico da matéria ocorre em temperaturas próximas ao zero absoluto, quando bósons colapsam para o mesmo estado quântico fundamental?",
+    "options": [
+      "Plasma de quarks-glúons",
+      "Condensado de Bose-Einstein",
+      "Cristal de tempo",
+      "Fluido supercrítico"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "No Modelo Padrão da física de partículas, quantos tipos (sabores) distintos de quarks existem formalmente?",
+    "options": [
+      "3 sabores",
+      "8 sabores",
+      "6 sabores",
+      "12 sabores"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 4,
+    "question": "Qual foi a primeira detecção direta confirmada em 2015 pelo observatório LIGO?",
+    "options": [
+      "Radiação de matéria escura",
+      "Fótons de energia infinita em magnetares",
+      "Pulsos de táquions extragalácticos",
+      "Ondas gravitacionais resultantes da fusão de dois buracos negros"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual é a massa limite superior teórica aproximada para uma estrela de nêutrons estável, além da qual o colapso em buraco negro é inevitável (Limite de Tolman-Oppenheimer-Volkoff)?",
+    "options": [
+      "Entre 2,1 e 2,3 massas solares",
+      "1,44 massas solares",
+      "4,5 massas solares",
+      "8,0 massas solares"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual métrica exata das equações de campo de Einstein descreve a geometria do espaço-tempo ao redor de um buraco negro estacionário desprovido de carga e em rotação contínua?",
+    "options": [
+      "Métrica de Schwarzschild",
+      "Métrica de Kerr",
+      "Métrica de Reissner-Nordström",
+      "Métrica de Kerr-Newman"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "No contexto da cosmologia inflacionária e da relatividade geral, qual problema cosmológico clássico é solucionado pelo conceito da rápida expansão exponencial precoce?",
+    "options": [
+      "A instabilidade do vácuo de Higgs",
+      "A ausência de ondas de Alfvén primordiais",
+      "O problema do horizonte e o problema da planura espacial",
+      "A quebra espontânea da supersimetria gravitacional"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual partícula mediadora escalar foi descoberta no CERN em 2012 e confere massa a bósons e férmions através da quebra espontânea da simetria eletrofraca?",
+    "options": [
+      "Axion",
+      "Majoron",
+      "Graviton massivo",
+      "Bóson de Higgs"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual é o valor numérico aproximado do comprimento de Planck, a escala dimensional onde os efeitos da gravitação quântica tornam-se dominantes?",
+    "options": [
+      "1,616 x 10^-35 metros",
+      "5,391 x 10^-44 metros",
+      "6,626 x 10^-34 metros",
+      "1,054 x 10^-27 metros"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Em teoria quântica de campos, qual efeito prediz a atração mensurável entre duas placas condutoras paralelas neutras e não magnetizadas no vácuo perfeito devido a flutuações quânticas?",
+    "options": [
+      "Efeito Aharonov-Bohm",
+      "Efeito Casimir",
+      "Efeito Lamb",
+      "Efeito Josephson"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual processo de nucleossíntese estelar é o responsável pela criação da maior parte dos elementos químicos mais pesados que o ferro e o níquel durante eventos como kilonovas e supernovas?",
+    "options": [
+      "Processo triple-alfa",
+      "Ciclo CNO",
+      "Processo r (captura rápida de nêutrons)",
+      "Processo p catalítico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual equação da mecânica quântica relativística combina com sucesso a relatividade restrita com a mecânica quântica para férmions de spin-1/2 e previu teoricamente a antimatéria?",
+    "options": [
+      "Equação de Proca",
+      "Equação de Wheeler-DeWitt",
+      "Equação de Yang-Mills",
+      "Equação de Dirac"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Na física da matéria condensada, a teoria BCS (Bardeen-Cooper-Schrieffer) explica a supercondutividade convencional pela formação de quais pares ligados de férmions mediada por fônons?",
+    "options": [
+      "Pares de Cooper",
+      "Éxcitons",
+      "Plasmon-polaritons",
+      "Magnons"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual grandeza física é descrita pelo tensor de estresse-energia-momento no lado direito da equação de campo gravitacional de Einstein (G_uv = 8*pi*G/c^4 * T_uv)?",
+    "options": [
+      "A curvatura escalar do espaço-tempo",
+      "A densidade e fluxo de energia e momento relativísticos da matéria e campos",
+      "O potencial quântico de vácuo inflacionário",
+      "O tensor de Weyl conformalmente invariante"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual é o nome da região situada imediatamente do lado de fora do horizonte de eventos de um buraco negro de Kerr, na qual o espaço-tempo é arrastado e nada pode permanecer estático?",
+    "options": [
+      "Esfera de Dyson",
+      "Espaço de Minkowski",
+      "Ergosfera",
+      "Singularidade nua"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "O experimento da escolha retardada de Wheeler e os testes das desigualdades de Bell refutaram qual pressuposto filosófico clássico da física?",
+    "options": [
+      "A equivalência massa-energia",
+      "A conservação estrita da carga de cor",
+      "A simetria CPT",
+      "O realismo local estrito e determinismo por variáveis ocultas locais"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual é a temperatura de radiação de Hawking de um buraco negro proporcionalmente inversa a qual de suas propriedades físicas fundamentais?",
+    "options": [
+      "Massa do buraco negro",
+      "Momento angular de spin",
+      "Carga elétrica superficial",
+      "Área da esfera de fótons"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Em física teórica, a correspondência AdS/CFT estabelece uma dualidade holográfica profunda entre uma teoria de gravidade em espaço Anti-de Sitter e qual outro tipo de teoria em sua fronteira?",
+    "options": [
+      "Mecânica newtoniana clássica",
+      "Teoria Quântica de Campos Conforme (CFT)",
+      "Gravitação modificada MOND",
+      "Termodinâmica de fluidos não viscosos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual reação de queima nuclear de hélio em estrelas gigantes vermelhas converte três núcleos de hélio-4 em um núcleo de carbono-12 através de um estado de ressonância de Hoyle?",
+    "options": [
+      "Cadeia próton-próton I",
+      "Fusão de oxigênio-16",
+      "Processo Triplo-Alfa",
+      "Fotodesintegração de silício"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual propriedade topológica de férmions confere aos elétrons a necessidade de uma rotação espacial de 720° (4*pi radianos) para retornar ao seu estado quântico de onda original?",
+    "options": [
+      "Representação tensorial de rank 2",
+      "Acoplamento de calibre abeliano",
+      "Quiralidade invariante no vácuo de Dirac",
+      "Natureza espinorial sob o grupo de rotação SU(2)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual paradoxo da mecânica quântica e gravitação diz respeito à aparente perda irreversível de informação física sobre o estado quântico de partículas absorvidas por um buraco negro que evapora?",
+    "options": [
+      "Paradoxo da Informação em Buracos Negros",
+      "Paradoxo de Olbers",
+      "Paradoxo dos Gêmeos",
+      "Paradoxo de Fermi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Em eletrodinâmica quântica (QED), qual desvio milimétrico no espectro do átomo de hidrogênio confirmou correções radiativas de autoenergia do elétron e flutuações de vácuo?",
+    "options": [
+      "Efeito Paschen-Back",
+      "Desvio de Lamb (Lamb Shift)",
+      "Efeito Stark anômalo",
+      "Estrutura hiperfina rotacional"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual anomalia astrofísica observada na curva de rotação de galáxias espirais motivou Vera Rubin e outros a postularem a existência abundante de halos de matéria escura?",
+    "options": [
+      "Queda kepleriana acentuada das velocidades nas bordas externas",
+      "Interrupção abrupta da rotação do bulbo galáctico",
+      "Velocidades orbitais de estrelas externas permanecendo planas e constantes em raios crescentes",
+      "Precessão caótica dos braços espirais"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual parâmetro da cosmologia padrão LCDM representa a razão entre a densidade média de matéria-energia do Universo e a densidade crítica necessária para uma geometria espacial plana (Omega)?",
+    "options": [
+      "Parâmetro de Hubble H0",
+      "Constante de acoplamento fino alfa",
+      "Equação de estado w",
+      "Parâmetro de Densidade Omega"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual grandeza termodinâmica é expressa pela fórmula de Bekenstein-Hawking como proporcional a um quarto da área do horizonte de eventos dividida pela área de Planck ao quadrado?",
+    "options": [
+      "Entropia do Buraco Negro",
+      "Energia potencial de Kerr",
+      "Temperatura de emissão Hawking",
+      "Pressão de degenerescência"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Em cromodinâmica quântica (QCD), qual fenômeno impede que quarks individuais e isolados sejam observados livremente em baixas energias?",
+    "options": [
+      "Liberdade assintótica",
+      "Confinamento de cor",
+      "Quebra da paridade P",
+      "Mistura de sabores CKM"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Física & Astronomia",
+    "difficulty": 5,
+    "question": "Qual satélite e observatório espacial da ESA mapeou com altíssima resolução angular e precisão as anisotropias e polarização da Radiação Cósmica de Fundo entre 2009 e 2013?",
+    "options": [
+      "COBE",
+      "WMAP",
+      "Telescópio Planck",
+      "Rosat"
+    ],
+    "correctIndex": 2
+  }
+]

@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎧 Soundboard — Identidade Auditiva | Quiz do Caos!</title>
+  <style>
+    :root {
+      --bg: #070b1e;
+      --panel: #101735;
+      --panel-2: #172048;
+      --border: #2a3975;
+      --gold: #facc15;
+      --cyan: #38bdf8;
+      --crimson: #ef4444;
+      --purple: #a855f7;
+      --green: #22c55e;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #172357 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: linear-gradient(135deg, #131d47, #0c1230);
+      border: 2px solid var(--gold);
+      border-radius: 16px;
+      padding: 18px 22px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      letter-spacing: 0.4px;
+      color: var(--gold);
+      text-shadow: 0 2px 0 #000;
+    }
+    .subtitle { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; }
+    .mixer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+    .slider-group {
+      display: flex;
+      flex-direction: column;
+      font-size: 0.78rem;
+      color: var(--muted);
+      min-width: 105px;
+    }
+    .slider-group input { accent-color: var(--gold); cursor: pointer; }
+    .status-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: #0b112a;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 16px;
+      margin-bottom: 20px;
+      font-size: 0.9rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.78rem;
+      background: var(--panel-2);
+      border: 1px solid var(--cyan);
+      color: var(--cyan);
+    }
+    canvas#viz {
+      width: 240px;
+      height: 36px;
+      background: #050817;
+      border-radius: 8px;
+      border: 1px solid #1e2a5a;
+    }
+    section {
+      background: rgba(16, 23, 53, 0.88);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px 18px;
+      margin-bottom: 18px;
+    }
+    section h2 {
+      margin: 0 0 12px;
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #fff;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 10px;
+    }
+    button.pad {
+      appearance: none;
+      border: 2px solid var(--border);
+      background: linear-gradient(180deg, #1b2758, #121a3d);
+      color: #fff;
+      border-radius: 12px;
+      padding: 12px 12px;
+      text-align: left;
+      cursor: pointer;
+      transition: transform 0.08s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 0 4px 0 #070b1e;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    button.pad:hover {
+      border-color: var(--gold);
+      transform: translateY(-1px);
+    }
+    button.pad:active {
+      transform: translateY(3px);
+      box-shadow: 0 1px 0 #070b1e;
+    }
+    button.pad.active {
+      border-color: var(--green);
+      background: linear-gradient(180deg, #164e36, #0d3324);
+      box-shadow: 0 0 14px rgba(34, 197, 94, 0.35);
+    }
+    button.pad .title { font-weight: 700; font-size: 0.92rem; }
+    button.pad .desc { font-size: 0.74rem; color: var(--muted); line-height: 1.25; }
+    .tag-red { border-color: #7f1d1d !important; }
+    .tag-gold { border-color: #a16207 !important; }
+    .tag-cyan { border-color: #0369a1 !important; }
+    .tag-purple { border-color: #6b21a8 !important; }
+    .tag-legend {
+      border-color: var(--gold) !important;
+      background: linear-gradient(135deg, #422006, #713f12 50%, #1e1b4b) !important;
+    }
+    .row-inline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn-sm {
+      border: 1px solid var(--border);
+      background: #1a2452;
+      color: #fff;
+      padding: 7px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.82rem;
+    }
+    .btn-sm:hover { border-color: var(--gold); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      margin-top: 12px;
+      padding-bottom: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>🎧 QUIZ DO CAOS! — Preview da Identidade Auditiva</h1>
+        <p class="subtitle">Protótipo 100% Web Audio Procedural (Engine Híbrida v2) • Clique em qualquer pad para testar</p>
+      </div>
+      <div class="mixer">
+        <div class="slider-group">
+          <label>Master: <span id="vMaster">90%</span></label>
+          <input id="sMaster" type="range" min="0" max="100" value="90" />
+        </div>
+        <div class="slider-group">
+          <label>Música (BGM): <span id="vBgm">45%</span></label>
+          <input id="sBgm" type="range" min="0" max="100" value="45" />
+        </div>
+        <div class="slider-group">
+          <label>Efeitos (SFX): <span id="vSfx">85%</span></label>
+          <input id="sSfx" type="range" min="0" max="100" value="85" />
+        </div>
+        <button class="btn-sm" id="btnStopAll">⏹️ Parar Tudo</button>
+      </div>
+    </header>
+
+    <div class="status-bar">
+      <div>
+        <strong>Tocando agora:</strong> <span id="nowPlaying" class="badge">Aguardando clique...</span>
+      </div>
+      <canvas id="viz" width="240" height="36"></canvas>
+    </div>
+
+    <!-- 1. TRILHA ADAPTATIVA -->
+    <section>
+      <h2>🎵 1. Trilha Adaptativa por Fase (BGM Procedural)</h2>
+      <div class="grid" id="bgmGrid">
+        <button class="pad" data-bgm="lobby"><span class="title">📺 Lobby / Estúdio</span><span class="desc">Groove funk 116 BPM</span></button>
+        <button class="pad" data-bgm="prep"><span class="title">🃏 Preparação (Heist)</span><span class="desc">Ritmo travesso 132 BPM</span></button>
+        <button class="pad" data-bgm="reading"><span class="title">🎙️ Leitura (Suspense)</span><span class="desc">Drone + Low-Pass 650Hz</span></button>
+        <button class="pad" data-bgm="question"><span class="title">⏱️ Pergunta (Acelera!)</span><span class="desc">Acelera até o máximo nos 5s finais</span></button>
+        <button class="pad tag-gold" data-bgm="merchant"><span class="title">🛒 Mercador / Cassino</span><span class="desc">Groove malandro 118 BPM</span></button>
+        <button class="pad tag-purple" data-bgm="minigame"><span class="title">🕹️ Minigame Arcade</span><span class="desc">WarioWare 145 BPM</span></button>
+        <button class="pad tag-red" data-bgm="boss"><span class="title">👑 Rodada de Chefão</span><span class="desc">Big Band Metal 150 BPM</span></button>
+        <button class="pad" id="btnBlindClock"><span class="title">⏱️ Relógio Cego</span><span class="desc">Toca 1.8s e CALA tudo!</span></button>
+      </div>
+    </section>
+
+    <!-- 2. AS 5 FAMÍLIAS DE CARTAS -->
+    <section>
+      <h2>🃏 2. As 5 Famílias de Cartas (Stingers)</h2>
+      <div class="grid">
+        <button class="pad tag-red" onclick="sfxCard('trapaca')"><span class="title">🔴 Trapaça</span><span class="desc">Risadinha sacana / malandra</span></button>
+        <button class="pad tag-gold" onclick="sfxCard('conhecimento')"><span class="title">🟡 Conhecimento</span><span class="desc">Arpejo cristalino de sinos</span></button>
+        <button class="pad tag-cyan" onclick="sfxCard('defesa')"><span class="title">🔵 Defesa</span><span class="desc">Escudo encorpado e protetor</span></button>
+        <button class="pad tag-purple" onclick="sfxCard('caos')"><span class="title">🟣 Caos Global</span><span class="desc">Trovão + redemoinho caótico!</span></button>
+        <button class="pad tag-legend" onclick="sfxCard('lendaria')"><span class="title">✨ Lendária!</span><span class="desc">Acorde dourado + sub-drop</span></button>
+        <button class="pad" onclick="sfxCardHover()"><span class="title">📄 Hover / Arremesso</span><span class="desc">Tato seco no celular</span></button>
+      </div>
+    </section>
+
+    <!-- 3. HUMORES, GAME FEEL & MINIGAMES -->
+    <section>
+      <h2>🔥 3. Humores, Balatro Streak, Tigrinho & Minigames</h2>
+      <div class="grid">
+        <button class="pad tag-gold" onclick="sfxStreakCorrect()">
+          <span class="title">🔥 Acerto Streak (<span id="streakLabel">1x</span>)</span>
+          <span class="desc">Sobe a dopamina; 5x+ = Conquista Épica!</span>
+        </button>
+        <button class="pad" onclick="resetStreak()"><span class="title">🔄 Resetar Streak</span><span class="desc">Volta o pitch para 1x</span></button>
+        <button class="pad tag-red" onclick="sfxWrong()"><span class="title">😢 Erro / Sad Trombone</span><span class="desc">Ninguém acertou / erro</span></button>
+        <button class="pad tag-cyan" onclick="sfxIceHit()">
+          <span class="title">🧊 Martelar Gelo (<span id="iceLabel">0/5</span>)</span>
+          <span class="desc">CRECK crocante até estilhaçar!</span>
+        </button>
+        <button class="pad tag-purple" onclick="sfxInkSplat()"><span class="title">🖤 Tinta Splat!</span><span class="desc">Splash bem molhado e gosmento</span></button>
+        <button class="pad tag-gold" onclick="sfxTigrinho()"><span class="title">🐯 Girar Tigrinho!</span><span class="desc">Roleta desacelerando + resultado</span></button>
+        <button class="pad" onclick="sfxValendo()"><span class="title">🔔 Gongo "VALENDO!"</span><span class="desc">Fim da leitura → Pergunta</span></button>
+        <button class="pad" onclick="sfxVeto()"><span class="title">🚫 Carimbo VETADO</span><span class="desc">THUMP seco de carimbo</span></button>
+        <button class="pad tag-red" onclick="sfxMatchPoint()"><span class="title">⚠️ Match Point</span><span class="desc">Empolgação + tensão "quase lá!"</span></button>
+        <button class="pad" onclick="sfxInDebt()"><span class="title">💳 Nome Sujo (Fiado)</span><span class="desc">Qué-qué-qué-quééénhauuum!</span></button>
+        <button class="pad tag-gold" onclick="sfxMerchantBuy()"><span class="title">💰 Compra Mercador</span><span class="desc">Ka-ching registradora</span></button>
+        <button class="pad tag-legend" onclick="sfxVictory()"><span class="title">🏆 Fanfarra Pódio</span><span class="desc">Grande final dourada</span></button>
+      </div>
+    </section>
+
+    <!-- 4. OS 9 CHEFÕES -->
+    <section>
+      <h2>👑 4. Os 9 Chefões (Stinger + Voz Própria & Comentário Ácido!)</h2>
+      <div class="grid">
+        <button class="pad tag-red" onclick="sfxBoss('inflation_dragon')"><span class="title">🐉 Dragão da Inflação</span><span class="desc">Fenrir • Banqueiro arrogante</span></button>
+        <button class="pad tag-purple" onclick="sfxBoss('deadline_octopus')"><span class="title">🐙 Polvo dos Prazos</span><span class="desc">Kore • Neurótica por prazo</span></button>
+        <button class="pad tag-cyan" onclick="sfxBoss('wifi_hydra')"><span class="title">🦖 Hidra do Wi-Fi</span><span class="desc">Puck • Troll sarcástico</span></button>
+        <button class="pad tag-cyan" onclick="sfxBoss('yeti_freeze')"><span class="title">🥶 Yeti da Fatura</span><span class="desc">Algenib • Gigante debochado</span></button>
+        <button class="pad tag-gold" onclick="sfxBoss('tax_lion')"><span class="title">🦁 Leão do IR</span><span class="desc">Charon • Fiscal implacável</span></button>
+        <button class="pad tag-purple" onclick="sfxBoss('chaos_joker')"><span class="title">🃏 Coringa do Baralho</span><span class="desc">Puck • Palhaço maníaco</span></button>
+        <button class="pad" onclick="sfxBoss('sudden_judge')"><span class="title">⚖️ Juiz do Cronômetro</span><span class="desc">Orus • Tribunal seco</span></button>
+        <button class="pad tag-gold" onclick="sfxBoss('casino_tycoon')"><span class="title">🎰 Magnata do Cassino</span><span class="desc">Umbriel • Malandro sedutor</span></button>
+        <button class="pad tag-purple" onclick="sfxBoss('purple_owl')"><span class="title">🦉 Coruja Roxa</span><span class="desc">Aoede • Fofa passivo-agressiva</span></button>
+      </div>
+    </section>
+
+    <!-- 5. NARRADOR + DUCKING + PLATEIA -->
+    <section>
+      <h2>🎙️ 5. Narrador Gemini TTS (Voz Real + Ducking) & Plateia</h2>
+      <div class="grid">
+        <button class="pad tag-gold" onclick="playVoiceSample('narrador-ptbr', '🎙️ Narrador PT-BR (Auditório Digital — Puck)', true)"><span class="title">🎙️ Apresentador PT-BR</span><span class="desc">Nova direção: eufórico + pausa seca!</span></button>
+        <button class="pad tag-red" onclick="playVoiceSample('narrador-chefao', '👑 Chamada de Chefão (Falso Suspense — Algenib)', false)"><span class="title">👑 Chamada de Chefão</span><span class="desc">Nova direção: falso suspense + sorriso!</span></button>
+        <button class="pad tag-cyan" onclick="playVoiceSample('narradora-feminina', '🎙️ Apresentadora TV (Aoede — Gemini 3.8 TTS)', false)"><span class="title">🎙️ Apresentadora TV</span><span class="desc">Nova direção: segura o troféu, produção!</span></button>
+        <button class="pad tag-purple" onclick="playOwlReal()"><span class="title">🦉 Coruja (Japonês Real!)</span><span class="desc">Jingle + Gemini TTS nativo ja-JP</span></button>
+        <button class="pad" onclick="sfxCrowd('applause')"><span class="title">👏 Plateia: Aplausos</span><span class="desc">Plateia real de estúdio!</span></button>
+        <button class="pad tag-gold" onclick="sfxCrowd('cheer')"><span class="title">🎉 Plateia: Festa / Hurray!</span><span class="desc">Palmas + gritos reais (Pódio/Streak)</span></button>
+        <button class="pad tag-gold" onclick="sfxCrowd('oooh')"><span class="title">😮 Plateia: "OOOOOOOH!"</span><span class="desc">Reação real de auditório!</span></button>
+        <button class="pad" onclick="sfxCrowd('laugh')"><span class="title">😂 Plateia: Risada</span><span class="desc">800 pessoas rindo ao vivo!</span></button>
+        <button class="pad tag-red" onclick="sfxCrowd('boo')"><span class="title">👎 Plateia: Vaia</span><span class="desc">Vaia real quando todos erram</span></button>
+      </div>
+    </section>
+
+    <!-- 6. OS 13 PERSONAGENS -->
+    <section>
+      <h2>🎭 6. Os 13 Personagens (Voz Própria & Personalidade — Roteiro 07)</h2>
+      <div class="grid">
+        <button class="pad tag-gold" onclick="playFile('./personagens-vozes/craque_filho.wav?v=1', '⚽ Craque Filho (Orus)')"><span class="title">⚽ Craque Filho</span><span class="desc">Orus • Comentarista esportivo</span></button>
+        <button class="pad tag-gold" onclick="playFile('./personagens-vozes/betao.wav?v=1', '📺 Betão (Charon)')"><span class="title">📺 Betão</span><span class="desc">Charon • Palco de domingo</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./personagens-vozes/lulu.wav?v=1', '🎁 Lulu (Puck)')"><span class="title">🎁 Lulu</span><span class="desc">Puck • Apresentador retrô</span></button>
+        <button class="pad tag-purple" onclick="playFile('./personagens-vozes/serginho_caridoso.wav?v=1', '🚪 Serginho Caridoso (Fenrir)')"><span class="title">🚪 Serginho Caridoso</span><span class="desc">Fenrir • Pegadinhista</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./personagens-vozes/xuxu.wav?v=1', '🛸 Xuxu (Leda)')"><span class="title">🛸 Xuxu</span><span class="desc">Leda • Diva espacial</span></button>
+        <button class="pad tag-purple" onclick="playFile('./personagens-vozes/menina_sandalia.wav?v=1', '👡 Menina da Sandália (Kore)')"><span class="title">👡 Menina da Sandália</span><span class="desc">Kore • Passarela ácida</span></button>
+        <button class="pad tag-gold" onclick="playFile('./personagens-vozes/gravida_itu.wav?v=1', '📏 Grávida de Itu (Aoede)')"><span class="title">📏 Grávida de Itu</span><span class="desc">Aoede • Exageros teatrais</span></button>
+        <button class="pad tag-gold" onclick="playFile('./personagens-vozes/mana_aria.wav?v=1', '🦜 Mana Aria (Callirrhoe)')"><span class="title">🦜 Mana Aria</span><span class="desc">Callirrhoe • Café + papagaio</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./personagens-vozes/sorrisao.wav?v=1', '🛹 Sorrisão (Zephyr)')"><span class="title">🛹 Sorrisão</span><span class="desc">Zephyr • Skatista solar</span></button>
+        <button class="pad tag-gold" onclick="playFile('./personagens-vozes/cachorro_orelha.wav?v=1', '🐶 Cachorro Orelha (Achird)')"><span class="title">🐶 Cachorro Orelha</span><span class="desc">Achird • Caramelo curioso</span></button>
+        <button class="pad tag-red" onclick="playFile('./personagens-vozes/davi_britto.wav?v=3', '🎥 Davi Britto (Sadachbia · Baiano Vigoroso)')"><span class="title">🎥 Davi Britto</span><span class="desc">Sadachbia • Baiano acelerado e expansivo!</span></button>
+        <button class="pad tag-red" onclick="playFile('./personagens-vozes/chorao.wav?v=2', '🎤 Chorão (Algenib · Paulista do Litoral)')"><span class="title">🎤 Chorão</span><span class="desc">Algenib • Paulista do litoral</span></button>
+        <button class="pad tag-purple" onclick="playFile('./personagens-vozes/supla.wav?v=2', '⚡ Supla (Umbriel · Paulistano Anasalado)')"><span class="title">⚡ Supla</span><span class="desc">Umbriel • Paulistano anasalado</span></button>
+      </div>
+    </section>
+
+    <!-- 7. DUBLAGEM DO NARRADOR — LOBBY -->
+    <section>
+      <h2>🎙️ 7. Dublagem do Narrador — Lobby (12 takes)</h2>
+      <div class="grid">
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/lobby/welcome-01.wav', 'welcome-01')"><span class="title">welcome-01</span><span class="desc">Entramos ao vivo assim que a produção achar o botão</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/lobby/welcome-02.wav', 'welcome-02')"><span class="title">welcome-02</span><span class="desc">Ensaiada três vezes. No meu pensamento</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/lobby/welcome-03.wav', 'welcome-03')"><span class="title">welcome-03</span><span class="desc">Luz vermelha piscou duas vezes...</span></button>
+        <button class="pad" onclick="playFile('./dublagem/narrador/lobby/welcome-04.wav', 'welcome-04')"><span class="title">welcome-04</span><span class="desc">Escolham seu lugar no palco</span></button>
+        <button class="pad" onclick="playFile('./dublagem/narrador/lobby/welcome-05.wav', 'welcome-05')"><span class="title">welcome-05</span><span class="desc">A produção aceita qualquer cara de inocente</span></button>
+        <button class="pad" onclick="playFile('./dublagem/narrador/lobby/welcome-06.wav', 'welcome-06')"><span class="title">welcome-06</span><span class="desc">A cara de culpado vem no pacote</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/lobby/lobby_wait-01.wav', 'lobby_wait-01')"><span class="title">lobby_wait-01</span><span class="desc">Falta descobrir quem vem aprontar</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/lobby/lobby_wait-02.wav', 'lobby_wait-02')"><span class="title">lobby_wait-02</span><span class="desc">Quem falta pra completar a bagunça?</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/lobby/lobby_wait-03.wav', 'lobby_wait-03')"><span class="title">lobby_wait-03</span><span class="desc">A campainha já pode tocar</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/lobby/rematch-01.wav', 'rematch-01')"><span class="title">rematch-01</span><span class="desc">De volta ao estúdio! Revanche</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/lobby/rematch-02.wav', 'rematch-02')"><span class="title">rematch-02</span><span class="desc">Quero ver quem pediu revanche</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/lobby/rematch-03.wav', 'rematch-03')"><span class="title">rematch-03</span><span class="desc">Voltamos ao camarim</span></button>
+      </div>
+    </section>
+
+    <footer>
+      Protótipo procedural gerado para a <strong>Bíblia Auditiva — Quiz do Caos!</strong> • Na versão final, cada botão aceita samples <code>.ogg</code> reais em <code>client/public/audio/</code> com fallback automático para esta engine.
+    </footer>
+  </div>
+
+  <script>
+    // ==================== AUDIO ENGINE v2 (PROTOTYPE) ====================
+    let ctx = null, masterGain, bgmGain, sfxGain, bgmFilter, compressor, analyser;
+    let bgmTimer = null, currentBgm = null, bgmStep = 0;
+    let streak = 0, iceHits = 0;
+
+    function initAudio() {
+      if (!ctx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        ctx = new AC();
+        compressor = ctx.createDynamicsCompressor();
+        compressor.threshold.value = -10;
+        compressor.knee.value = 12;
+        compressor.ratio.value = 6;
+
+        masterGain = ctx.createGain();
+        masterGain.gain.value = 0.9;
+
+        bgmFilter = ctx.createBiquadFilter();
+        bgmFilter.type = 'lowpass';
+        bgmFilter.frequency.value = 18000;
+
+        bgmGain = ctx.createGain();
+        bgmGain.gain.value = 0.45;
+
+        sfxGain = ctx.createGain();
+        sfxGain.gain.value = 0.85;
+
+        analyser = ctx.createAnalyser();
+        analyser.fftSize = 128;
+
+        bgmFilter.connect(bgmGain);
+        bgmGain.connect(compressor);
+        sfxGain.connect(compressor);
+        compressor.connect(masterGain);
+        masterGain.connect(analyser);
+        analyser.connect(ctx.destination);
+        startViz();
+      }
+      if (ctx.state === 'suspended') ctx.resume();
+    }
+
+    function setStatus(txt) {
+      document.getElementById('nowPlaying').textContent = txt;
+    }
+
+    function duckBGM(ms = 700, target = 0.12, cutoff = 650) {
+      initAudio();
+      const now = ctx.currentTime;
+      const base = document.getElementById('sBgm').value / 100;
+      bgmGain.gain.cancelScheduledValues(now);
+      bgmGain.gain.setValueAtTime(bgmGain.gain.value, now);
+      bgmGain.gain.linearRampToValueAtTime(base * target, now + 0.12);
+      bgmFilter.frequency.cancelScheduledValues(now);
+      bgmFilter.frequency.setValueAtTime(bgmFilter.frequency.value, now);
+      bgmFilter.frequency.exponentialRampToValueAtTime(cutoff, now + 0.15);
+      if (ms > 0) {
+        setTimeout(() => unduckBGM(), ms);
+      }
+    }
+
+    function unduckBGM() {
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const base = document.getElementById('sBgm').value / 100;
+      bgmGain.gain.cancelScheduledValues(now);
+      bgmGain.gain.linearRampToValueAtTime(base, now + 0.3);
+      bgmFilter.frequency.cancelScheduledValues(now);
+      bgmFilter.frequency.exponentialRampToValueAtTime(currentBgm === 'reading' ? 650 : 18000, now + 0.3);
+    }
+
+    function tone({ freq = 440, endFreq = null, dur = 0.18, type = 'triangle', vol = 0.25, delay = 0, bus = 'sfx' }) {
+      initAudio();
+      const now = ctx.currentTime + delay;
+      const osc = ctx.createOscillator();
+      const g = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, now);
+      if (endFreq) osc.frequency.exponentialRampToValueAtTime(Math.max(20, endFreq), now + dur);
+      g.gain.setValueAtTime(0.0001, now);
+      g.gain.linearRampToValueAtTime(vol, now + 0.01);
+      g.gain.exponentialRampToValueAtTime(0.0008, now + dur);
+      osc.connect(g);
+      g.connect(bus === 'bgm' ? bgmFilter : sfxGain);
+      osc.start(now);
+      osc.stop(now + dur + 0.02);
+    }
+
+    function noise({ dur = 0.2, vol = 0.2, delay = 0, filterFreq = 1200, filterType = 'bandpass', q = 1, bus = 'sfx' }) {
+      initAudio();
+      const now = ctx.currentTime + delay;
+      const len = Math.floor(ctx.sampleRate * dur);
+      const buf = ctx.createBuffer(1, len, ctx.sampleRate);
+      const data = buf.getChannelData(0);
+      for (let i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
+      const src = ctx.createBufferSource();
+      src.buffer = buf;
+      const filt = ctx.createBiquadFilter();
+      filt.type = filterType;
+      filt.frequency.setValueAtTime(filterFreq, now);
+      filt.Q.value = q;
+      const g = ctx.createGain();
+      g.gain.setValueAtTime(vol, now);
+      g.gain.exponentialRampToValueAtTime(0.001, now + dur);
+      src.connect(filt);
+      filt.connect(g);
+      g.connect(bus === 'bgm' ? bgmFilter : sfxGain);
+      src.start(now);
+    }
+
+    // ==================== 1. BGM SEQUENCER ====================
+    let bgmStartTime = 0;
+
+    function stopBGM() {
+      if (bgmTimer) { clearInterval(bgmTimer); clearTimeout(bgmTimer); }
+      bgmTimer = null;
+      currentBgm = null;
+      document.querySelectorAll('#bgmGrid .pad').forEach(b => b.classList.remove('active'));
+    }
+
+    function startBGM(mode) {
+      initAudio();
+      if (currentBgm === mode) { stopBGM(); setStatus('BGM parada'); return; }
+      stopBGM();
+      currentBgm = mode;
+      bgmStep = 0;
+      bgmStartTime = performance.now();
+      const btn = document.querySelector(`[data-bgm="${mode}"]`);
+      if (btn) btn.classList.add('active');
+
+      bgmFilter.frequency.setValueAtTime(mode === 'reading' ? 650 : 18000, ctx.currentTime);
+
+      const configs = {
+        lobby:       { bpm: 116, bass: [110,0,110,130.8,146.8,0,164.8,146.8], lead: [440,0,523.2,0,587.3,659.2,0,523.2], wave: 'triangle' },
+        prep:        { bpm: 132, bass: [130.8,130.8,0,155.5,174.6,0,155.5,130.8], lead: [523.2,0,622.2,523.2,698.4,0,622.2,0], wave: 'sawtooth' },
+        reading:     { bpm: 90,  bass: [73.4,0,0,0,73.4,0,82.4,0], lead: [220,0,0,0,233.1,0,0,0], wave: 'sine' },
+        question:    { bpm: 112, bass: [98,0,98,0,116.5,0,130.8,98], lead: [392,0,466.1,0,523.2,0,466.1,392], wave: 'triangle' },
+        merchant:    { bpm: 118, bass: [146.8,0,220,0,174.6,0,220,164.8], lead: [587.3,659.2,698.4,0,587.3,523.2,440,0], wave: 'triangle' },
+        minigame:    { bpm: 145, bass: [164.8,196,220,246.9,164.8,220,246.9,293.6], lead: [659.2,784,880,987.8,1046.5,880,784,659.2], wave: 'square' },
+        boss:        { bpm: 150, bass: [82.4,82.4,98,82.4,110,82.4,116.5,110], lead: [329.6,0,392,415.3,440,0,466.1,440], wave: 'sawtooth' }
+      };
+
+      const cfg = configs[mode];
+      setStatus(`BGM: ${mode.toUpperCase()} (${cfg.bpm} BPM)`);
+
+      const tick = () => {
+        if (currentBgm !== mode) return;
+        const i = bgmStep % 8;
+        const b = cfg.bass[i];
+        const l = cfg.lead[i];
+
+        let curBpm = cfg.bpm;
+        let pitchBoost = 1;
+        let urgent = false;
+
+        if (mode === 'question') {
+          // Acelera continuamente ao longo de 15s (112 BPM -> 215 BPM no máximo nos últimos 5s!)
+          const elapsed = (performance.now() - bgmStartTime) / 1000;
+          const progress = Math.min(1, elapsed / 15);
+          const timeLeft = Math.max(0, 15 - elapsed);
+          urgent = timeLeft <= 5;
+          curBpm = urgent
+            ? 168 + ((5 - timeLeft) / 5) * 52  // 168 -> 220 BPM nos últimos 5s!
+            : 112 + (elapsed / 10) * 56;       // 112 -> 168 BPM nos primeiros 10s
+          pitchBoost = Math.pow(2, (progress * 5) / 12);
+          setStatus(
+            urgent
+              ? `🔥 PERGUNTA — ÚLTIMOS ${timeLeft.toFixed(1)}s! (${Math.round(curBpm)} BPM MÁXIMO!)`
+              : `⏱️ PERGUNTA — ${timeLeft.toFixed(1)}s restantes (${Math.round(curBpm)} BPM)`
+          );
+        }
+
+        if (b) tone({ freq: b * pitchBoost, dur: urgent ? 0.09 : 0.16, type: (mode === 'boss' || urgent) ? 'sawtooth' : 'triangle', vol: 0.24, bus: 'bgm' });
+        if (l) tone({ freq: l * pitchBoost, dur: urgent ? 0.07 : 0.12, type: cfg.wave, vol: 0.11, bus: 'bgm' });
+
+        if (i % 4 === 0 && mode !== 'reading') tone({ freq: 120, endFreq: 38, dur: 0.1, type: 'sine', vol: 0.3, bus: 'bgm' });
+        if ((i % 2 === 1 || urgent || mode === 'boss') && mode !== 'reading') {
+          noise({ dur: 0.035, vol: urgent ? 0.15 : 0.06, filterFreq: 7500, filterType: 'highpass', bus: 'bgm' });
+        }
+        bgmStep++;
+        const nextMs = Math.max(95, (60 / curBpm / 2) * 1000);
+        bgmTimer = setTimeout(tick, nextMs);
+      };
+      tick();
+    }
+
+    document.querySelectorAll('#bgmGrid .pad[data-bgm]').forEach(btn => {
+      btn.addEventListener('click', () => startBGM(btn.dataset.bgm));
+    });
+
+    document.getElementById('btnBlindClock').addEventListener('click', () => {
+      startBGM('minigame');
+      setStatus('⏱️ Relógio Cego: BGM vai CALAR em 1.8s!');
+      setTimeout(() => {
+        if (currentBgm === 'minigame') {
+          stopBGM();
+          tone({ freq: 900, dur: 0.05, type: 'sine', vol: 0.15 });
+          setStatus('🤫 Relógio Cego: SILÊNCIO ABSOLUTO! (Sem metrônomo)');
+        }
+      }, 1800);
+    });
+
+    // ==================== 2. CARTAS ====================
+    function sfxCard(family) {
+      setStatus(`Carta: ${family.toUpperCase()}`);
+      if (family === 'trapaca') {
+        // Risadinha sacana / malandra ("he-he-he-he!" nasal + deslize maroto)
+        const laughs = [540, 480, 430, 380];
+        laughs.forEach((f, i) => {
+          const d = i * 0.095;
+          tone({ freq: f, endFreq: f * 0.78, dur: 0.075, type: 'sawtooth', vol: 0.18, delay: d });
+          tone({ freq: f * 1.5, endFreq: f * 1.15, dur: 0.07, type: 'triangle', vol: 0.14, delay: d });
+          noise({ dur: 0.055, vol: 0.12, filterFreq: 1600 - i * 150, q: 4, delay: d });
+        });
+        tone({ freq: 310, endFreq: 520, dur: 0.14, type: 'triangle', vol: 0.16, delay: 0.39 });
+      } else if (family === 'conhecimento') {
+        [523.25, 659.25, 783.99, 1046.5].forEach((f, i) =>
+          tone({ freq: f, dur: 0.22, type: 'sine', vol: 0.2, delay: i * 0.06 })
+        );
+      } else if (family === 'defesa') {
+        // Escudo encorpado, quente e protetor (sem agudo estridente!)
+        tone({ freq: 180, endFreq: 95, dur: 0.22, type: 'sine', vol: 0.42 }); // Impacto firme grave
+        tone({ freq: 261.63, endFreq: 261.63, dur: 0.38, type: 'triangle', vol: 0.24, delay: 0.02 });
+        tone({ freq: 392.00, endFreq: 392.00, dur: 0.42, type: 'sine', vol: 0.22, delay: 0.05 });
+        tone({ freq: 523.25, endFreq: 523.25, dur: 0.45, type: 'sine', vol: 0.16, delay: 0.09 });
+      } else if (family === 'caos') {
+        // CAOS PURO: explosão grave + redemoinho dissonante + glitch elétrico + trovão!
+        duckBGM(750, 0.2, 900);
+        tone({ freq: 130, endFreq: 32, dur: 0.55, type: 'sine', vol: 0.5 }); // Explosão
+        noise({ dur: 0.5, vol: 0.32, filterFreq: 900, filterType: 'bandpass', q: 0.8 }); // Trovão
+        const chaosNotes = [311, 587, 233, 740, 277, 932, 185, 622, 415];
+        chaosNotes.forEach((f, i) => {
+          tone({ freq: f, endFreq: f * (i % 2 ? 1.45 : 0.65), dur: 0.09, type: 'sawtooth', vol: 0.16, delay: 0.04 + i * 0.045 });
+        });
+        tone({ freq: 880, endFreq: 240, dur: 0.45, type: 'square', vol: 0.12, delay: 0.18 });
+      } else if (family === 'lendaria') {
+        duckBGM(900, 0.2, 1200);
+        tone({ freq: 90, endFreq: 36, dur: 0.55, type: 'sine', vol: 0.45 }); // Sub-drop
+        [261.63, 329.63, 392, 523.25, 659.25, 783.99, 1046.5].forEach((f, i) =>
+          tone({ freq: f, dur: 0.65, type: i % 2 ? 'triangle' : 'sawtooth', vol: 0.13, delay: i * 0.035 })
+        );
+      }
+    }
+
+    function sfxCardHover() {
+      setStatus('Micro-SFX Celular: Hover + Arremesso');
+      noise({ dur: 0.04, vol: 0.15, filterFreq: 2600 });
+      tone({ freq: 280, endFreq: 720, dur: 0.13, type: 'triangle', vol: 0.16, delay: 0.06 });
+    }
+
+    // ==================== 3. HUMORES & MINIGAMES ====================
+    function sfxStreakCorrect() {
+      streak++;
+      if (streak < 5) {
+        // 1x a 4x: dopamina subindo (+2 semitons + brilho extra a cada acerto!)
+        const semi = (streak - 1) * 2;
+        const mult = Math.pow(2, semi / 12);
+        document.getElementById('streakLabel').textContent = `${streak}x (+${semi}st)`;
+        setStatus(`🔥 Acerto Streak ${streak}x (+${semi} semitons)`);
+        tone({ freq: 110 * mult, endFreq: 55, dur: 0.14, type: 'sine', vol: 0.32 });
+        [523.25, 659.25, 783.99, 1046.5].forEach((f, i) =>
+          tone({ freq: f * mult, dur: 0.24, type: 'triangle', vol: 0.22, delay: i * 0.055 })
+        );
+        if (streak >= 3) {
+          tone({ freq: 1567.98 * mult, dur: 0.3, type: 'sine', vol: 0.15, delay: 0.2 });
+        }
+      } else {
+        // 5x+: MODO CONQUISTA ÉPICA! (Muda pra fanfarra de glória e continua evoluindo!)
+        const tier = streak - 5;
+        const mult = Math.pow(2, Math.min(7, tier) / 12);
+        document.getElementById('streakLabel').textContent = `🏆 ${streak}x CONQUISTA!`;
+        setStatus(`🏆 STREAK ${streak}x — CONQUISTA ÉPICA! (Nível +${tier + 1})`);
+        duckBGM(900, 0.2, 1400);
+        tone({ freq: 95, endFreq: 40, dur: 0.5, type: 'sine', vol: 0.45 }); // Sub-impacto de glória
+        const fanfare = [392, 523.25, 659.25, 783.99, 1046.5, 1318.5, 1567.98];
+        fanfare.forEach((f, i) => {
+          tone({ freq: f * mult, dur: i >= 5 ? 0.65 : 0.25, type: i % 2 ? 'triangle' : 'sawtooth', vol: 0.15, delay: i * 0.055 });
+        });
+        // Brilho celestial no topo
+        [2093, 2637, 3136].forEach((f, i) =>
+          tone({ freq: f * mult, dur: 0.35, type: 'sine', vol: 0.08, delay: 0.35 + i * 0.04 })
+        );
+      }
+    }
+    function resetStreak() {
+      streak = 0;
+      document.getElementById('streakLabel').textContent = '1x';
+      setStatus('Streak resetado para 1x');
+    }
+
+    function sfxWrong() {
+      setStatus('😢 Erro / Sad Trombone');
+      [311.1, 293.6, 277.2, 261.6].forEach((f, i) =>
+        tone({ freq: f, endFreq: i === 3 ? 210 : f * 0.98, dur: i === 3 ? 0.5 : 0.22, type: 'sawtooth', vol: 0.18, delay: i * 0.2 })
+      );
+    }
+
+    function sfxIceHit() {
+      iceHits++;
+      if (iceHits < 5) {
+        const mult = Math.pow(2, (iceHits * 2) / 12);
+        document.getElementById('iceLabel').textContent = `${iceHits}/5`;
+        setStatus(`🧊 CRACK-CRECK! Gelo rachando ${iceHits}/5`);
+        // Rajada seca de "CRECK!" crocante de gelo trincando
+        noise({ dur: 0.025, vol: 0.36, filterFreq: 4200 * mult, filterType: 'bandpass', q: 5, delay: 0 });
+        noise({ dur: 0.032, vol: 0.32, filterFreq: 5800 * mult, filterType: 'highpass', delay: 0.028 });
+        noise({ dur: 0.022, vol: 0.26, filterFreq: 3400 * mult, filterType: 'bandpass', q: 6, delay: 0.062 });
+        tone({ freq: 1850 * mult, endFreq: 900 * mult, dur: 0.045, type: 'triangle', vol: 0.2, delay: 0.01 });
+        tone({ freq: 2600 * mult, endFreq: 1400 * mult, dur: 0.04, type: 'sine', vol: 0.16, delay: 0.045 });
+      } else {
+        document.getElementById('iceLabel').textContent = `💥 QUEBROU!`;
+        setStatus('💥 GELO ESTILHAÇADO!');
+        noise({ dur: 0.05, vol: 0.42, filterFreq: 3800, filterType: 'highpass' });
+        noise({ dur: 0.32, vol: 0.34, filterFreq: 5200, filterType: 'highpass', delay: 0.03 });
+        [1500, 2100, 2750, 3200, 1950, 2500].forEach((f, i) =>
+          tone({ freq: f, endFreq: f * 0.85, dur: 0.14, type: 'sine', vol: 0.16, delay: i * 0.022 })
+        );
+        setTimeout(() => { iceHits = 0; document.getElementById('iceLabel').textContent = '0/5'; }, 900);
+      }
+    }
+
+    function sfxInkSplat() {
+      initAudio();
+      setStatus('🖤 Tinta SPLORCH! (Bem molhado)');
+      const now = ctx.currentTime;
+      // Squelch molhado com filtro passa-banda ressonante varrendo rápido
+      const len = Math.floor(ctx.sampleRate * 0.32);
+      const buf = ctx.createBuffer(1, len, ctx.sampleRate);
+      const d = buf.getChannelData(0);
+      for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+      const src = ctx.createBufferSource(); src.buffer = buf;
+      const bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.Q.value = 7;
+      bp.frequency.setValueAtTime(280, now);
+      bp.frequency.exponentialRampToValueAtTime(1750, now + 0.07);
+      bp.frequency.exponentialRampToValueAtTime(340, now + 0.22);
+      const g = ctx.createGain();
+      g.gain.setValueAtTime(0.45, now);
+      g.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
+      src.connect(bp); bp.connect(g); g.connect(sfxGain);
+      src.start(now);
+
+      // Bolhas líquidas ("bloop-bloop-plop!")
+      tone({ freq: 180, endFreq: 680, dur: 0.09, type: 'sine', vol: 0.28, delay: 0.02 });
+      tone({ freq: 260, endFreq: 860, dur: 0.08, type: 'sine', vol: 0.22, delay: 0.09 });
+      tone({ freq: 210, endFreq: 540, dur: 0.07, type: 'sine', vol: 0.18, delay: 0.16 });
+      tone({ freq: 340, endFreq: 720, dur: 0.06, type: 'sine', vol: 0.14, delay: 0.23 });
+    }
+
+    function sfxTigrinho() {
+      setStatus('🐯 Girando Roleta do Tigrinho...');
+      tone({ freq: 180, endFreq: 420, dur: 0.12, type: 'square', vol: 0.16 }); // Alavanca
+      let t = 0.16;
+      for (let i = 0; i < 18; i++) {
+        const step = 0.045 + Math.pow(i / 17, 2.3) * 0.24;
+        tone({ freq: 780 + (i % 2) * 140, dur: 0.03, type: 'triangle', vol: 0.2, delay: t });
+        t += step;
+      }
+      const win = Math.random() > 0.45;
+      setTimeout(() => {
+        if (win) {
+          setStatus('🐯 TIGRINHO PAGOU! JACKPOT! 💰');
+          [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((f, i) =>
+            tone({ freq: f, dur: 0.25, type: 'triangle', vol: 0.22, delay: i * 0.07 })
+          );
+        } else {
+          setStatus('🐯 Tigrinho levou seus pontos... (0x)');
+          tone({ freq: 240, endFreq: 130, dur: 0.35, type: 'sawtooth', vol: 0.2 });
+        }
+      }, t * 1000);
+    }
+
+    function sfxValendo() {
+      setStatus('🔔 Gongo "VALENDO!"');
+      tone({ freq: 330, endFreq: 315, dur: 0.9, type: 'triangle', vol: 0.35 });
+      tone({ freq: 660, endFreq: 645, dur: 0.7, type: 'sine', vol: 0.22 });
+      tone({ freq: 990, dur: 0.45, type: 'sine', vol: 0.12 });
+    }
+
+    function sfxVeto() {
+      setStatus('🚫 Carimbo VETADO!');
+      tone({ freq: 140, endFreq: 42, dur: 0.16, type: 'sine', vol: 0.45 });
+      noise({ dur: 0.07, vol: 0.25, filterFreq: 900 });
+    }
+
+    function sfxMatchPoint() {
+      setStatus('⚠️ MATCH POINT! (Quase lá!!)');
+      duckBGM(1100, 0.25, 1600);
+      // Batida energética + arpejo vibrante que PARA em acorde suspenso (G7sus4) — ânsia de faltar só 1 passo!
+      [0, 0.18, 0.36].forEach(d => tone({ freq: 115, endFreq: 45, dur: 0.14, type: 'sine', vol: 0.42, delay: d }));
+      const climb = [392.00, 493.88, 587.33, 698.46, 783.99, 880.00];
+      climb.forEach((f, i) => {
+        tone({ freq: f, dur: 0.2, type: 'sawtooth', vol: 0.14, delay: i * 0.085 });
+        tone({ freq: f * 2, dur: 0.18, type: 'triangle', vol: 0.1, delay: i * 0.085 });
+      });
+      // Acorde suspenso vibrante (NÃO resolve — dá a sensação exata de "falta só um pouquinho!")
+      [392.00, 523.25, 587.33, 698.46, 987.77].forEach(f => {
+        tone({ freq: f, dur: 0.72, type: 'triangle', vol: 0.14, delay: 0.52 });
+      });
+    }
+
+    function sfxInDebt() {
+      setStatus('💳 Nome Sujo: Qué-qué-qué-quééénhauuum!');
+      // Clássico trombone de falha de desenho animado: Bb3 -> A3 -> Ab3 -> G3 arrastado!
+      const notes = [
+        { f: 233.08, end: 224, dur: 0.22, d: 0.00 },
+        { f: 220.00, end: 212, dur: 0.22, d: 0.25 },
+        { f: 207.65, end: 198, dur: 0.22, d: 0.50 },
+        { f: 196.00, end: 148, dur: 0.78, d: 0.76 },
+      ];
+      notes.forEach(n => {
+        tone({ freq: n.f, endFreq: n.end, dur: n.dur, type: 'sawtooth', vol: 0.2, delay: n.d });
+        tone({ freq: n.f * 2, endFreq: n.end * 2, dur: n.dur, type: 'triangle', vol: 0.09, delay: n.d });
+      });
+    }
+
+    function sfxMerchantBuy() {
+      setStatus('💰 Compra no Mercador (Ka-ching!)');
+      tone({ freq: 1318.5, dur: 0.1, type: 'sine', vol: 0.22, delay: 0 });
+      tone({ freq: 1760, dur: 0.32, type: 'sine', vol: 0.25, delay: 0.08 });
+    }
+
+    function sfxVictory() {
+      setStatus('🏆 FANFARRA DO PÓDIO!');
+      duckBGM(1200, 0.15, 1500);
+      const notes = [523.25, 659.25, 783.99, 1046.5, 783.99, 1046.5, 1318.5];
+      const times = [0, 0.12, 0.24, 0.38, 0.56, 0.68, 0.84];
+      notes.forEach((f, i) => tone({ freq: f, dur: i === 6 ? 0.75 : 0.24, type: 'triangle', vol: 0.24, delay: times[i] }));
+      sfxCrowd('applause', false);
+    }
+
+    // ==================== 4. OS 9 CHEFÕES (STINGER + VOZ ÁCIDA) ====================
+    function sfxBoss(id, playVoice = true) {
+      duckBGM(playVoice ? 0 : 1200, 0.15, 700);
+      setStatus(`👑 Invasão do Chefão: ${id}`);
+      if (id === 'inflation_dragon') {
+        tone({ freq: 130, endFreq: 55, dur: 0.5, type: 'sawtooth', vol: 0.28 });
+        noise({ dur: 0.2, vol: 0.24, filterFreq: 2400, delay: 0.15 });
+      } else if (id === 'deadline_octopus') {
+        for (let i = 0; i < 6; i++) tone({ freq: i % 2 ? 1200 : 900, dur: 0.05, type: 'square', vol: 0.16, delay: i * 0.08 });
+      } else if (id === 'wifi_hydra') {
+        [1800, 420, 2400, 310, 1400].forEach((f, i) =>
+          tone({ freq: f, dur: 0.07, type: 'square', vol: 0.16, delay: i * 0.07 })
+        );
+      } else if (id === 'yeti_freeze') {
+        noise({ dur: 0.45, vol: 0.22, filterFreq: 1600, q: 3 });
+        [1500, 2100].forEach((f, i) => tone({ freq: f, dur: 0.12, type: 'sine', vol: 0.18, delay: 0.18 + i * 0.08 }));
+      } else if (id === 'tax_lion') {
+        tone({ freq: 160, endFreq: 68, dur: 0.35, type: 'sawtooth', vol: 0.26 });
+        tone({ freq: 120, endFreq: 38, dur: 0.18, type: 'sine', vol: 0.45, delay: 0.32 });
+      } else if (id === 'chaos_joker') {
+        for (let i = 0; i < 5; i++) noise({ dur: 0.03, vol: 0.18, filterFreq: 3200, delay: i * 0.045 });
+        tone({ freq: 420, endFreq: 340, dur: 0.22, type: 'sawtooth', vol: 0.22, delay: 0.26 });
+      } else if (id === 'sudden_judge') {
+        [0, 0.22].forEach(d => {
+          tone({ freq: 160, endFreq: 48, dur: 0.14, type: 'triangle', vol: 0.42, delay: d });
+          noise({ dur: 0.05, vol: 0.26, filterFreq: 1100, delay: d });
+        });
+      } else if (id === 'casino_tycoon') {
+        for (let i = 0; i < 6; i++) tone({ freq: 1400 + (i % 4) * 320, dur: 0.1, type: 'sine', vol: 0.16, delay: i * 0.065 });
+      } else if (id === 'purple_owl') {
+        tone({ freq: 380, endFreq: 310, dur: 0.18, type: 'sine', vol: 0.24, delay: 0 });
+        tone({ freq: 587.33, dur: 0.14, type: 'triangle', vol: 0.26, delay: 0.24 });
+        tone({ freq: 880.00, dur: 0.28, type: 'triangle', vol: 0.28, delay: 0.38 });
+      }
+
+      if (playVoice) {
+        if (currentVoiceAudio) { currentVoiceAudio.pause(); currentVoiceAudio = null; }
+        setTimeout(() => {
+          const audio = new Audio(`./chefoes-vozes/${id}.wav?v=1`);
+          currentVoiceAudio = audio;
+          audio.onplay = () => setStatus(`👑 ${id} falando (Voz Própria + Ducking!)`);
+          audio.onended = () => { unduckBGM(); setStatus(`Fim da fala: ${id}`); };
+          audio.onerror = () => unduckBGM();
+          audio.play().catch(() => unduckBGM());
+        }, 520);
+      }
+    }
+
+    // ==================== 5. NARRADOR (GEMINI TTS REAL) & PLATEIA ====================
+    let currentVoiceAudio = null;
+
+    function playVoiceSample(id, label, playValendoAfter = false) {
+      initAudio();
+      if (currentVoiceAudio) {
+        currentVoiceAudio.pause();
+        currentVoiceAudio = null;
+      }
+      const audio = new Audio(`./vozes-teste/${id}.wav?v=3`);
+      currentVoiceAudio = audio;
+      audio.onplay = () => {
+        setStatus(`${label} — Ducking ativo!`);
+        duckBGM(0, 0.14, 650);
+      };
+      audio.onended = () => {
+        unduckBGM();
+        if (playValendoAfter) sfxValendo();
+        setStatus(`Finalizado: ${label}`);
+      };
+      audio.onerror = () => {
+        unduckBGM();
+        setStatus(`⚠️ Não achei ./vozes-teste/${id}.wav — rode gerar-vozes-gemini.mjs`);
+      };
+      audio.play().catch(err => setStatus(`Erro ao tocar áudio: ${err.message}`));
+    }
+
+    function playFile(src, label) {
+      initAudio();
+      if (currentVoiceAudio) { currentVoiceAudio.pause(); currentVoiceAudio = null; }
+      const audio = new Audio(src);
+      currentVoiceAudio = audio;
+      audio.onplay = () => { setStatus(`▶️ ${label}`); duckBGM(0, 0.14, 650); };
+      audio.onended = () => { unduckBGM(); setStatus(`Fim: ${label}`); };
+      audio.onerror = () => { unduckBGM(); setStatus(`⚠️ Não achei ${src}`); };
+      audio.play().catch(err => setStatus(`Erro: ${err.message}`));
+    }
+
+    function playOwlReal() {
+      sfxBoss('purple_owl', false);
+      setTimeout(() => playVoiceSample('coruja-japones', '🦉 Coruja Roxa (Japonês — Gemini 3.8 TTS)', true), 780);
+    }
+
+    let currentCrowdAudio = null;
+    const CROWD_FILES = {
+      applause: './plateia-real/crowd_applause.wav?v=2',
+      cheer:    './plateia-real/crowd_cheer.mp3?v=2',
+      oooh:     './plateia-real/crowd_oooh.mp3?v=2',
+      laugh:    './plateia-real/crowd_laugh.wav?v=2',
+      boo:      './plateia-real/crowd_boo.mp3?v=2',
+    };
+
+    function sfxCrowd(type, updateLabel = true) {
+      initAudio();
+      if (currentCrowdAudio) {
+        currentCrowdAudio.pause();
+        currentCrowdAudio = null;
+      }
+      const file = CROWD_FILES[type];
+      if (file) {
+        const audio = new Audio(file);
+        audio.volume = Math.min(1, (document.getElementById('sSfx').value / 100) * 0.9);
+        currentCrowdAudio = audio;
+        audio.onplay = () => {
+          if (updateLabel) setStatus(`👏 Plateia Real: ${type.toUpperCase()}`);
+        };
+        audio.onerror = () => sfxCrowdProcedural(type, updateLabel);
+        audio.play().catch(() => sfxCrowdProcedural(type, updateLabel));
+        return;
+      }
+      sfxCrowdProcedural(type, updateLabel);
+    }
+
+    function sfxCrowdProcedural(type, updateLabel = true) {
+      if (updateLabel) setStatus(`Plateia (fallback synth): ${type.toUpperCase()}`);
+      if (type === 'applause') {
+        for (let i = 0; i < 16; i++) {
+          noise({ dur: 0.09, vol: 0.12, filterFreq: 1400 + Math.random() * 1400, delay: i * 0.075 });
+        }
+      } else if (type === 'oooh') {
+        tone({ freq: 320, endFreq: 210, dur: 0.75, type: 'triangle', vol: 0.2 });
+        tone({ freq: 480, endFreq: 315, dur: 0.75, type: 'sine', vol: 0.15 });
+        noise({ dur: 0.7, vol: 0.12, filterFreq: 750, q: 3.5 });
+      } else if (type === 'boo') {
+        tone({ freq: 210, endFreq: 155, dur: 0.8, type: 'sawtooth', vol: 0.12 });
+        tone({ freq: 198, endFreq: 148, dur: 0.8, type: 'triangle', vol: 0.14 });
+        noise({ dur: 0.8, vol: 0.12, filterFreq: 520, q: 4 });
+      }
+    }
+
+    // ==================== MIXER & VISUALIZER ====================
+    document.getElementById('sMaster').addEventListener('input', e => {
+      document.getElementById('vMaster').textContent = e.target.value + '%';
+      if (masterGain) masterGain.gain.value = e.target.value / 100;
+    });
+    document.getElementById('sBgm').addEventListener('input', e => {
+      document.getElementById('vBgm').textContent = e.target.value + '%';
+      if (bgmGain) bgmGain.gain.value = e.target.value / 100;
+    });
+    document.getElementById('sSfx').addEventListener('input', e => {
+      document.getElementById('vSfx').textContent = e.target.value + '%';
+      if (sfxGain) sfxGain.gain.value = e.target.value / 100;
+    });
+    document.getElementById('btnStopAll').addEventListener('click', () => {
+      stopBGM();
+      if (currentVoiceAudio) { currentVoiceAudio.pause(); currentVoiceAudio = null; }
+      if (currentCrowdAudio) { currentCrowdAudio.pause(); currentCrowdAudio = null; }
+      if (window.speechSynthesis) window.speechSynthesis.cancel();
+      setStatus('Tudo parado');
+    });
+
+    function startViz() {
+      const canvas = document.getElementById('viz');
+      const c2d = canvas.getContext('2d');
+      const data = new Uint8Array(analyser.frequencyBinCount);
+      function draw() {
+        requestAnimationFrame(draw);
+        analyser.getByteFrequencyData(data);
+        c2d.fillStyle = '#050817';
+        c2d.fillRect(0, 0, canvas.width, canvas.height);
+        const w = canvas.width / 24;
+        for (let i = 0; i < 24; i++) {
+          const h = (data[i] / 255) * canvas.height;
+          c2d.fillStyle = i > 16 ? '#ef4444' : i > 10 ? '#facc15' : '#38bdf8';
+          c2d.fillRect(i * w + 1, canvas.height - h, w - 2, h);
+        }
+      }
+      draw();
+    }
+  </script>
+</body>
+</html>

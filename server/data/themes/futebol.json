@@ -1,0 +1,1382 @@
+[
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Quantas Copas do Mundo FIFA a Seleção Brasileira masculina de futebol já venceu em sua história?",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Quantos jogadores de cada equipe entram em campo como titulares em uma partida oficial de futebol?",
+    "options": [
+      "9 jogadores",
+      "11 jogadores",
+      "10 jogadores",
+      "12 jogadores"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual craque brasileiro é eternamente aclamado em todo o planeta como o 'Rei do Futebol'?",
+    "options": [
+      "Garrincha",
+      "Zico",
+      "Pelé (Edson Arantes do Nascimento)",
+      "Romário"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual jogador argentino camisa 10 liderou sua seleção ao título da Copa do Mundo de 2022 no Catar?",
+    "options": [
+      "Diego Maradona",
+      "Sergio Agüero",
+      "Ángel Di María",
+      "Lionel Messi"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual é o único jogador em campo autorizado pelas regras a tocar a bola com as mãos dentro de sua própria grande área?",
+    "options": [
+      "Goleiro",
+      "Zagueiro",
+      "Capitão",
+      "Lateral"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual jogador português consagrado com a camisa 7 é um dos maiores artilheiros da história do Real Madrid e da Champions League?",
+    "options": [
+      "Luís Figo",
+      "Cristiano Ronaldo",
+      "Bernardo Silva",
+      "Bruno Fernandes"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual cartão o árbitro exibe para expulsar imediatamente um jogador de campo no futebol profissional?",
+    "options": [
+      "Cartão Amarelo",
+      "Cartão Azul",
+      "Cartão Vermelho",
+      "Cartão Branco"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual é a duração padrão regulamentar de uma partida de futebol, dividida em dois tempos de 45 minutos (sem acréscimos)?",
+    "options": [
+      "60 minutos",
+      "80 minutos",
+      "100 minutos",
+      "90 minutos"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual clube do futebol brasileiro manda seus jogos no icônico estádio do Morumbi (MorumBIS), em São Paulo?",
+    "options": [
+      "São Paulo FC",
+      "Corinthians",
+      "Palmeiras",
+      "Santos"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual é o estádio mais emblemático do futebol do Rio de Janeiro, palco das finais das Copas de 1950 e 2014?",
+    "options": [
+      "São Januário",
+      "Maracanã",
+      "Engenhão (Nilton Santos)",
+      "Laranjeiras"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual país sul-americano é o maior rival histórico da Seleção Brasileira no futebol mundial?",
+    "options": [
+      "Uruguai",
+      "Chile",
+      "Argentina",
+      "Colômbia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual clube espanhol tem o maior número de títulos da UEFA Champions League na história do futebol europeu?",
+    "options": [
+      "Barcelona",
+      "Atlético de Madrid",
+      "Sevilla",
+      "Real Madrid"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual é o nome do lance em que um jogador chuta a bola no ar com o corpo invertido e de costas para o gol adversário?",
+    "options": [
+      "Bicicleta",
+      "Trivela",
+      "Cavadinha",
+      "Chapéu"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Como é chamado o chute dado com a parte externa do pé fazendo uma curva acentuada na trajetória da bola?",
+    "options": [
+      "Bicicleta",
+      "Trivela",
+      "Folha seca",
+      "Voleio"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual jogador brasileiro foi o grande destaque e artilheiro na conquista do tetracampeonato mundial do Brasil na Copa de 1994?",
+    "options": [
+      "Bebeto",
+      "Ronaldo Fenômeno",
+      "Romário",
+      "Raí"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual atacante brasileiro camisa 9 marcou os dois gols da vitória sobre a Alemanha na final da Copa do Mundo de 2002?",
+    "options": [
+      "Rivaldo",
+      "Ronaldinho Gaúcho",
+      "Kaká",
+      "Ronaldo Fenômeno"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual é o nome do principal torneio anual de clubes do futebol sul-americano organizado pela CONMEBOL?",
+    "options": [
+      "Copa Libertadores da América",
+      "Copa Sul-Americana",
+      "Recopa Sul-Americana",
+      "Copa Mercosul"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual clássico paulista reúne os rivais Corinthians e Palmeiras?",
+    "options": [
+      "Choque-Rei",
+      "Derby Paulista",
+      "San-São",
+      "Majestoso"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual clássico carioca é disputado entre Flamengo e Fluminense no Maracanã?",
+    "options": [
+      "Clássico dos Milhões",
+      "Clássico Vovô",
+      "Fla-Flu",
+      "Clássico da Amizade"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual é o tamanho da distância da marca da cal até a linha do gol em uma cobrança de pênalti?",
+    "options": [
+      "9,15 metros",
+      "12 metros",
+      "15 metros",
+      "11 metros"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Como é chamada a tecnologia com árbitros de vídeo utilizada para revisar lances capitais no futebol moderno?",
+    "options": [
+      "VAR (Video Assistant Referee)",
+      "GPS",
+      "Goal-Line Tech",
+      "Hawk-Eye"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual jogador argentino lendário imortalizou a 'Mão de Deus' e o gol do século contra a Inglaterra na Copa de 1986?",
+    "options": [
+      "Mario Kempes",
+      "Diego Maradona",
+      "Gabriel Batistuta",
+      "Juan Román Riquelme"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 1,
+    "question": "Qual cor de uniforme tradicional dá à seleção da Holanda o famoso apelido de 'Laranja Mecânica'?",
+    "options": [
+      "Azul",
+      "Amarelo",
+      "Laranja",
+      "Vermelho"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Em qual país foi realizada a primeira edição da história da Copa do Mundo da FIFA em 1930?",
+    "options": [
+      "Brasil",
+      "Itália",
+      "França",
+      "Uruguai"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual clube brasileiro foi campeão da Copa Libertadores da América e do Mundial de Clubes da FIFA em 2012 vencendo o Chelsea?",
+    "options": [
+      "Corinthians",
+      "Santos",
+      "São Paulo",
+      "Internacional"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual jogador francês cometeu a célebre cabeçada no italiano Materazzi na final da Copa do Mundo de 2006?",
+    "options": [
+      "Thierry Henry",
+      "Zinedine Zidane",
+      "Patrick Vieira",
+      "Franck Ribéry"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual clube mineiro manda seus jogos no estádio do Mineirão junto com o Cruzeiro e tem o Galo como mascote?",
+    "options": [
+      "América Mineiro",
+      "Villa Nova",
+      "Atlético Mineiro",
+      "Ipatinga"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual clássico gaúcho é considerado uma das maiores rivalidades do futebol mundial entre Grêmio e Internacional?",
+    "options": [
+      "Bavi",
+      "Atle-Tiba",
+      "Clássico das Multidões",
+      "Gre-Nal"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Em que ano a Seleção Brasileira conquistou o tricampeonato mundial com o histórico time que encantou o mundo no México?",
+    "options": [
+      "1970",
+      "1958",
+      "1962",
+      "1982"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual seleção europeia goleou o Brasil pelo placar de 7 a 1 na semifinal da Copa do Mundo de 2014 no Mineirão?",
+    "options": [
+      "Holanda",
+      "Alemanha",
+      "França",
+      "Espanha"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual meia brasileiro foi eleito o Melhor Jogador do Mundo pela FIFA em 2007 enquanto brilhava pelo AC Milan?",
+    "options": [
+      "Ronaldinho Gaúcho",
+      "Rivaldo",
+      "Kaká",
+      "Juninho Pernambucano"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual país africano fez história ao se tornar a primeira seleção de seu continente a alcançar as semifinais de uma Copa do Mundo (no Catar 2022)?",
+    "options": [
+      "Camarões",
+      "Senegal",
+      "Gana",
+      "Marrocos"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual clube inglês conquistou a inédita tríplice coroa europeia em 1999 sob o comando do técnico Sir Alex Ferguson?",
+    "options": [
+      "Manchester United",
+      "Liverpool",
+      "Arsenal",
+      "Chelsea"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual técnico português liderou o Flamengo aos títulos históricos da Copa Libertadores e do Brasileirão no ano de 2019?",
+    "options": [
+      "Abel Ferreira",
+      "Jorge Jesus",
+      "Vítor Pereira",
+      "Luís Castro"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual é o clube com maior número de títulos do Campeonato Italiano (Serie A) em toda a história?",
+    "options": [
+      "AC Milan",
+      "Internazionale de Milão",
+      "Juventus de Turim",
+      "Roma"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Quantas equipes disputam atualmente a fase principal de pontos corridos da Série A do Campeonato Brasileiro masculino?",
+    "options": [
+      "16 equipes",
+      "18 equipes",
+      "24 equipes",
+      "20 equipes"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual seleção foi campeã mundial em 2010 na África do Sul com o célebre estilo 'tiki-taka' e gol decisivo de Andrés Iniesta?",
+    "options": [
+      "Espanha",
+      "Alemanha",
+      "Holanda",
+      "Itália"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual atacante brasileiro conhecido como 'O Bruxo' foi bicampeão mundial de melhor do mundo atuando pelo Barcelona entre 2004 e 2005?",
+    "options": [
+      "Neymar Jr.",
+      "Ronaldinho Gaúcho",
+      "Rivaldo",
+      "Adriano Imperador"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "No futebol de campo, qual é o raio oficial do círculo central pintado no meio do gramado?",
+    "options": [
+      "7,50 metros",
+      "11,00 metros",
+      "9,15 metros (10 jardas)",
+      "12,50 metros"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual clube argentino tem a famosa 'La Bombonera' como estádio e é o maior rival do River Plate?",
+    "options": [
+      "Racing Club",
+      "Independiente",
+      "San Lorenzo",
+      "Boca Juniors"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual jogador croata quebrou a hegemonia de Messi e Cristiano Ronaldo ao vencer a Bola de Ouro e o prêmio da FIFA em 2018?",
+    "options": [
+      "Luka Modrić",
+      "Ivan Rakitić",
+      "Mario Mandžukić",
+      "Mateo Kovačić"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Em qual cidade brasileira o Santos de Pelé disputava seus jogos na histórica e lendária Vila Belmiro?",
+    "options": [
+      "São Paulo",
+      "Santos",
+      "Campinas",
+      "Ribeirão Preto"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual técnico multicampeão comandou o Palmeiras nas conquistas consecutivas da Copa Libertadores da América em 2020 e 2021?",
+    "options": [
+      "Felipão",
+      "Vanderlei Luxemburgo",
+      "Abel Ferreira",
+      "Cuca"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual zagueiro capitão da Seleção Brasileira de 2002 ergueu a taça do penta em Yokohama e jogou 3 finais consecutivas de Copa?",
+    "options": [
+      "Lúcio",
+      "Roque Júnior",
+      "Edmílson",
+      "Cafu"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Qual goleiro brasileiro famoso por cobrar faltas e pênaltis marcou mais de 130 gols na carreira pelo São Paulo FC?",
+    "options": [
+      "Rogério Ceni",
+      "Marcos",
+      "Dida",
+      "Taffarel"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 2,
+    "question": "Quantos minutos de prorrogação são jogados no total (dois tempos de 15 min) em caso de empate em mata-mata padrão?",
+    "options": [
+      "20 minutos",
+      "30 minutos",
+      "40 minutos",
+      "45 minutos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual jogador detém o recorde de mais gols marcados em uma única edição de Copa do Mundo (13 gols na Suécia em 1958)?",
+    "options": [
+      "Pelé",
+      "Gerd Müller",
+      "Just Fontaine",
+      "Sandor Kocsis"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Quem é o maior artilheiro de toda a história das Copas do Mundo da FIFA com 16 gols acumulados?",
+    "options": [
+      "Ronaldo Fenômeno",
+      "Gerd Müller",
+      "Lionel Messi",
+      "Miroslav Klose"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual foi o único país a participar de absolutamente todas as edições da Copa do Mundo masculina da FIFA até hoje?",
+    "options": [
+      "Brasil",
+      "Alemanha",
+      "Itália",
+      "Argentina"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Em qual clube europeu o lendário Johan Cruyff desenvolveu o conceito de 'Futebol Total' no início dos anos 1970?",
+    "options": [
+      "Feyenoord",
+      "Ajax de Amsterdã",
+      "PSV Eindhoven",
+      "Anderlecht"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual goleiro italiano foi campeão do mundo em 1982 aos 40 anos de idade tornando-se o jogador mais velho a vencer a Copa?",
+    "options": [
+      "Gianluigi Buffon",
+      "Walter Zenga",
+      "Dino Zoff",
+      "Gianluca Pagliuca"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual clube brasileiro ostenta a maior sequência de títulos consecutivos do Campeonato Brasileiro na era pré-pontos corridos (1961 a 1965)?",
+    "options": [
+      "Palmeiras",
+      "Flamengo",
+      "São Paulo",
+      "Santos FC"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual lateral-esquerdo brasileiro ficou mundialmente famoso por seus chutes potentes de falta com efeito como no gol contra a França em 1997?",
+    "options": [
+      "Roberto Carlos",
+      "Júnior",
+      "Branco",
+      "Marcelo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual foi a primeira seleção a conquistar uma Copa do Mundo fora de seu próprio continente de origem?",
+    "options": [
+      "Uruguai em 1930",
+      "Brasil em 1958 (na Europa)",
+      "Alemanha em 2014 (na América do Sul)",
+      "Argentina em 1986"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Em que ano a tradicional revista France Football criou a prestigiada premiação da 'Bola de Ouro' (Ballon d'Or)?",
+    "options": [
+      "1950",
+      "1964",
+      "1956",
+      "1970"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual árbitro brasileiro apitou as finais da Copa do Mundo de 1982 na Espanha e de 1986 no México (como auxiliar/árbitro)?",
+    "options": [
+      "Romualdo Arppi Filho",
+      "José Roberto Wright",
+      "Armando Marques",
+      "Arnaldo Cezar Coelho"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual clube escocês formou a célebre equipe conhecida como 'Lisbon Lions' ao vencer a Taça dos Campeões Europeus em 1967 com jogadores nascidos num raio de 48 km?",
+    "options": [
+      "Celtic",
+      "Rangers",
+      "Aberdeen",
+      "Hearts"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual jogador húngaro foi o capitão do lendário esquadrão dos 'Mágicos Magiares' na Copa do Mundo de 1954 e dá nome ao prêmio de gol mais bonito da FIFA?",
+    "options": [
+      "Sándor Kocsis",
+      "Ferenc Puskás",
+      "Nándor Hidegkuti",
+      "Zoltán Czibor"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Quantas substituições normais por equipe são permitidas durante os 90 minutos regulares no futebol profissional contemporâneo?",
+    "options": [
+      "3 substituições em 3 paradas",
+      "4 substituições",
+      "5 substituições em até 3 paradas (além do intervalo)",
+      "Substituições livres"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual técnico foi bicampeão mundial comandando a Seleção da Itália nas Copas do Mundo de 1934 e 1938?",
+    "options": [
+      "Enzo Bearzot",
+      "Marcello Lippi",
+      "Arrigo Sacchi",
+      "Vittorio Pozzo"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual clube argentino tem o apelido de 'El Rey de Copas' por ser o maior campeão histórico da Copa Libertadores com 7 títulos?",
+    "options": [
+      "Independiente",
+      "Boca Juniors",
+      "River Plate",
+      "Estudiantes de La Plata"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Em qual clássico brasileiro o atacante Túlio Maravilha foi o artilheiro do título brasileiro de 1995 pelo Botafogo contra o Santos?",
+    "options": [
+      "Botafogo x Flamengo",
+      "Botafogo x Santos",
+      "Botafogo x Fluminense",
+      "Botafogo x Vasco"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual meio-campista colombiano foi o camisa 10 e cérebro clássico da histórica geração da Colômbia nos anos 1990 com vasta cabeleira loira encaracolada?",
+    "options": [
+      "Freddy Rincón",
+      "Faustino Asprilla",
+      "Carlos Valderrama",
+      "René Higuita"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual jogador camaronês tornou-se o mais velho a marcar um gol na história das Copas do Mundo aos 42 anos na Copa de 1994?",
+    "options": [
+      "Samuel Eto'o",
+      "Rigobert Song",
+      "Patrick M'Boma",
+      "Roger Milla"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Em qual cidade foi disputada a final da Copa Libertadores de 2018 entre River Plate e Boca Juniors, após adiamento por incidentes em Buenos Aires?",
+    "options": [
+      "Madri (Estádio Santiago Bernabéu)",
+      "Montevidéu",
+      "Santiago",
+      "Miami"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual lendário goleiro russo conhecido como 'Aranha Negra' foi o único goleiro da história a receber a Bola de Ouro da France Football (em 1963)?",
+    "options": [
+      "Rinat Dasaev",
+      "Lev Yashin",
+      "Igor Akinfeev",
+      "Oliver Kahn"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Em qual ano foi disputado o primeiro Campeonato Brasileiro sob o formato moderno de pontos corridos com turno e returno?",
+    "options": [
+      "2001",
+      "2005",
+      "2003",
+      "2007"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual seleção europeia conquistou a Eurocopa de 1992 na Suécia após ser chamada às pressas para substituir a desqualificada Iugoslávia?",
+    "options": [
+      "Grécia",
+      "República Tcheca",
+      "Suécia",
+      "Dinamarca"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 3,
+    "question": "Qual clube inglês surpreendeu o mundo do esporte ao conquistar o improvável título da Premier League inglesa na temporada 2015-16?",
+    "options": [
+      "Leicester City",
+      "Blackburn Rovers",
+      "West Ham",
+      "Aston Villa"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Na histórica tragédia do 'Maracanaço' na final da Copa de 1950, qual atacante uruguaio marcou o gol do título calando o Maracanã?",
+    "options": [
+      "Obdulio Varela",
+      "Alcides Ghiggia",
+      "Juan Alberto Schiaffino",
+      "Óscar Míguez"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Pelé marcou seu lendário milésimo gol de pênalti em 19 de novembro de 1969 contra qual goleiro do Vasco da Gama?",
+    "options": [
+      "Barbosa",
+      "Mazarópi",
+      "Andrada",
+      "Acácio"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Qual árbitro suíço apitou a polêmica final da Copa de 1966 validando o 'gol fantasma' de Geoff Hurst na prorrogação contra a Alemanha?",
+    "options": [
+      "Tofiq Bahramov",
+      "Ken Aston",
+      "Jack Taylor",
+      "Gottfried Dienst"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Qual seleção foi vítima do gol antológico de Diego Maradona em 1986 apelidado pela crônica de 'Gol do Século' após driblar 5 jogadores e o goleiro Shilton?",
+    "options": [
+      "Inglaterra",
+      "Bélgica",
+      "Alemanha Ocidental",
+      "Itália"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Em 1982, na fatídica 'Tragédia do Sarrià', qual centroavante italiano marcou um hat-trick eliminando o histórico Brasil de Telê Santana?",
+    "options": [
+      "Bruno Conti",
+      "Paolo Rossi",
+      "Alessandro Altobelli",
+      "Francesco Graziani"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Qual jogador detém o recorde de expulsão mais rápida em uma partida de Copa do Mundo, expulso com apenas 56 segundos de jogo em 1986?",
+    "options": [
+      "Pedro Monzón (Argentina)",
+      "Rigobert Song (Camarões)",
+      "José Batista (Uruguai)",
+      "Daniele De Rossi (Itália)"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Qual clube é o único a ter conquistado a Taça dos Clubes Campeões Europeus (Champions League) por 5 vezes consecutivas (1956 a 1960)?",
+    "options": [
+      "Ajax",
+      "Bayern de Munique",
+      "Liverpool",
+      "Real Madrid"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Em qual país sul-americano o lendário meia brasileiro Didi inventou e aprimorou o chute de falta com curva chamado 'Folha Seca'?",
+    "options": [
+      "Brasil (treinos pelo Fluminense/Botafogo)",
+      "Colômbia",
+      "Peru",
+      "Chile"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Qual treinador holandês comandou o Barcelona no histórico 'Dream Team' do início da década de 1990 conquistando a Champions de 1992?",
+    "options": [
+      "Rinus Michels",
+      "Johan Cruyff",
+      "Louis van Gaal",
+      "Frank Rijkaard"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Quais jogadores brasileiros foram artilheiros da Copa do Mundo de 1962 no Chile ao lado de outros atletas com 4 gols?",
+    "options": [
+      "Amarildo e Zagallo",
+      "Didi e Zagallo",
+      "Vavá e Garrincha",
+      "Pelé e Zito"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Qual seleção da Oceania conquistou a classificação para a Copa do Mundo de 2006 encerrando um jejum de 32 anos ao derrotar o Uruguai nos pênaltis?",
+    "options": [
+      "Nova Zelândia",
+      "Fiji",
+      "Taiti",
+      "Austrália"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Qual jogador argentino marcou o gol da vitória do Inter de Milão na final da Champions League de 2010 contra o Bayern de Munique?",
+    "options": [
+      "Diego Milito",
+      "Javier Zanetti",
+      "Esteban Cambiasso",
+      "Walter Samuel"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Qual jogador foi o primeiro não-europeu e não-sul-americano a vencer a Bola de Ouro da France Football em 1995 após a mudança nas regras de elegibilidade?",
+    "options": [
+      "Didier Drogba (Costa do Marfim)",
+      "George Weah (Libéria)",
+      "Samuel Eto'o (Camarões)",
+      "Hidetoshi Nakata (Japão)"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Em qual estádio ocorreu a terrível 'Tragédia de Heysel' em 1985 antes da final entre Liverpool e Juventus resultando na exclusão de clubes ingleses de torneios europeus?",
+    "options": [
+      "Hillsborough (Sheffield)",
+      "Parc des Princes (Paris)",
+      "Estádio de Heysel (Bruxelas)",
+      "Wembley (Londres)"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Qual técnico conduziu o Nottingham Forest a um improvável bicampeonato consecutivo da Copa da Europa / Champions League em 1979 e 1980?",
+    "options": [
+      "Bob Paisley",
+      "Bill Shankly",
+      "Matt Busby",
+      "Brian Clough"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Qual foi o placar da célebre final da Copa de 1954 conhecida como 'O Milagre de Berna', quando a Alemanha Ocidental bateu a imbatível Hungria?",
+    "options": [
+      "Alemanha Ocidental 3 x 2 Hungria",
+      "Alemanha Ocidental 2 x 1 Hungria",
+      "Alemanha Ocidental 4 x 2 Hungria",
+      "Alemanha Ocidental 1 x 0 Hungria"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Qual craque e capitão italiano levantou a taça de bicampeão mundial da Itália na Copa do Mundo de 1938 na França?",
+    "options": [
+      "Silvio Piola",
+      "Giuseppe Meazza",
+      "Giovanni Ferrari",
+      "Raimundo Orsi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Qual jogador marcou o primeiro gol da história das Copas do Mundo no jogo entre França e México em 1930?",
+    "options": [
+      "Guillermo Stábile",
+      "Pedro Cea",
+      "Lucien Laurent",
+      "Hector Castro"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Qual clube sul-americano venceu a Copa Intercontinental de 1993 em Tóquio derrotando o poderoso AC Milan de Fabio Capello por 3 a 2?",
+    "options": [
+      "Boca Juniors",
+      "Vélez Sarsfield",
+      "Grêmio",
+      "São Paulo FC"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Quem é o jogador com mais partidas disputadas na história da Copa do Mundo masculina com 26 jogos disputados entre 2006 e 2022?",
+    "options": [
+      "Lionel Messi",
+      "Lothar Matthäus",
+      "Miroslav Klose",
+      "Paolo Maldini"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Qual goleiro paraguaio era célebre por suas cobranças mortais de faltas e pênaltis além de liderar sua seleção e o Vélez Sarsfield?",
+    "options": [
+      "Roberto Fernández",
+      "José Luis Chilavert",
+      "Justo Villar",
+      "Faryd Mondragón"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Em que ano foi fundada a International Football Association Board (IFAB), guardiã soberana das regras do futebol mundial?",
+    "options": [
+      "1863",
+      "1904",
+      "1886",
+      "1930"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 4,
+    "question": "Qual centroavante uruguaio apelidado de 'El Loco' cobrou o histórico pênalti decisivo com uma cavadinha ousada contra Gana na Copa de 2010?",
+    "options": [
+      "Diego Forlán",
+      "Luis Suárez",
+      "Edinson Cavani",
+      "Sebastián Abreu"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Na lendária semifinal da Copa de 1970 entre Itália e Alemanha Ocidental (o 'Jogo do Século', 4x3), qual jogador alemão jogou a prorrogação inteira com a clavícula quebrada e o braço enfaixado colado ao tronco?",
+    "options": [
+      "Franz Beckenbauer",
+      "Gerd Müller",
+      "Sepp Maier",
+      "Uwe Seeler"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Qual foi a única seleção a ser eliminada de uma Copa do Mundo invicta sem perder nenhuma partida na edição de 1978 na Argentina (devido ao regulamento da segunda fase)?",
+    "options": [
+      "Holanda",
+      "Brasil (que se autointitulou 'campeão moral')",
+      "Itália",
+      "Alemanha Ocidental"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Em qual clube e ano Arthur Friedenreich, lenda do futebol brasileiro pré-profissional, marcou o gol do título sul-americano de 1919 que popularizou o futebol no país?",
+    "options": [
+      "Fluminense / 1919",
+      "Paulistano / 1919",
+      "Seleção Brasileira nas Laranjeiras / 1919",
+      "Corinthians no Parque São Jorge / 1919"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Qual clube romeno quebrou a soberania ocidental e venceu a Taça dos Clubes Campeões Europeus em 1986 após o goleiro Helmuth Duckadam defender todos os 4 pênaltis do Barcelona?",
+    "options": [
+      "Dinamo Bucareste",
+      "Universitatea Craiova",
+      "Rapid Bucareste",
+      "Steaua Bucareste"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Qual atleta disputou partidas de Copa do Mundo de futebol representando três entidades nacionais distintas (RF da Iugoslávia em 1998, Sérvia e Montenegro em 2006, e Sérvia em 2010)?",
+    "options": [
+      "Dejan Stanković",
+      "Robert Prosinečki",
+      "Siniša Mihajlović",
+      "Predrag Mijatović"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Qual foi o primeiro jogador a desperdiçar uma cobrança de pênalti na história das finais da Copa do Mundo masculina da FIFA durante o tempo normal de jogo?",
+    "options": [
+      "Roberto Baggio (Itália, 1994)",
+      "Antonio Cabrini (Itália, 1982)",
+      "Uli Hoeness (Alemanha Ocidental, 1976)",
+      "Michel Platini (França, 1986)"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Na primeira edição da Copa Libertadores da América em 1960, qual jogador uruguaio do Peñarol marcou o primeiro gol da história da competição?",
+    "options": [
+      "Alberto Spencer",
+      "Juan Hohberg",
+      "Carlos Borges",
+      "José Sasía"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Qual centroavante equatoriano é até hoje o maior artilheiro de todos os tempos da história da Copa Libertadores com 54 gols marcados?",
+    "options": [
+      "Fernando Morena",
+      "Pedro Rocha",
+      "Daniel Onega",
+      "Alberto Spencer"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Na Copa do Mundo de 1938, o Brasil derrotou a Polônia por 6 a 5 em Estrasburgo sob temporal e lama. Qual jogador polonês marcou 4 gols nessa partida histórica?",
+    "options": [
+      "Ernst Willimowski",
+      "Gerard Wodarz",
+      "Fryderyk Scherfke",
+      "Edward Madejski"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Qual time conquistou o título da Taça Brasil de 1966 com uma histórica goleada de 6 a 2 sobre o Santos de Pelé no Mineirão?",
+    "options": [
+      "Atlético Mineiro",
+      "Cruzeiro",
+      "Palmeiras",
+      "Botafogo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Qual árbitro uzbeque detém o recorde de partidas apitadas em Copas do Mundo da FIFA com 11 jogos entre as edições de 2010, 2014 e 2018?",
+    "options": [
+      "Alireza Faghani",
+      "Néstor Pitana",
+      "Ravshan Irmatov",
+      "Cüneyt Çakır"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "No fatídico 'Pacto de Não Agressão de Gijón' na Copa de 1982, quais duas seleções tocaram a bola sem intenção de ataque por 80 minutos para eliminar a Argélia?",
+    "options": [
+      "Alemanha Ocidental e Espanha",
+      "Itália e Camarões",
+      "Inglaterra e Kuwait",
+      "Alemanha Ocidental e Áustria"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Em qual clube inglês o pioneiro brasileiro Mirandinha jogou em 1987 tornando-se o primeiro futebolista brasileiro a atuar no futebol da Inglaterra?",
+    "options": [
+      "Newcastle United",
+      "Arsenal",
+      "Tottenham",
+      "Aston Villa"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Qual é o único time escocês a conquistar uma competição europeia de clubes sob o comando do então jovem técnico Alex Ferguson antes de sua era no United?",
+    "options": [
+      "Dundee United",
+      "Aberdeen (Recopa Europeia de 1983)",
+      "Hibernian",
+      "Hearts"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Na Copa de 1974, qual jogador do Zaire protagonizou a cena bizarra de correr da barreira e chutar a bola para longe antes de uma cobrança de falta do Brasil?",
+    "options": [
+      "Kazadi Mwamba",
+      "Bwanga Tshimen",
+      "Mwepu Ilunga",
+      "Kakoko Etepe"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Qual jogador húngaro naturalizado espanhol marcou impressionantes 11 gols em finais de Copa dos Campeões Europeus pelo Real Madrid?",
+    "options": [
+      "Alfredo Di Stéfano",
+      "Paco Gento",
+      "Amancio Amaro",
+      "Ferenc Puskás"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Qual foi a punição aplicada pela FIFA ao goleiro chileno Roberto Rojas após simular ter sido atingido por um sinalizador no Maracanã em 1989 ('Fogueteira do Maracanã')?",
+    "options": [
+      "Banimento perpétuo do futebol profissional e desclassificação do Chile da Copa de 1990 e 1994",
+      "Suspensão por 2 anos",
+      "Apenas multa financeira e perda de mando",
+      "Perda dos pontos da partida sem suspensão ao jogador"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Quem era o presidente da FIFA que idealizou, financiou e criou a Copa do Mundo original cujo troféu levou seu próprio nome até 1970?",
+    "options": [
+      "Stanley Rous",
+      "Jules Rimet",
+      "Robert Guérin",
+      "João Havelange"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Qual lateral do Santos e da Seleção Brasileira de 1970 marcou o quarto e consagrador gol coletivo do Brasil na final contra a Itália?",
+    "options": [
+      "Everaldo",
+      "Brito",
+      "Carlos Alberto Torres",
+      "Piazza"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Qual clube da antiga Alemanha Oriental (RDA) foi o único a conquistar um título europeu importante de clubes (a Taça das Taças em 1974)?",
+    "options": [
+      "Dynamo Dresden",
+      "BFC Dynamo",
+      "Carl Zeiss Jena",
+      "1. FC Magdeburg"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Quem foi o técnico da Seleção Brasileira na Copa do Mundo de 1958 que aplicou inovações táticas pioneiras com o esquema tático 4-2-4?",
+    "options": [
+      "Vicente Feola",
+      "Flávio Costa",
+      "Aymoré Moreira",
+      "Zezé Moreira"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Em qual edição da Copa América o jogador argentino Martin Palermo estabeleceu o bizarro recorde negativo de errar 3 pênaltis em um mesmo jogo contra a Colômbia?",
+    "options": [
+      "Copa América de 1995 (no Uruguai)",
+      "Copa América de 1999 (no Paraguai)",
+      "Copa América de 2004 (no Peru)",
+      "Copa América de 2007 (na Venezuela)"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Futebol",
+    "difficulty": 5,
+    "question": "Qual país sul-americano foi o campeão invicto da Copa América de 2001 sem sofrer um único gol sequer durante todo o torneio?",
+    "options": [
+      "Brasil",
+      "Uruguai",
+      "Colômbia",
+      "Argentina"
+    ],
+    "correctIndex": 2
+  }
+]

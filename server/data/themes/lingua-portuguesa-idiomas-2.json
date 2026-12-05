@@ -1,0 +1,1442 @@
+[
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual é o antônimo direto da palavra 'alegre' em língua portuguesa?",
+    "options": [
+      "Triste",
+      "Contente",
+      "Animado",
+      "Risonho"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Como se diz a palavra 'obrigado' na língua espanhola?",
+    "options": [
+      "Merci",
+      "Gracias",
+      "Grazie",
+      "Danke"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual sinal de pontuação é obrigatoriamente utilizado no final de uma frase que expressa uma pergunta direta?",
+    "options": [
+      "Ponto final",
+      "Ponto de exclamação",
+      "Ponto de interrogação",
+      "Reticências"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual é o idioma oficial mais falado nativamente na Alemanha, na Áustria e em parte da Suíça?",
+    "options": [
+      "Holandês",
+      "Francês",
+      "Polonês",
+      "Alemão"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Na língua portuguesa, qual classe gramatical caracteriza, qualifica ou atribui propriedades aos substantivos?",
+    "options": [
+      "Adjetivo",
+      "Verbo",
+      "Advérbio",
+      "Conjunção"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual é o idioma oficial falado nativamente pela população do Japão?",
+    "options": [
+      "Mandarim",
+      "Japonês",
+      "Coreano",
+      "Tagalo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Como se escreve corretamente o plural da palavra 'flor' em português?",
+    "options": [
+      "Florz",
+      "Floreses",
+      "Flores",
+      "Floris"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual destas palavras em língua portuguesa é um substantivo feminino?",
+    "options": [
+      "O mapa",
+      "O dia",
+      "O planeta",
+      "A mesa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual é a tradução em português para a palavra inglesa 'Book'?",
+    "options": [
+      "Livro",
+      "Caderno",
+      "Caneta",
+      "Mochila"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Na gramática da língua portuguesa, qual classe de palavras é utilizada para exprimir emoções, sentimentos ou reações súbitas (como 'Uau!' ou 'Socorro!')?",
+    "options": [
+      "Preposição",
+      "Interjeição",
+      "Conjunção",
+      "Artigo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual país sul-americano, vizinho do Brasil, tem o português como idioma que NÃO é a sua língua oficial materna?",
+    "options": [
+      "Portugal",
+      "Angola",
+      "Argentina",
+      "Moçambique"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual é a forma feminina padrão correspondente ao substantivo 'cavalo'?",
+    "options": [
+      "Cavala",
+      "Éguede",
+      "Burra",
+      "Égua"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual é o termo gramatical dado a palavras que possuem sons e grafias idênticos ou parecidos, mas significados diferentes?",
+    "options": [
+      "Homônimos",
+      "Sinônimos",
+      "Antônimos",
+      "Parônimos"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Na língua inglesa, qual dia da semana corresponde ao domingo em português?",
+    "options": [
+      "Monday",
+      "Sunday",
+      "Saturday",
+      "Friday"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual é a primeira pessoa do singular do pretérito perfeito do indicativo do verbo 'cantar'?",
+    "options": [
+      "Cantava",
+      "Cantarei",
+      "Cantei",
+      "Cantara"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual letra do alfabeto da língua portuguesa nunca inicia palavras nativas originais em nosso léxico?",
+    "options": [
+      "K",
+      "W",
+      "Y",
+      "Ç"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual é a tradução correta para o português da saudação francesa 'Bonjour'?",
+    "options": [
+      "Bom dia",
+      "Boa noite",
+      "Adeus",
+      "Por favor"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Como se chama a figura de linguagem que consiste em uma comparação implícita, sem termo comparativo explícito (ex.: 'você é uma flor')?",
+    "options": [
+      "Metonímia",
+      "Metáfora",
+      "Pleonasmo",
+      "Hipérbole"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual é o coletivo padrão de lobos na língua portuguesa?",
+    "options": [
+      "Enxame",
+      "Cardume",
+      "Alcateia",
+      "Manada"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Em qual das seguintes alternativas a palavra apresenta dígrafo consonantal na língua portuguesa?",
+    "options": [
+      "Prato",
+      "Braço",
+      "Clube",
+      "Chave"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual é o idioma oficial falado na Rússia e em diversos países da ex-União Soviética, grafado em alfabeto cirílico?",
+    "options": [
+      "Russo",
+      "Ucraniano",
+      "Búlgaro",
+      "Sérvio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual das alternativas traz um exemplo de palavra oxítona acentuada na língua portuguesa?",
+    "options": [
+      "Árvore",
+      "Café",
+      "Mesa",
+      "Lápis"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual é o plural correto do substantivo composto 'guarda-chuva'?",
+    "options": [
+      "Guardas-chuva",
+      "Guardas-chuvas",
+      "Guarda-chuvas",
+      "Guarda-chuva"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 1,
+    "question": "Qual destes países do continente africano possui o português como sua língua oficial?",
+    "options": [
+      "Quênia",
+      "Nigéria",
+      "Gana",
+      "Angola"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Como se chama a palavra que tem a sua sílaba tônica exatamente na antepenúltima sílaba (todas são acentuadas na norma culta)?",
+    "options": [
+      "Proparoxítona",
+      "Paroxítona",
+      "Oxítona",
+      "Monossílaba"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual é a língua de sinais oficial legalmente reconhecida no Brasil para a comunidade surda?",
+    "options": [
+      "ASL",
+      "Libras",
+      "LGP",
+      "Gestuno"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual figura de linguagem expressa um exagero intencional para enfatizar uma ideia (ex.: 'já chorei rios de lágrimas')?",
+    "options": [
+      "Eufemismo",
+      "Personificação",
+      "Hipérbole",
+      "Ironia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual é o pronome oblíquo reflexivo da terceira pessoa do singular e do plural em português?",
+    "options": [
+      "Me",
+      "Te",
+      "Nos",
+      "Se"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual é a classificação sintática do termo grifado na oração 'O vento derrubou A ÁRVORE'?",
+    "options": [
+      "Objeto direto",
+      "Sujeito",
+      "Objeto indireto",
+      "Agente da passiva"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual alfabeto histórico de 24 letras, criado na Grécia Antiga, deu origem ao alfabeto latino e ao alfabeto cirílico?",
+    "options": [
+      "Alfabeto Fenício",
+      "Alfabeto Grego",
+      "Alfabeto Aramaico",
+      "Alfabeto Rúnico"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Como se chama a figura de linguagem que consiste em suavizar uma expressão desagradável ou chocante (ex.: 'ele descansou em paz')?",
+    "options": [
+      "Antítese",
+      "Hipérbole",
+      "Eufemismo",
+      "Paradoxo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual é o idioma oficial de Israel, renascido como língua falada moderna no final do século XIX por Eliezer Ben-Yehuda?",
+    "options": [
+      "Árabe",
+      "Iídiche",
+      "Aramaico",
+      "Hebraico"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual termo gramatical designa o encontro de duas vogais em sílabas vizinhas que se separam na divisão silábica (como em 'sa-ú-de')?",
+    "options": [
+      "Hiato",
+      "Ditongo crescente",
+      "Ditongo decrescente",
+      "Tritongo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Em qual país europeu o mirandês é reconhecido oficialmente por lei como língua regional minoritária (em Miranda do Douro)?",
+    "options": [
+      "Espanha",
+      "Portugal",
+      "França",
+      "Itália"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Na oração 'Ele gosta DE CHOCOLATE', qual é a função sintática exercida pelo termo preposicionado 'de chocolate'?",
+    "options": [
+      "Objeto direto",
+      "Predicativo do objeto",
+      "Objeto indireto",
+      "Complemento nominal"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual é o idioma asiático que utiliza um sistema de escrita de caracteres logográficos e possui o maior número de falantes nativos do mundo?",
+    "options": [
+      "Hindi",
+      "Árabe",
+      "Bengali",
+      "Mandarim"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual é a forma correta do particípio irregular do verbo 'imprimir' na frase 'O documento já foi ...'?",
+    "options": [
+      "Impresso",
+      "Imprimido",
+      "Impressado",
+      "Imprimente"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual ramo da linguística estuda a estrutura interna das palavras, os morfemas e seus processos de formação e flexão?",
+    "options": [
+      "Sintaxe",
+      "Morfologia",
+      "Fonologia",
+      "Pragmática"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual palavra em português expressa a sensação nostálgica de sentir falta profunda de algo ou alguém, frequentemente citada como intraduzível com exatidão?",
+    "options": [
+      "Cafuné",
+      "Malandragem",
+      "Saudade",
+      "Dengo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual país insular do Sudeste Asiático tem o tétum e o português como suas línguas oficiais?",
+    "options": [
+      "Macau",
+      "Filipinas",
+      "Indonésia",
+      "Timor-Leste"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual é o plural formal e culto do substantivo 'álcool' na língua portuguesa?",
+    "options": [
+      "Álcoois (ou álcoles)",
+      "Álcois",
+      "Alcooles",
+      "Álcoos"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual termo gramatical designa a colocação pronominal em que o pronome oblíquo átono vem antes do verbo (ex.: 'Ele me viu')?",
+    "options": [
+      "Ênclise",
+      "Próclise",
+      "Mesóclise",
+      "Síncope"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Em qual das seguintes alternativas todas as palavras são paroxítonas na norma-padrão da língua portuguesa?",
+    "options": [
+      "Café, cipó, maracujá",
+      "Pássaro, lâmpada, árvore",
+      "Janela, caderno, cadeira",
+      "Ananás, urubu, caju"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual é a família linguística à qual pertencem o português, o espanhol, o francês, o italiano e o romeno?",
+    "options": [
+      "Línguas germânicas",
+      "Línguas eslavas",
+      "Línguas celtas",
+      "Línguas românicas (neolatinas)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual é o nome da representação de sons por meio de palavras escritas, como 'tique-taque', 'miau' ou 'boom'?",
+    "options": [
+      "Onomatopeia",
+      "Aliteração",
+      "Assonância",
+      "Sinestesia"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Como se chama a oração subordinada que expressa a causa de um fato ocorrido na oração principal (introduzida por 'porque', 'já que')?",
+    "options": [
+      "Consecutiva",
+      "Causal",
+      "Concessiva",
+      "Condicional"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual é a tradução em português para a clássica expressão latina 'Carpe Diem' atribuída ao poeta Horácio?",
+    "options": [
+      "Lembra-te da morte",
+      "Conhece a ti mesmo",
+      "Aproveite o dia (ou colha o dia)",
+      "A sorte está lançada"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 2,
+    "question": "Qual é o feminino padrão do substantivo 'monge' na língua portuguesa?",
+    "options": [
+      "Monga",
+      "Madre",
+      "Abadessa",
+      "Monja"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual processo de formação de palavras ocorre na formação do vocábulo 'planalto' (plano + alto), onde há perda de fonema?",
+    "options": [
+      "Composição por aglutinação",
+      "Composição por justaposição",
+      "Derivação parassintética",
+      "Derivação imprópria"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual figura de linguagem consiste na aproximação de conceitos opostos em uma mesma frase (ex.: 'tristeza e alegria andam juntas')?",
+    "options": [
+      "Paradoxo",
+      "Antítese",
+      "Oxímoro",
+      "Catacrese"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Na sintaxe da língua portuguesa, qual é o tipo de sujeito presente na oração 'Precisa-se de funcionários qualificados'?",
+    "options": [
+      "Sujeito oculto",
+      "Sujeito composto",
+      "Sujeito indeterminado",
+      "Oração sem sujeito"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual é o alfabeto fonético coreano criado no século XV pelo Rei Sejong, o Grande, composto por 24 letras altamente científicas?",
+    "options": [
+      "Kanji",
+      "Hiragana",
+      "Katakana",
+      "Hangul"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual fenômeno de fonética histórica em português consiste na queda de um fonema no interior de uma palavra (ex.: 'legale' -> 'leal')?",
+    "options": [
+      "Síncope",
+      "Apócope",
+      "Prótese",
+      "Epêntese"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Como se chama a figura de linguagem que atribui sensações de órgãos dos sentidos diferentes a uma mesma expressão (ex.: 'voz doce', 'cheiro áspero')?",
+    "options": [
+      "Aliteração",
+      "Sinestesia",
+      "Zeugma",
+      "Metonímia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual é o tempo e modo do verbo sublinhado na oração 'Se você ESTUDASSE com afinco, passaria no concurso'?",
+    "options": [
+      "Futuro do subjuntivo",
+      "Pretérito perfeito do subjuntivo",
+      "Pretérito imperfeito do subjuntivo",
+      "Pretérito mais-que-perfeito"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual língua artificial internacional auxiliar foi criada pelo oftalmologista polonês L. L. Zamenhof em 1887?",
+    "options": [
+      "Volapük",
+      "Ido",
+      "Interlingua",
+      "Esperanto"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual é a função da linguagem centrada no próprio canal de comunicação, com o objetivo de testá-lo ou mantê-lo aberto (ex.: 'Alô? Está me ouvindo?')?",
+    "options": [
+      "Função fática",
+      "Função conativa",
+      "Função metalinguística",
+      "Função poética"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual vício de linguagem ocorre quando há repetição desnecessária e redundante de uma mesma ideia (ex.: 'subir para cima', 'entrar para dentro')?",
+    "options": [
+      "Solecismo",
+      "Pleonasmo vicioso (tautologia)",
+      "Ambiguidade",
+      "Cacofonia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual caso pronominal latino sobreviveu na língua romena mas foi perdido na maioria das línguas românicas ocidentais modernas?",
+    "options": [
+      "Ablativo",
+      "Locativo",
+      "Vocativo / Genitivo-Dativo",
+      "Instrumental"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual é o termo gramatical que designa a concordância que se faz com a ideia e não com a forma gramatical da palavra (ex.: 'A gente fomos')?",
+    "options": [
+      "Hipérbato",
+      "Polissíndeto",
+      "Anacoluto",
+      "Silepse"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual elemento mórfico conecta dois radicais para facilitar a pronúncia sem acrescentar significado semântico (como em 'cafeicultura' ou 'gasômetro')?",
+    "options": [
+      "Vogal ou consoante de ligação",
+      "Desinência de gênero",
+      "Afixo derivacional",
+      "Tema verbal"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual idioma antigo da Mesopotâmia utilizava escrita cuneiforme em tabuletas de argila e é considerada uma língua isolada não aparentada com nenhuma outra?",
+    "options": [
+      "Acádio",
+      "Sumério",
+      "Hitita",
+      "Elamita"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Como se denomina a omissão deliberada de um termo já expresso anteriormente na oração para evitar repetição (ex.: 'Eu li Machado; ele, Alencar')?",
+    "options": [
+      "Elipse",
+      "Pleonasmo",
+      "Zeugma",
+      "Assíndeto"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual é o valor semântico da conjunção sublinhada na oração 'EMBORA estivesse chovendo muito, fomos à praia caminhando'?",
+    "options": [
+      "Condição",
+      "Consequência",
+      "Causa",
+      "Concessão"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual é a classificação do verbo 'parecer' na frase 'A tarde parecia tranquila e acolhedora'?",
+    "options": [
+      "Verbo de ligação",
+      "Verbo transitivo direto",
+      "Verbo intransitivo",
+      "Verbo transitivo indireto"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual é o nome do sinal diacrítico em forma de gancho sob a letra 'c' (ç) usado para indicar o som sibilante surdo [s] antes de a, o, u?",
+    "options": [
+      "Til",
+      "Cedilha",
+      "Tírmua",
+      "Trema"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Em qual país da América do Sul a língua indígena quéchua é falada por milhões de pessoas e tem status de língua cooficial ao lado do espanhol?",
+    "options": [
+      "Uruguai",
+      "Venezuela",
+      "Peru",
+      "Chile"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual figura de sintaxe consiste na inversão brusca da ordem natural e direta dos termos da oração (como em 'Ouviram do Ipiranga as margens plácidas...')?",
+    "options": [
+      "Anacoluto",
+      "Silepse",
+      "Elipse",
+      "Hipérbato"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual ramo da linguística estuda o significado das palavras, expressões e sentenças, analisando suas relações de sentido e condições de verdade?",
+    "options": [
+      "Semântica",
+      "Fonética",
+      "Morfossintaxe",
+      "Grafologia"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual das seguintes palavras da língua portuguesa perdeu o acento gráfico com a entrada em vigor do Acordo Ortográfico de 1990?",
+    "options": [
+      "Fácil",
+      "Ideia",
+      "Saúde",
+      "Tórax"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual é a voz verbal presente na oração 'Os trabalhos foram entregues pontualmente pelos estudantes'?",
+    "options": [
+      "Voz ativa",
+      "Voz reflexiva",
+      "Voz passiva analítica",
+      "Voz passiva sintética"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 3,
+    "question": "Qual língua semítica com mais de 300 milhões de falantes é escrita da direita para a esquerda (RTL) no alfabeto abjad?",
+    "options": [
+      "Turco",
+      "Persa (Farsi)",
+      "Urdu",
+      "Árabe"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual figura de linguagem une em um único enunciado termos que se excluem mutuamente, gerando uma aparente contradição insolúvel (ex.: 'amor é um fogo que arde sem se ver')?",
+    "options": [
+      "Oxímoro (ou paradoxo)",
+      "Antítese",
+      "Hipérbato",
+      "Anáfora"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual língua isolada da Europa, falada no norte da Espanha e sudoeste da França, não possui qualquer parentesco demonstrado com a família indo-europeia?",
+    "options": [
+      "Galego",
+      "Basco (Euskera)",
+      "Catalão",
+      "Bretão"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual fenômeno de fonética histórica em português consiste na adição de um fonema no início de uma palavra (ex.: do latim 'stare' para o português arcaico 'estare')?",
+    "options": [
+      "Apócope",
+      "Síncope",
+      "Prótese",
+      "Paragoge"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Na gramática normativa da língua portuguesa, qual é o particípio duplo correto do verbo 'extinguir' quando usado com os verbos auxiliares ter/haver e ser/estar?",
+    "options": [
+      "Extinguido apenas",
+      "Extinto apenas",
+      "Extinguto e extinto",
+      "Extinguido (ter/haver) e extinto (ser/estar)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual linguista suíço é considerado o fundador da linguística moderna estruturalista com seu póstumo 'Curso de Linguística Geral' (1916)?",
+    "options": [
+      "Ferdinand de Saussure",
+      "Noam Chomsky",
+      "Roman Jakobson",
+      "Émile Benveniste"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Em línguas semíticas e afro-asiáticas, como o árabe e o hebraico, as palavras são formadas predominantemente a partir de raízes compostas por quantas consoantes?",
+    "options": [
+      "Duas consoantes",
+      "Três consoantes (raiz triconsonantal)",
+      "Quatro consoantes",
+      "Cinco consoantes"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual figura de construção consiste na repetição da mesma palavra ou expressão no início de versos ou frases sucessivas?",
+    "options": [
+      "Epístrofe",
+      "Aliteração",
+      "Anáfora",
+      "Pleonasmo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual é a única língua celta sobrevivente falada na Grã-Bretanha que conta com mais de meio milhão de falantes nativos e status oficial no País de Gales?",
+    "options": [
+      "Gaélico Irlandês",
+      "Gaélico Escocês",
+      "Manx",
+      "Galês (Cymraeg)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual conceito linguístico cunhado por Noam Chomsky refere-se à capacidade biológica inata do ser humano de gerar infinitas frases a partir de regras gramaticais finitas?",
+    "options": [
+      "Gramática Gerativa",
+      "Estruturalismo",
+      "Behaviorismo Verbal",
+      "Relatividade Linguística"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual documento histórico de 1214 d.C. é considerado o mais antigo texto oficial datado escrito em língua portuguesa (ou galaico-portuguesa)?",
+    "options": [
+      "Auto das Partilhas",
+      "Testamento de D. Afonso II",
+      "Notícia de Torto",
+      "Cancioneiro da Ajuda"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual fenômeno sintático ocorre quando uma estrutura oracional é interrompida, deixando um termo sem conexão sintática com o resto da frase (ex.: 'Eu, parece que tudo dá errado')?",
+    "options": [
+      "Zeugma",
+      "Silepse",
+      "Anacoluto",
+      "Hipérbato"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual hipótese antropológica e sociolinguística (também conhecida como princípio da relatividade linguística) postula que a estrutura de uma língua molda a cognição e a visão de mundo de seus falantes?",
+    "options": [
+      "Hipótese de Krashen",
+      "Hipótese de Skinner",
+      "Hipótese Inatista",
+      "Hipótese de Sapir-Whorf"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual tipo de escrita antiga, como a do fenício e do hebraico tradicional, representa graficamente apenas os fonemas consonantais, omitindo as vogais?",
+    "options": [
+      "Abjad",
+      "Abugida",
+      "Silabário",
+      "Pictograma"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual é o superlativo absoluto sintético erudito do adjetivo 'humilde' na norma-padrão da língua portuguesa?",
+    "options": [
+      "Humildíssimo",
+      "Humílimo",
+      "Mais humilde",
+      "Super-humilde"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual ramo da linguística estuda como o contexto extralinguístico, a intenção do falante e o conhecimento partilhado influenciam a interpretação dos enunciados?",
+    "options": [
+      "Semântica",
+      "Sintaxe",
+      "Pragmática",
+      "Morfologia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual língua românica preservou características extremamente arcaicas do latim clássico, falada na ilha do Mediterrâneo subordinada à Itália?",
+    "options": [
+      "Siciliano",
+      "Liguriano",
+      "Friulano",
+      "Sardo"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual mudança fonética sistemática descrita no século XIX postulou as correspondências regulares de consoantes plosivas do proto-indo-europeu para as línguas germânicas?",
+    "options": [
+      "Lei de Grimm",
+      "Lei de Verner",
+      "Grande Mudança Vocálica",
+      "Lei de Grassman"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual é o tempo composto do modo subjuntivo formado pelo imperfeito do subjuntivo do auxiliar mais o particípio (ex.: 'se eu tivesse cantado')?",
+    "options": [
+      "Pretérito perfeito composto",
+      "Pretérito mais-que-perfeito composto do subjuntivo",
+      "Futuro composto do subjuntivo",
+      "Condicional perfeito"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual termo filológico designa uma língua extinta ou substrato linguístico da qual derivam historicamente línguas aparentadas, como o ancestral comum hipotético das línguas indo-europeias?",
+    "options": [
+      "Pidgin",
+      "Crioulo",
+      "Proto-língua",
+      "Koiné"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Como se chama a figura de linguagem que consiste na repetição proposital da mesma consoante ou sons consonantais semelhantes em uma sucessão de palavras?",
+    "options": [
+      "Assonância",
+      "Onomatopeia",
+      "Paranomásia",
+      "Aliteração"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual sistema de escrita utilizado no sânscrito, no hindi e no marathi escreve caracteres suspensos abaixo de uma linha horizontal superior contínua?",
+    "options": [
+      "Devanágari",
+      "Gurmukhi",
+      "Bengali",
+      "Tibetano"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual é a forma arcaica ou literária correta da mesóclise do verbo 'amar' no futuro do pretérito com o pronome 'te' na segunda pessoa?",
+    "options": [
+      "Te amaria",
+      "Amar-te-ia",
+      "Amar-te-ei",
+      "Amava-te"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual processo semântico ocorre quando o significado de uma palavra se altera gradualmente de um sentido positivo ou neutro para um sentido pejorativo e negativo ao longo dos séculos?",
+    "options": [
+      "Ameliação",
+      "Generalização",
+      "Pejoração",
+      "Metaforização"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 4,
+    "question": "Qual língua artificial e filosófica criada por John Wilkins no século XVII ou o Lojban do século XX visam eliminar todas as ambiguidades lógicas inerentes à linguagem humana natural?",
+    "options": [
+      "Esperanto",
+      "Interlingua",
+      "Volapük",
+      "Língua Lógica (Loglan / Lojban)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual linguista polonês do Círculo Linguístico de Praga desenvolveu a teoria dos traços distintivos e definiu formalmente o conceito moderno de 'fonema' ao lado de Trubetzkoy?",
+    "options": [
+      "Roman Jakobson",
+      "Jan Baudouin de Courtenay",
+      "Nikolai Trubetzkoy",
+      "Louis Hjelmslev"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Na gramática diacrônica românica, qual é o termo latino para o caso morfológico que assumiu a função geral de quase todas as flexões nominais no latim vulgar originando a maioria dos substantivos em português?",
+    "options": [
+      "Nominativo",
+      "Acusativo",
+      "Ablativo",
+      "Dativo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual fenômeno linguístico fonológico germânico ocorrido entre os séculos XIV e XVIII na Inglaterra alterou radicalmente a pronúncia de todas as vogais longas do inglês médio?",
+    "options": [
+      "Umlaut Germânico",
+      "Rotacismo",
+      "A Grande Mudança Vocálica (Great Vowel Shift)",
+      "Apofonia Indo-Europeia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Em tipologia linguística, qual é a ordem sintática básica de constituintes mais rara do mundo, encontrada em pouquíssimas línguas amazônicas como o Hixkaryana falado no Brasil?",
+    "options": [
+      "SOV (Sujeito-Objeto-Verbo)",
+      "VSO (Verbo-Sujeito-Objeto)",
+      "VOS (Verbo-Objeto-Sujeito)",
+      "OVS (Objeto-Verbo-Sujeito)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual linguista dinamarquês e teórico da semiótica fundou a Glossemática, estabelecendo a distinção estrita entre plano da expressão e plano do conteúdo (substância e forma)?",
+    "options": [
+      "Louis Hjelmslev",
+      "Otto Jespersen",
+      "Rasmus Rask",
+      "Vilhelm Thomsen"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual documento histórico de 1175 d.C. descoberto na Torre do Tombo em Lisboa é considerado um dos registros mais remotos de proto-romance português arcaico vulgar?",
+    "options": [
+      "Carta de Doação de D. Afonso Henriques",
+      "A Notícia de Fiadores",
+      "Foral de Coimbra",
+      "Tratado de Zamora"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Em linguística histórica indo-europeia, qual lei fonética explica as aparentes exceções à Lei de Grimm ao demonstrar a influência da posição do acento tônico védico nas consoantes fricativas sonoras germânicas?",
+    "options": [
+      "Lei de Grassmann",
+      "Lei de Brugmann",
+      "Lei de Verner",
+      "Lei de Sievers"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual sistema de escrita silábico da Idade do Bronze decifrado por Michael Ventris e John Chadwick em 1952 revelou a forma escrita mais antiga conhecida da língua grega micênica?",
+    "options": [
+      "Linear A",
+      "Hieróglifos de Creta",
+      "Disco de Festo",
+      "Linear B"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual conceito pragmático formulado pelo filósofo britânico Paul Grice estipula que a interlocução humana orienta-se pelo Princípio de Cooperação desdobrado em quatro máximas conversacionais (Quantidade, Qualidade, Relação e Modo)?",
+    "options": [
+      "Máximas Conversacionais Griceanas",
+      "Atos Ilocucionários de Austin",
+      "Teoria da Relevância",
+      "Polidez Pragmática de Brown e Levinson"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual fenômeno morfológico clássico das línguas indo-europeias (Ablaut) consiste na alternância sistemática de timbres vocálicos na raiz da palavra para marcar tempo ou categoria gramatical (como em cantar/cantei ou sing/sang/sung)?",
+    "options": [
+      "Metátese",
+      "Apofonia vocálica (Ablaut)",
+      "Assibilação",
+      "Palatalização"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual texto trilíngue do século II a.C., descoberto em 1799 com inscrições em hieróglifos egípcios, demótico e grego antigo, permitiu a Jean-François Champollion decifrar os hieróglifos?",
+    "options": [
+      "Estela de Merneptah",
+      "Papiro de Turim",
+      "Pedra de Roseta",
+      "Código de Hamurabi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Em morfossintaxe, qual termo designa uma oração onde o verbo concorda em pessoa e número não com o sujeito gramatical, mas com a ideia implícita em uma construção perifrástica de anacoluto ou silepse?",
+    "options": [
+      "Zeugma sintático",
+      "Braquilogia",
+      "Assíndeto coordenativo",
+      "Silepse de pessoa ou número"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual filósofo da linguagem britânico formulou a influente Teoria dos Atos de Fala em sua obra seminal 'How to Do Things with Words' (1962), distinguindo atos locucionários, ilocucionários e perlocucionários?",
+    "options": [
+      "J. L. Austin",
+      "John Searle",
+      "Gottlob Frege",
+      "Bertrand Russell"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Em fonologia, qual fenômeno histórico de assimilação provocou o surgimento das vogais nasais do português a partir de vogais seguidas de consoantes nasais latinas (m, n) em posição intervocálica ou travada?",
+    "options": [
+      "Lenição",
+      "Nasalização por assimilação regressiva",
+      "Rotacismo",
+      "Monotongação"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual língua franca extinta de base lexical românica foi utilizada amplamente por marinheiros, comerciantes e diplomatas em toda a bacia do Mar Mediterrâneo entre os séculos XI e XIX?",
+    "options": [
+      "Românica Vulgar",
+      "Occitano Marítimo",
+      "Sabir (Lingua Franca Mediterrânica)",
+      "Ladino Judeu"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Na gramática do português padrão histórico, qual é a forma correta da terceira pessoa do plural do pretérito mais-que-perfeito simples do indicativo do verbo 'pôr'?",
+    "options": [
+      "Punham",
+      "Puseram-se",
+      "Ponde",
+      "Puseram (ou poseran arcaico)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual linguista e filólogo alemão propôs em 1863 a célebre Teoria da Árvore Genealógica (Stammbaumtheorie) para explicar a ramificação e descendência das famílias linguísticas a partir de uma proto-língua comum?",
+    "options": [
+      "August Schleicher",
+      "Johannes Schmidt",
+      "Franz Bopp",
+      "Jacob Grimm"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual idioma do Cáucaso do Sul, célebre por sua riquíssima morfologia aglutinante com alinhamento ergativo e pelo sistema de escrita exclusivo Mkhedruli, possui tradição literária desde o século V?",
+    "options": [
+      "Armênio",
+      "Georgiano (Kartveliano)",
+      "Checheno",
+      "Ávaro"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Em linguística histórica, qual processo fonético consiste na transposição ou inversão de lugar de sons ou sílabas contíguas no interior de uma palavra (ex.: do latim 'semper' para 'sempre', ou 'parabola' para 'palavra')?",
+    "options": [
+      "Haplologia",
+      "Epêntese",
+      "Metátese",
+      "Crase"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual filósofo austríaco formulou as revolucionárias teorias dos 'jogos de linguagem' e do 'significado como uso' em suas póstumas 'Investigações Filosóficas' (1953)?",
+    "options": [
+      "Rudolf Carnap",
+      "Karl Popper",
+      "Moritz Schlick",
+      "Ludwig Wittgenstein"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual língua semítica antiga da costa leste do Mediterrâneo foi o veículo das inscrições de Cartago e a originária do primeiro alfabeto fonético consonantal do mundo ocidental?",
+    "options": [
+      "Fenício (Púnico)",
+      "Ugarítico",
+      "Moabita",
+      "Aramaico Imperial"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual é o termo específico na métrica poética clássica para a fusão de duas vogais em uma única sílaba métrica no interior do mesmo verso poético (elidindo o hiato)?",
+    "options": [
+      "Diérese",
+      "Sinérese (ou Elisão / Sinalefa)",
+      "Cavalgamento",
+      "Cesura"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Qual língua indo-europeia antiga da Anatólia (atual Turquia), grafada em tabuletas cuneiformes e decifrada por Bedřich Hrozný em 1915, preservou as consoantes laringais postuladas por Saussure?",
+    "options": [
+      "Luvita",
+      "Lídio",
+      "Hitita (Nesita)",
+      "Frígio"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Língua Portuguesa & Idiomas",
+    "difficulty": 5,
+    "question": "Em sintaxe formal gerativa, qual relação estrutural básica entre nós de uma árvore sintática postula que um nó domina seus nós irmãos e todos os descendentes destes, fundamental para a teoria da regência e ligação (Binding Theory)?",
+    "options": [
+      "Dominância imediata",
+      "Precedência linear",
+      "Constituência estrita",
+      "C-comando (c-command)"
+    ],
+    "correctIndex": 3
+  }
+]

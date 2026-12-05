@@ -1,0 +1,16 @@
+{
+  "name": "quiz-show-do-caos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Party Game Multiplayer: Show do Milhão x Game Show Japonês x Munchkin",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n SERVER,CLIENT -c yellow,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "test": "node -e \"const { spawnSync } = require('child_process'); process.exit(spawnSync(process.execPath, ['--test', 'server/tests/game.test.js', 'server/tests/characters.test.js', 'server/tests/room-recovery.test.js', 'server/tests/cards63.test.js', 'server/tests/i18n.test.js', 'server/tests/telemetry.test.js', 'server/tests/rematch.test.js', 'server/tests/pace.test.js', 'server/tests/ladder.test.js', 'server/tests/focusfire.test.js', 'server/tests/assets.test.js', 'server/tests/a11y-css.test.js', 'server/tests/wave2-backend.test.js', 'server/tests/wave2-visual.test.js', 'server/tests/audio-v2.test.js', 'server/tests/card-handlers-property.test.js', 'server/tests/determinism.test.js', 'server/tests/bots.test.js', 'server/tests/leagues.test.js', 'server/tests/debug-and-onboarding.test.js', 'server/tests/docs-sync.test.js'], { stdio: 'inherit', env: { ...process.env, TELEMETRY: 'off', LEAGUES_STORAGE: 'memory' } }).status ?? 1)\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

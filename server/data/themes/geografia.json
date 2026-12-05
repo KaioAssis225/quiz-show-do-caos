@@ -1,0 +1,1406 @@
+[
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é o maior país do mundo em extensão territorial?",
+    "options": [
+      "Rússia",
+      "Canadá",
+      "China",
+      "Estados Unidos"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é a capital da França?",
+    "options": [
+      "Roma",
+      "Berlim",
+      "Madri",
+      "Paris"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é o menor país do mundo em área territorial?",
+    "options": [
+      "Mônaco",
+      "San Marino",
+      "Vaticano",
+      "Malta"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Em qual continente fica o Brasil?",
+    "options": [
+      "América Central",
+      "América do Sul",
+      "América do Norte",
+      "África"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é o maior oceano da Terra?",
+    "options": [
+      "Oceano Pacífico",
+      "Oceano Atlântico",
+      "Oceano Índico",
+      "Oceano Ártico"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é a capital da Argentina?",
+    "options": [
+      "Montevidéu",
+      "Santiago",
+      "Lima",
+      "Buenos Aires"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é o rio mais extenso do mundo em volume e comprimento?",
+    "options": [
+      "Rio Nilo",
+      "Rio Mississippi",
+      "Rio Amazonas",
+      "Rio Yangtzé"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é a capital do Japão?",
+    "options": [
+      "Seul",
+      "Tóquio",
+      "Pequim",
+      "Bangcoc"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "O Monte Everest, montanha mais alta do mundo, fica em qual cordilheira?",
+    "options": [
+      "Himalaia",
+      "Andes",
+      "Alpes",
+      "Rochosas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual país tem o formato geográfico semelhante a uma bota no mapa?",
+    "options": [
+      "Grécia",
+      "Portugal",
+      "Espanha",
+      "Itália"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é a capital dos Estados Unidos?",
+    "options": [
+      "Nova York",
+      "Los Angeles",
+      "Washington, D.C.",
+      "Chicago"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Em qual continente se localiza o Egito?",
+    "options": [
+      "Ásia",
+      "África",
+      "Europa",
+      "Oceania"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é o maior continente do planeta em área e população?",
+    "options": [
+      "Ásia",
+      "América",
+      "África",
+      "Europa"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é a capital do Reino Unido?",
+    "options": [
+      "Edimburgo",
+      "Dublin",
+      "Manchester",
+      "Londres"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual país sul-americano não faz fronteira com o Brasil junto com o Chile?",
+    "options": [
+      "Peru",
+      "Bolívia",
+      "Equador",
+      "Paraguai"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é a capital da Itália?",
+    "options": [
+      "Milão",
+      "Roma",
+      "Florença",
+      "Nápoles"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual linha imaginária divide a Terra em hemisfério Norte e hemisfério Sul?",
+    "options": [
+      "Linha do Equador",
+      "Trópico de Câncer",
+      "Meridiano de Greenwich",
+      "Trópico de Capricórnio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é a capital de Portugal?",
+    "options": [
+      "Porto",
+      "Coimbra",
+      "Faro",
+      "Lisboa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual deserto é considerado o maior deserto quente do planeta?",
+    "options": [
+      "Deserto de Gobi",
+      "Deserto da Arábia",
+      "Deserto do Saara",
+      "Deserto de Kalahari"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é o país mais populoso da América do Sul?",
+    "options": [
+      "Colômbia",
+      "Brasil",
+      "Argentina",
+      "Peru"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é a capital da Alemanha?",
+    "options": [
+      "Berlim",
+      "Munique",
+      "Frankfurt",
+      "Hamburgo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é a capital do estado brasileiro de São Paulo?",
+    "options": [
+      "Campinas",
+      "Santos",
+      "Ribeirão Preto",
+      "São Paulo"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Em qual oceano fica a ilha de Madagascar?",
+    "options": [
+      "Oceano Pacífico",
+      "Oceano Atlântico",
+      "Oceano Índico",
+      "Oceano Glacial Antártico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 1,
+    "question": "Qual é a capital da Espanha?",
+    "options": [
+      "Barcelona",
+      "Madri",
+      "Sevilha",
+      "Valência"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual é a capital da Austrália?",
+    "options": [
+      "Camberra",
+      "Sydney",
+      "Melbourne",
+      "Brisbane"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual rio atravessa a cidade de Londres?",
+    "options": [
+      "Sena",
+      "Danúbio",
+      "Reno",
+      "Tâmisa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Em qual continente fica o Deserto do Atacama?",
+    "options": [
+      "África",
+      "Ásia",
+      "América do Sul",
+      "Oceania"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual país tem a bandeira que NÃO é retangular nem quadrada?",
+    "options": [
+      "Suíça",
+      "Nepal",
+      "Butão",
+      "Japão"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual é a capital do Canadá?",
+    "options": [
+      "Ottawa",
+      "Toronto",
+      "Vancouver",
+      "Montreal"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual estreito separa a Espanha do Marrocos, unindo o Oceano Atlântico ao Mar Mediterrâneo?",
+    "options": [
+      "Estreito de Bósforo",
+      "Estreito de Ormuz",
+      "Estreito de Malaca",
+      "Estreito de Gibraltar"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual é a capital da Turquia?",
+    "options": [
+      "Istambul",
+      "Esmirna",
+      "Ancara",
+      "Antália"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual país europeu é famoso pelos seus fiordes e pela aurora boreal?",
+    "options": [
+      "Polônia",
+      "Noruega",
+      "Bélgica",
+      "Áustria"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual é a maior ilha do planeta Terra?",
+    "options": [
+      "Groenlândia",
+      "Madagascar",
+      "Nova Guiné",
+      "Bornéu"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual é a capital do Chile?",
+    "options": [
+      "Valparaíso",
+      "Concepción",
+      "Mendoza",
+      "Santiago"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual destes países faz parte da Escandinávia?",
+    "options": [
+      "Alemanha",
+      "Irlanda",
+      "Suécia",
+      "Holanda"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual rio famoso passa por Paris?",
+    "options": [
+      "Tâmisa",
+      "Sena",
+      "Loire",
+      "Ródano"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual é a capital do México?",
+    "options": [
+      "Cidade do México",
+      "Guadalajara",
+      "Monterrey",
+      "Cancún"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual é o ponto mais alto do continente africano?",
+    "options": [
+      "Monte Quênia",
+      "Montes Atlas",
+      "Monte Stanley",
+      "Monte Kilimanjaro"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual país tem a maior população do mundo atualmente (superando a China em 2023)?",
+    "options": [
+      "Estados Unidos",
+      "Indonésia",
+      "Índia",
+      "Paquistão"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual é a capital da Holanda (Países Baixos) de acordo com a sua constituição?",
+    "options": [
+      "Haia",
+      "Amsterdã",
+      "Roterdã",
+      "Utrecht"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "A grande barreira de corais fica na costa de qual país?",
+    "options": [
+      "Austrália",
+      "Filipinas",
+      "Brasil",
+      "África do Sul"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual é a capital do Egito?",
+    "options": [
+      "Alexandria",
+      "Giza",
+      "Luxor",
+      "Cairo"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Em qual cordilheira se localiza o ponto culminante da América do Sul, o Aconcágua?",
+    "options": [
+      "Cordilheira do Himalaia",
+      "Montes Urais",
+      "Cordilheira dos Andes",
+      "Alpes Suíços"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual país da América Central abriga o famoso canal interoceânico artificial?",
+    "options": [
+      "Costa Rica",
+      "Panamá",
+      "Nicarágua",
+      "Guatemala"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual é a capital da Coreia do Sul?",
+    "options": [
+      "Seul",
+      "Tóquio",
+      "Pequim",
+      "Busan"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual é o maior estado brasileiro em extensão territorial?",
+    "options": [
+      "Pará",
+      "Mato Grosso",
+      "Minas Gerais",
+      "Amazonas"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual destes países tem o português como idioma oficial?",
+    "options": [
+      "Nigéria",
+      "Gana",
+      "Angola",
+      "Senegal"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 2,
+    "question": "Qual é a capital da Grécia?",
+    "options": [
+      "Esparta",
+      "Atenas",
+      "Tessalônica",
+      "Heraclião"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual é a capital do estado brasileiro de Roraima?",
+    "options": [
+      "Boa Vista",
+      "Macapá",
+      "Porto Velho",
+      "Rio Branco"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual país possui o maior número de fusos horários no mundo (incluindo territórios ultramarinos)?",
+    "options": [
+      "Rússia",
+      "Estados Unidos",
+      "China",
+      "França"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual é a capital da Suíça (sede federal de fato)?",
+    "options": [
+      "Zurique",
+      "Genebra",
+      "Berna",
+      "Basileia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual país africano tem três capitais oficiais (Pretória, Cidade do Cabo e Bloemfontein)?",
+    "options": [
+      "Nigéria",
+      "África do Sul",
+      "Quênia",
+      "Etiópia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual é a capital da Nova Zelândia?",
+    "options": [
+      "Wellington",
+      "Auckland",
+      "Christchurch",
+      "Queenstown"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "O Mar Morto está situado entre quais territórios?",
+    "options": [
+      "Egito e Arábia Saudita",
+      "Turquia e Grécia",
+      "Irã e Iraque",
+      "Jordânia, Israel e Cisjordânia"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual é a capital da Colômbia?",
+    "options": [
+      "Medellín",
+      "Cali",
+      "Bogotá",
+      "Cartagena"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Em qual país se localiza a região histórica da Transilvânia?",
+    "options": [
+      "Hungria",
+      "Romênia",
+      "Bulgária",
+      "Eslováquia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual cadeia montanhosa é tradicionalmente considerada o divisor natural entre a Europa e a Ásia?",
+    "options": [
+      "Montes Urais",
+      "Alpes",
+      "Cáucaso",
+      "Cárpatos"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual é a capital da Finlândia?",
+    "options": [
+      "Oslo",
+      "Estocolmo",
+      "Copenhague",
+      "Helsinque"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual país é formado por mais de 17 mil ilhas no sudeste asiático?",
+    "options": [
+      "Filipinas",
+      "Malásia",
+      "Indonésia",
+      "Japão"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual é a capital do Marrocos?",
+    "options": [
+      "Casablanca",
+      "Rabat",
+      "Marrakech",
+      "Tânger"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual é o maior lago em volume e profundidade do mundo, contendo cerca de 20% da água doce superficial não congelada?",
+    "options": [
+      "Lago Baikal",
+      "Lago Superior",
+      "Lago Vitória",
+      "Mar Cáspio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual é a capital da Polônia?",
+    "options": [
+      "Cracóvia",
+      "Gdańsk",
+      "Breslávia",
+      "Varsóvia"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual é o segundo rio mais longo da Europa, nascendo na Alemanha e desaguando no Mar Negro?",
+    "options": [
+      "Rio Reno",
+      "Rio Volga",
+      "Rio Danúbio",
+      "Rio Elba"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual país da América do Sul possui duas capitais constitucionais (Sucre e La Paz)?",
+    "options": [
+      "Paraguai",
+      "Bolívia",
+      "Equador",
+      "Peru"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual é a capital da Islândia, a capital nacional mais setentrional do mundo?",
+    "options": [
+      "Reykjavík",
+      "Akureyri",
+      "Oslo",
+      "Tórshavn"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual país da América Central não possui litoral voltado para o Oceano Atlântico/Mar do Caribe?",
+    "options": [
+      "Honduras",
+      "Guatemala",
+      "Nicarágua",
+      "El Salvador"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual é a capital do Vietnã?",
+    "options": [
+      "Ho Chi Minh",
+      "Da Nang",
+      "Hanói",
+      "Phnom Penh"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual é a depressão terrestre mais profunda do planeta (fora dos oceanos)?",
+    "options": [
+      "Depressão de Qattara",
+      "Margens do Mar Morto",
+      "Vale da Morte",
+      "Lago Eyre"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual é a capital da Suécia?",
+    "options": [
+      "Estocolmo",
+      "Gotemburgo",
+      "Malmö",
+      "Uppsala"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual país do Oriente Médio é governado por um sultanato e faz fronteira com os Emirados Árabes Unidos e o Iêmen?",
+    "options": [
+      "Catar",
+      "Bahrein",
+      "Kuwait",
+      "Omã"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 3,
+    "question": "Qual é a cidade mais populosa do continente africano considerando sua região metropolitana?",
+    "options": [
+      "Joanesburgo",
+      "Lagos",
+      "Cairo",
+      "Kinshasa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual é a capital do Cazaquistão (que já se chamou Nur-Sultan e Akmola)?",
+    "options": [
+      "Almaty",
+      "Astana",
+      "Shymkent",
+      "Tashkent"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual país do mundo é completamente cercado pela África do Sul (um enclave estatal)?",
+    "options": [
+      "Lesoto",
+      "Suazilândia",
+      "Botsuana",
+      "Namíbia"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual é a capital da Mongólia?",
+    "options": [
+      "Astana",
+      "Bishkek",
+      "Dushanbe",
+      "Ulaanbaatar"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual destes países é um dos dois únicos países duplamente encravados do mundo (cercado apenas por países sem litoral)?",
+    "options": [
+      "Bolívia",
+      "Suíça",
+      "Liechtenstein",
+      "Paraguai"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual é a capital do Sri Lanka (capital legislativa e administrativa oficial)?",
+    "options": [
+      "Colombo",
+      "Sri Jayawardenapura Kotte",
+      "Kandy",
+      "Galle"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "O Lago Titicaca, o mais alto lago navegável do mundo, fica na fronteira de quais países?",
+    "options": [
+      "Peru e Bolívia",
+      "Chile e Argentina",
+      "Colômbia e Equador",
+      "Bolívia e Paraguai"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual é a capital de Mianmar desde 2005, substituindo Yangon?",
+    "options": [
+      "Mandalay",
+      "Bagan",
+      "Inle",
+      "Naypyidaw"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual é o ponto mais alto do território brasileiro?",
+    "options": [
+      "Pico das Agulhas Negras",
+      "Pico da Bandeira",
+      "Pico da Neblina",
+      "Monte Roraima"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual país africano tem como capital a cidade de Dodoma?",
+    "options": [
+      "Quênia",
+      "Tanzânia",
+      "Uganda",
+      "Zâmbia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual estreito estratégico liga o Golfo Pérsico ao Golfo de Omã?",
+    "options": [
+      "Estreito de Ormuz",
+      "Estreito de Bósforo",
+      "Estreito de Malaca",
+      "Estreito de Babelmândebe"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual é a capital do Butão, o reino dos Himalaias famoso pelo índice de Felicidade Interna Bruta?",
+    "options": [
+      "Catmandu",
+      "Lhasa",
+      "Paro",
+      "Timbu"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "A Fossa das Marianas, ponto mais profundo dos oceanos, fica localizada em qual oceano?",
+    "options": [
+      "Oceano Atlântico",
+      "Oceano Índico",
+      "Oceano Pacífico",
+      "Oceano Ártico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual é a capital do estado brasileiro do Tocantins?",
+    "options": [
+      "Araguaína",
+      "Palmas",
+      "Gurupi",
+      "Porto Nacional"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual país europeu tem como língua oficial um idioma não indo-europeu aparentado ao finlandês e estoniano?",
+    "options": [
+      "Hungria",
+      "Romênia",
+      "Albânia",
+      "República Tcheca"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual é a capital da Nigéria, que substituiu Lagos na década de 1990?",
+    "options": [
+      "Kano",
+      "Ibadan",
+      "Port Harcourt",
+      "Abuja"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "O arquipélago de Svalbard pertence à soberania de qual país?",
+    "options": [
+      "Dinamarca",
+      "Rússia",
+      "Noruega",
+      "Suécia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual é a capital do Azerbaijão, banhada pelo Mar Cáspio?",
+    "options": [
+      "Tbilisi",
+      "Baku",
+      "Yerevan",
+      "Tabriz"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual é o maior país do mundo sem saída para o mar em área territorial?",
+    "options": [
+      "Cazaquistão",
+      "Mongólia",
+      "Chade",
+      "Níger"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual é a capital da Eslováquia?",
+    "options": [
+      "Liubliana",
+      "Zagreb",
+      "Sarajevo",
+      "Bratislava"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual é o rio mais longo inteiramente dentro do território brasileiro?",
+    "options": [
+      "Rio Tietê",
+      "Rio Paraná",
+      "Rio São Francisco",
+      "Rio Tocantins"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual é a capital de Belize?",
+    "options": [
+      "Belize City",
+      "Belmopan",
+      "San Ignacio",
+      "Orange Walk"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "Qual destes países faz fronteira territorial terrestre com a França na América do Sul?",
+    "options": [
+      "Brasil",
+      "Suriname",
+      "Guiana",
+      "Venezuela"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 4,
+    "question": "A Península de Kamchatka, famosa por seus vulcões ativos, faz parte de qual país?",
+    "options": [
+      "Japão",
+      "Canadá",
+      "China",
+      "Rússia"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é a capital da Micronésia, situada no estado de Pohnpei?",
+    "options": [
+      "Majuro",
+      "Tarawa",
+      "Palikir",
+      "Funafuti"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é o único país do mundo que não possui uma capital oficial definida em lei, embora Yaren funcione como sede governamental?",
+    "options": [
+      "Tuvalu",
+      "Nauru",
+      "Palau",
+      "Kiribati"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é a capital de Essuatíni (antiga Suazilândia) que atua como capital administrativa?",
+    "options": [
+      "Mbabane",
+      "Lobamba",
+      "Manzini",
+      "Big Bend"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "O Ponto Nemo, polo de inacessibilidade oceânica mais distante de qualquer terra firme, fica em qual oceano?",
+    "options": [
+      "Oceano Atlântico Sul",
+      "Oceano Índico Sul",
+      "Oceano Glacial Ártico",
+      "Oceano Pacífico Sul"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é a capital do Uzbequistão, o outro único país duplamente encravado do mundo além de Liechtenstein?",
+    "options": [
+      "Bishkek",
+      "Dushanbe",
+      "Tashkent",
+      "Ashgabat"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é a capital de Vanuatu, arquipélago localizado no Pacífico Sul?",
+    "options": [
+      "Honiara",
+      "Port Vila",
+      "Suva",
+      "Apia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é o nome do exclave de Angola separado pelo território da República Democrática do Congo?",
+    "options": [
+      "Cabinda",
+      "Benguela",
+      "Huambo",
+      "Namibe"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é a capital do Quirguistão?",
+    "options": [
+      "Dushanbe",
+      "Astana",
+      "Tashkent",
+      "Bishkek"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "A Ilha Bouvet, considerada a ilha desabitada mais remota do mundo, é uma dependência territorial de qual país?",
+    "options": [
+      "Reino Unido",
+      "França",
+      "Noruega",
+      "África do Sul"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é a capital de Palau, criada especificamente para substituir Koror em 2006?",
+    "options": [
+      "Melekeok",
+      "Ngerulmud",
+      "Airai",
+      "Peleliu"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Em qual país se localiza a região montanhosa de Nagorno-Karabakh?",
+    "options": [
+      "Azerbaijão",
+      "Armênia",
+      "Geórgia",
+      "Irã"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é a capital de Maurício, nação insular no Oceano Índico?",
+    "options": [
+      "Victoria",
+      "Moroni",
+      "Saint-Denis",
+      "Port Louis"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é o único país africano que tem o espanhol como uma de suas línguas oficiais?",
+    "options": [
+      "Guiné-Bissau",
+      "Cabo Verde",
+      "Guiné Equatorial",
+      "São Tomé e Príncipe"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é a capital do Suriname?",
+    "options": [
+      "Caiena",
+      "Paramaribo",
+      "Georgetown",
+      "Nieuw Nickerie"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é a capital das Ilhas Salomão?",
+    "options": [
+      "Honiara",
+      "Port Moresby",
+      "Suva",
+      "Port Vila"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual mar interior asiático encolheu drasticamente desde a década de 1960 devido ao desvio soviético dos rios Amu Dária e Sir Dária?",
+    "options": [
+      "Mar Cáspio",
+      "Mar Morto",
+      "Mar Negro",
+      "Mar de Aral"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é a capital do Tajiquistão?",
+    "options": [
+      "Ashgabat",
+      "Bishkek",
+      "Dushanbe",
+      "Samarcanda"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual país possui um território dividido em duas partes separadas pela baía de Brunei e pela Malásia?",
+    "options": [
+      "Singapura",
+      "Brunei",
+      "Timor-Leste",
+      "Papua Nova Guiné"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é a capital das Ilhas Comores, no Oceano Índico?",
+    "options": [
+      "Moroni",
+      "Mamoudzou",
+      "Victoria",
+      "Antananarivo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é a montanha mais alta da Europa quando considerada a cadeia do Cáucaso?",
+    "options": [
+      "Monte Branco (Mont Blanc)",
+      "Monte Rosa",
+      "Matterhorn",
+      "Monte Elbrus"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é a capital de São Tomé e Príncipe?",
+    "options": [
+      "Santo António",
+      "Neves",
+      "São Tomé",
+      "Santana"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é a cidade capital mais ao sul (meridional) do mundo?",
+    "options": [
+      "Ushuaia",
+      "Wellington",
+      "Punta Arenas",
+      "Camberra"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Geografia",
+    "difficulty": 5,
+    "question": "Qual é o menor estado soberano do mundo com assento na ONU em termos de população?",
+    "options": [
+      "Tuvalu",
+      "Nauru",
+      "Vaticano",
+      "San Marino"
+    ],
+    "correctIndex": 0
+  }
+]

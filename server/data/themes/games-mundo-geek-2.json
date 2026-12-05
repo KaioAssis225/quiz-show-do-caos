@@ -1,0 +1,1442 @@
+[
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Em qual jogo eletrônico os jogadores empilham blocos para construir e sobrevivem contra creepers?",
+    "options": [
+      "Minecraft",
+      "Terraria",
+      "Roblox",
+      "Fortnite"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual é o nome da empresa japonesa criadora do famoso console PlayStation?",
+    "options": [
+      "Sony",
+      "Nintendo",
+      "Sega",
+      "Microsoft"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual o nome do famoso mascote velocista azul da SEGA?",
+    "options": [
+      "Sonic",
+      "Tails",
+      "Knuckles",
+      "Shadow"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "No universo Marvel, qual super-herói bilionário construiu uma armadura de alta tecnologia para combater o mal?",
+    "options": [
+      "Homem de Ferro",
+      "Batman",
+      "Capitão América",
+      "Gavião Arqueiro"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual é o nome do gorila que arremessava barris no clássico jogo de arcade da Nintendo de 1981?",
+    "options": [
+      "Donkey Kong",
+      "King Kong",
+      "Bowser",
+      "Diddy Kong"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual o nome da espada mágica que Link empunha em vários jogos da franquia Zelda para banir o mal?",
+    "options": [
+      "Master Sword",
+      "Buster Sword",
+      "Excalibur",
+      "Frostmourne"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual herói dos quadrinhos da DC Comics é amplamente conhecido pelo codinome 'O Homem de Aço'?",
+    "options": [
+      "Batman",
+      "Superman",
+      "Flash",
+      "Aquaman"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual é o nome do jovem bruxo protagonista da famosa série literária de J.K. Rowling?",
+    "options": [
+      "Percy Jackson",
+      "Harry Potter",
+      "Frodo Bolseiro",
+      "Luke Skywalker"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "No jogo League of Legends, qual é o nome do mapa clássico onde acontecem as partidas competitivas 5v5?",
+    "options": [
+      "Howling Abyss",
+      "Summoner's Rift",
+      "Twisted Treeline",
+      "Crystal Scar"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual console de videogame da Microsoft foi lançado no mercado norte-americano em 2001 para concorrer com o PS2?",
+    "options": [
+      "Dreamcast",
+      "Xbox",
+      "GameCube",
+      "Atari Jaguar"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual é a nave estelar clássica pilotada por Han Solo e Chewbacca na saga Star Wars?",
+    "options": [
+      "Enterprise",
+      "Millennium Falcon",
+      "X-Wing",
+      "Star Destroyer"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual princesa governa o Reino dos Cogumelos e é frequentemente resgatada nos jogos clássicos?",
+    "options": [
+      "Zelda",
+      "Princesa Peach",
+      "Samus",
+      "Daisy"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual é o tipo elemental inicial do Pokémon Charmander nos primeiros jogos da franquia?",
+    "options": [
+      "Água",
+      "Planta",
+      "Fogo",
+      "Elétrico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual é a verdadeira identidade do Cavaleiro das Trevas, o Batman?",
+    "options": [
+      "Clark Kent",
+      "Peter Parker",
+      "Bruce Wayne",
+      "Barry Allen"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Em qual jogo multiplayer espacial os tripulantes precisam realizar tarefas enquanto tentam desmascarar os impostores?",
+    "options": [
+      "Fall Guys",
+      "Rust",
+      "Among Us",
+      "Phasmophobia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual é a cor do sabre de luz tradicional empunhado pelo Mestre Yoda em Star Wars?",
+    "options": [
+      "Vermelho",
+      "Azul",
+      "Verde",
+      "Roxo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual dinossauro verde é o companheiro leal e montaria de Mario nos jogos da Nintendo?",
+    "options": [
+      "Pikachu",
+      "Spyro",
+      "Yoshi",
+      "Crash"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual simulador de futebol eletrônico da Konami era extremamente popular no Brasil sob o nome 'Winning Eleven'?",
+    "options": [
+      "FIFA",
+      "Top Gear",
+      "PES (Pro Evolution Soccer)",
+      "Sensible Soccer"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual herói dos Vingadores é baseado no deus nórdico do trovão e filho de Odin?",
+    "options": [
+      "Loki",
+      "Hulk",
+      "Gavião Arqueiro",
+      "Thor"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Em qual famoso Battle Royale da Epic Games os jogadores coletam materiais para construir paredes e rampas no combate?",
+    "options": [
+      "PUBG",
+      "Apex Legends",
+      "Warzone",
+      "Fortnite"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Em qual casa de Hogwarts Harry Potter, Hermione Granger e Rony Weasley foram selecionados?",
+    "options": [
+      "Sonserina",
+      "Lufa-Lufa",
+      "Corvinal",
+      "Grifinória"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual titã cósmico usou a Manopla do Infinito para eliminar metade da vida no universo em Vingadores: Guerra Infinita?",
+    "options": [
+      "Ultron",
+      "Loki",
+      "Kang",
+      "Thanos"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual é o nome da produtora e desenvolvedora de jogos famosa pela criação da franquia Grand Theft Auto (GTA)?",
+    "options": [
+      "Ubisoft",
+      "EA Games",
+      "Capcom",
+      "Rockstar Games"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 1,
+    "question": "Qual é a combinação de cores predominante no traje clássico do Homem-Aranha (Peter Parker)?",
+    "options": [
+      "Preto e Amarelo",
+      "Verde e Roxo",
+      "Azul e Branco",
+      "Vermelho e Azul"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Qual é o nome da caçadora de recompensas espacial que protagoniza a clássica franquia Metroid?",
+    "options": [
+      "Samus Aran",
+      "Lara Croft",
+      "Jill Valentine",
+      "Aloy"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Qual relíquia mágica concedida a Harry Potter em seu primeiro ano permite que ele ande por Hogwarts sem ser visto?",
+    "options": [
+      "Capa da Invisibilidade",
+      "Pedra Filosofal",
+      "Varinha das Varinhas",
+      "Vira-Tempo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Na franquia The Witcher, qual é o nome do caçador de monstros albino conhecido como o Lobo Branco?",
+    "options": [
+      "Geralt de Rívia",
+      "Vesemir",
+      "Dandelion",
+      "Eskel"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Qual é a arma de longo alcance pela qual o elfo Legolas é mais conhecido nas batalhas da Terra Média?",
+    "options": [
+      "Arco e flecha",
+      "Besta de repetição",
+      "Lança mágica",
+      "Dardos de vento"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "No jogo Counter-Strike, qual é o fuzil de precisão mais potente, capaz de eliminar um inimigo com um único tiro no tronco?",
+    "options": [
+      "AWP",
+      "AK-47",
+      "M4A4",
+      "SSG 08"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Qual inteligência artificial sarcástica monitora e testa os indivíduos nos laboratórios do jogo Portal?",
+    "options": [
+      "GLaDOS",
+      "SHODAN",
+      "HAL 9000",
+      "Cortana"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "A qual raça guerreira alienígena pertencem Goku, Vegeta e Broly no anime Dragon Ball Z?",
+    "options": [
+      "Namekuseijins",
+      "Saiyajins",
+      "Kryptonianos",
+      "Czarnianos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Qual é o título do primeiro jogo lançado pela FromSoftware que deu nome e origem ao termo do gênero 'Souls'?",
+    "options": [
+      "Demon's Souls",
+      "Dark Souls",
+      "Bloodborne",
+      "Elden Ring"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Qual é o nome da protagonista caçadora criada como uma pária na tribo Nora na franquia Horizon?",
+    "options": [
+      "Ellie",
+      "Aloy",
+      "Senua",
+      "Kassandra"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "No jogo God of War de 2018, qual arma nórdica imbuída de gelo Kratos utiliza desde o início da jornada?",
+    "options": [
+      "Espada do Caos",
+      "Machado Leviatã",
+      "Martelo Mjölnir",
+      "Lança de Draupnir"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "No universo Marvel, qual é o metal fictício raro e absorvedor de vibrações de Wakanda que compõe o escudo do Capitão América?",
+    "options": [
+      "Adamantium",
+      "Vibranium",
+      "Mithril",
+      "Beskar"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Qual lutador indiano de Street Fighter consegue esticar seus braços e pernas além de lançar fogo pela boca?",
+    "options": [
+      "Blanka",
+      "Dhalsim",
+      "Zangief",
+      "E. Honda"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Qual reino africano hipertecnológico é governado pelo herói Pantera Negra nos quadrinhos da Marvel?",
+    "options": [
+      "Genosha",
+      "Latveria",
+      "Wakanda",
+      "Sokovia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Qual criatura verde em Minecraft se aproxima silenciosamente dos jogadores e explode sem aviso?",
+    "options": [
+      "Enderman",
+      "Esqueleto",
+      "Creeper",
+      "Zumbi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "No universo de World of Warcraft, quais são as duas grandes facções opostas em guerra constante?",
+    "options": [
+      "Luz e Trevas",
+      "Império e Rebelião",
+      "Aliança e Horda",
+      "Jedi e Sith"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Qual é a inteligência artificial holográfica que acompanha e auxilia Master Chief na série Halo?",
+    "options": [
+      "Siri",
+      "EDI",
+      "Cortana",
+      "GLaDOS"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Qual besta lendária de caudas foi aprisionada dentro do corpo do ninja Naruto Uzumaki logo no dia do seu nascimento?",
+    "options": [
+      "Shukaku",
+      "Gyuki",
+      "Kurama (Nove Caudas)",
+      "Matatabi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Na série de ficção científica Doctor Who, qual é o planeta natal dos Senhores do Tempo e do próprio Doutor?",
+    "options": [
+      "Skaro",
+      "Tatooine",
+      "Gallifrey",
+      "Cybertron"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Qual velocista dos quadrinhos da Marvel é irmão gêmeo da Feiticeira Escarlate (Wanda Maximoff)?",
+    "options": [
+      "Célere",
+      "Flash",
+      "Estrela Polar",
+      "Mercúrio (Pietro Maximoff)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Qual arma discreta presa ao antebraço é a marca registrada dos assassinos na saga Assassin's Creed?",
+    "options": [
+      "Katana Retrátil",
+      "Adaga Sombria",
+      "Florete de Pulso",
+      "Lâmina Oculta (Hidden Blade)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Qual empresa japonesa lendária foi responsável pelo desenvolvimento dos videogames Mega Drive, Saturn e Dreamcast?",
+    "options": [
+      "Nintendo",
+      "Sony",
+      "Bandai Namco",
+      "SEGA"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Qual é o nome do heróico caminhão e líder dos Autobots na franquia de ficção Transformers?",
+    "options": [
+      "Bumblebee",
+      "Ironhide",
+      "Megatron",
+      "Optimus Prime"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Em qual cidade distópica construída no fundo do oceano se passa a maior parte do primeiro jogo BioShock?",
+    "options": [
+      "Columbia",
+      "Silent Hill",
+      "Raccoon City",
+      "Rapture"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 2,
+    "question": "Em Overwatch, qual heroína britânica saltadora no tempo ficou famosa pela frase 'Cheers, love! The cavalry's here!'?",
+    "options": [
+      "Widowmaker",
+      "Mercy",
+      "Pharah",
+      "Tracer"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Qual é o nome da espada ancestral reforjada dos reis de Gondor empunhada por Aragorn em O Senhor dos Anéis?",
+    "options": [
+      "Andúril",
+      "Glamdring",
+      "Ferroada (Sting)",
+      "Narsil"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Qual é o subtítulo do primeiro jogo histórico da franquia Halo lançado junto com o primeiro Xbox em 2001?",
+    "options": [
+      "Combat Evolved",
+      "Reach",
+      "Guardians",
+      "Infinite"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "No anime e mangá Death Note, qual fruta suculenta do mundo humano é a predileta do deus da morte Ryuk?",
+    "options": [
+      "Maçã",
+      "Pera",
+      "Morango",
+      "Melancia"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Nos ermos pós-apocalípticos da franquia de RPG Fallout, qual item comum é utilizado universalmente como moeda corrente?",
+    "options": [
+      "Tampinhas de garrafa",
+      "Projéteis de revólver",
+      "Pepitas de cobre",
+      "Chips de computador"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Qual lendário compositor japonês é o autor das trilhas orquestrais mais aclamadas dos jogos clássicos de Final Fantasy?",
+    "options": [
+      "Nobuo Uematsu",
+      "Koji Kondo",
+      "Yoko Shimomura",
+      "Akira Yamaoka"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Qual é o nome do líquido radioativo verde e mutagênico responsável por transformar quatro tartarugues nas Tartarugas Ninja?",
+    "options": [
+      "Ooze (Mutagênico)",
+      "Composto V",
+      "Mirakuru",
+      "Gás do Medo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Em The Legend of Zelda: Ocarina of Time, qual instrumento de sopro Link utiliza para controlar o tempo e viajar entre eras?",
+    "options": [
+      "Flauta da Terra",
+      "Ocarina do Tempo",
+      "Harpa Sagrada",
+      "Clarinete Mágico"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "No RPG Cyberpunk 2077, qual astro do rock lendário e guerrilheiro é interpretado pelo ator Keanu Reeves?",
+    "options": [
+      "Adam Smasher",
+      "Johnny Silverhand",
+      "Kerry Eurodyne",
+      "Jackie Welles"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Em Star Trek, qual é a saudação vulcana tradicional acompanhada por um gesto com os dedos médios e anelares separados?",
+    "options": [
+      "Que a Força esteja com você",
+      "Vida longa e próspera",
+      "Pela honra de Grayskull",
+      "Ao infinito e além"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Qual era o codinome de Naked Snake durante as missões na selva soviética em Metal Gear Solid 3 antes de se tornar Big Boss?",
+    "options": [
+      "Solid Snake",
+      "Naked Snake",
+      "Liquid Snake",
+      "Solidus Snake"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Qual criatura aterradora de Silent Hill 2 usa um elmo geométrico pontiagudo e arrasta uma lâmina pesada?",
+    "options": [
+      "Nemesis",
+      "Pyramid Head",
+      "Mr. X",
+      "Clicker"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "No sistema de RPG de mesa Dungeons & Dragons (D&D), qual dado de vinte lados é a ferramenta central de resolução de ações?",
+    "options": [
+      "D12",
+      "D20",
+      "D100",
+      "D8"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Qual premiado escritor britânico é o aclamado criador da cultuada HQ Sandman e do livro Deuses Americanos?",
+    "options": [
+      "Alan Moore",
+      "Grant Morrison",
+      "Neil Gaiman",
+      "Warren Ellis"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "No aclamado Red Dead Redemption 2, qual fora da lei é o protagonista principal e braço direito de Dutch van der Linde?",
+    "options": [
+      "John Marston",
+      "Micah Bell",
+      "Arthur Morgan",
+      "Sadie Adler"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Qual megacorporação farmacêutica fictícia é a responsável pela criação do T-Vírus na franquia Resident Evil?",
+    "options": [
+      "Aperture Science",
+      "Black Mesa",
+      "Umbrella Corporation",
+      "Vault-Tec"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Qual jogo indie de 2015 desenvolvido quase inteiramente por Toby Fox possui mecânicas de poupar inimigos e trilha sonora marcante?",
+    "options": [
+      "Celeste",
+      "Hollow Knight",
+      "Undertale",
+      "Cuphead"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "No anime Fullmetal Alchemist, qual é o princípio fundamental da alquimia que afirma que nada se cria sem sacrificar algo de igual valor?",
+    "options": [
+      "Lei da Inércia",
+      "Ação e Reação",
+      "Troca Equivalente",
+      "Princípio da Conservação"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Em The Legend of Zelda: Breath of the Wild, qual é a manifestação corrompida de Ganon que aprisiona o Castelo de Hyrule?",
+    "options": [
+      "Demise",
+      "Vaati",
+      "Calamity Ganon",
+      "Majora"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Qual classe de nave estelar da Frota Estelar é a icônica USS Enterprise NCC-1701-D comandada por Jean-Luc Picard?",
+    "options": [
+      "Defiant",
+      "Intrepid",
+      "Sovereign",
+      "Galaxy"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "No anime One Piece, qual Akuma no Mi do tipo Paramecia concedeu ao protagonista Monkey D. Luffy um corpo de borracha?",
+    "options": [
+      "Mera Mera no Mi",
+      "Ope Ope no Mi",
+      "Gura Gura no Mi",
+      "Gomu Gomu no Mi"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Em The Elder Scrolls V: Skyrim, qual grito de dragão (Thu'um) formado pelas palavras 'Fus Ro Dah' projeta uma onda de choque que arremessa inimigos?",
+    "options": [
+      "Yol Toor Shul",
+      "Wuld Nah Kest",
+      "Lok Vah Koor",
+      "Unrelenting Force"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Qual heroína dos quadrinhos Marvel é uma brilhante advogada chamada Jennifer Walters e prima carnal de Bruce Banner?",
+    "options": [
+      "Vespa",
+      "Mulher-Invisível",
+      "Capitã Marvel",
+      "Mulher-Hulk"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "No jogo pioneiro Half-Life, qual ferramenta metálica manual de construção se tornou o símbolo inseparável de Gordon Freeman?",
+    "options": [
+      "Chave inglesa",
+      "Martelo de ferro",
+      "Machado de incêndio",
+      "Pé de cabra (Crowbar)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 3,
+    "question": "Qual diretor neozelandês foi o grande responsável por dirigir a monumental trilogia de filmes O Senhor dos Anéis nos cinemas?",
+    "options": [
+      "Steven Spielberg",
+      "George Lucas",
+      "Guillermo del Toro",
+      "Peter Jackson"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Em Mass Effect, qual raça ancestral de naves-máquinas conscientes emerge do espaço profundo a cada 50 mil anos para expurgar a vida orgânica?",
+    "options": [
+      "Reapers",
+      "Geth",
+      "Collectors",
+      "Protheans"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Qual designer de jogos japonês idealizou e criou o clássico de arcade Pac-Man enquanto trabalhava para a Namco em 1980?",
+    "options": [
+      "Toru Iwatani",
+      "Shigeru Miyamoto",
+      "Gunpei Yokoi",
+      "Tomohiro Nishikado"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Na saga literária As Crônicas de Gelo e Fogo, qual é o nome da espada de aço valiriano de duas mãos ancestral da Casa Stark?",
+    "options": [
+      "Gelo (Ice)",
+      "Garralonga (Longclaw)",
+      "Cumpridora de Promessas",
+      "Lamento das Viúvas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Em Bloodborne, qual cidade vitoriana gótica mergulhada na peste do sangue serve como principal palco para os caçadores?",
+    "options": [
+      "Yharnam",
+      "Boletaria",
+      "Lothric",
+      "Lordran"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Qual foi o primeiro console doméstico de videogame comercial da história, desenvolvido por Ralph Baer e lançado em 1972?",
+    "options": [
+      "Magnavox Odyssey",
+      "Atari 2600",
+      "ColecoVision",
+      "Fairchild Channel F"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "No clássico RPG Chrono Trigger, qual era o verdadeiro nome de Magus durante sua infância no Reino Mágico de Zeal?",
+    "options": [
+      "Janus",
+      "Glenn",
+      "Cyrus",
+      "Dalton"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "No anime Neon Genesis Evangelion, qual agência paramilitar especial sob comando de Gendo Ikari opera as unidades EVA?",
+    "options": [
+      "Gehirn",
+      "NERV",
+      "WILLE",
+      "SEELE"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Qual aclamado diretor de videogames japonês criou a série cinematográfica Metal Gear Solid e o conceito 'Strand' em Death Stranding?",
+    "options": [
+      "Shinji Mikami",
+      "Hideo Kojima",
+      "Hideki Kamiya",
+      "Fumito Ueda"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Em qual clássica história em quadrinhos escrita por Alan Moore o Coringa atira em Barbara Gordon e tortura psicologicamente o Comissário Gordon?",
+    "options": [
+      "Morte em Família",
+      "A Piada Mortal",
+      "O Cavaleiro das Trevas",
+      "Asilo Arkham"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Qual magnata industrial inescrupuloso e dono da Oscorp é a verdadeira identidade do vilão Duende Verde original?",
+    "options": [
+      "Harry Osborn",
+      "Norman Osborn",
+      "Otto Octavius",
+      "Ned Leeds"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Em The Elder Scrolls III: Morrowind, em qual ilha vulcânica e província habitada pelos Dunmer a trama principal é ambientada?",
+    "options": [
+      "Cyrodiil",
+      "Vvardenfell",
+      "High Rock",
+      "Hammerfell"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Qual compositor japonês concebeu as aterrorizantes trilhas sonoras cheias de distorção industrial dos primeiros jogos de Silent Hill?",
+    "options": [
+      "Nobuo Uematsu",
+      "Akira Yamaoka",
+      "Koji Kondo",
+      "Yuzo Koshiro"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "No aclamado jogo cyberpunk Deus Ex (2000), qual agente aprimorado por nanotecnologia da UNATCO é o protagonista da conspiração?",
+    "options": [
+      "Adam Jensen",
+      "Alex D",
+      "JC Denton",
+      "Paul Denton"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Em qual clássica revista em quadrinhos antológica da Marvel Comics o Homem-Aranha fez sua estreia oficial em agosto de 1962?",
+    "options": [
+      "Action Comics #1",
+      "Detective Comics #27",
+      "Amazing Fantasy #15",
+      "Tales of Suspense #39"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Na tradição dos Lordes Sith em Star Wars, qual preceito fundamental estabelecido por Darth Bane determina que haja apenas um mestre e um aprendiz?",
+    "options": [
+      "Código de Korriban",
+      "Pacto de Sangue",
+      "Regra de Dois",
+      "Ordem Obscura"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "No aclamado metroidvania Hollow Knight, qual é o nome do vasto reino subterrâneo arruinado que o protagonista explora?",
+    "options": [
+      "Pharloom",
+      "Deepnest",
+      "Hallownest",
+      "Dirtmouth"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "No RPG de mesa Vampiro: A Máscara, qual clã vampírico é famoso por seu domínio esotérico sobre a magia de sangue conhecida como Taumaturgia?",
+    "options": [
+      "Ventrue",
+      "Toreador",
+      "Tremere",
+      "Malkaviano"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Qual console doméstico de 64 bits da Atari foi lançado em 1993 com o famoso slogan publicitário 'Do the Math'?",
+    "options": [
+      "Lynx",
+      "Atari 7800",
+      "Atari Jaguar",
+      "Atari 5200"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Em Warcraft III, qual príncipe herdeiro de Lordaeron foi corrompido ao empunhar a espada gélida Frostmourne?",
+    "options": [
+      "Uther",
+      "Varian Wrynn",
+      "Bolvar Fordragon",
+      "Arthas Menethil"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Na lore do jogo Destiny, qual é a poderosa inteligência artificial Bélica (Warmind) construída na Era Dourada para defender a Terra?",
+    "options": [
+      "Failsafe",
+      "Ghost",
+      "Clovis Bray",
+      "Rasputin"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "No cultuado anime espacial Cowboy Bebop, qual é o nome do inteligente cachorro da raça Welsh Corgi acolhido pela tripulação?",
+    "options": [
+      "Spike",
+      "Jet",
+      "Faye",
+      "Ein"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Qual dimensão infernal e sobrenatural habitada por hordas demoníacas os fuzileiros enfrentam na franquia de tiro DOOM?",
+    "options": [
+      "Nether",
+      "Outworld",
+      "Oblivion",
+      "Inferno (Jekkad)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "Em qual cultuado romance de ficção científica lançado em 1984 o autor William Gibson popularizou a palavra 'ciberespaço' e a matriz virtual?",
+    "options": [
+      "Snow Crash",
+      "Do Androids Dream of Electric Sheep?",
+      "Fahrenheit 451",
+      "Neuromancer"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 4,
+    "question": "No jogo de estratégia em tempo real StarCraft (1998), quais são as três distintas raças cósmicas que disputam o domínio do Setor Koprulu?",
+    "options": [
+      "Humanos, Elfos e Anões",
+      "GDI, Nod e Scrin",
+      "Império, Rebeldes e Yuuzhan Vong",
+      "Terranos, Protoss e Zerg"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Qual microprocessador icônico de 8 bits projetado pela MOS Technology em 1975 equipou o Apple II, o Commodore 64 e o Nintendo Famicom/NES?",
+    "options": [
+      "MOS 6502",
+      "Zilog Z80",
+      "Intel 8086",
+      "Motorola 68000"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "No cultuado RPG Planescape: Torment (1999), qual é a pergunta filosófica central feita repetidamente ao protagonista Sem Nome pela Bruxa Ravel?",
+    "options": [
+      "O que pode mudar a natureza de um homem?",
+      "Por que as almas buscam a redenção?",
+      "Qual é a essência do multiverso?",
+      "Quem governa as regras da Sigil?"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Qual clássico jogo de arcade desenvolvido pela Irem em 1984 com base em filmes de artes marciais é amplamente creditado como o pai do gênero Beat 'em up?",
+    "options": [
+      "Kung-Fu Master (Spartan X)",
+      "Renegade",
+      "Double Dragon",
+      "Karate Champ"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Qual empresa britânica fundada por Clive Sinclair desenvolveu na década de 1980 a célebre linha de microcomputadores ZX Spectrum?",
+    "options": [
+      "Sinclair Research",
+      "Acorn Computers",
+      "Amstrad Electronics",
+      "Commodore UK"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Na narrativa do clássico e inovador jogo Shenmue para Sega Dreamcast, qual relíquia antiga Lan Di rouba do dojo do pai de Ryo Hazuki?",
+    "options": [
+      "Espelho do Dragão",
+      "Espelho da Fênix",
+      "Espada Kusanagi",
+      "Manuscrito de Hazuki"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Em qual renomada publicação semanal de mangás da editora Shueisha a épica saga JoJo's Bizarre Adventure iniciou sua publicação no final de 1986?",
+    "options": [
+      "Weekly Shonen Jump",
+      "Weekly Shonen Magazine",
+      "Young Jump",
+      "Ultra Jump"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Qual jogo precursor de RPG para computador criado por Richard Garriott em 1980 deu origem direta ao desenvolvimento da lendária série Ultima?",
+    "options": [
+      "Wizardry",
+      "Akalabeth: World of Doom",
+      "The Bard's Tale",
+      "Rogue"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "No clássico romance Duna de Frank Herbert, qual misteriosa e influente irmandade matriarcal desenvolveu a técnica de comando vocal conhecida como A Voz?",
+    "options": [
+      "Fedaykin",
+      "Bene Gesserit",
+      "Ixians",
+      "Sardaukar"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "No aclamado suspense de ficção científica System Shock 2 (1999), qual inteligência artificial manipuladora fingia ser a cientista Drª Janice Polito?",
+    "options": [
+      "XERXES",
+      "SHODAN",
+      "GLaDOS",
+      "Durandal"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Qual arcade espacial da Atari lançado no final de 1980 utilizava gráficos vetoriais coloridos 'QuadraScan' e visão em túnel de abismo?",
+    "options": [
+      "Asteroids",
+      "Tempest",
+      "Battlezone",
+      "Space Duel"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "No anime Neon Genesis Evangelion, qual é o título dos textos proféticos arcanos que contêm o cronograma para o Projeto de Instrumentalidade Humana?",
+    "options": [
+      "Códice de Lilith",
+      "Manuscritos Secretos do Mar Morto",
+      "Tabuletas Negras de Adão",
+      "Rolo das Chaves de Nebuchadnezzar"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Qual renomado designer e arquiteto de hardware da Sony foi o projetista principal dos consoles PlayStation 4 e PlayStation 5?",
+    "options": [
+      "Ken Kutaragi",
+      "Mark Cerny",
+      "Kaz Hirai",
+      "Shuhei Yoshida"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Qual inovadora aventura interativa em texto de 1977 criada por pesquisadores do Laboratório de Ciência da Computação do MIT deu origem à empresa Infocom?",
+    "options": [
+      "Colossal Cave Adventure",
+      "Mystery House",
+      "Zork",
+      "Planetfall"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Na mitologia de O Silmarillion de J.R.R. Tolkien, qual elfo Noldorin supremo forjou as três Silmarils aprisionando nelas a luz das Duas Árvores de Valinor?",
+    "options": [
+      "Celebrimbor",
+      "Eärendil",
+      "Fëanor",
+      "Finwë"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Qual coprocessador gráfico avançado desenvolvido pela Silicon Graphics (SGI) formou a espinha dorsal de renderização 3D do console Nintendo 64?",
+    "options": [
+      "Emotion Engine",
+      "Gekko RISC",
+      "Reality Coprocessor (RCP)",
+      "PowerVR SGX"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Qual talentoso programador solo escocês desenvolveu quase a totalidade do código e da física do clássico RollerCoaster Tycoon em linguagem Assembly x86?",
+    "options": [
+      "Sid Meier",
+      "John Carmack",
+      "Chris Sawyer",
+      "Peter Molyneux"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Em qual romance filosófico de ficção científica de 1969 Philip K. Dick explorou o conceito de 'meia-vida' criogênica e uma substância mágica em lata?",
+    "options": [
+      "O Homem do Castelo Alto",
+      "Androides Sonham com Ovelhas Elétricas?",
+      "Ubik",
+      "Valis"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Qual arcade revolucionário lançado pela Cinematronics em 1983 utilizou Laserdisc com animações completas desenhadas pelo ex-animador da Disney Don Bluth?",
+    "options": [
+      "Space Ace",
+      "Cliff Hanger",
+      "Dragon's Lair",
+      "Badlands"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Qual brilhante engenheiro da Nintendo criou a pioneira linha Game & Watch, o Game Boy portátil e a clássica cruz direcional em cruz (D-Pad)?",
+    "options": [
+      "Shigeru Miyamoto",
+      "Hiroshi Yamauchi",
+      "Satoru Iwata",
+      "Gunpei Yokoi"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "No RPG Shin Megami Tensei III: Nocturne Maniax, qual famoso caçador de demônios da Capcom fez uma memorável participação especial como chefe e aliado?",
+    "options": [
+      "Leon S. Kennedy",
+      "Mega Man",
+      "Ryu",
+      "Dante (Devil May Cry)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Em Metal Gear Solid 2: Sons of Liberty, qual inteligência artificial militar instalada no Arsenal Gear controlava as comunicações do Coronel simulado?",
+    "options": [
+      "JD",
+      "ALICE",
+      "SOP",
+      "GW"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Qual chip de síntese de frequência sonora da Yamaha, capaz de 6 canais de áudio FM, conferiu a icônica e marcante assinatura sonora aos jogos de Mega Drive?",
+    "options": [
+      "SID 6581",
+      "SPC700",
+      "AY-3-8910",
+      "YM2612 (OPN2)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "Na trilogia seminal de tiro em primeira pessoa Marathon da Bungie lançada para Mac nos anos 90, qual inteligência artificial atinge o estado de 'rampancy'?",
+    "options": [
+      "Cortana",
+      "Mendicant Bias",
+      "343 Guilty Spark",
+      "Durandal"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Games & Mundo Geek",
+    "difficulty": 5,
+    "question": "No célebre mangá e longa de animação cyberpunk Akira de Katsuhiro Otomo, qual é o número de cobaia tatuado na mão de Tetsuo Shima?",
+    "options": [
+      "28",
+      "25",
+      "26",
+      "41"
+    ],
+    "correctIndex": 3
+  }
+]

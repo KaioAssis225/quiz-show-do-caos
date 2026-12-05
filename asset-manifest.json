@@ -1,0 +1,1472 @@
+[
+  {
+    "path": "client/public/assets/characters/betao/feliz.webp",
+    "source": "identidade-visual-personagens/sprites-originais/betao/feliz.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 35426,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/betao/implacavel.webp",
+    "source": "identidade-visual-personagens/sprites-originais/betao/implacavel.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 43498,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/betao/maldoso.webp",
+    "source": "identidade-visual-personagens/sprites-originais/betao/maldoso.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 36582,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/betao/neutro.webp",
+    "source": "identidade-visual-personagens/sprites-originais/betao/neutro.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 30652,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/betao/triste.webp",
+    "source": "identidade-visual-personagens/sprites-originais/betao/triste.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 33506,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/cachorro_orelha/feliz.webp",
+    "source": "identidade-visual-personagens/sprites-originais/cachorro_orelha/feliz.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 37008,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/cachorro_orelha/implacavel.webp",
+    "source": "identidade-visual-personagens/sprites-originais/cachorro_orelha/implacavel.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 31060,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/cachorro_orelha/maldoso.webp",
+    "source": "identidade-visual-personagens/sprites-originais/cachorro_orelha/maldoso.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 25384,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/cachorro_orelha/neutro.webp",
+    "source": "identidade-visual-personagens/sprites-originais/cachorro_orelha/neutro.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 23282,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/cachorro_orelha/triste.webp",
+    "source": "identidade-visual-personagens/sprites-originais/cachorro_orelha/triste.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 20364,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/chorao/feliz.webp",
+    "source": "identidade-visual-personagens/sprites-originais/chorao/feliz.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 29678,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/chorao/implacavel.webp",
+    "source": "identidade-visual-personagens/sprites-originais/chorao/implacavel.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 38316,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/chorao/maldoso.webp",
+    "source": "identidade-visual-personagens/sprites-originais/chorao/maldoso.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 28848,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/chorao/neutro.webp",
+    "source": "identidade-visual-personagens/sprites-originais/chorao/neutro.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 25970,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/chorao/triste.webp",
+    "source": "identidade-visual-personagens/sprites-originais/chorao/triste.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 29424,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/craque_filho/feliz.webp",
+    "source": "identidade-visual-personagens/sprites-originais/craque_filho/feliz.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 32288,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/craque_filho/implacavel.webp",
+    "source": "identidade-visual-personagens/sprites-originais/craque_filho/implacavel.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 42120,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/craque_filho/maldoso.webp",
+    "source": "identidade-visual-personagens/sprites-originais/craque_filho/maldoso.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 31326,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/craque_filho/neutro.webp",
+    "source": "identidade-visual-personagens/sprites-originais/craque_filho/neutro.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 28506,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/craque_filho/triste.webp",
+    "source": "identidade-visual-personagens/sprites-originais/craque_filho/triste.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 28168,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/davi_britto/feliz.webp",
+    "source": "identidade-visual-personagens/sprites-originais/davi_britto/feliz.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 32680,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/davi_britto/implacavel.webp",
+    "source": "identidade-visual-personagens/sprites-originais/davi_britto/implacavel.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 40416,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/davi_britto/maldoso.webp",
+    "source": "identidade-visual-personagens/sprites-originais/davi_britto/maldoso.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 25364,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/davi_britto/neutro.webp",
+    "source": "identidade-visual-personagens/sprites-originais/davi_britto/neutro.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 25590,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/davi_britto/triste.webp",
+    "source": "identidade-visual-personagens/sprites-originais/davi_britto/triste.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 26148,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/gravida_itu/feliz.webp",
+    "source": "identidade-visual-personagens/sprites-originais/gravida_itu/feliz.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 44846,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/gravida_itu/implacavel.webp",
+    "source": "identidade-visual-personagens/sprites-originais/gravida_itu/implacavel.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 45304,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/gravida_itu/maldoso.webp",
+    "source": "identidade-visual-personagens/sprites-originais/gravida_itu/maldoso.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 35154,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/gravida_itu/neutro.webp",
+    "source": "identidade-visual-personagens/sprites-originais/gravida_itu/neutro.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 32564,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/gravida_itu/triste.webp",
+    "source": "identidade-visual-personagens/sprites-originais/gravida_itu/triste.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 36052,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/lulu/feliz.webp",
+    "source": "identidade-visual-personagens/sprites-originais/lulu/feliz.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 41638,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/lulu/implacavel.webp",
+    "source": "identidade-visual-personagens/sprites-originais/lulu/implacavel.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 42418,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/lulu/maldoso.webp",
+    "source": "identidade-visual-personagens/sprites-originais/lulu/maldoso.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 34312,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/lulu/neutro.webp",
+    "source": "identidade-visual-personagens/sprites-originais/lulu/neutro.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 28860,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/lulu/triste.webp",
+    "source": "identidade-visual-personagens/sprites-originais/lulu/triste.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 30078,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/mana_aria/feliz.webp",
+    "source": "identidade-visual-personagens/sprites-originais/mana_aria/feliz.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 36056,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/mana_aria/implacavel.webp",
+    "source": "identidade-visual-personagens/sprites-originais/mana_aria/implacavel.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 45378,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/mana_aria/maldoso.webp",
+    "source": "identidade-visual-personagens/sprites-originais/mana_aria/maldoso.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 32174,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/mana_aria/neutro.webp",
+    "source": "identidade-visual-personagens/sprites-originais/mana_aria/neutro.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 26814,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/mana_aria/triste.webp",
+    "source": "identidade-visual-personagens/sprites-originais/mana_aria/triste.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 29852,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/menina_sandalia/feliz.webp",
+    "source": "identidade-visual-personagens/sprites-originais/menina_sandalia/feliz.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 44312,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/menina_sandalia/implacavel.webp",
+    "source": "identidade-visual-personagens/sprites-originais/menina_sandalia/implacavel.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 52500,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/menina_sandalia/maldoso.webp",
+    "source": "identidade-visual-personagens/sprites-originais/menina_sandalia/maldoso.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 46266,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/menina_sandalia/neutro.webp",
+    "source": "identidade-visual-personagens/sprites-originais/menina_sandalia/neutro.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 36758,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/menina_sandalia/triste.webp",
+    "source": "identidade-visual-personagens/sprites-originais/menina_sandalia/triste.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 37684,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/serginho_caridoso/feliz.webp",
+    "source": "identidade-visual-personagens/sprites-originais/serginho_caridoso/feliz.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 50228,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/serginho_caridoso/implacavel.webp",
+    "source": "identidade-visual-personagens/sprites-originais/serginho_caridoso/implacavel.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 52840,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/serginho_caridoso/maldoso.webp",
+    "source": "identidade-visual-personagens/sprites-originais/serginho_caridoso/maldoso.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 39852,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/serginho_caridoso/neutro.webp",
+    "source": "identidade-visual-personagens/sprites-originais/serginho_caridoso/neutro.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 36752,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/serginho_caridoso/triste.webp",
+    "source": "identidade-visual-personagens/sprites-originais/serginho_caridoso/triste.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 31462,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/sorrisao/feliz.webp",
+    "source": "identidade-visual-personagens/sprites-originais/sorrisao/feliz.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 42948,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/sorrisao/implacavel.webp",
+    "source": "identidade-visual-personagens/sprites-originais/sorrisao/implacavel.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 43404,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/sorrisao/maldoso.webp",
+    "source": "identidade-visual-personagens/sprites-originais/sorrisao/maldoso.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 39382,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/sorrisao/neutro.webp",
+    "source": "identidade-visual-personagens/sprites-originais/sorrisao/neutro.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 31704,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/sorrisao/triste.webp",
+    "source": "identidade-visual-personagens/sprites-originais/sorrisao/triste.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 34410,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/supla/feliz.webp",
+    "source": "identidade-visual-personagens/sprites-originais/supla/feliz.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 51614,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/supla/implacavel.webp",
+    "source": "identidade-visual-personagens/sprites-originais/supla/implacavel.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 54052,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/supla/maldoso.webp",
+    "source": "identidade-visual-personagens/sprites-originais/supla/maldoso.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 35464,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/supla/neutro.webp",
+    "source": "identidade-visual-personagens/sprites-originais/supla/neutro.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 34970,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/supla/triste.webp",
+    "source": "identidade-visual-personagens/sprites-originais/supla/triste.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 29908,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/xuxu/feliz.webp",
+    "source": "identidade-visual-personagens/sprites-originais/xuxu/feliz.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 42362,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/xuxu/implacavel.webp",
+    "source": "identidade-visual-personagens/sprites-originais/xuxu/implacavel.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 42404,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/xuxu/maldoso.webp",
+    "source": "identidade-visual-personagens/sprites-originais/xuxu/maldoso.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 39006,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/xuxu/neutro.webp",
+    "source": "identidade-visual-personagens/sprites-originais/xuxu/neutro.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 37122,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/characters/xuxu/triste.webp",
+    "source": "identidade-visual-personagens/sprites-originais/xuxu/triste.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 384,
+    "height": 384,
+    "bytes": 36208,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/arctic_ice.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/arctic_ice.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 74300,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/babel_curse.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/babel_curse.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 80464,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/blackout_flashlight.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/blackout_flashlight.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 38186,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/butter_fingers.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/butter_fingers.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 64524,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/chaos_siren.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/chaos_siren.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 68794,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/clean_wipe.webp",
+    "source": "identidade-visual-cartas/cartas/defesa/clean_wipe.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 71686,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/cracked_screen.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/cracked_screen.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 73666,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/decoy_card.webp",
+    "source": "identidade-visual-cartas/cartas/defesa/decoy_card.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 66554,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/diplomatic_immunity.webp",
+    "source": "identidade-visual-cartas/cartas/defesa/diplomatic_immunity.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 78826,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/double_points.webp",
+    "source": "identidade-visual-cartas/cartas/conhecimento/double_points.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 76772,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/error_insurance.webp",
+    "source": "identidade-visual-cartas/cartas/conhecimento/error_insurance.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 68738,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/extra_time.webp",
+    "source": "identidade-visual-cartas/cartas/conhecimento/extra_time.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 70090,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/fake_hint.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/fake_hint.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 66870,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/fake_popups.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/fake_popups.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 79080,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/half_time.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/half_time.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 78770,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/hand_lock.webp",
+    "source": "identidade-visual-cartas/cartas/defesa/hand_lock.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 70984,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/hand_swap.webp",
+    "source": "identidade-visual-cartas/cartas/caos/hand_swap.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 74042,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/high_roller.webp",
+    "source": "identidade-visual-cartas/cartas/conhecimento/high_roller.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 75032,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/host_whisper.webp",
+    "source": "identidade-visual-cartas/cartas/conhecimento/host_whisper.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 61124,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/hot_streak.webp",
+    "source": "identidade-visual-cartas/cartas/conhecimento/hot_streak.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 66816,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/hyper_inflation.webp",
+    "source": "identidade-visual-cartas/cartas/caos/hyper_inflation.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 71136,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/legend_bank_heist.webp",
+    "source": "identidade-visual-cartas/cartas/lendaria/legend_bank_heist.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 86730,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/legend_black_hole.webp",
+    "source": "identidade-visual-cartas/cartas/lendaria/legend_black_hole.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 81686,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/legend_chaos_button.webp",
+    "source": "identidade-visual-cartas/cartas/lendaria/legend_chaos_button.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 100162,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/legend_clone_card.webp",
+    "source": "identidade-visual-cartas/cartas/lendaria/legend_clone_card.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 81844,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/legend_director_remote.webp",
+    "source": "identidade-visual-cartas/cartas/lendaria/legend_director_remote.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 76756,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/legend_divine_armor.webp",
+    "source": "identidade-visual-cartas/cartas/lendaria/legend_divine_armor.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 90612,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/legend_leader_meteor.webp",
+    "source": "identidade-visual-cartas/cartas/lendaria/legend_leader_meteor.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 84100,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/legend_midas_touch.webp",
+    "source": "identidade-visual-cartas/cartas/lendaria/legend_midas_touch.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 75636,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/legend_private_show.webp",
+    "source": "identidade-visual-cartas/cartas/lendaria/legend_private_show.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 67888,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/legend_rigged_judge.webp",
+    "source": "identidade-visual-cartas/cartas/lendaria/legend_rigged_judge.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 96782,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/legend_royal_leech.webp",
+    "source": "identidade-visual-cartas/cartas/lendaria/legend_royal_leech.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 76632,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/legend_supreme_oracle.webp",
+    "source": "identidade-visual-cartas/cartas/lendaria/legend_supreme_oracle.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 86156,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/legend_time_freeze.webp",
+    "source": "identidade-visual-cartas/cartas/lendaria/legend_time_freeze.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 98768,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/legend_triple_or_nothing.webp",
+    "source": "identidade-visual-cartas/cartas/lendaria/legend_triple_or_nothing.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 80480,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/legend_zeus_fury.webp",
+    "source": "identidade-visual-cartas/cartas/lendaria/legend_zeus_fury.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 88986,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/lightning_rod.webp",
+    "source": "identidade-visual-cartas/cartas/defesa/lightning_rod.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 67924,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/magic_mirror.webp",
+    "source": "identidade-visual-cartas/cartas/defesa/magic_mirror.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 64672,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/merchant_coupon.webp",
+    "source": "identidade-visual-cartas/cartas/conhecimento/merchant_coupon.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 65712,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/mirror_room.webp",
+    "source": "identidade-visual-cartas/cartas/caos/mirror_room.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 62630,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/money_rain.webp",
+    "source": "identidade-visual-cartas/cartas/caos/money_rain.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 85948,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/musical_chairs.webp",
+    "source": "identidade-visual-cartas/cartas/caos/musical_chairs.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 78880,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/nerd_peek.webp",
+    "source": "identidade-visual-cartas/cartas/conhecimento/nerd_peek.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 60934,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/oracle_5050.webp",
+    "source": "identidade-visual-cartas/cartas/conhecimento/oracle_5050.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 67452,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/point_tax.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/point_tax.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 84636,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/point_thief.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/point_thief.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 70186,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/quick_bonus.webp",
+    "source": "identidade-visual-cartas/cartas/conhecimento/quick_bonus.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 67830,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/robin_hood.webp",
+    "source": "identidade-visual-cartas/cartas/caos/robin_hood.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 69504,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/runaway_button.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/runaway_button.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 57590,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/second_chance.webp",
+    "source": "identidade-visual-cartas/cartas/conhecimento/second_chance.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 67742,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/shady_lawyer.webp",
+    "source": "identidade-visual-cartas/cartas/defesa/shady_lawyer.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 83142,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/shaky_buttons.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/shaky_buttons.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 79660,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/slow_motion.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/slow_motion.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 72790,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/squid_ink.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/squid_ink.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 57234,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/stage_pigeon.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/stage_pigeon.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 74992,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/studio_blackout.webp",
+    "source": "identidade-visual-cartas/cartas/caos/studio_blackout.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 67342,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/sudden_death.webp",
+    "source": "identidade-visual-cartas/cartas/caos/sudden_death.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 74184,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/teflon_shield.webp",
+    "source": "identidade-visual-cartas/cartas/defesa/teflon_shield.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 58918,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/time_bomb.webp",
+    "source": "identidade-visual-cartas/cartas/caos/time_bomb.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 80034,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/tiny_text.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/tiny_text.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 61944,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/tv_static.webp",
+    "source": "identidade-visual-cartas/cartas/trapaca/tv_static.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 76866,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/vip_bunker.webp",
+    "source": "identidade-visual-cartas/cartas/defesa/vip_bunker.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 69922,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/card-art/xray_scan.webp",
+    "source": "identidade-visual-cartas/cartas/conhecimento/xray_scan.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=66)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 480,
+    "height": 672,
+    "bytes": 58566,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/inflation_dragon.webp",
+    "source": "identidade-visual-chefoes/inflation_dragon.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=68, alpha_q=72)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 301548,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/inflation_dragon@627.webp",
+    "source": "identidade-visual-chefoes/inflation_dragon.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=75, alpha_q=80)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 627,
+    "height": 627,
+    "bytes": 131346,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/deadline_octopus.webp",
+    "source": "identidade-visual-chefoes/deadline_octopus.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=68, alpha_q=72)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 274842,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/deadline_octopus@627.webp",
+    "source": "identidade-visual-chefoes/deadline_octopus.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=75, alpha_q=80)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 627,
+    "height": 627,
+    "bytes": 122898,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/wifi_hydra.webp",
+    "source": "identidade-visual-chefoes/wifi_hydra.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=68, alpha_q=72)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 307520,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/wifi_hydra@627.webp",
+    "source": "identidade-visual-chefoes/wifi_hydra.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=75, alpha_q=80)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 627,
+    "height": 627,
+    "bytes": 140960,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/yeti_freeze.webp",
+    "source": "identidade-visual-chefoes/yeti_freeze.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=68, alpha_q=72)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 302398,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/yeti_freeze@627.webp",
+    "source": "identidade-visual-chefoes/yeti_freeze.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=75, alpha_q=80)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 627,
+    "height": 627,
+    "bytes": 146254,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/tax_lion.webp",
+    "source": "identidade-visual-chefoes/tax_lion.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=68, alpha_q=72)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 273168,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/tax_lion@627.webp",
+    "source": "identidade-visual-chefoes/tax_lion.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=75, alpha_q=80)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 627,
+    "height": 627,
+    "bytes": 114860,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/chaos_joker.webp",
+    "source": "identidade-visual-chefoes/chaos_joker.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=68, alpha_q=72)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 292962,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/chaos_joker@627.webp",
+    "source": "identidade-visual-chefoes/chaos_joker.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=75, alpha_q=80)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 627,
+    "height": 627,
+    "bytes": 135276,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/sudden_judge.webp",
+    "source": "identidade-visual-chefoes/sudden_judge.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=68, alpha_q=72)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 252544,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/sudden_judge@627.webp",
+    "source": "identidade-visual-chefoes/sudden_judge.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=75, alpha_q=80)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 627,
+    "height": 627,
+    "bytes": 110354,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/casino_tycoon.webp",
+    "source": "identidade-visual-chefoes/casino_tycoon.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=68, alpha_q=72)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 335620,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/casino_tycoon@627.webp",
+    "source": "identidade-visual-chefoes/casino_tycoon.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=75, alpha_q=80)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 627,
+    "height": 627,
+    "bytes": 142238,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/purple_owl.webp",
+    "source": "identidade-visual-chefoes/purple_owl.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=68, alpha_q=72)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 287652,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/bosses/purple_owl@627.webp",
+    "source": "identidade-visual-chefoes/purple_owl.png",
+    "tool": "Pillow 12.3.0 (WEBP, method=6) (q=75, alpha_q=80)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 627,
+    "height": 627,
+    "bytes": 139266,
+    "qa_status": "passed"
+  },
+  {
+    "path": "client/public/assets/menu/quiz-buzzer.jpg",
+    "source": "client/public/assets/menu/quiz-buzzer.jpg",
+    "tool": "preserved_original (JPEG)",
+    "license": "proprietary-quiz-do-caos",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 180812,
+    "qa_status": "passed"
+  }
+]

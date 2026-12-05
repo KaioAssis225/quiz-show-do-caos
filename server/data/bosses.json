@@ -1,0 +1,74 @@
+[
+  {
+    "id": "inflation_dragon",
+    "name": "O DRAGÃO DA INFLAÇÃO",
+    "emoji": "🐉",
+    "tagline": "Cobrando os boletos com juros compostos!",
+    "powerName": "Juros Compostos",
+    "powerDesc": "Pote sobe para 40% da meta, mas errar custa -200 PTS!"
+  },
+  {
+    "id": "deadline_octopus",
+    "name": "O POLVO DOS PRAZOS FINAIS",
+    "emoji": "🐙",
+    "tagline": "Oito tentáculos de puro desespero!",
+    "powerName": "Prazo Estourado",
+    "powerDesc": "Tempo reduzido em 35% (mín. 7s), mas bônus de velocidade DOBRA (+160 PTS)!"
+  },
+  {
+    "id": "wifi_hydra",
+    "name": "A HIDRA DO WI-FI CAÍDO",
+    "emoji": "🦖",
+    "tagline": "Conexão instável! Sua tela está bugando!",
+    "powerName": "Lag Brutal",
+    "powerDesc": "Cada jogador sem imunidade recebe Tinta de Lula OU Dedo Nervoso (50/50)!"
+  },
+  {
+    "id": "yeti_freeze",
+    "name": "O YETI DA FATURA CONGELADA",
+    "emoji": "🥶",
+    "tagline": "Mãos congeladas antes de responder!",
+    "powerName": "Nevasca Geral",
+    "powerDesc": "Todos sem imunidade começam a pergunta CONGELADOS (5 toques)!"
+  },
+  {
+    "id": "tax_lion",
+    "name": "O LEÃO DO IMPOSTO DE RENDA",
+    "emoji": "🦁",
+    "tagline": "Declarou seus pontos? Passa pra cá!",
+    "powerName": "Mordida do Leão",
+    "powerDesc": "Se o líder acertar, 30% do ganho vai pros outros acertadores (ou 15% pro Tesouro se acertar solo)!"
+  },
+  {
+    "id": "chaos_joker",
+    "name": "O CORINGA DO BARALHO",
+    "emoji": "🃏",
+    "tagline": "Cartas voando pela sala inteira!",
+    "powerName": "Mão Cheia de Caos",
+    "powerDesc": "Quem acertar compra +1 carta normal grátis (ou +50 PTS se a mão já estiver 5/5)!"
+  },
+  {
+    "id": "sudden_judge",
+    "name": "O JUIZ DO CRONÔMETRO",
+    "emoji": "⚖️",
+    "tagline": "Apenas o mais rápido leva a maior fatia!",
+    "powerName": "Fatia do Mais Rápido",
+    "powerDesc": "Com 2+ acertos, o 1º mais rápido leva 65% do Pote e os demais dividem 35%!"
+  },
+  {
+    "id": "casino_tycoon",
+    "name": "O MAGNATA DO CASSINO",
+    "emoji": "🎰",
+    "tagline": "Aposta alta na mesa do Chefe!",
+    "powerName": "Aposta Alta",
+    "powerDesc": "Acertar dá +50 PTS extras; errar tira -150 PTS e descarta 1 carta normal aleatória!"
+  },
+  {
+    "id": "purple_owl",
+    "name": "A CORUJA ROXA DO DUOLINGO",
+    "emoji": "🦉",
+    "tagline": "Você esqueceu sua lição diária... agora pague o preço!",
+    "powerName": "Lição Diária Obrigatória",
+    "powerDesc": "Coloca a pergunta inteira em OUTRO IDIOMA! Acertar no idioma estrangeiro dá +50 PTS de Ofensiva Mantida!"
+  }
+]

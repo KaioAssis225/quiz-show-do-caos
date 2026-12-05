@@ -1,0 +1,121 @@
+import React, { useEffect, useRef, useState } from 'react';
+import { useI18n } from '../../context/I18nContext.jsx';
+import { isReducedMotionActive } from '../../utils/reduceFx.js';
+
+export function MinigameInk({ onCleared }) {
+  const { t } = useI18n();
+  const canvasRef = useRef(null);
+  const [progress, setProgress] = useState(0);
+  const [cleanFlash, setCleanFlash] = useState(false);
+  const strokesRef = useRef(0);
+  const drawingRef = useRef(false);
+  const clearedRef = useRef(false);
+
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const rect = canvas.getBoundingClientRect();
+    canvas.width = rect.width || 320;
+    canvas.height = rect.height || 440;
+    const ctx = canvas.getContext('2d');
+
+    ctx.fillStyle = '#09090b';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    ctx.fillStyle = '#1e1b4b';
+    for (let i = 0; i < 14; i++) {
+      ctx.beginPath();
+      ctx.arc(
+        Math.random() * canvas.width,
+        Math.random() * canvas.height,
+        24 + Math.random() * 44,
+        0,
+        Math.PI * 2
+      );
+      ctx.fill();
+    }
+  }, []);
+
+  const scrub = (clientX, clientY) => {
+    if (clearedRef.current) return;
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const rect = canvas.getBoundingClientRect();
+    const x = clientX - rect.left;
+    const y = clientY - rect.top;
+    const ctx = canvas.getContext('2d');
+
+    ctx.globalCompositeOperation = 'destination-out';
+    ctx.beginPath();
+    ctx.arc(x, y, 36, 0, Math.PI * 2);
+    ctx.fill();
+
+    strokesRef.current += 1;
+    const pct = Math.min(100, Math.round((strokesRef.current / 36) * 100));
+    setProgress(pct);
+    if (pct >= 100 && !clearedRef.current) {
+      clearedRef.current = true;
+      setCleanFlash(true);
+      onCleared?.();
+    }
+  };
+
+  const reduceMotion = isReducedMotionActive();
+
+  return (
+    <div className="absolute inset-0 z-30 rounded-3xl overflow-hidden select-none touch-none flex flex-col justify-between">
+      <canvas
+        ref={canvasRef}
+        className="absolute inset-0 w-full h-full cursor-crosshair"
+        onMouseDown={(e) => {
+          drawingRef.current = true;
+          scrub(e.clientX, e.clientY);
+        }}
+        onMouseMove={(e) => {
+          if (drawingRef.current) scrub(e.clientX, e.clientY);
+        }}
+        onMouseUp={() => {
+          drawingRef.current = false;
+        }}
+        onMouseLeave={() => {
+          drawingRef.current = false;
+        }}
+        onTouchStart={(e) => {
+          drawingRef.current = true;
+          const touch = e.touches[0];
+          if (touch) scrub(touch.clientX, touch.clientY);
+        }}
+        onTouchMove={(e) => {
+          const touch = e.touches[0];
+          if (drawingRef.current && touch) scrub(touch.clientX, touch.clientY);
+        }}
+        onTouchEnd={() => {
+          drawingRef.current = false;
+        }}
+      />
+
+      {/* Clean flash sweep at 100% */}
+      <div
+        aria-hidden="true"
+        className={`pointer-events-none absolute inset-0 z-20 rounded-3xl ${
+          reduceMotion ? '' : 'transition-opacity duration-200 ease-out'
+        } ${cleanFlash ? 'opacity-90' : 'opacity-0'}`}
+        style={{
+          background:
+            'radial-gradient(circle at center, rgba(255,255,255,0.92) 0%, rgba(165,243,252,0.72) 52%, transparent 88%)'
+        }}
+      />
+
+      <div className="relative z-10 m-3 bg-red-600 border-2 border-yellow-300 rounded-2xl p-2.5 text-center shadow-2xl pointer-events-none">
+        <div className="text-sm font-black">🚨 {t('effects.inkTitle')} 🦑</div>
+        <div className="text-xs font-bold text-yellow-200">{t('effects.inkInstruction')}</div>
+      </div>
+
+      <div className="relative z-10 m-3 flex justify-center pointer-events-none">
+        <span className="px-4 py-1.5 rounded-full bg-black/85 border-2 border-yellow-400 text-xs font-black text-yellow-300 tabular-nums">
+          {t('effects.inkProgress', { pct: progress })}
+        </span>
+      </div>
+    </div>
+  );
+}

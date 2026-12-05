@@ -1,0 +1,1442 @@
+[
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual é o satélite natural da Terra?",
+    "options": [
+      "Lua",
+      "Titã",
+      "Europa",
+      "Fobos"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual elemento químico tem o símbolo 'O' na tabela periódica?",
+    "options": [
+      "Ouro",
+      "Oxigênio",
+      "Ósmio",
+      "Olho"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual parte da planta é responsável pela absorção de água e nutrientes do solo?",
+    "options": [
+      "Folha",
+      "Flor",
+      "Raiz",
+      "Fruto"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual empresa desenvolveu o mecanismo de busca mais usado na web e o navegador Chrome?",
+    "options": [
+      "Yahoo",
+      "Microsoft",
+      "Apple",
+      "Google"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual gás expelido pelos seres humanos na respiração é utilizado pelas plantas na fotossíntese?",
+    "options": [
+      "Dióxido de carbono (CO2)",
+      "Metano",
+      "Ozônio",
+      "Hélio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual é o segundo planeta mais próximo do Sol no nosso Sistema Solar?",
+    "options": [
+      "Mercúrio",
+      "Vênus",
+      "Marte",
+      "Terra"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual animal é conhecido por ser uma ave que não voa e vive em regiões frias como a Antártida?",
+    "options": [
+      "Gaivota",
+      "Albatroz",
+      "Pinguim",
+      "Pelicano"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual é o principal componente do ar atmosférico da Terra, compondo cerca de 78% do volume?",
+    "options": [
+      "Oxigênio",
+      "Argônio",
+      "Gás carbônico",
+      "Nitrogênio"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual é o símbolo químico do ferro?",
+    "options": [
+      "Fe",
+      "Ir",
+      "Fr",
+      "Fo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual destes animais é um exemplo clássico de anfíbio?",
+    "options": [
+      "Lagarto",
+      "Sapo",
+      "Cobra",
+      "Tartaruga"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Quantos minutos tem uma hora completa?",
+    "options": [
+      "30",
+      "100",
+      "60",
+      "120"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual dispositivo periférico é utilizado para apontar e clicar em itens na tela do computador?",
+    "options": [
+      "Teclado",
+      "Impressora",
+      "Caixa de som",
+      "Mouse"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual órgão do corpo humano é responsável por filtrar as impurezas do sangue e produzir urina?",
+    "options": [
+      "Rins",
+      "Fígado",
+      "Pulmões",
+      "Estômago"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual é o estado físico da água em temperatura ambiente (25 °C)?",
+    "options": [
+      "Sólido",
+      "Líquido",
+      "Gasoso",
+      "Plasma"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual força atrai todos os objetos em direção ao centro da Terra?",
+    "options": [
+      "Magnetismo",
+      "Atrito",
+      "Gravidade",
+      "Força nuclear"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual empresa fabrica o videogame PlayStation?",
+    "options": [
+      "Nintendo",
+      "Microsoft",
+      "Sega",
+      "Sony"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual é a substância mineral que compõe a maior parte dos dentes e ossos humanos?",
+    "options": [
+      "Cálcio",
+      "Ferro",
+      "Zinco",
+      "Iodo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Em qual estação do ano as folhas de muitas árvores caem e as temperaturas começam a cair?",
+    "options": [
+      "Primavera",
+      "Outono",
+      "Verão",
+      "Inverno"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual destes animais é um réptil?",
+    "options": [
+      "Sapo",
+      "Salamandra",
+      "Jacaré",
+      "Tubarão"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual instrumento médico é utilizado para escutar os batimentos cardíacos e sons pulmonares?",
+    "options": [
+      "Termômetro",
+      "Esfigmomanômetro",
+      "Bisturi",
+      "Estetoscópio"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual planeta do Sistema Solar é famoso por seus grandes anéis visíveis?",
+    "options": [
+      "Saturno",
+      "Júpiter",
+      "Urano",
+      "Netuno"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual é o principal sentido humano associado aos olhos?",
+    "options": [
+      "Audição",
+      "Visão",
+      "Tato",
+      "Olfato"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual é a menor unidade de imagem exibida em uma tela digital?",
+    "options": [
+      "Byte",
+      "Hertz",
+      "Pixel",
+      "Voxel"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 1,
+    "question": "Qual classe de animais vertebrados possui sangue quente, penas e bico?",
+    "options": [
+      "Mamíferos",
+      "Répteis",
+      "Anfíbios",
+      "Aves"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual é o símbolo químico da prata?",
+    "options": [
+      "Ag",
+      "Au",
+      "Pt",
+      "Si"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual tipo de célula sanguínea é encarregada de transportar oxigênio pelo corpo humano?",
+    "options": [
+      "Leucócito",
+      "Hemácia (glóbulo vermelho)",
+      "Plaqueta",
+      "Linfócito"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual é a unidade padrão de medida de força no Sistema Internacional (SI)?",
+    "options": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual protocolo de rede sem fio de curto alcance é amplamente usado para conectar fones de ouvido e periféricos?",
+    "options": [
+      "Wi-Fi",
+      "NFC",
+      "Zigbee",
+      "Bluetooth"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual gás nobre é mais leve que o ar e é frequentemente usado para inflar balões de festa flutuantes?",
+    "options": [
+      "Hélio",
+      "Neônio",
+      "Argônio",
+      "Criptônio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual camada do interior da Terra fica situada entre a crosta e o núcleo externo?",
+    "options": [
+      "Litosfera",
+      "Manto",
+      "Astenosfera",
+      "Mesosfera"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual linguagem de programação muito popular na web foi criada por Brendan Eich em 1995?",
+    "options": [
+      "Python",
+      "Java",
+      "JavaScript",
+      "C++"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual astro celeste é considerado um planeta anão pelo sistema da UAI desde 2006?",
+    "options": [
+      "Ceres",
+      "Éris",
+      "Haumea",
+      "Plutão"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual é a unidade de medida padrão para medir a diferença de potencial elétrico (tensão)?",
+    "options": [
+      "Volt",
+      "Ampère",
+      "Ohm",
+      "Coulomb"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual vitamina essencial para a coagulação do sangue é sintetizada em parte pela microbiota intestinal?",
+    "options": [
+      "Vitamina A",
+      "Vitamina K",
+      "Vitamina C",
+      "Vitamina D"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual é o número de cromossomos encontrados em uma célula somática humana normal?",
+    "options": [
+      "23",
+      "48",
+      "46",
+      "92"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual tipo de lente curva é mais espessa no centro do que nas bordas e converge os raios de luz?",
+    "options": [
+      "Plana",
+      "Côncava",
+      "Divergente",
+      "Convexa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual é a fórmula molecular do gás ozônio presente na estratosfera?",
+    "options": [
+      "O3",
+      "O2",
+      "CO",
+      "CH4"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual é o metal mais condutor de eletricidade e calor que existe em condições ambientes?",
+    "options": [
+      "Cobre",
+      "Prata",
+      "Ouro",
+      "Alumínio"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual parte da célula vegetal confere rigidez estrutural e é composta principalmente de celulose?",
+    "options": [
+      "Membrana plasmática",
+      "Citoplasma",
+      "Parede celular",
+      "Vacúolo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual cientista italiano inventou a pilha voltaica no ano 1800?",
+    "options": [
+      "Luigi Galvani",
+      "Enrico Fermi",
+      "Guglielmo Marconi",
+      "Alessandro Volta"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual é o ácido produzido pelas células do estômago para auxiliar na digestão dos alimentos?",
+    "options": [
+      "Ácido clorídrico",
+      "Ácido sulfúrico",
+      "Ácido acético",
+      "Ácido nítrico"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual é a unidade do Sistema Internacional usada para medir trabalho mecânico e energia?",
+    "options": [
+      "Watt",
+      "Joule",
+      "Pascal",
+      "Newton"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual é a maior artéria do corpo humano, originada no ventrículo esquerdo do coração?",
+    "options": [
+      "Artéria carótida",
+      "Artéria pulmonar",
+      "Aorta",
+      "Artéria femoral"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual empresa desenvolveu a linguagem de programação Java na década de 1990?",
+    "options": [
+      "Oracle",
+      "IBM",
+      "Microsoft",
+      "Sun Microsystems"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual é o ponto de ebulição da água pura ao nível do mar na escala Celsius?",
+    "options": [
+      "100 °C",
+      "0 °C",
+      "212 °C",
+      "373 °C"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual gás é o principal responsável pelo efeito estufa gerado pela queima de combustíveis fósseis?",
+    "options": [
+      "Metano",
+      "Dióxido de carbono (CO2)",
+      "Óxido nitroso",
+      "Vapor de água"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual processo biológico celular gera quatro células-filhas haploides a partir de uma célula diploide?",
+    "options": [
+      "Mitose",
+      "Fissão binária",
+      "Meiose",
+      "Brotamento"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 2,
+    "question": "Qual unidade de medida do SI é usada para quantificar resistência elétrica?",
+    "options": [
+      "Volt",
+      "Siemens",
+      "Farad",
+      "Ohm"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual constante física fundamental representa a aceleração aproximada da gravidade na superfície da Terra?",
+    "options": [
+      "9,8 m/s²",
+      "6,67 m/s²",
+      "3,0 m/s²",
+      "1,62 m/s²"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual hormônio produzido pelo pâncreas estimula a quebra de glicogênio em glicose pelo fígado?",
+    "options": [
+      "Insulina",
+      "Glucagon",
+      "Somatostatina",
+      "Cortisol"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual é o único metal que permanece no estado líquido em temperatura e pressão ambiente normais?",
+    "options": [
+      "Gálio",
+      "Césio",
+      "Mercúrio",
+      "Bromo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual astrônomo italiano foi processado pela Inquisição em 1633 por defender o heliocentrismo copernicano?",
+    "options": [
+      "Giordano Bruno",
+      "Tycho Brahe",
+      "Johannes Kepler",
+      "Galileu Galilei"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual é a unidade de capacitância elétrica no Sistema Internacional de Unidades (SI)?",
+    "options": [
+      "Farad",
+      "Henry",
+      "Tesla",
+      "Weber"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual composto orgânico fornece energia química imediata para a contração muscular e o metabolismo celular?",
+    "options": [
+      "Glicose",
+      "Trifosfato de adenosina (ATP)",
+      "NADH",
+      "Creatina"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual é a camada mais externa do Sol, visível a olho nu apenas durante um eclipse solar total?",
+    "options": [
+      "Fotosfera",
+      "Cromosfera",
+      "Coroa solar",
+      "Zona convectiva"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual cientista francês formulou a célebre Lei da Conservação das Massas ('Na natureza nada se cria, nada se perde, tudo se transforma')?",
+    "options": [
+      "Louis Pasteur",
+      "Joseph Proust",
+      "Henri Becquerel",
+      "Antoine Lavoisier"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual é o principal componente químico do vidro comum (vidro de cal sodada)?",
+    "options": [
+      "Dióxido de silício (sílica)",
+      "Carbonato de cálcio",
+      "Óxido de alumínio",
+      "Sulfato de bário"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual hormônio esteroide é secretado pelo córtex adrenal em resposta ao estresse e atua na regulação da glicemia?",
+    "options": [
+      "Adrenalina",
+      "Cortisol",
+      "Aldosterona",
+      "Tiroxina"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual tipo de onda eletromagnética possui frequência imediatamente superior à da luz visível?",
+    "options": [
+      "Infravermelho",
+      "Micro-ondas",
+      "Ultravioleta",
+      "Raios X"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual é a estrutura neurológica localizada na base do encéfalo responsável pela coordenação motora e equilíbrio?",
+    "options": [
+      "Hipotálamo",
+      "Bulbo raquidiano",
+      "Tálamo",
+      "Cerebelo"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual gás nobre é o mais abundante na atmosfera terrestre, compondo quase 1% do seu volume?",
+    "options": [
+      "Argônio",
+      "Neônio",
+      "Criptônio",
+      "Xenônio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual é a unidade padrão de medida de pressão no Sistema Internacional (equivalente a 1 N/m²)?",
+    "options": [
+      "Bar",
+      "Pascal",
+      "Atmosfera",
+      "Torr"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual organela celular das células eucarióticas animais é repleta de enzimas hidrolíticas para digestão intracelular?",
+    "options": [
+      "Peroxissomo",
+      "Complexo de Golgi",
+      "Lisossomo",
+      "Retículo endoplasmático"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual cientista dinamarquês formulou o modelo atômico em que os elétrons orbitam em níveis de energia quantizados?",
+    "options": [
+      "Ernest Rutherford",
+      "J.J. Thomson",
+      "John Dalton",
+      "Niels Bohr"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual elemento químico possui o maior ponto de fusão entre todos os metais da tabela periódica (mais de 3.400 °C)?",
+    "options": [
+      "Tungstênio",
+      "Tântalo",
+      "Ósmio",
+      "Rênio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual é a principal função dos rins na regulação do volume corporal e pressão por meio de qual enzima renal?",
+    "options": [
+      "Angiotensina",
+      "Renina",
+      "Eritropoietina",
+      "Calcitriol"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual tipo de rocha se forma pela solidificação e resfriamento do magma ou lava vulcânica?",
+    "options": [
+      "Metamórfica",
+      "Sedimentar",
+      "Ígnea (magmática)",
+      "Evaporítica"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual astrônomo do século XVII formulou a Lei da Gravitação Universal e as três leis clássicas do movimento?",
+    "options": [
+      "René Descartes",
+      "Christiaan Huygens",
+      "Robert Hooke",
+      "Isaac Newton"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual é a menor partícula elementar constituinte da matéria que não possui subestrutura conhecida entre os férmions leves?",
+    "options": [
+      "Elétron",
+      "Próton",
+      "Nêutron",
+      "Átomo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual é o principal neurotransmissor inibitório do sistema nervoso central dos mamíferos?",
+    "options": [
+      "Glutamato",
+      "GABA (ácido gama-aminobutírico)",
+      "Dopamina",
+      "Acetilcolina"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual é o nome do processo de divisão nuclear das células somáticas que preserva o número diploide de cromossomos?",
+    "options": [
+      "Meiose",
+      "Amitose",
+      "Mitose",
+      "Esporulação"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 3,
+    "question": "Qual unidade de medida do Sistema Internacional é utilizada para quantificar a intensidade do fluxo magnético (densidade de fluxo)?",
+    "options": [
+      "Weber",
+      "Henry",
+      "Gauss",
+      "Tesla"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual físico formulou o Princípio da Incerteza em 1927, afirmando a impossibilidade de medir simultaneamente posição e momento com precisão infinita?",
+    "options": [
+      "Werner Heisenberg",
+      "Erwin Schrödinger",
+      "Max Born",
+      "Wolfgang Pauli"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual enzima inicia a digestão química dos carboidratos ainda na boca através da quebra do amido?",
+    "options": [
+      "Pepsina",
+      "Amilase salivar (ptialina)",
+      "Lipase",
+      "Tripsina"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual é a unidade de medida padrão do Sistema Internacional para o fluxo magnético total?",
+    "options": [
+      "Tesla",
+      "Gauss",
+      "Weber",
+      "Henry"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual camada mais interna da retina contém os fotorreceptores responsáveis pela visão em cores?",
+    "options": [
+      "Células bipolares",
+      "Células ganglionares",
+      "Bastonetes",
+      "Cones"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual composto intermediário de três carbonos é o produto final da via da glicólise aeróbica antes de entrar na mitocôndria?",
+    "options": [
+      "Piruvato",
+      "Lactato",
+      "Acetil-CoA",
+      "Oxaloacetato"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual é a teoria desenvolvida por Louis de Broglie postulando que todas as partículas com matéria exibem propriedades de onda?",
+    "options": [
+      "Teoria das Cordas",
+      "Dualidade onda-partícula",
+      "Efeito Fotoelétrico",
+      "Catástrofe do Ultravioleta"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual é o osso mais longo, mais volumoso e mais resistente do esqueleto humano?",
+    "options": [
+      "Úmero",
+      "Tíbia",
+      "Fêmur",
+      "Fíbula"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual fenômeno óptico explica a separação da luz branca em um arco de cores ao atravessar um prisma de vidro?",
+    "options": [
+      "Difração",
+      "Polarização",
+      "Reflexão total",
+      "Dispersão refrativa"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual matemático e lógico britânico é considerado o pai da teoria da computação e propôs a máquina universal abstrata em 1936?",
+    "options": [
+      "Alan Turing",
+      "Charles Babbage",
+      "John von Neumann",
+      "Alonzo Church"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual hormônio da adeno-hipófise estimula a produção (síntese) do leite nas glândulas mamárias durante a lactação?",
+    "options": [
+      "Ocitocina",
+      "Prolactina",
+      "Luteinizante (LH)",
+      "Folículo-estimulante (FSH)"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual tipo de radiação radioativa consiste em núcleos de hélio-4 contendo dois prótons e dois nêutrons?",
+    "options": [
+      "Radiação Beta",
+      "Radiação Gama",
+      "Radiação Alfa",
+      "Radiação de Nêutrons"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual elemento químico metálico de transição possui número atômico 74 e é denotado pelo símbolo W?",
+    "options": [
+      "Vanádio",
+      "Tântalo",
+      "Rênio",
+      "Tungstênio"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual é o valor exato aproximado da constante dos gases ideais (R) em unidades do SI (J/(mol·K))?",
+    "options": [
+      "8,314",
+      "0,082",
+      "1,987",
+      "6,022"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual é a região do cérebro no lobo frontal esquerdo fundamental para a produção da fala motora e expressão linguística?",
+    "options": [
+      "Área de Wernicke",
+      "Área de Broca",
+      "Giro angular",
+      "Córtex motor primário"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual astrônomo francês calculou a órbita e previu matematicamente a posição de Netuno, cujas coordenadas enviadas a Johann Galle permitiram sua descoberta em 1846?",
+    "options": [
+      "John Couch Adams",
+      "Johann Galle",
+      "Urbain Le Verrier",
+      "William Herschel"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual é a classe de polímeros biológicos formada por monômeros de nucleotídeos unidos por ligações fosfodiéster?",
+    "options": [
+      "Polissacarídeos",
+      "Proteínas",
+      "Lipídios",
+      "Ácidos nucleicos"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual físico britânico formulou a equação quântica que previu teoricamente o spin do elétron e a existência de antimatéria?",
+    "options": [
+      "Paul Dirac",
+      "Erwin Schrödinger",
+      "Enrico Fermi",
+      "Richard Feynman"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual é o principal tampão químico fisiológico responsável por manter o pH do sangue humano na faixa estável de 7,35 a 7,45?",
+    "options": [
+      "Tampão Fosfato",
+      "Tampão Bicarbonato",
+      "Tampão Proteico",
+      "Tampão Amônio"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual classe de bactérias realiza fotossíntese oxigênica e foi historicamente responsável pelo Grande Evento de Oxigenação da Terra?",
+    "options": [
+      "Proteobactérias",
+      "Espiroquetas",
+      "Cianobactérias",
+      "Arqueas"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual equação fundamental da termodinâmica expressa que a variação da energia livre de Gibbs é dada por ΔG = ΔH - TΔS?",
+    "options": [
+      "Equação de Clausius-Clapeyron",
+      "Equação de Nernst",
+      "Equação de van 't Hoff",
+      "Equação de Gibbs-Helmholtz"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual método espectroscópico baseia-se na absorção de radiação na faixa de radiofrequência por núcleos atômicos imersos em forte campo magnético?",
+    "options": [
+      "Ressonância Magnética Nuclear (RMN)",
+      "Espectroscopia de Infravermelho",
+      "Espectrometria de Massas",
+      "Espectroscopia Raman"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual proteína fibrosa insolúvel e tripla hélice é a mais abundante em mamíferos, constituindo tendões, pele e cartilagens?",
+    "options": [
+      "Queratina",
+      "Colágeno",
+      "Elastina",
+      "Actina"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual astrônoma descobriu a presença de matéria escura em galáxias espirais medindo suas curvas de rotação anômalas na década de 1970?",
+    "options": [
+      "Henrietta Leavitt",
+      "Cecilia Payne",
+      "Vera Rubin",
+      "Jocelyn Bell"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 4,
+    "question": "Qual composto químico inorgânico de fórmula N2O é comumente conhecido na medicina como 'gás hilariante' e usado como anestésico?",
+    "options": [
+      "Dióxido de nitrogênio",
+      "Monóxido de nitrogênio",
+      "Tetróxido de dinitrogênio",
+      "Óxido nitroso"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual teorema fundamental da física matemática estabelece que para cada simetria contínua de um sistema físico existe uma lei de conservação correspondente?",
+    "options": [
+      "Teorema de Noether",
+      "Teorema de Bell",
+      "Teorema de Goldstone",
+      "Teorema CPT"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual enzima mitocondrial do Complexo II da cadeia respiratória participa simultaneamente da cadeia de transporte de elétrons e do ciclo de Krebs?",
+    "options": [
+      "Citocromo c oxidase",
+      "Succinato desidrogenase",
+      "NADH desidrogenase",
+      "ATP sintase"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual é a temperatura de transição crítica abaixo da qual o hélio-4 líquido se torna um superfluido com viscosidade nula (Ponto Lambda)?",
+    "options": [
+      "4,2 K",
+      "1,0 K",
+      "2,17 K",
+      "0,5 K"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual é o único bóson escalar (spin 0) previsto no Modelo Padrão da física de partículas, descoberto no CERN em 2012?",
+    "options": [
+      "Bóson W",
+      "Bóson Z",
+      "Glúon",
+      "Bóson de Higgs"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual efeito óptico quântico não linear consiste no espalhamento inelástico de fótons por fônons ópticos na matéria?",
+    "options": [
+      "Efeito Raman",
+      "Efeito Compton",
+      "Efeito Brillouin",
+      "Efeito Tyndall"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual tipo de RNA catalítico possui capacidade enzimática própria capaz de clivar ou sintetizar ligações sem assistência proteica?",
+    "options": [
+      "microRNA",
+      "Ribozima",
+      "RNA transportador",
+      "RNA heterogêneo nuclear"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual métrica da relatividade geral descreve o espaço-tempo em torno de um buraco negro sem rotação e com carga elétrica?",
+    "options": [
+      "Métrica de Schwarzschild",
+      "Métrica de Kerr",
+      "Métrica de Reissner-Nordström",
+      "Métrica de Kerr-Newman"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual coeficiente termodinâmico adimensional quantifica a eficiência máxima teórica de uma máquina térmica operando entre duas temperaturas?",
+    "options": [
+      "Coeficiente de Joule-Thomson",
+      "Coeficiente de Seebeck",
+      "Fator de Lorentz",
+      "Rendimento do ciclo de Carnot"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual constante astrofísica quantifica a taxa de expansão atual do universo por megaparsec de distância (H0)?",
+    "options": [
+      "Constante de Hubble",
+      "Constante cosmológica",
+      "Constante de Stefan-Boltzmann",
+      "Constante de Wien"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual proteína vesicular transportadora do tipo cinesina ou dineína utiliza a hidrólise de ATP para se mover ao longo de quais filamentos do citoesqueleto?",
+    "options": [
+      "Filamentos intermediários",
+      "Microtúbulos",
+      "Microfilamentos de actina",
+      "Laminas nucleares"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual estado termodinâmico da matéria ocorre quando férmions ou bósons em temperaturas próximas ao zero absoluto ocupam o mesmo estado quântico fundamental?",
+    "options": [
+      "Plasma de quarks-glúons",
+      "Fluido supercrítico",
+      "Condensado de Bose-Einstein",
+      "Gás degenerado de Fermi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual mecanismo bioquímico epigenético adiciona grupos metil a citosinas adjacentes a guaninas (ilhas CpG) para silenciar a transcrição gênica?",
+    "options": [
+      "Acetilação de histonas",
+      "Ubiquitinação",
+      "Fosforilação",
+      "Metilação do DNA"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual paradoxo da mecânica quântica de 1935 questionou a completude da teoria demonstrando o fenômeno do emaranhamento quântico à distância?",
+    "options": [
+      "Paradoxo de Einstein-Podolsky-Rosen (EPR)",
+      "Paradoxo de Fermi",
+      "Paradoxo de Olbers",
+      "Gato de Schrödinger"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual grupo de enzimas proteolíticas da família das cisteína-proteases executa o programa de morte celular programada (apoptose)?",
+    "options": [
+      "Metaloproteinases",
+      "Caspases",
+      "Calpaínas",
+      "Catepsinas"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual é o limite teórico de Chandrasekhar para a massa máxima sustentável por pressão de degenerescência eletrônica em uma anã branca antes do colapso em estrela de nêutrons?",
+    "options": [
+      "3,0 massas solares",
+      "2,1 massas solares",
+      "1,44 massa solar",
+      "0,8 massa solar"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual modelo cosmológico postula que frações de segundo após a singularidade inicial o universo sofreu uma expansão exponencial impulsionada por um campo escalar inflaton?",
+    "options": [
+      "Cosmologia Cíclica Conforme",
+      "Universo Estacionário",
+      "Universo Holográfico",
+      "Inflação Cósmica de Guth"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual técnica de cristalografia utiliza o comprimento de onda curto de feixes atômicos ou eletromagnéticos para determinar estruturas 3D de proteínas e do DNA?",
+    "options": [
+      "Cristalografia de Raios X",
+      "Ressonância Paramagnética Eletrônica",
+      "Microscopia Crioeletrônica",
+      "Dicroísmo Circular"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual é o nome da estrutura celular proteica multiproteica em forma de anel que ancora os cromossomos ao fuso mitótico durante a metáfase?",
+    "options": [
+      "Centrossomo",
+      "Cinetocoro",
+      "Centríolo",
+      "Telômero"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual experimento de física de partículas realizado em 1956 pela cientista Chien-Shiung Wu comprovou a quebra da simetria de paridade na força nuclear fraca?",
+    "options": [
+      "Experimento de Franck-Hertz",
+      "Experimento de Stern-Gerlach",
+      "Experimento de Wu",
+      "Experimento de Davisson-Germer"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual hormônio peptídico secretado pelas células justaglomerulares renais catalisa a conversão do angiotensinogênio plasmático em angiotensina I?",
+    "options": [
+      "Aldosterona",
+      "Vasopressina",
+      "Eritropoietina",
+      "Renina"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual algoritmo de criptografia simétrica com chave de bloco de 128 bits substituiu oficialmente o antigo padrão DES em 2001 pelo NIST?",
+    "options": [
+      "AES (Advanced Encryption Standard)",
+      "Blowfish",
+      "RC4",
+      "Triple DES"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual princípio da mecânica quântica formulado por Wolfgang Pauli em 1925 impede que dois férmions idênticos compartilhem os mesmos quatro números quânticos?",
+    "options": [
+      "Regra de Hund",
+      "Princípio de Exclusão de Pauli",
+      "Princípio da Correspondência",
+      "Relação de De Broglie"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual complexo enzimático multimérico é responsável por degradar proteínas marcadas por cadeias de poliubiquitina no citosol celular?",
+    "options": [
+      "Lisossomo",
+      "Peroxissomo",
+      "Proteassoma 26S",
+      "Endossomo tardio"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Ciência & Tecnologia",
+    "difficulty": 5,
+    "question": "Qual teoria de gauge não abeliana fundamentada no grupo de simetria SU(3) descreve com sucesso a cromodinâmica quântica (QCD) e a força forte?",
+    "options": [
+      "Eletrodinâmica Quântica",
+      "Teoria Eletrofraca de Weinberg-Salam",
+      "Teoria de Kaluza-Klein",
+      "Cromodinâmica Quântica de Yang-Mills"
+    ],
+    "correctIndex": 3
+  }
+]

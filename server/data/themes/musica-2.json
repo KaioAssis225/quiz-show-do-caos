@@ -1,0 +1,1442 @@
+[
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual famosa cantora brasileira lançou os sucessos mundiais 'Show das Poderosas' e 'Envolver'?",
+    "options": [
+      "Anitta",
+      "Ludmilla",
+      "Iza",
+      "Ivete Sangalo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual cantor norte-americano é mundialmente coroado e reconhecido como o 'Rei do Pop'?",
+    "options": [
+      "Elvis Presley",
+      "Michael Jackson",
+      "Prince",
+      "Freddie Mercury"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Quantas cordas tem tradicionalmente um violão acústico comum padrão?",
+    "options": [
+      "4 cordas",
+      "5 cordas",
+      "6 cordas",
+      "8 cordas"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual lendário cantor e compositor jamaicano popularizou o reggae pelo planeta com músicas como 'One Love'?",
+    "options": [
+      "Peter Tosh",
+      "Jimmy Cliff",
+      "Ziggy Marley",
+      "Bob Marley"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual banda britânica de rock liderada por Freddie Mercury gravou a monumental 'Bohemian Rhapsody'?",
+    "options": [
+      "Queen",
+      "Led Zeppelin",
+      "The Who",
+      "Pink Floyd"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual é a cantora e compositora pop norte-americana famosa por legiões de fãs chamados 'Swifties'?",
+    "options": [
+      "Katy Perry",
+      "Taylor Swift",
+      "Ariana Grande",
+      "Selena Gomez"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual clássico gênero musical afro-americano nasceu em Nova Orleans com trompetes, improviso e swing?",
+    "options": [
+      "Samba",
+      "Country",
+      "Jazz",
+      "Tango"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual cantor e compositor brasileiro é carinhosamente chamado de 'Rei' da música brasileira e canta 'Detalhes'?",
+    "options": [
+      "Chico Buarque",
+      "Caetano Veloso",
+      "Gilberto Gil",
+      "Roberto Carlos"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual instrumento musical de percussão consiste em pratos, bumbo, caixa e tambores tocados com baquetas?",
+    "options": [
+      "Bateria",
+      "Xilofone",
+      "Pandeiro",
+      "Tímpano"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual cantora britânica bateu recordes globais de vendas com os álbuns '21' e '25' e a balada 'Rolling in the Deep'?",
+    "options": [
+      "Dua Lipa",
+      "Adele",
+      "Amy Winehouse",
+      "Ellie Goulding"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual ritmo musical tradicional brasileiro do Nordeste é tocado com sanfona, zabumba e triângulo?",
+    "options": [
+      "Choro",
+      "Axé",
+      "Forró",
+      "Bossa Nova"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "No hino da Bossa Nova 'Garota de Ipanema', quem compôs a melodia em parceria com Vinicius de Moraes?",
+    "options": [
+      "João Gilberto",
+      "Dorival Caymmi",
+      "Baden Powell",
+      "Tom Jobim"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual banda de rock australiana formada pelos irmãos Angus e Malcolm Young compôs o hino 'Highway to Hell'?",
+    "options": [
+      "AC/DC",
+      "Guns N' Roses",
+      "Aerosmith",
+      "Iron Maiden"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual cantora norte-americana é conhecida por hits como 'Bad Romance', 'Poker Face' e atuou em 'Nasce uma Estrela'?",
+    "options": [
+      "Madonna",
+      "Lady Gaga",
+      "Beyoncé",
+      "Rihanna"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual instrumento musical de cordas friccionadas com arco é o menor e mais agudo da família das cordas na orquestra?",
+    "options": [
+      "Violoncelo",
+      "Viola de arco",
+      "Violino",
+      "Contrabaixo acústico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual famoso cantor e dançarino norte-americano do funk/soul é considerado o 'Padrinho do Soul' e cantava 'I Got You (I Feel Good)'?",
+    "options": [
+      "Stevie Wonder",
+      "Marvin Gaye",
+      "Otis Redding",
+      "James Brown"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual cantora baiana fez história no Carnaval à frente da Banda Eva e com sucessos solo como 'Festa' e 'Sorte Grande'?",
+    "options": [
+      "Ivete Sangalo",
+      "Claudia Leitte",
+      "Daniela Mercury",
+      "Margareth Menezes"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual famosa banda grunge de Seattle liderada por Kurt Cobain estourou nos anos 90 com 'Smells Like Teen Spirit'?",
+    "options": [
+      "Pearl Jam",
+      "Nirvana",
+      "Soundgarden",
+      "Alice in Chains"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual é o símbolo desenhado no início de uma pauta musical para indicar a altura e o nome das notas musicais?",
+    "options": [
+      "Compasso",
+      "Pausa",
+      "Clave",
+      "Sustenido"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual DJ e produtor musical sueco fez história na música eletrônica com os sucessos mundiais 'Levels' e 'Wake Me Up'?",
+    "options": [
+      "Calvin Harris",
+      "David Guetta",
+      "Tiësto",
+      "Avicii"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual cantora pop de Barbados se tornou uma bilionária da música e cosméticos e cantou sucessos como 'Umbrella' e 'Diamonds'?",
+    "options": [
+      "Rihanna",
+      "Nicki Minaj",
+      "Shakira",
+      "SZA"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual lendário cantor norte-americano de rock dos anos 50 foi apelidado de 'O Rei do Rock and Roll' e gravou 'Jailhouse Rock'?",
+    "options": [
+      "Chuck Berry",
+      "Elvis Presley",
+      "Jerry Lee Lewis",
+      "Little Richard"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual banda brasileira de rock dos anos 80 de Brasília tinha Renato Russo como vocalista e letrista principal?",
+    "options": [
+      "Titãs",
+      "Os Paralamas do Sucesso",
+      "Legião Urbana",
+      "Capital Inicial"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 1,
+    "question": "Qual compositor clássico alemão ficou completamente surdo nos seus últimos anos de vida e compôs a monumental 'Nona Sinfonia'?",
+    "options": [
+      "Johann Sebastian Bach",
+      "Wolfgang Amadeus Mozart",
+      "Johannes Brahms",
+      "Ludwig van Beethoven"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual icônico álbum de 1973 do Pink Floyd tem como capa um prisma refratando luz branca em um arco-íris?",
+    "options": [
+      "The Dark Side of the Moon",
+      "The Wall",
+      "Wish You Were Here",
+      "Animals"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Em qual cidade inglesa os quatro jovens John Lennon, Paul McCartney, George Harrison e Ringo Starr formaram The Beatles?",
+    "options": [
+      "Manchester",
+      "Liverpool",
+      "Londres",
+      "Birmingham"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual cantor brasileiro cego é um virtuoso do acordeon e compôs pérolas como 'Feira de Mangaio' e 'Esperando na Janela'?",
+    "options": [
+      "Luiz Gonzaga",
+      "Dominguinhos",
+      "Sivuca",
+      "Hermeto Pascoal"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual famosa cantora colombiana é dona de hits mundiais como 'Hips Don't Lie', 'Waka Waka' e 'Whenever, Wherever'?",
+    "options": [
+      "Rosalía",
+      "Karol G",
+      "Thalía",
+      "Shakira"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual cantor de R&B e pop canadense é famoso por mega sucessos globais como 'Blinding Lights' e 'Starboy'?",
+    "options": [
+      "The Weeknd",
+      "Drake",
+      "Justin Bieber",
+      "Shawn Mendes"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual banda de heavy metal britânica tem como mascote o lendário zumbi/monstro Eddie estampado em seus álbuns?",
+    "options": [
+      "Black Sabbath",
+      "Iron Maiden",
+      "Judas Priest",
+      "Motörhead"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual cantora brasileira de voz potente gravou interpretações definitivas de 'Como Nossos Pais' e 'O Bêbado e a Equilibrista'?",
+    "options": [
+      "Gal Costa",
+      "Maria Bethânia",
+      "Elis Regina",
+      "Rita Lee"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual instrumento musical de sopro em metal possui três pistões (ou válvulas) e é tocado soprando em um bocal cônico pequeno?",
+    "options": [
+      "Trombone de vara",
+      "Saxofone tenor",
+      "Clarinete",
+      "Trompete"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual lendário guitarrista norte-americano tocou uma versão psicodélica e distorcida do hino dos EUA em Woodstock (1969)?",
+    "options": [
+      "Jimi Hendrix",
+      "Eric Clapton",
+      "Jimmy Page",
+      "Carlos Santana"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual dupla sertaneja brasileira fez história nos anos 90 com a música 'É o Amor', retratada no filme '2 Filhos de Francisco'?",
+    "options": [
+      "Chitãozinho & Xororó",
+      "Zezé Di Camargo & Luciano",
+      "Leandro & Leonardo",
+      "Bruno & Marrone"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Quantos semitons (meios-tons) formam o intervalo musical de uma oitava perfeita completa?",
+    "options": [
+      "8 semitons",
+      "10 semitons",
+      "12 semitons",
+      "16 semitons"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual banda pop sueca venceu o Eurovision em 1974 com 'Waterloo' e dominou as paradas com 'Dancing Queen' e 'Mamma Mia'?",
+    "options": [
+      "Roxette",
+      "Ace of Base",
+      "A-ha",
+      "ABBA"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual cantora de soul e jazz britânica lançou o aclamado álbum 'Back to Black' (2006) com o hit 'Rehab'?",
+    "options": [
+      "Amy Winehouse",
+      "Duffy",
+      "Joss Stone",
+      "Corinne Bailey Rae"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Em qual festival histórico brasileiro de 1985 reuniu-se mais de um milhão de pessoas na Cidade do Rock no Rio de Janeiro?",
+    "options": [
+      "Hollywood Rock",
+      "Rock in Rio",
+      "SWU",
+      "Lollapalooza Brasil"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual grupo paulistano de rap fundado por Mano Brown, Ice Blue, Edi Rock e KL Jay gravou 'Sobrevivendo no Inferno'?",
+    "options": [
+      "Facção Central",
+      "Pavilhão 9",
+      "Racionais MC's",
+      "Thaíde & DJ Hum"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual rapper e produtor bilionário de Detroit ficou famoso mundialmente como 'Slim Shady' e gravou 'Lose Yourself'?",
+    "options": [
+      "Snoop Dogg",
+      "Jay-Z",
+      "50 Cent",
+      "Eminem"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual famoso tenor italiano cego encantou multidões gravando 'Con te partirò' (Time to Say Goodbye) com Sarah Brightman?",
+    "options": [
+      "Andrea Bocelli",
+      "Luciano Pavarotti",
+      "Plácido Domingo",
+      "José Carreras"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual banda californiana de pop-punk liderada por Billie Joe Armstrong gravou os álbuns 'Dookie' (1994) e 'American Idiot' (2004)?",
+    "options": [
+      "Blink-182",
+      "Green Day",
+      "The Offspring",
+      "Sum 41"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual cantora brasileira, considerada a Rainha do Rock Brasileiro, fez sucesso com Os Mutantes e na carreira solo com 'Lança Perfume'?",
+    "options": [
+      "Cássia Eller",
+      "Baby do Brasil",
+      "Rita Lee",
+      "Pitty"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual é o instrumento de percussão tradicional de madeira com lâminas afinadas que são percutidas por baquetas com cabeça de feltro ou borracha?",
+    "options": [
+      "Cajón",
+      "Pandeiro",
+      "Conga",
+      "Xilofone"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual artista norte-americano de Minneapolis tocava múltiplos instrumentos e compôs a antológica 'Purple Rain'?",
+    "options": [
+      "Prince",
+      "Stevie Wonder",
+      "Lenny Kravitz",
+      "George Michael"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual banda irlandesa de rock liderada por Bono e The Edge lançou álbuns marcantes como 'The Joshua Tree' e 'Achtung Baby'?",
+    "options": [
+      "The Cranberries",
+      "U2",
+      "The Corrs",
+      "Snow Patrol"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual movimento musical revolucionário brasileiro do final dos anos 60 teve Gilberto Gil, Caetano Veloso, Gal Costa e Tom Zé como expoentes?",
+    "options": [
+      "Jovem Guarda",
+      "Bossa Nova",
+      "Tropicália (Tropicalismo)",
+      "Clube da Esquina"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 2,
+    "question": "Qual compositor austríaco foi um menino prodígio aos 5 anos e compôs obras-primas como a ópera 'A Flauta Mágica' e o 'Requiem'?",
+    "options": [
+      "Franz Schubert",
+      "Joseph Haydn",
+      "Johann Strauss II",
+      "Wolfgang Amadeus Mozart"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual compositor polonês da era romântica é chamado de 'O Poeta do Piano' e compôs célebres Noturnos, Polonaises e Mazurcas?",
+    "options": [
+      "Frédéric Chopin",
+      "Franz Liszt",
+      "Robert Schumann",
+      "Felix Mendelssohn"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual influente álbum de Milton Nascimento e Lô Borges de 1972 deu nome a um lendário movimento musical originado em Minas Gerais?",
+    "options": [
+      "Geraes",
+      "Clube da Esquina",
+      "Minas",
+      "Milagre dos Peixes"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual foi o álbum mais vendido de todos os tempos da banda britânica Fleetwood Mac, lançado em 1977 em meio a divórcios internos?",
+    "options": [
+      "Fleetwood Mac",
+      "Tusk",
+      "Rumours",
+      "Mirage"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual lendário trompetista de jazz revolucionou a história da música com o álbum modal de 1959 'Kind of Blue'?",
+    "options": [
+      "Louis Armstrong",
+      "Dizzy Gillespie",
+      "Chet Baker",
+      "Miles Davis"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual cantora norte-americana de jazz era conhecida pela alcunha de 'Lady Day' e imortalizou a comovente canção de protesto 'Strange Fruit'?",
+    "options": [
+      "Billie Holiday",
+      "Ella Fitzgerald",
+      "Sarah Vaughan",
+      "Nina Simone"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Na teoria musical clássica, qual escala diatônica possui exatamente três sustenidos na sua armadura de clave?",
+    "options": [
+      "Sol Maior",
+      "Lá Maior",
+      "Ré Maior",
+      "Mi Maior"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual famosa ópera dramática francesa de Georges Bizet se passa em Sevilha e conta o romance trágico de um soldado com uma cigana livre?",
+    "options": [
+      "La Traviata",
+      "Madama Butterfly",
+      "Carmen",
+      "Tosca"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual guitarrista britânico lendário fundou o Led Zeppelin em 1968 após o término dos Yardbirds?",
+    "options": [
+      "Jeff Beck",
+      "Eric Clapton",
+      "Pete Townshend",
+      "Jimmy Page"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual compositor brasileiro compôs a célebre série de composições 'Bachianas Brasileiras' unindo o folclore nacional ao estilo de J. S. Bach?",
+    "options": [
+      "Heitor Villa-Lobos",
+      "Carlos Gomes",
+      "Camargo Guarnieri",
+      "Radamés Gnattali"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual banda britânica de pós-punk de Manchester perdeu o vocalista Ian Curtis em 1980, e seus membros restantes fundaram o New Order?",
+    "options": [
+      "The Cure",
+      "Joy Division",
+      "The Smiths",
+      "Bauhaus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual obra orquestral e para piano de George Gershwin, estreada em 1924, combinou de forma pioneira elementos de jazz e música clássica sinfônica?",
+    "options": [
+      "Um Americano em Paris",
+      "Concerto em Fá",
+      "Rhapsody in Blue",
+      "Porgy and Bess"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual lendário baixista britânico do The Who era conhecido pelo apelido de 'The Ox' e por sua velocidade e agressividade ao contrabaixo?",
+    "options": [
+      "Paul McCartney",
+      "Geddy Lee",
+      "Jack Bruce",
+      "John Entwistle"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual grupo musical alemão formado em Düsseldorf em 1970 é considerado o grande pioneiro da música eletrônica e synth-pop?",
+    "options": [
+      "Kraftwerk",
+      "Tangerine Dream",
+      "Can",
+      "Neu!"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "No início dos anos 90 em Recife, Chico Science e a banda Nação Zumbi lideraram qual movimento cultural misturando maracatu com rock e hip hop?",
+    "options": [
+      "Tropicalismo",
+      "Manguebeat",
+      "Axé Music",
+      "Armorial"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual é a ordem correta das 4 cordas de um violoncelo tradicional afinadas em intervalos de quintas da mais grave para a mais aguda?",
+    "options": [
+      "Mi, Lá, Ré, Sol",
+      "Sol, Ré, Lá, Mi",
+      "Dó, Sol, Ré, Lá",
+      "Fá, Dó, Sol, Ré"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual banda de rock progressivo canadense era formada pelo virtuoso power trio Geddy Lee, Alex Lifeson e Neil Peart?",
+    "options": [
+      "Yes",
+      "Genesis",
+      "King Crimson",
+      "Rush"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual compositor e pianista russo da virada do século XX compôs o famosíssimo e virtuosístico 'Concerto para Piano Nº 2 em Dó Menor, Op. 18'?",
+    "options": [
+      "Sergei Rachmaninoff",
+      "Pyotr Ilyich Tchaikovsky",
+      "Modest Mussorgsky",
+      "Alexander Scriabin"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Em qual lendária gravadora de Detroit fundada por Berry Gordy Jr. gravaram astros como Stevie Wonder, Marvin Gaye e The Jackson 5?",
+    "options": [
+      "Stax Records",
+      "Motown Records",
+      "Atlantic Records",
+      "Chess Records"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual compositor erudito barroco alemão é autor das famosas seis composições orquestrais dedicadas ao marquês de Brandemburgo?",
+    "options": [
+      "Georg Friedrich Händel",
+      "Antonio Vivaldi",
+      "Johann Sebastian Bach",
+      "Georg Philipp Telemann"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual lendário saxofonista tenor de jazz gravou a seminal suíte espiritual 'A Love Supreme' em 1964?",
+    "options": [
+      "Charlie Parker",
+      "Sonny Rollins",
+      "Stan Getz",
+      "John Coltrane"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual cantora cabo-verdiana de voz melancólica e pés descalços ficou conhecida mundialmente como a 'Rainha da Morna'?",
+    "options": [
+      "Cesária Évora",
+      "Mayra Andrade",
+      "Lura",
+      "Sara Tavares"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "No álbum 'Sgt. Pepper's Lonely Hearts Club Band' (1967) dos Beatles, qual faixa grandiosa fecha o disco com um acorde orquestral estrondoso de piano sustentado?",
+    "options": [
+      "Lucy in the Sky with Diamonds",
+      "A Day in the Life",
+      "With a Little Help from My Friends",
+      "She's Leaving Home"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual influente cantora e compositora canadense de folk/jazz lançou o magistral álbum 'Blue' (1971) e 'Court and Spark'?",
+    "options": [
+      "Joan Baez",
+      "Carole King",
+      "Joni Mitchell",
+      "Janis Joplin"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 3,
+    "question": "Qual célebre violonista e compositor de choro brasileiro compôs os clássicos 'Sons de Carrilhões' e gravou sob o pseudônimo de Dilermando Reis ou Américo Jacomino?",
+    "options": [
+      "Baden Powell",
+      "Raphael Rabello",
+      "Yamandu Costa",
+      "João Pernambuco"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual balé modernista de Igor Stravinsky estreou em Paris em 1913 causando um tumulto e escândalo na plateia por seus ritmos primitivos e atordoantes?",
+    "options": [
+      "A Sagração da Primavera (Le Sacre du Printemps)",
+      "O Pássaro de Fogo",
+      "Petrushka",
+      "Pulcinella"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Na teoria musical ocidental antiga, qual modo litúrgico medieval eclesiástico corresponde à escala que começa e termina na nota Ré (usando apenas teclas brancas)?",
+    "options": [
+      "Frígio",
+      "Dórico",
+      "Lídio",
+      "Mixolídio"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual pianista canadense recluso e excêntrico ficou célebre por suas gravações históricas das 'Variações Goldberg' de Bach em 1955 e 1981?",
+    "options": [
+      "Arthur Rubinstein",
+      "Vladimir Horowitz",
+      "Glenn Gould",
+      "Sviatoslav Richter"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "No álbum clássico de hip-hop 'Illmatic' (1994), qual jovem rapper do conjunto habitacional Queensbridge redefiniu a lírica urbana de Nova York?",
+    "options": [
+      "The Notorious B.I.G.",
+      "Jay-Z",
+      "Raekwon",
+      "Nas"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual compositor modernista austríaco criou a técnica dodecafônica e liderou a chamada Segunda Escola de Viena junto com Alban Berg e Anton Webern?",
+    "options": [
+      "Arnold Schoenberg",
+      "Gustav Mahler",
+      "Richard Strauss",
+      "Paul Hindemith"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual influente pioneiro do blues do Delta do Mississippi reza a lenda que vendeu sua alma ao diabo em uma encruzilhada em troca de sua destreza ao violão?",
+    "options": [
+      "Muddy Waters",
+      "Robert Johnson",
+      "Son House",
+      "Lead Belly"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual famosa cantora lírica grega nascida nos EUA é amplamente reverenciada como 'La Divina' e revolucionou a interpretação do bel canto no século XX?",
+    "options": [
+      "Renata Tebaldi",
+      "Joan Sutherland",
+      "Maria Callas",
+      "Montserrat Caballé"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual banda britânica de pós-punk liderada por Mark E. Smith teve mais de 60 integrantes diferentes ao longo de quatro décadas de atividade frenética?",
+    "options": [
+      "Wire",
+      "Gang of Four",
+      "Public Image Ltd",
+      "The Fall"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Em acústica e teoria harmônica, qual é a frequência padrão internacional de afinação em Hertz (Hz) da nota Lá4 (Lá central da orquestra) fixada em conferências modernas?",
+    "options": [
+      "440 Hz",
+      "432 Hz",
+      "444 Hz",
+      "420 Hz"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual compositor e pianista francês impressionista compôs a suíte orquestral 'La Mer' e o célebre 'Clair de Lune' da 'Suite Bergamasque'?",
+    "options": [
+      "Maurice Ravel",
+      "Claude Debussy",
+      "Erik Satie",
+      "Gabriel Fauré"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual lendário baixista de jazz tocou baixo sem trastes (fretless) no grupo Weather Report e gravou o seminal álbum solo homônimo em 1976?",
+    "options": [
+      "Stanley Clarke",
+      "Marcus Miller",
+      "Jaco Pastorius",
+      "Ron Carter"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Na peça avant-garde silenciosa '4'33\"' (1952) de John Cage, o que o pianista faz durante os três movimentos da apresentação?",
+    "options": [
+      "Toca apenas notas graves abafadas",
+      "Toca um metrônomo silencioso",
+      "Grita palavras incompreensíveis",
+      "Permanece em silêncio absoluto sem tocar nenhuma tecla"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual cantora e ativista negra de jazz e blues gravou a tocante 'Mississippi Goddam' em resposta aos crimes raciais nos Estados Unidos em 1964?",
+    "options": [
+      "Nina Simone",
+      "Etta James",
+      "Bessie Smith",
+      "Dinah Washington"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual famosa opereta / ópera brasileira de Carlos Gomes estreou com sucesso triunfal no prestigiado Teatro alla Scala de Milão em 1870?",
+    "options": [
+      "Fosca",
+      "Il Guarany (O Guarani)",
+      "Salvator Rosa",
+      "Condor"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "No álbum 'Disintegration' (1989) do The Cure, qual atmosfera musical e lírica marca profundamente a produção de Robert Smith ao completar 30 anos?",
+    "options": [
+      "Pop ensolarado e alegre",
+      "Folk acústico intimista",
+      "Gótico melancólico, sombrio e etéreo",
+      "Rockabilly dançante"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual inovação técnica revolucionária na guitarra elétrica foi desenvolvida por Les Paul nos anos 40 e 50, além da gravação multipista (sound on sound)?",
+    "options": [
+      "Ponte flutuante Floyd Rose",
+      "Captador cerâmico ativo",
+      "Braço escalopado",
+      "A guitarra elétrica de corpo sólido (The Log)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual compositor francês pós-romântico compôs a célebre obra orquestral 'Bolero' (1928), baseada em um crescendo hipnótico e repetitivo de um único tema sobre um ostinato?",
+    "options": [
+      "Maurice Ravel",
+      "Camille Saint-Saëns",
+      "Hector Berlioz",
+      "César Franck"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual guitarrista de jazz cigano belga perdeu o uso de dois dedos da mão esquerda em um incêndio e fundou o Quintette du Hot Club de France com Stéphane Grappelli?",
+    "options": [
+      "Wes Montgomery",
+      "Django Reinhardt",
+      "Charlie Christian",
+      "Joe Pass"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual é o nome da técnica vocal lírica que consiste em cantar trechos extremamente rápidos com notas agudas, ornamentos, trinados e virtuosismo acrobático?",
+    "options": [
+      "Vibrato lírico",
+      "Bel canto spinto",
+      "Coloratura",
+      "Falsete de peito"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual influente banda alemã de krautrock lançou em 1971 o inovador álbum duplo 'Tago Mago' com o vocalista japonês Damo Suzuki?",
+    "options": [
+      "Neu!",
+      "Faust",
+      "Amon Düül II",
+      "Can"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual compositor checo da era romântica compôs a célebre 'Sinfonia Nº 9 em Mi Menor, Do Novo Mundo' durante sua estadia nos Estados Unidos?",
+    "options": [
+      "Antonín Dvořák",
+      "Bedřich Smetana",
+      "Leoš Janáček",
+      "Bohuslav Martinů"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Na afinação temperada ocidental padrão (temperamento igual), qual é o valor exato da razão matemática entre frequências de dois semitons adjacentes consecutivos?",
+    "options": [
+      "A raiz cúbica de 2",
+      "A raiz décima segunda de 2 (2^(1/12))",
+      "A razão áurea (Phi)",
+      "A fração exata de 16/15"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "Qual lendário trombonista de gafieira e choro brasileiro compôs o clássico instrumental 'Na Glória'?",
+    "options": [
+      "Serginho Trombone",
+      "Silvério Pontes",
+      "Zuzuca do Trombone",
+      "Raul de Barros"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 4,
+    "question": "No movimento de vanguarda da Tropicália, qual compositor vanguardista paulistano compôs faixas conceituais como 'Parque Industrial' e 'Senhor Cidadão'?",
+    "options": [
+      "Arrigo Barnabé",
+      "Itamar Assumpção",
+      "Tom Zé",
+      "Hermeto Pascoal"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual compositor francês contemporâneo compôs a grandiosa e mística obra orquestral 'Turangalîla-Symphonie' (1948) com destaque para o instrumento eletrônico Ondes Martenot?",
+    "options": [
+      "Olivier Messiaen",
+      "Pierre Boulez",
+      "Edgard Varèse",
+      "Henri Dutilleux"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual lendário saxofonista e compositor de free jazz gravou em 1959 o revolucionário e controverso álbum 'The Shape of Jazz to Come'?",
+    "options": [
+      "Albert Ayler",
+      "Ornette Coleman",
+      "Pharoah Sanders",
+      "Archie Shepp"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual monumental ciclo de quatro óperas de Richard Wagner, totalizando cerca de 15 horas de apresentação, dramatiza lendas da mitologia nórdica e germânica?",
+    "options": [
+      "Parsifal",
+      "Tristão e Isolda",
+      "O Anel do Nibelungo (Der Ring des Nibelungen)",
+      "Os Mestres Cantores de Nuremberg"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Em notação musical gregoriana medieval, qual é o nome do sistema de quatro linhas horizontais e dos símbolos gráficos ancestrais que antecederam as notas modernas?",
+    "options": [
+      "Tablatura e figuras",
+      "Pentalfa e ligaduras",
+      "Trígono e pautas",
+      "Tetragrama e neumas"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual compositor russo soviético dedicou seu pungente 'Quarteto de Cordas Nº 8 em Dó Menor, Op. 110' às vítimas do fascismo e da guerra, utilizando o criptograma musical D-S-C-H?",
+    "options": [
+      "Dmitri Shostakovich",
+      "Sergei Prokofiev",
+      "Aram Khachaturian",
+      "Nikolai Myaskovsky"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual obra de vanguarda para 52 instrumentos de cordas, composta pelo polonês Krzysztof Penderecki em 1960, utiliza microtons, clusters e ruídos percussivos?",
+    "options": [
+      "De Natura Sonoris",
+      "Treno para as Vítimas de Hiroshima (Threnody)",
+      "Polymorphia",
+      "Paixão Segundo São Lucas"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "No campo da etnomusicologia e folclore, qual compositor húngaro percorreu aldeias da Europa Oriental com um fonógrafo de cera ao lado de Zoltán Kodály transcrevendo canções camponesas?",
+    "options": [
+      "Franz Liszt",
+      "Ernő Dohnányi",
+      "Béla Bartók",
+      "György Ligeti"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual famosa cantora e compositora norte-americana de vanguarda compôs a épica obra performática e operística multimídia 'United States I-IV' e lançou o single 'O Superman' (1981)?",
+    "options": [
+      "Meredith Monk",
+      "Diamanda Galás",
+      "Yoko Ono",
+      "Laurie Anderson"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Na técnica polifônica renascentista, qual mestre italiano da Escola Romana compôs a seminal 'Missa Papae Marcelli' (1567), associada à defesa da inteligibilidade do texto no Concílio de Trento?",
+    "options": [
+      "Giovanni Pierluigi da Palestrina",
+      "Orlando di Lasso",
+      "Claudio Monteverdi",
+      "Carlo Gesualdo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual compositor e teórico renascentista italiano foi notório por seus madrigais expressionistas cromáticos com harmonias chocantes para a época após assassinar sua esposa e o amante dela?",
+    "options": [
+      "Luca Marenzio",
+      "Carlo Gesualdo, Príncipe de Venosa",
+      "Giaches de Wert",
+      "Adriano Banchieri"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual obra experimental de György Ligeti para coro a cappella de 16 vozes utiliza a técnica de 'micropolifonia' de densas texturas sonoras e foi usada por Kubrick em '2001'?",
+    "options": [
+      "Atmosphères",
+      "Aventures",
+      "Lux Aeterna",
+      "Requiem"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "No sintetizador analógico pioneiro projetado por Robert Moog no final dos anos 60, qual parâmetro essencial de voltagem definia a afinação padronizada nos teclados?",
+    "options": [
+      "10 Volts por semitom",
+      "0,5 Volt por harmônico",
+      "Modulação de pulso linear",
+      "1 Volt por oitava (1V/Oct)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual famoso músico brasileiro do Clube da Esquina gravou o inovador disco 'Matança do Porco' e tocou guitarra/violão virtuoso com Som Imaginário e Wagner Tiso?",
+    "options": [
+      "Toninho Horta",
+      "Beto Guedes",
+      "Flávio Venturini",
+      "Nelson Angelo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual foi a primeira ópera documentada sobrevivente completa da história da música ocidental, composta por Jacopo Peri com libreto de Ottavio Rinuccini em 1600?",
+    "options": [
+      "Dafne",
+      "Euridice",
+      "L'Orfeo",
+      "Il ritorno d'Ulisse in patria"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual compositor contemporâneo estoniano desenvolveu o estilo minimalista sacro e meditativo conhecido como 'tintinnabuli', ouvido em 'Spiegel im Spiegel' e 'Tabula Rasa'?",
+    "options": [
+      "Henryk Górecki",
+      "John Tavener",
+      "Arvo Pärt",
+      "Peteris Vasks"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual lendário cantor e baixista do King Crimson nos anos 70 gravou obras-primas do rock progressivo como 'Larks' Tongues in Aspic' e 'Red' antes de ingressar no Asia?",
+    "options": [
+      "Greg Lake",
+      "Boz Burrell",
+      "Gordon Haskell",
+      "John Wetton"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual compositor e violinista barroco italiano do século XVIII compôs a virtuosística sonata em Sol menor para violino conhecida popularmente como 'O Trinado do Diabo' (Il trillo del diavolo)?",
+    "options": [
+      "Giuseppe Tartini",
+      "Arcangelo Corelli",
+      "Pietro Locatelli",
+      "Francesco Geminiani"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Em orquestração sinfônica, qual instrumento de palheta dupla é o membro contralto da família do oboé, soando uma quinta justa abaixo dele em Fá?",
+    "options": [
+      "Fagote",
+      "Corne inglês (Cor Anglais)",
+      "Contrafagote",
+      "Heckelphone"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual é o nome da afinação tradicional alternativa e aberta muito comum na viola caipira brasileira onde as cordas formam a tríade de Mi Maior?",
+    "options": [
+      "Rio Abaixo",
+      "Boiadeira",
+      "Cebolão em Mi",
+      "Paraguaçu"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual compositor minimalista norte-americano compôs a inovadora ópera em quatro atos sem enredo linear 'Einstein on the Beach' (1976) em parceria com Robert Wilson?",
+    "options": [
+      "Steve Reich",
+      "Terry Riley",
+      "La Monte Young",
+      "Philip Glass"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Na música renascentista ibérica, qual instrumento de cordas dedilhadas em formato de oito com fundo plano e cordas duplas precedeu o violão moderno na corte espanhola?",
+    "options": [
+      "Vihuela",
+      "Alaúde árabe",
+      "Tiorba",
+      "Cítara"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual compositor austríaco do romantismo tardio escreveu nove sinfonias monumentais (e deixou a 10ª inacabada), além de canções orquestrais como 'Das Lied von der Erde'?",
+    "options": [
+      "Anton Bruckner",
+      "Gustav Mahler",
+      "Hugo Wolf",
+      "Alexander von Zemlinsky"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Qual influente álbum de estreia lançado em 1968 pelo grupo alemão de vanguarda Can marcou a gênese do krautrock sob o título de 'Monster Movie' e a voz de qual cantor afro-americano?",
+    "options": [
+      "Damo Suzuki",
+      "Kenji Tsuruta",
+      "Malcolm Mooney",
+      "Rosko Gee"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Música",
+    "difficulty": 5,
+    "question": "Em harmonia funcional avançada, o que caracteriza a preparação harmônica conhecida como acorde de sexta napolitana?",
+    "options": [
+      "Um acorde com sétima diminuta sobre o quarto grau",
+      "Uma tríade aumentada na tônica",
+      "Um acorde com nona menor e décima terceira",
+      "Uma tríade maior construída sobre o segundo grau rebaixado (bII) geralmente na primeira inversão"
+    ],
+    "correctIndex": 3
+  }
+]

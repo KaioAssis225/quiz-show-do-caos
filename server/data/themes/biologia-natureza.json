@@ -1,0 +1,1382 @@
+[
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Qual é o maior mamífero existente no planeta Terra?",
+    "options": [
+      "Baleia-azul",
+      "Elefante-africano",
+      "Tubarão-baleia",
+      "Girafa"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Qual processo as plantas utilizam para produzir seu próprio alimento a partir da luz solar?",
+    "options": [
+      "Respiração celular",
+      "Fotossíntese",
+      "Fermentação",
+      "Transpiração"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Qual órgão do corpo humano é responsável por bombear o sangue para todo o organismo?",
+    "options": [
+      "Pulmão",
+      "Fígado",
+      "Coração",
+      "Rim"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "As abelhas são insetos fundamentais para a natureza principalmente por realizarem qual função?",
+    "options": [
+      "Decomposição",
+      "Predação",
+      "Fotossíntese",
+      "Polinização"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Qual destes animais é um exemplo clássico de réptil?",
+    "options": [
+      "Jacaré",
+      "Sapo",
+      "Pinguim",
+      "Golfinho"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Onde ocorre a troca de oxigênio e gás carbônico no sistema respiratório humano?",
+    "options": [
+      "Estômago",
+      "Pulmões",
+      "Intestino",
+      "Pâncreas"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Qual é o principal gás liberado pelas plantas durante a fotossíntese?",
+    "options": [
+      "Gás carbônico",
+      "Nitrogênio",
+      "Oxigênio",
+      "Hélio"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Qual é o animal terrestre mais rápido do mundo em distâncias curtas?",
+    "options": [
+      "Leão",
+      "Antílope",
+      "Cavalo",
+      "Guepardo"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Quantos pares de cromossomos um ser humano saudável normalmente possui em suas células somáticas?",
+    "options": [
+      "23 pares",
+      "20 pares",
+      "46 pares",
+      "12 pares"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Como são chamados os animais que se alimentam exclusivamente de plantas e vegetais?",
+    "options": [
+      "Carnívoros",
+      "Herbívoros",
+      "Onívoros",
+      "Detritívoros"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Qual estrutura das plantas é responsável por absorver água e sais minerais do solo?",
+    "options": [
+      "Flor",
+      "Folha",
+      "Raiz",
+      "Caule"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "O pinguim é classificado em qual grupo de animais vertebrados?",
+    "options": [
+      "Mamíferos",
+      "Peixes",
+      "Anfíbios",
+      "Aves"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Qual o maior órgão do corpo humano em extensão e peso?",
+    "options": [
+      "Pele",
+      "Fígado",
+      "Cérebro",
+      "Intestino delgado"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Qual destes animais é conhecido por sofrer metamorfose completa saindo de lagarta para a fase adulta?",
+    "options": [
+      "Gafanhoto",
+      "Borboleta",
+      "Aranha",
+      "Minhoca"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Qual é a substância verde presente nas folhas que capta a energia luminosa para a fotossíntese?",
+    "options": [
+      "Hemoglobina",
+      "Melanina",
+      "Clorofila",
+      "Caroteno"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Qual é o único mamífero verdadeiramente capaz de voar ativamente?",
+    "options": [
+      "Esquilo-voador",
+      "Avestruz",
+      "Colibri",
+      "Morcego"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Como são chamados os animais que comem tanto carne quanto vegetais, como os humanos e os porcos?",
+    "options": [
+      "Onívoros",
+      "Herbívoros",
+      "Carnívoros",
+      "Frugívoros"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Em qual bioma brasileiro encontramos a maior bacia hidrográfica e floresta tropical do mundo?",
+    "options": [
+      "Cerrado",
+      "Amazônia",
+      "Pantanal",
+      "Caatinga"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Qual dos seguintes animais é desprovido de esqueleto ósseo ou coluna vertebral?",
+    "options": [
+      "Cachorro",
+      "Sapo",
+      "Polvo",
+      "Pardal"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Qual parte do corpo humano abriga as cordas vocais?",
+    "options": [
+      "Faringe",
+      "Esôfago",
+      "Traqueia",
+      "Laringe"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Qual destes animais bota ovos, apesar de ser classificado como mamífero?",
+    "options": [
+      "Ornitorrinco",
+      "Canguru",
+      "Coala",
+      "Foca"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Os ursos polares habitam naturalmente qual região do planeta?",
+    "options": [
+      "Antártida",
+      "Ártico",
+      "Deserto do Saara",
+      "Floresta Amazônica"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 1,
+    "question": "Qual tipo de dente humano é pontiagudo e serve primariamente para rasgar alimentos?",
+    "options": [
+      "Incisivo",
+      "Molar",
+      "Canino",
+      "Pré-molar"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual elemento no sangue dos vertebrados é responsável por transportar o oxigênio?",
+    "options": [
+      "Plaquetas",
+      "Glóbulos brancos",
+      "Plasma",
+      "Hemoglobina"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual é o nome da unidade básica estrutural e funcional de todos os seres vivos?",
+    "options": [
+      "Célula",
+      "Átomo",
+      "Tecido",
+      "Molécula"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "As baleias e os golfinhos respiram através de qual estrutura?",
+    "options": [
+      "Guelras",
+      "Pulmões",
+      "Espiráculos traqueais",
+      "Pele"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Como se chama a associação ecológica entre algas e fungos que vivem em simbiose mútua?",
+    "options": [
+      "Briófita",
+      "Micorriza",
+      "Líquen",
+      "Parasitismo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual vitamina é sintetizada pelo corpo humano quando a pele é exposta moderadamente aos raios solares?",
+    "options": [
+      "Vitamina A",
+      "Vitamina C",
+      "Vitamina B12",
+      "Vitamina D"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual organela celular é popularmente chamada de 'usina de energia' da célula pela produção de ATP?",
+    "options": [
+      "Mitocôndria",
+      "Ribossomo",
+      "Complexo de Golgi",
+      "Lisossomo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "O que caracteriza os animais ectotérmicos (antigamente chamados de 'sangue frio')?",
+    "options": [
+      "Temperatura corporal constante",
+      "Dependência de fontes externas de calor",
+      "Sangue de coloração azul",
+      "Ausência de vasos sanguíneos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual destes animais possui o coração dividido em quatro cavidades completas, assim como as aves e mamíferos?",
+    "options": [
+      "Sapo",
+      "Cobra",
+      "Crocodilo",
+      "Salamandra"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual é o principal papel dos glóbulos brancos (leucócitos) no sangue?",
+    "options": [
+      "Coagulação",
+      "Transporte de nutrientes",
+      "Regulação de temperatura",
+      "Defesa contra infecções"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual é a maior ave do mundo, incapaz de voar mas extremamente veloz em corrida?",
+    "options": [
+      "Avestruz",
+      "Ema",
+      "Casuar",
+      "Condor"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual hormônio produzido pelo pâncreas é crucial para diminuir a concentração de glicose no sangue?",
+    "options": [
+      "Glucagon",
+      "Insulina",
+      "Adrenalina",
+      "Cortisol"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual bioma brasileiro é caracterizado por vegetação adaptada à seca, com cactos como o mandacaru?",
+    "options": [
+      "Mata Atlântica",
+      "Pampa",
+      "Caatinga",
+      "Cerrado"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual é a função básica dos vasos do xilema nas plantas vasculares?",
+    "options": [
+      "Transportar seiva elaborada (açúcares)",
+      "Produzir grãos de pólen",
+      "Absorver luz solar",
+      "Transportar seiva bruta (água e sais)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Como é chamado o esqueleto externo rígido que recobre o corpo de insetos e crustáceos?",
+    "options": [
+      "Exoesqueleto",
+      "Endoesqueleto",
+      "Carapaça cartilaginosa",
+      "Córnea"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "A saliva contém qual enzima que dá início à digestão de carboidratos como o amido?",
+    "options": [
+      "Pepsina",
+      "Ptialina (amilase salivar)",
+      "Lipase",
+      "Tripsina"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual é a principal função dos rins no corpo dos vertebrados?",
+    "options": [
+      "Produzir bílis",
+      "Armazenar glicogênio",
+      "Filtrar o sangue e excretar resíduos",
+      "Sintetizar insulina"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual grupo vegetal não possui vasos condutores de seiva (plantas avasculares)?",
+    "options": [
+      "Pteridófitas (samambaias)",
+      "Gimnospermas (pinheiros)",
+      "Angiospermas (frutíferas)",
+      "Briófitas (musgos)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual estrutura ocular humana é responsável por controlar a quantidade de luz que entra nos olhos ao dilatar ou contrair?",
+    "options": [
+      "Íris",
+      "Retina",
+      "Cristalino",
+      "Córnea"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual é o principal predador natural das focas no ecossistema ártico?",
+    "options": [
+      "Tubarão-branco",
+      "Urso-polar",
+      "Morsa",
+      "Lobo-ártico"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Em que parte do tubo digestório humano ocorre a maior parte da absorção de nutrientes?",
+    "options": [
+      "Estômago",
+      "Intestino grosso",
+      "Intestino delgado",
+      "Esôfago"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Como são chamadas as árvores e arbustos que perdem suas folhas sazonalmente durante o inverno ou seca?",
+    "options": [
+      "Perenes",
+      "Coníferas",
+      "Epífitas",
+      "Caducifólias (ou decíduas)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual gás os animais absorvem do ar para realizar a respiração celular?",
+    "options": [
+      "Oxigênio",
+      "Dióxido de carbono",
+      "Nitrogênio",
+      "Ozônio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 2,
+    "question": "Qual é o nome do líquido biológico amarelo-esverdeado produzido pelo fígado e armazenado na vesícula biliar?",
+    "options": [
+      "Suco gástrico",
+      "Bile",
+      "Linfa",
+      "Quimo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Qual ácido nucleico atua como mensageiro intermediário entre o DNA nuclear e a síntese proteica nos ribossomos?",
+    "options": [
+      "tRNA",
+      "rRNA",
+      "mRNA (RNA mensageiro)",
+      "DNA mitocondrial"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Como é chamada a relação ecológica harmônica em que uma espécie se beneficia dos restos alimentares de outra sem prejudicá-la?",
+    "options": [
+      "Mutualismo",
+      "Amensalismo",
+      "Inquilinismo",
+      "Comensalismo"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Qual hormônio da glândula tireoide contém iodo em sua composição e regula a taxa metabólica basal?",
+    "options": [
+      "Tiroxina (T4)",
+      "Calcitonina",
+      "Paratormônio",
+      "Aldosterona"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Qual grupo de plantas foi o primeiro a desenvolver sementes na história evolutiva da Terra?",
+    "options": [
+      "Briófitas",
+      "Gimnospermas",
+      "Pteridófitas",
+      "Angiospermas"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Qual elemento é fundamental para a contração muscular e coagulação sanguínea no corpo humano?",
+    "options": [
+      "Ferro",
+      "Potássio",
+      "Cálcio",
+      "Zinco"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Durante qual fase da mitose os cromossomos duplicados alinham-se na placa equatorial da célula?",
+    "options": [
+      "Prófase",
+      "Anáfase",
+      "Telófase",
+      "Metáfase"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Qual é a função primordial do hormônio antidiurético (ADH ou vasopressina)?",
+    "options": [
+      "Aumentar a reabsorção de água nos rins",
+      "Estimular a sudorese",
+      "Acelerar o trânsito intestinal",
+      "Reduzir o volume plasmático"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Como se chama a estrutura que conecta o feto à placenta dos mamíferos eutérios para trocas gasosas e nutricionais?",
+    "options": [
+      "Âmnio",
+      "Cordão umbilical",
+      "Córion",
+      "Alantoide"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Qual tipo de imunidade é adquirido quando um indivíduo recebe anticorpos prontos, como no soro antiofídico?",
+    "options": [
+      "Ativa natural",
+      "Ativa artificial",
+      "Passiva artificial",
+      "Passiva natural"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Qual filo animal é caracterizado por possuir corpo mole geralmente protegido por concha calcária e rádula?",
+    "options": [
+      "Cnidaria",
+      "Arthropoda",
+      "Annelida",
+      "Mollusca"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Em genética mendeliana, qual é a proporção fenotípica clássica observada na geração F2 de um cruzamento monoíbrido com dominância completa?",
+    "options": [
+      "3:1",
+      "1:1",
+      "9:3:3:1",
+      "1:2:1"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Qual gás é o produto final do ciclo celular da fermentação lática ocorrida nos músculos durante esforço anaeróbico intenso?",
+    "options": [
+      "Gás carbônico",
+      "Nenhum gás é liberado",
+      "Metano",
+      "Oxigênio"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Qual estrutura do ouvido interno humano é diretamente responsável pela percepção de equilíbrio corporal e orientação espacial?",
+    "options": [
+      "Cóclea",
+      "Tímpano",
+      "Canais semicirculares",
+      "Martelo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Qual hormônio vegetal gasoso é amplamente conhecido por promover o amadurecimento dos frutos?",
+    "options": [
+      "Auxina",
+      "Giberelina",
+      "Ácido abscísico",
+      "Etileno"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "O que são animais pecilotérmicos?",
+    "options": [
+      "Animais cuja temperatura interna varia com a temperatura do ambiente",
+      "Animais com homeostase térmica rigorosa",
+      "Animais que hibernam exclusivamente no calor",
+      "Animais de sangue desprovido de hemácias"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Qual destas doenças humanas é provocada por um protozoário flagelado transmitido pelo inseto 'barbeiro'?",
+    "options": [
+      "Malária",
+      "Doença de Chagas",
+      "Leishmaniose",
+      "Esquistossomose"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Qual pigmento confere a coloração avermelhada característica aos músculos e armazena oxigênio nas fibras musculares?",
+    "options": [
+      "Hemoglobina",
+      "Citocromo",
+      "Mioglobina",
+      "Bilirrubina"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Em ecologia de comunidades, como se define o nicho ecológico de uma espécie?",
+    "options": [
+      "O local físico geográfico onde a espécie vive",
+      "A abundância populacional absoluta de indivíduos",
+      "O nível trófico exclusivo de produtores",
+      "O papel funcional, hábitos e interações da espécie no ecossistema"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Qual estrutura celular é responsável pela digestão intracelular contendo enzimas hidrolíticas ativas em pH ácido?",
+    "options": [
+      "Lisossomo",
+      "Peroxissomo",
+      "Vacúolo",
+      "Retículo liso"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Qual tipo de célula do sistema nervoso atua no suporte, nutrição e isolamento elétrico dos neurônios?",
+    "options": [
+      "Miócitos",
+      "Células da glia (neuroglia)",
+      "Condrócitos",
+      "Osteoblastos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "O que diferencia primordialmente as células procarióticas das eucarióticas?",
+    "options": [
+      "Presença de ribossomos",
+      "Presença de parede celular",
+      "Ausência de carioteca (envoltório nuclear delimitado)",
+      "Capacidade de replicação do DNA"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Qual hormônio esteroide é secretado pelo corpo lúteo no ovário para preparar o endométrio para a gestação?",
+    "options": [
+      "Estrogênio",
+      "Prolactina",
+      "Ocitocina",
+      "Progesterona"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 3,
+    "question": "Como se denominam os animais que dão à luz filhotes vivos após nutri-los por meio de placenta intrauterina?",
+    "options": [
+      "Vivíparos",
+      "Ovíparos",
+      "Ovovivíparos",
+      "Marsupiais"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "No ciclo de Krebs (ciclo do ácido cítrico), qual molécula de quatro carbonos se condensa com a acetil-CoA para formar o citrato?",
+    "options": [
+      "Malato",
+      "Oxaloacetato",
+      "Alfa-cetoglutarato",
+      "Fumarato"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Qual enzima desempenha o papel central na fixação do carbono atmosférico na fase química da fotossíntese em plantas C3?",
+    "options": [
+      "PEP carboxilase",
+      "ATP sintase",
+      "RuBisCO",
+      "Anidrase carbônica"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Qual camada embrionária dá origem ao sistema nervoso central e à epiderme nos vertebrados?",
+    "options": [
+      "Mesoderme",
+      "Endoderme",
+      "Hipoblasto",
+      "Ectoderme"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "O que caracteriza o fenômeno de especiação alopátrica em genética de populações?",
+    "options": [
+      "Especiação decorrente do isolamento geográfico de populações",
+      "Especiação sem barreira física no mesmo território",
+      "Especiação mediada exclusivamente por poliploidia",
+      "Especiação súbita causada por infecção viral"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Qual estrutura fúngica septada ou cenocítica forma o filamento básico formador do micélio?",
+    "options": [
+      "Esporo",
+      "Hifa",
+      "Conídio",
+      "Ascocarpo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Em humanos, qual glândula endócrina secreta a calcitonina em resposta a níveis elevados de cálcio plasmático?",
+    "options": [
+      "Paratireoide",
+      "Suprarrenal",
+      "Tireoide (células parafoliculares)",
+      "Hipófise anterior"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Qual é o nome do ciclo bioquímico hepático responsável por transformar a amônia tóxica em ureia nos mamíferos?",
+    "options": [
+      "Ciclo de Cori",
+      "Ciclo de Calvin",
+      "Via das pentoses",
+      "Ciclo da Ornitina"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Nas plantas angiospermas, o que é o endosperma da semente e qual é a sua ploidia típica?",
+    "options": [
+      "Tecido nutricional triploide (3n)",
+      "Tecido reprodutivo haploide (n)",
+      "Tecido embrionário diploide (2n)",
+      "Revestimento protetor tetraploide (4n)"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Qual tipo celular das ilhotas pancreáticas é especificamente responsável pela síntese e secreção de glucagon?",
+    "options": [
+      "Células beta",
+      "Células alfa",
+      "Células delta",
+      "Células PP"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Qual composto lipídico essencial reduz a tensão superficial nos alvéolos pulmonares humanos evitando seu colapso?",
+    "options": [
+      "Mucopolissacarídeo",
+      "Elastina",
+      "Surfactante pulmonar",
+      "Prostaglandina E2"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Como se chama a estrutura morfológica nos insetos responsável pela excreção de ácido úrico e regulação osmótica?",
+    "options": [
+      "Células-flama",
+      "Nefrídios",
+      "Glándulas antenais",
+      "Túbulos de Malpighi"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Qual proteína motora viaja em direção à extremidade positiva (+) dos microtúbulos no transporte intracelular?",
+    "options": [
+      "Cinesina",
+      "Dineína",
+      "Actina",
+      "Miosina II"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Qual biólogo formulou independentemente a teoria da evolução por seleção natural ao mesmo tempo que Charles Darwin?",
+    "options": [
+      "Jean-Baptiste Lamarck",
+      "Alfred Russel Wallace",
+      "Thomas Huxley",
+      "Gregor Mendel"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Qual é o principal neurotransmissor liberado na junção neuromuscular em vertebrados esqueléticos?",
+    "options": [
+      "Dopamina",
+      "Noradrenalina",
+      "Acetilcolina",
+      "GABA"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Em embriologia de vertebrados, o que o blastóporo origina nos animais deuterostômios?",
+    "options": [
+      "A boca",
+      "O estômago",
+      "O celoma primário",
+      "O ânus"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Qual pigmento respiratório presente no sangue de artrópodes e moluscos contém cobre e confere coloração azulada?",
+    "options": [
+      "Hemocianina",
+      "Clorocruorina",
+      "Hemoeritrina",
+      "Citocromo P450"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Qual hormônio secretado pelas células justaglomerulares renais ativa a cascata renina-angiotensina-aldosterona?",
+    "options": [
+      "Eritropoetina",
+      "Renina",
+      "Endotelina",
+      "Bradicinina"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "O que define um cladograma monofilético?",
+    "options": [
+      "Grupo que exclui o ancestral comum recente",
+      "Grupo baseado em analogias adaptativas convergentes",
+      "Grupo contendo um ancestral comum e todos os seus descendentes",
+      "Grupo que reúne descendentes excluindo alguns clados derivados"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Qual das seguintes modificações epigenéticas no DNA está mais comumente associada ao silenciamento gênico transcricional?",
+    "options": [
+      "Acetilação de histonas",
+      "Fosforilação de histonas H3",
+      "Desubiquitinação cromossômica",
+      "Metilação de resíduos de citosina em ilhas CpG"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Qual tipo de tecido vegetal adulto é constituído por células mortas com paredes espessadas e lignificadas que garantem sustentação mecânica?",
+    "options": [
+      "Esclerênquima",
+      "Parênquima",
+      "Colênquima",
+      "Câmbio vascular"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Qual imunoglobulina é mais abundante nas secreções mucosas como saliva, lágrimas e colostro?",
+    "options": [
+      "IgG",
+      "IgA",
+      "IgM",
+      "IgE"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "O que é o efeito fundador em genética de populações?",
+    "options": [
+      "Aumento da frequência de mutações benéficas por seleção direcional",
+      "Seleção sexual extrema de machos dominantes",
+      "Perda repentina de variabilidade genética quando um pequeno número de indivíduos coloniza um novo habitat",
+      "Equilíbrio de Hardy-Weinberg perpétuo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 4,
+    "question": "Qual estrutura anatômica exclusiva das aves atua como caixa vocal situada na bifurcação dos brônquios?",
+    "options": [
+      "Laringe membranosa",
+      "Moela",
+      "Papo vascular",
+      "Siringe"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Na fosforilação oxidativa mitocondrial, qual complexo enzimático da cadeia de transporte de elétrons não atua como bomba de prótons através da membrana interna?",
+    "options": [
+      "Complexo II (Succinato desidrogenase)",
+      "Complexo I (NADH desidrogenase)",
+      "Complexo III (Citocromo bc1)",
+      "Complexo IV (Citocromo c oxidase)"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Qual RNA polimerase eucariótica é a principal responsável pela transcrição dos genes que codificam proteínas (mRNAs) e da maioria dos snRNAs?",
+    "options": [
+      "RNA Polimerase I",
+      "RNA Polimerase II",
+      "RNA Polimerase III",
+      "RNA Polimerase IV"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Qual filo de animais marinhos vermiformes possui tromba eversível alojada em uma cavidade celômica dorsal denominada rincocele?",
+    "options": [
+      "Platyhelminthes",
+      "Annelida",
+      "Nemertea",
+      "Echiura"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Em plantas CAM (Metabolismo Ácido das Crassuláceas), o CO2 absorvido à noite é temporariamente armazenado no vacúolo na forma de qual composto?",
+    "options": [
+      "Ácido oxaloacético",
+      "Ácido pirúvico",
+      "Ácido cítrico",
+      "Ácido málico (malato)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Durante a embriogênese precoce de mamíferos, qual população celular da blástula é precursora exclusiva do tecido embrionário propriamente dito?",
+    "options": [
+      "Massa celular interna (epiblasto)",
+      "Trofectoderme",
+      "Sinciciotrofoblasto",
+      "Hipoblasto parietal"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Qual das seguintes quinases dependentes de ciclina (CDK) forma complexo com a Ciclina B para desencadear a transição G2/M (fator promotor da maturação/mitose)?",
+    "options": [
+      "CDK4",
+      "CDK1 (Cdc2)",
+      "CDK2",
+      "CDK6"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "No sistema imunológico adaptativo, o mecanismo de hipermutação somática ocorre principalmente em qual microambiente anatômico dos órgãos linfoides secundários?",
+    "options": [
+      "Região paracortical do linfonodo",
+      "Polpa vermelha do baço",
+      "Centros germinativos dos folículos linfoides",
+      "Córtex subcapsular do timo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Qual filo fúngico inclui espécies de reprodução estritamente assexuada formadoras de micorrizas arbusculares com raízes da grande maioria das plantas terrestres?",
+    "options": [
+      "Basidiomycota",
+      "Ascomycota",
+      "Chytridiomycota",
+      "Glomeromycota"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Qual das seguintes proteínas atua como o principal sensor de cálcio nas vesículas sinápticas, deflagrando a fusão com o complexo SNARE e a exocitose do neurotransmissor?",
+    "options": [
+      "Sinaptotagmina",
+      "Sintaxina-1",
+      "Sinaptobrevina (VAMP)",
+      "SNAP-25"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Nos sistemas de reparo de DNA eucariótico, defeitos congênitos nas vias de Reparo por Excisão de Nucleotídeos (NER) causam diretamente qual patologia genética rara?",
+    "options": [
+      "Anemia de Fanconi",
+      "Xeroderma Pigmentoso",
+      "Síndrome de Lynch",
+      "Ataxia-Telangiectasia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Qual estrutura celular procariótica especializada realiza o confinamento de enzimas RuBisCO e anidrase carbônica em cianobactérias para concentrar CO2?",
+    "options": [
+      "Clorossomo",
+      "Magnetossomo",
+      "Carboxissomo",
+      "Ficobilissomo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "O que previne formalmente a polispermia na fertilização de mamíferos através da clivagem proteolítica da proteína ZP2 na zona pelúcida?",
+    "options": [
+      "Despolarização elétrica rápida da membrana plasmática ovocitária",
+      "Inativação súbita da hialuronidase acrossomal",
+      "Secreção massiva de progesterona folicular",
+      "Reação cortical com liberação de grânulos corticais contendo ovastacina"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Qual estrutura neuroendócrina nos crustáceos decapodes atua na síntese e armazenamento de hormônios inibidores da muda (MIH)?",
+    "options": [
+      "Complexo órgão X - glândula do seio",
+      "Órgão Y",
+      "Glândula androgênica",
+      "Corpo alado"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Nas plantas com flores, qual gene homeótico da classe C do modelo floral ABC define a identidade de carpelos no verticilo floral mais interno?",
+    "options": [
+      "APETALA1 (AP1)",
+      "AGAMOUS (AG)",
+      "APETALA3 (AP3)",
+      "PISTILLATA (PI)"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Qual pigmento fotossintético acessório característico das diatomáceas e algas pardas é responsável pela captação de luz verde-azulada em profundidades oceânicas?",
+    "options": [
+      "Ficocianina",
+      "Ficoeritrina",
+      "Fucoxantina",
+      "Zeaxantina"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Qual é o transportador de membrana eletrogênico responsável pela recaptação secundária ativa de glicose na borda em escova das células epiteliais tubulares proximais renais?",
+    "options": [
+      "GLUT2",
+      "GLUT4",
+      "SGLT1",
+      "SGLT2"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Em imunologia celular, os linfócitos T citotóxicos (CD8+) reconhecem antígenos peptídicos estranhos apresentados exclusivamente por quais moléculas de superfície?",
+    "options": [
+      "MHC de Classe I",
+      "MHC de Classe II",
+      "Receptores Toll-like (TLR)",
+      "Moléculas CD1d"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "O fenômeno biológico de 'introgresso adaptativa' refere-se especificamente a qual processo evolutivo?",
+    "options": [
+      "Duplicação genômica integral espontânea em indivíduos isolados",
+      "Transferência e fixação de alelos vantajosos de uma espécie para outra via hibridização e retrocruzamento",
+      "Perda catastrófica de heterozigose por endogamia extrema",
+      "Fixação estocástica de mutações pontuais neutras"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Qual das seguintes famílias de vírus de RNA possui transcriptase reversa e genoma diploide constituído por duas moléculas idênticas de RNA fita simples senso positivo?",
+    "options": [
+      "Flaviviridae",
+      "Orthomyxoviridae",
+      "Retroviridae",
+      "Coronaviridae"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Qual peptídeo secretado pelos adipócitos regula o balanço energético a longo prazo ao inibir neurônios NPY/AgRP e ativar neurônios POMC no hipotálamo?",
+    "options": [
+      "Grelina",
+      "Orexina",
+      "Colecistoquinina",
+      "Leptina"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Em sistemática filogenética, qual termo descreve um caráter morfológico derivado compartilhado exclusivamente por dois ou mais táxons aparentados?",
+    "options": [
+      "Sinapomorfia",
+      "Simplesiomorfia",
+      "Autapomorfia",
+      "Homoplasia"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Na transdução de sinal da fototransdução nos fotorreceptores da retina humana, qual evento bioquímico imediato decorre da ativação da fosfodiesterase estimulada pela rodopsina?",
+    "options": [
+      "Aumento dos níveis citoplasmáticos de cGMP",
+      "Queda abrupta de cGMP com fechamento dos canais iônicos e hiperpolarização",
+      "Influxo massivo de íons sódio despolarizando o bastonete",
+      "Abertura generalizada de canais de potássio voltagem-dependentes"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "theme": "Biologia & Natureza",
+    "difficulty": 5,
+    "question": "Qual dos seguintes grupos taxonômicos fósseis extintos representa os primeiros vertebrados com mandíbula articulada bem desenvolvida no registro fóssil siluriano?",
+    "options": [
+      "Ostracodermos",
+      "Conodontes",
+      "Placodermos",
+      "Anapsídeos"
+    ],
+    "correctIndex": 2
+  }
+]

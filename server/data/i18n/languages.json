@@ -1,0 +1,13 @@
+[
+  { "code": "pt", "name": "Português", "nativeName": "Português (BR)", "flag": "🇧🇷", "speechLang": "pt-BR", "dir": "ltr" },
+  { "code": "en", "name": "English", "nativeName": "English", "flag": "🇺🇸", "speechLang": "en-US", "dir": "ltr" },
+  { "code": "es", "name": "Spanish", "nativeName": "Español", "flag": "🇪🇸", "speechLang": "es-ES", "dir": "ltr" },
+  { "code": "ru", "name": "Russian", "nativeName": "Русский", "flag": "🇷🇺", "speechLang": "ru-RU", "dir": "ltr" },
+  { "code": "ja", "name": "Japanese", "nativeName": "日本語", "flag": "🇯🇵", "speechLang": "ja-JP", "dir": "ltr" },
+  { "code": "ko", "name": "Korean", "nativeName": "한국어", "flag": "🇰🇷", "speechLang": "ko-KR", "dir": "ltr" },
+  { "code": "zh", "name": "Chinese (Mandarin)", "nativeName": "中文 (普通话)", "flag": "🇨🇳", "speechLang": "zh-CN", "dir": "ltr" },
+  { "code": "fr", "name": "French", "nativeName": "Français", "flag": "🇫🇷", "speechLang": "fr-FR", "dir": "ltr" },
+  { "code": "de", "name": "German", "nativeName": "Deutsch", "flag": "🇩🇪", "speechLang": "de-DE", "dir": "ltr" },
+  { "code": "tr", "name": "Turkish", "nativeName": "Türkçe", "flag": "🇹🇷", "speechLang": "tr-TR", "dir": "ltr" },
+  { "code": "ar", "name": "Arabic", "nativeName": "العربية", "flag": "🇸🇦", "speechLang": "ar-SA", "dir": "rtl" }
+]

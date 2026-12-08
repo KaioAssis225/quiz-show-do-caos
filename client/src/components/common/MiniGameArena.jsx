@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useI18n } from '../../context/I18nContext.jsx';
 import { AvatarArt } from './AvatarArt.jsx';
 import { CardArt } from './CardArt.jsx';
@@ -7,29 +7,106 @@ import { CountdownBadge } from './CountdownBadge.jsx';
 import { isReducedMotionActive } from '../../utils/reduceFx.js';
 import { soundEngine } from '../../utils/soundEngine.js';
 
-function ParticipantStatusStrip({ participantIds = [], committedIds = [], resolvePlayer }) {
+function ParticipantStatusStrip({
+  participantIds = [],
+  committedIds = [],
+  resolvePlayer,
+  doneLabel = '✅ Pronto',
+  waitingLabel = '⏳ Pensando...',
+  cardMode = false
+}) {
   if (!Array.isArray(participantIds) || participantIds.length === 0) return null;
   const committed = new Set(committedIds);
+  const doneCount = participantIds.filter((pid) => committed.has(pid)).length;
+  const total = participantIds.length;
+  const pct = total > 0 ? Math.round((doneCount / total) * 100) : 0;
+  const remaining = Math.max(0, total - doneCount);
+
   return (
-    <div className="flex flex-wrap justify-center gap-2 pt-1">
-      {participantIds.map((pid) => {
-        const p = resolvePlayer({ id: pid });
-        const done = committed.has(pid);
-        return (
-          <span
-            key={pid}
-            className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs font-black border ${
-              done
-                ? 'bg-emerald-700/90 border-emerald-200 text-white'
-                : 'bg-black/55 border-white/25 text-white/75'
-            }`}
-          >
-            <AvatarArt character={p} size="xs" />
-            <span>{p?.name}</span>
-            <span>{done ? '✅ Pronto' : '⏳ Pensando...'}</span>
+    <div className="w-full space-y-2 pt-1">
+      <div className="max-w-md mx-auto space-y-1">
+        <div className="flex items-center justify-between text-xs font-black px-1">
+          <span className="text-cyan-200 tabular-nums">
+            {doneCount}/{total} prontos
           </span>
-        );
-      })}
+          {remaining === 1 && total > 1 ? (
+            <span className="text-amber-300 animate-pulse">⚡ Falta só 1 jogador!</span>
+          ) : remaining === 0 ? (
+            <span className="text-emerald-300">🔓 Todos travaram!</span>
+          ) : (
+            <span className="text-white/65 tabular-nums">Faltam {remaining}</span>
+          )}
+        </div>
+        <div className="h-2 rounded-full bg-black/65 border border-white/15 overflow-hidden">
+          <div
+            className={`h-full rounded-full transition-all duration-300 ${
+              remaining === 0
+                ? 'bg-emerald-400'
+                : remaining === 1 && total > 1
+                  ? 'bg-gradient-to-r from-amber-400 to-yellow-300'
+                  : 'bg-gradient-to-r from-cyan-400 to-emerald-400'
+            }`}
+            style={{ width: `${pct}%` }}
+          />
+        </div>
+      </div>
+
+      {cardMode ? (
+        <div className="flex flex-wrap justify-center gap-2.5 pt-1">
+          {participantIds.map((pid) => {
+            const p = resolvePlayer({ id: pid });
+            const done = committed.has(pid);
+            return (
+              <div
+                key={pid}
+                className={`w-28 rounded-2xl border-2 p-2.5 flex flex-col items-center gap-1.5 transition-all duration-200 ${
+                  done
+                    ? 'bg-gradient-to-b from-emerald-800/90 to-emerald-950/95 border-emerald-300 scale-105 shadow-[0_0_16px_rgba(52,211,153,0.35)]'
+                    : 'bg-black/55 border-white/20 text-white/75'
+                }`}
+              >
+                <div
+                  className={`w-10 h-10 rounded-xl border-2 flex items-center justify-center text-xl font-black ${
+                    done
+                      ? 'bg-emerald-400 text-black border-white'
+                      : 'bg-indigo-950/90 text-cyan-300 border-cyan-400/50 mg-hand-bob'
+                  }`}
+                >
+                  {done ? '🔒' : '?'}
+                </div>
+                <div className="inline-flex items-center gap-1 max-w-full">
+                  <AvatarArt character={p} mood={done ? 'feliz' : 'neutro'} size="xs" />
+                  <span className="text-xs font-black truncate">{p?.name}</span>
+                </div>
+                <span className={`text-xs font-black ${done ? 'text-emerald-200' : 'text-white/60'}`}>
+                  {done ? doneLabel : waitingLabel}
+                </span>
+              </div>
+            );
+          })}
+        </div>
+      ) : (
+        <div className="flex flex-wrap justify-center gap-2">
+          {participantIds.map((pid) => {
+            const p = resolvePlayer({ id: pid });
+            const done = committed.has(pid);
+            return (
+              <span
+                key={pid}
+                className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs font-black border transition-all duration-200 ${
+                  done
+                    ? 'bg-emerald-700/90 border-emerald-200 text-white shadow-[0_0_10px_rgba(52,211,153,0.3)]'
+                    : 'bg-black/55 border-white/25 text-white/75'
+                }`}
+              >
+                <AvatarArt character={p} mood={done ? 'feliz' : 'neutro'} size="xs" />
+                <span>{p?.name}</span>
+                <span>{done ? doneLabel : waitingLabel}</span>
+              </span>
+            );
+          })}
+        </div>
+      )}
     </div>
   );
 }
@@ -140,6 +217,34 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
   const [rangeGap, setRangeGap] = useState(15);
   const [clockElapsed, setClockElapsed] = useState(0);
   const [feedback, setFeedback] = useState('');
+  const prevCommittedCountRef = useRef(0);
+  const [ballRevealed, setBallRevealed] = useState(false);
+
+  const committedCountNow = mg?.committedPlayerIds?.length || 0;
+  useEffect(() => {
+    if (publicState?.phase !== 'MINIGAME_PLAY') {
+      prevCommittedCountRef.current = 0;
+      return;
+    }
+    if (committedCountNow > prevCommittedCountRef.current && isHostScreen) {
+      soundEngine.playClick();
+    }
+    prevCommittedCountRef.current = committedCountNow;
+  }, [committedCountNow, publicState?.phase, isHostScreen]);
+
+  useEffect(() => {
+    if (publicState?.phase !== 'MINIGAME_REVEAL' || typeof mg?.result?.ball !== 'number') {
+      setBallRevealed(false);
+      return undefined;
+    }
+    if (isReducedMotionActive()) {
+      setBallRevealed(true);
+      return undefined;
+    }
+    setBallRevealed(false);
+    const id = setTimeout(() => setBallRevealed(true), 120);
+    return () => clearTimeout(id);
+  }, [publicState?.phase, mg?.result?.ball]);
 
   useEffect(() => {
     if (publicState?.phase !== 'MINIGAME_PLAY' || mg?.type !== 'blind_clock' || !mg?.startedAt || publicState?.paused) {
@@ -528,32 +633,44 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
         <div className="flex-1 flex flex-col justify-center items-center gap-4">
           {/* 2 OU 1 */}
           {mg.type === 'two_or_one' && (
-            <div className="w-full max-w-lg space-y-4 text-center">
+            <div className="w-full max-w-xl space-y-4 text-center">
               {mg.attempt > 1 && (
-                <div className="px-3 py-1.5 rounded-xl bg-amber-500 text-black text-xs font-black">
+                <div className="px-3 py-1.5 rounded-xl bg-amber-500 text-black text-xs font-black pop-in">
                   ⚡ {t('minigame.twoOrOne.tieBanner', { attempt: mg.attempt, max: mg.maxAttempts })}
                 </div>
               )}
               {canPlayAsPlayer && mg.participants?.includes(myId) ? (
-                <div className="grid grid-cols-2 gap-4">
-                  {[1, 2].map((val) => {
-                    const picked = myMg?.myChoice === val;
-                    return (
-                      <button
-                        key={val}
-                        type="button"
-                        onClick={() => emitWithFeedback('player:miniGameTwoOrOne', { value: val })}
-                        className={`py-8 rounded-3xl border-4 font-black text-4xl transition cursor-pointer ${
-                          picked
-                            ? 'bg-yellow-400 text-black border-white scale-105 shadow-2xl'
-                            : 'bg-indigo-800 hover:bg-indigo-700 border-cyan-300 text-white'
-                        }`}
-                        style={{ boxShadow: '0 6px 0 #1e1b4b' }}
-                      >
-                        {val === 1 ? '☝️ 1' : '✌️ 2'}
-                      </button>
-                    );
-                  })}
+                <div className="space-y-3">
+                  <div className="grid grid-cols-2 gap-4 max-w-md mx-auto">
+                    {[1, 2].map((val) => {
+                      const picked = myMg?.myChoice === val;
+                      return (
+                        <button
+                          key={val}
+                          type="button"
+                          onClick={() => emitWithFeedback('player:miniGameTwoOrOne', { value: val })}
+                          className={`py-8 rounded-3xl border-4 font-black text-4xl transition cursor-pointer flex flex-col items-center justify-center gap-1 ${
+                            picked
+                              ? 'bg-yellow-400 text-black border-white scale-105 shadow-2xl ring-4 ring-yellow-200/70'
+                              : 'bg-indigo-800 hover:bg-indigo-700 border-cyan-300 text-white active:scale-95'
+                          }`}
+                          style={{ boxShadow: picked ? '0 6px 0 #a16207' : '0 6px 0 #1e1b4b' }}
+                        >
+                          <span>{val === 1 ? '☝️ 1' : '✌️ 2'}</span>
+                          {picked && (
+                            <span className="px-2 py-0.5 rounded bg-black/80 text-yellow-300 text-xs font-black">
+                              🔒 Travado
+                            </span>
+                          )}
+                        </button>
+                      );
+                    })}
+                  </div>
+                  {myMg?.myChoice && (
+                    <div className="max-w-md mx-auto p-2.5 rounded-2xl bg-emerald-900/75 border-2 border-emerald-300 text-xs font-black text-emerald-100 pop-in">
+                      🔒 Você travou {myMg.myChoice === 1 ? '☝️ 1' : '✌️ 2'} · aguardando os demais jogadores...
+                    </div>
+                  )}
                 </div>
               ) : (
                 <div className="text-sm font-black text-cyan-200">
@@ -565,45 +682,68 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                 participantIds={mg.participants}
                 committedIds={committedIds}
                 resolvePlayer={resolvePlayer}
+                cardMode={isHostScreen}
               />
             </div>
           )}
 
           {/* ÍMPAR OU PAR */}
           {mg.type === 'odd_or_even' && (
-            <div className="w-full max-w-lg space-y-4 text-center">
-              <div className="flex flex-wrap justify-center gap-3 text-sm font-black">
-                <span
-                  className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border ${
-                    mg.committedPlayerIds?.includes(mg.challenger?.id) ? 'bg-emerald-700 border-white' : 'bg-black/55 border-cyan-400'
-                  }`}
-                >
-                  <AvatarArt character={challengerProfile} size="xs" />
-                  <span>
-                    {mg.challenger?.name}{' '}
-                    {mg.committedPlayerIds?.includes(mg.challenger?.id)
-                      ? `✅ ${t('minigame.oddEvenPlay.ready')}`
-                      : `⏳ ${t('minigame.oddEvenPlay.choosing')}`}
-                  </span>
-                </span>
-                <span
-                  className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border ${
-                    mg.committedPlayerIds?.includes(mg.defender?.id) ? 'bg-emerald-700 border-white' : 'bg-black/55 border-rose-400'
-                  }`}
-                >
-                  <AvatarArt character={defenderProfile} size="xs" />
-                  <span>
-                    {mg.defender?.name}{' '}
-                    {mg.committedPlayerIds?.includes(mg.defender?.id)
-                      ? `✅ ${t('minigame.oddEvenPlay.ready')}`
-                      : `⏳ ${t('minigame.oddEvenPlay.choosing')}`}
-                  </span>
-                </span>
-              </div>
+            <div className="w-full max-w-xl space-y-4 text-center">
+              {(() => {
+                const cDone = Boolean(mg.committedPlayerIds?.includes(mg.challenger?.id));
+                const dDone = Boolean(mg.committedPlayerIds?.includes(mg.defender?.id));
+                return (
+                  <div className="flex items-center justify-center gap-3 md:gap-6">
+                    <div
+                      className={`flex flex-col items-center gap-1.5 rounded-2xl border-2 p-3 w-36 md:w-44 transition-all ${
+                        cDone
+                          ? 'bg-emerald-950/85 border-emerald-300 shadow-[0_0_20px_rgba(52,211,153,0.35)]'
+                          : 'bg-blue-950/75 border-cyan-400/70'
+                      }`}
+                    >
+                      <AvatarArt character={challengerProfile} mood={cDone ? 'feliz' : 'neutro'} size="md" />
+                      <div className="text-xs md:text-sm font-black truncate max-w-full">{mg.challenger?.name}</div>
+                      <div className={`text-2xl leading-none ${cDone ? '' : 'mg-hand-bob'}`}>
+                        {cDone ? '🔒' : '🤜'}
+                      </div>
+                      <div className={`text-xs font-black ${cDone ? 'text-emerald-300' : 'text-cyan-200'}`}>
+                        {cDone ? `✅ ${t('minigame.oddEvenPlay.ready')}` : `⏳ ${t('minigame.oddEvenPlay.choosing')}`}
+                      </div>
+                    </div>
+
+                    <div className="flex flex-col items-center gap-1">
+                      <span className="text-2xl md:text-4xl font-black text-yellow-300 telop-text">VS</span>
+                      {cDone && dDone && (
+                        <span className="px-2 py-0.5 rounded-full bg-emerald-500 text-black text-xs font-black">
+                          🔥 Abrindo!
+                        </span>
+                      )}
+                    </div>
+
+                    <div
+                      className={`flex flex-col items-center gap-1.5 rounded-2xl border-2 p-3 w-36 md:w-44 transition-all ${
+                        dDone
+                          ? 'bg-emerald-950/85 border-emerald-300 shadow-[0_0_20px_rgba(52,211,153,0.35)]'
+                          : 'bg-rose-950/75 border-rose-400/70'
+                      }`}
+                    >
+                      <AvatarArt character={defenderProfile} mood={dDone ? 'feliz' : 'neutro'} size="md" />
+                      <div className="text-xs md:text-sm font-black truncate max-w-full">{mg.defender?.name}</div>
+                      <div className={`text-2xl leading-none ${dDone ? '' : 'mg-hand-bob'}`}>
+                        {dDone ? '🔒' : '🤛'}
+                      </div>
+                      <div className={`text-xs font-black ${dDone ? 'text-emerald-300' : 'text-rose-200'}`}>
+                        {dDone ? `✅ ${t('minigame.oddEvenPlay.ready')}` : `⏳ ${t('minigame.oddEvenPlay.choosing')}`}
+                      </div>
+                    </div>
+                  </div>
+                );
+              })()}
 
               {isDuelist ? (
                 myMg?.myChoice ? (
-                  <div className="p-4 rounded-2xl bg-emerald-900/75 border-2 border-emerald-300 font-black text-sm space-y-1">
+                  <div className="p-4 rounded-2xl bg-emerald-900/75 border-2 border-emerald-300 font-black text-sm space-y-1 max-w-md mx-auto pop-in">
                     <div>✅ {t('minigame.oddEvenPlay.sentWaiting')}</div>
                     <div className="text-xs text-yellow-200 tabular-nums">
                       Sua escolha:{' '}
@@ -614,7 +754,7 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                     </div>
                   </div>
                 ) : (
-                  <div className="bg-black/55 border-2 border-yellow-400 rounded-2xl p-4 space-y-3">
+                  <div className="bg-black/55 border-2 border-yellow-400 rounded-2xl p-4 space-y-3 max-w-md mx-auto">
                     {isChallenger && (
                       <div className="grid grid-cols-2 gap-2">
                         {['par', 'impar'].map((par) => (
@@ -622,8 +762,8 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                             key={par}
                             type="button"
                             onClick={() => setOddEvenParity(par)}
-                            className={`py-2.5 rounded-xl font-black text-sm border-2 cursor-pointer ${
-                              oddEvenParity === par ? 'bg-yellow-400 text-black border-white' : 'bg-white/10 border-white/20'
+                            className={`py-2.5 rounded-xl font-black text-sm border-2 cursor-pointer transition ${
+                              oddEvenParity === par ? 'bg-yellow-400 text-black border-white scale-[1.02]' : 'bg-white/10 border-white/20 hover:bg-white/20'
                             }`}
                           >
                             {par === 'par' ? `✌️ ${t('minigame.oddEvenPlay.even')}` : `☝️ ${t('minigame.oddEvenPlay.odd')}`}
@@ -638,8 +778,8 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                           key={n}
                           type="button"
                           onClick={() => setOddEvenNum(n)}
-                          className={`py-3 rounded-xl font-black text-lg border-2 cursor-pointer ${
-                            oddEvenNum === n ? 'bg-cyan-400 text-black border-white scale-105' : 'bg-white/10 border-white/20'
+                          className={`py-3 rounded-xl font-black text-lg border-2 cursor-pointer transition ${
+                            oddEvenNum === n ? 'bg-cyan-400 text-black border-white scale-105' : 'bg-white/10 border-white/20 hover:bg-white/20'
                           }`}
                         >
                           {n}
@@ -654,7 +794,7 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                           parity: isChallenger ? oddEvenParity : undefined
                         })
                       }
-                      className="w-full py-3 rounded-xl bg-yellow-400 text-black font-black text-sm border-2 border-white cursor-pointer hover:brightness-110"
+                      className="w-full py-3 rounded-xl bg-yellow-400 text-black font-black text-sm border-2 border-white cursor-pointer hover:brightness-110 active:scale-95 transition"
                       style={{ boxShadow: '0 4px 0 #a16207' }}
                     >
                       🔒 {t('minigame.oddEvenPlay.confirmMove', { num: oddEvenNum })}
@@ -672,19 +812,18 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
           {/* JOGO DA VELHA RELÂMPAGO */}
           {mg.type === 'tic_tac_toe' && (
             <div className="flex flex-col items-center gap-3 w-full">
-              <div className="flex flex-wrap items-center justify-center gap-3">
-                <span className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-black/65 border border-yellow-300 text-xs font-black">
-                  <span>{t('minigame.ttt.turnOf')}</span>
-                  <AvatarArt
-                    character={mg.currentTurnId === mg.challenger?.id ? challengerProfile : defenderProfile}
-                    size="xs"
-                  />
-                  <span className="text-yellow-300">
-                    {mg.currentTurnId === mg.challenger?.id
-                      ? `${mg.challenger?.name} (X)`
-                      : `${mg.defender?.name} (O)`}
-                  </span>
+              <div className="flex flex-wrap items-center justify-center gap-2.5">
+                <span
+                  className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border-2 text-xs font-black transition ${
+                    mg.currentTurnId === mg.challenger?.id
+                      ? 'bg-cyan-900/90 border-yellow-300 text-white mg-turn-ring'
+                      : 'bg-black/50 border-white/20 text-white/60'
+                  }`}
+                >
+                  <AvatarArt character={challengerProfile} size="xs" />
+                  <span>{mg.challenger?.name} (❌)</span>
                 </span>
+
                 {mg.turnEndTime && (
                   <CountdownBadge
                     endTime={mg.turnEndTime}
@@ -693,29 +832,41 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                     pausedRemainingMs={publicState.pausedRemainingMs}
                   />
                 )}
+
+                <span
+                  className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border-2 text-xs font-black transition ${
+                    mg.currentTurnId === mg.defender?.id
+                      ? 'bg-rose-900/90 border-yellow-300 text-white mg-turn-ring'
+                      : 'bg-black/50 border-white/20 text-white/60'
+                  }`}
+                >
+                  <AvatarArt character={defenderProfile} size="xs" />
+                  <span>{mg.defender?.name} (⭕)</span>
+                </span>
               </div>
 
               <div className="grid grid-cols-3 gap-2.5 w-60 h-60 md:w-72 md:h-72">
                 {(mg.board || []).map((cell, idx) => {
                   const isMyTurn = myId && mg.currentTurnId === myId && cell === null;
+                  const mySymbol = myId === mg.challenger?.id ? 'X' : 'O';
                   return (
                     <button
                       key={idx}
                       type="button"
                       disabled={!isMyTurn}
                       onClick={() => isMyTurn && emitWithFeedback('player:miniGameTtt', { cellIndex: idx })}
-                      className={`rounded-2xl border-3 flex items-center justify-center text-4xl md:text-5xl font-black transition ${
+                      className={`group rounded-2xl border-3 flex items-center justify-center text-4xl md:text-5xl font-black transition ${
                         cell === 'X'
-                          ? 'bg-cyan-900/90 border-cyan-300 text-cyan-200'
+                          ? 'bg-cyan-900/90 border-cyan-300 text-cyan-200 pop-in'
                           : cell === 'O'
-                            ? 'bg-rose-900/90 border-rose-300 text-rose-200'
+                            ? 'bg-rose-900/90 border-rose-300 text-rose-200 pop-in'
                             : isMyTurn
-                              ? 'bg-white/15 border-yellow-300 hover:bg-yellow-400/30 cursor-pointer'
+                              ? 'bg-white/15 border-yellow-300 hover:bg-yellow-400/25 cursor-pointer active:scale-95'
                               : 'bg-black/45 border-white/20 cursor-default'
                       }`}
                       style={{ boxShadow: '0 4px 0 rgba(9, 13, 38, 0.75)' }}
                     >
-                      {cell || ''}
+                      {cell || (isMyTurn ? <span className="opacity-0 group-hover:opacity-40 transition">{mySymbol}</span> : '')}
                     </button>
                   );
                 })}
@@ -734,11 +885,29 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
 
               {canPlayAsPlayer && mg.participants?.includes(myId) ? (
                 myMg?.myChoice ? (
-                  <div className="p-4 rounded-2xl bg-emerald-900/75 border-2 border-emerald-300 font-black text-sm">
+                  <div className="p-4 rounded-2xl bg-emerald-900/75 border-2 border-emerald-300 font-black text-sm pop-in">
                     ✅ {t('minigame.rangeBall.locked', { min: myMg.myChoice.min, max: myMg.myChoice.max, gap: myMg.myChoice.gap })}
                   </div>
                 ) : (
                   <div className="bg-black/60 border-2 border-yellow-400 rounded-2xl p-4 space-y-3">
+                    {(() => {
+                      const span = rangeMax - rangeMin;
+                      const riskTag =
+                        span <= 5
+                          ? { text: '🎯 Sniper (risco extremo)', cls: 'bg-rose-600/90 border-rose-200 text-white' }
+                          : span <= 12
+                            ? { text: '⚡ Ousado (alta precisão)', cls: 'bg-amber-500/90 border-yellow-200 text-black' }
+                            : span <= 22
+                              ? { text: '⚖️ Equilibrado', cls: 'bg-cyan-600/90 border-cyan-200 text-white' }
+                              : { text: '🛡️ Seguro (faixa larga)', cls: 'bg-emerald-700/90 border-emerald-200 text-white' };
+                      return (
+                        <div className="flex justify-center">
+                          <span className={`px-3 py-0.5 rounded-full border text-xs font-black ${riskTag.cls}`}>
+                            {riskTag.text}
+                          </span>
+                        </div>
+                      );
+                    })()}
                     {/* Régua luminosa 2.5D */}
                     <div
                       className="rounded-2xl bg-[#06091E] border-2 border-cyan-400/60 p-3 space-y-1.5"
@@ -755,7 +924,7 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                           />
                         ))}
                         <div
-                          className="absolute top-0 bottom-0 bg-gradient-to-r from-cyan-400 via-emerald-400 to-yellow-300 shadow-[0_0_16px_rgba(56,189,248,0.65)]"
+                          className="absolute top-0 bottom-0 bg-gradient-to-r from-cyan-400 via-emerald-400 to-yellow-300 shadow-[0_0_16px_rgba(56,189,248,0.65)] transition-all duration-100"
                           style={{ left: `${rangeMin}%`, width: `${Math.max(2, rangeMax - rangeMin)}%` }}
                         />
                       </div>
@@ -800,7 +969,7 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                     <button
                       type="button"
                       onClick={() => emitWithFeedback('player:miniGameRangeBall', { min: rangeMin, max: rangeMax })}
-                      className="w-full py-3 rounded-xl bg-gradient-to-r from-yellow-400 to-amber-500 text-black font-black text-sm border-2 border-white cursor-pointer hover:brightness-110"
+                      className="w-full py-3 rounded-xl bg-gradient-to-r from-yellow-400 to-amber-500 text-black font-black text-sm border-2 border-white cursor-pointer hover:brightness-110 active:scale-95 transition"
                       style={{ boxShadow: '0 4px 0 #a16207' }}
                     >
                       🎯 {t('minigame.rangeBall.lockBtn', { min: rangeMin, max: rangeMax, gap: rangeMax - rangeMin })}
@@ -808,8 +977,36 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                   </div>
                 )
               ) : (
-                <div className="text-sm font-black text-cyan-200">
-                  🎯 {t('minigame.rangeBall.watching', { count: mg.committedPlayerIds?.length || 0, total: mg.participants?.length || 0 })}
+                <div className="space-y-3">
+                  <div
+                    className="rounded-2xl bg-[#06091E] border-2 border-yellow-400/75 p-3.5 space-y-2"
+                    style={{ boxShadow: 'inset 0 3px 12px rgba(0,0,0,0.9), 0 4px 0 #78350f' }}
+                  >
+                    <div className="text-xs font-black text-yellow-300 uppercase tracking-wider">
+                      🎯 Sorteando posição secreta (0 – 100)...
+                    </div>
+                    <div className="relative h-8 rounded-full bg-slate-900 border-2 border-white/25 overflow-hidden">
+                      {[25, 50, 75].map((tick) => (
+                        <span
+                          key={tick}
+                          aria-hidden="true"
+                          className="pointer-events-none absolute top-0 bottom-0 w-px bg-white/20"
+                          style={{ left: `${tick}%` }}
+                        />
+                      ))}
+                      <div className="absolute top-1 bottom-1 w-6 -ml-3 rounded-full bg-gradient-to-r from-yellow-300 via-amber-400 to-yellow-300 shadow-[0_0_16px_rgba(250,204,21,0.85)] mg-ball-scan" />
+                    </div>
+                    <div className="flex justify-between text-xs font-black text-cyan-200/80 tabular-nums px-1">
+                      <span>0</span>
+                      <span>25</span>
+                      <span>50</span>
+                      <span>75</span>
+                      <span>100</span>
+                    </div>
+                  </div>
+                  <div className="text-sm font-black text-cyan-200">
+                    🎯 {t('minigame.rangeBall.watching', { count: mg.committedPlayerIds?.length || 0, total: mg.participants?.length || 0 })}
+                  </div>
                 </div>
               )}
 
@@ -834,6 +1031,7 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                   const isMyTable = Boolean(myId && (m.p1?.id === myId || m.p2?.id === myId));
                   const p1Done = !m.winnerId && committedIds.includes(m.p1?.id);
                   const p2Done = !m.winnerId && committedIds.includes(m.p2?.id);
+                  const isMatchPoint = !m.winnerId && (m.score1 === 1 || m.score2 === 1);
                   const opp = m.p1?.id === myId ? m.p2 : m.p1;
                   const oppDone = m.p1?.id === myId ? p2Done : p1Done;
                   const lastWinnerName =
@@ -846,11 +1044,11 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                   return (
                     <div
                       key={m.matchId}
-                      className={`rounded-2xl p-3 border-2 space-y-2 ${
+                      className={`rounded-2xl p-3 border-2 space-y-2.5 transition-all ${
                         m.winnerId
                           ? 'bg-emerald-950/75 border-emerald-400'
                           : isMyTable
-                            ? 'bg-indigo-950/80 border-cyan-300 ring-2 ring-cyan-400/75'
+                            ? 'bg-indigo-950/85 border-cyan-300 ring-2 ring-cyan-400/75'
                             : 'bg-black/55 border-yellow-400/60'
                       }`}
                       style={{ boxShadow: '0 4px 0 rgba(9, 13, 38, 0.7)' }}
@@ -859,15 +1057,22 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                         <span className={isMyTable ? 'text-cyan-300' : 'text-white/60'}>
                           {isMyTable ? '⚔️ Sua mesa' : 'Mesa'}
                         </span>
-                        <span className="text-white/70 tabular-nums">
-                          {m.winnerId ? 'Encerrada' : `Melhor de 3 · Mão ${mg.rpsRound || 1}`}
-                        </span>
+                        <div className="flex items-center gap-1.5">
+                          {isMatchPoint && (
+                            <span className="px-2 py-0.5 rounded-full bg-rose-600 text-white border border-yellow-300 text-xs font-black">
+                              🔥 MATCH POINT
+                            </span>
+                          )}
+                          <span className="text-white/70 tabular-nums">
+                            {m.winnerId ? 'Encerrada' : `Mão ${mg.rpsRound || 1}`}
+                          </span>
+                        </div>
                       </div>
 
                       <div className="flex items-center justify-between gap-2 text-xs font-black">
                         <div className="flex flex-col items-start gap-1 min-w-0 flex-1">
                           <span className="inline-flex items-center gap-1.5 min-w-0 max-w-full">
-                            <AvatarArt character={resolvePlayer(m.p1)} size="xs" />
+                            <AvatarArt character={resolvePlayer(m.p1)} mood={p1Done ? 'feliz' : 'neutro'} size="xs" />
                             <span className="truncate">
                               {m.p1?.name}
                               {m.p1?.id === myId ? ' (Você)' : ''}
@@ -887,9 +1092,33 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                           </div>
                         </div>
 
-                        <span className="px-2.5 py-1 rounded-lg bg-yellow-400 text-black shrink-0 tabular-nums text-sm">
-                          {m.score1} × {m.score2}
-                        </span>
+                        <div className="flex items-center gap-2 shrink-0">
+                          {!m.winnerId && (
+                            <span
+                              className={`w-8 h-8 rounded-xl border flex items-center justify-center text-base ${
+                                p1Done
+                                  ? 'bg-emerald-500/90 border-white text-black'
+                                  : 'bg-black/50 border-cyan-400/50 mg-hand-bob'
+                              }`}
+                            >
+                              {p1Done ? '🔒' : '🤜'}
+                            </span>
+                          )}
+                          <span className="px-2.5 py-1 rounded-lg bg-yellow-400 text-black tabular-nums text-sm">
+                            {m.score1} × {m.score2}
+                          </span>
+                          {!m.winnerId && (
+                            <span
+                              className={`w-8 h-8 rounded-xl border flex items-center justify-center text-base ${
+                                p2Done
+                                  ? 'bg-emerald-500/90 border-white text-black'
+                                  : 'bg-black/50 border-rose-400/50 mg-hand-bob'
+                              }`}
+                            >
+                              {p2Done ? '🔒' : '🤛'}
+                            </span>
+                          )}
+                        </div>
 
                         <div className="flex flex-col items-end gap-1 min-w-0 flex-1">
                           <span className="inline-flex items-center gap-1.5 min-w-0 max-w-full">
@@ -897,7 +1126,7 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                               {m.p2?.name}
                               {m.p2?.id === myId ? ' (Você)' : ''}
                             </span>
-                            <AvatarArt character={resolvePlayer(m.p2)} size="xs" />
+                            <AvatarArt character={resolvePlayer(m.p2)} mood={p2Done ? 'feliz' : 'neutro'} size="xs" />
                           </span>
                           <div className="flex items-center gap-1.5">
                             <span className={p2Done ? 'text-emerald-300' : 'text-white/65'}>
@@ -926,9 +1155,9 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                       )}
 
                       {m.lastRoundResult && (
-                        <div className="rounded-lg bg-black/45 px-2.5 py-1 text-xs text-center font-bold text-cyan-200">
-                          {t('minigame.rps.lastHand')} {RPS_LABELS[m.lastRoundResult.m1]} ×{' '}
-                          {RPS_LABELS[m.lastRoundResult.m2]} —{' '}
+                        <div className="rounded-xl bg-black/55 border border-white/15 px-2.5 py-1.5 text-xs text-center font-bold text-cyan-200 pop-in">
+                          {t('minigame.rps.lastHand')} <span className="text-white font-black">{RPS_LABELS[m.lastRoundResult.m1]}</span> ×{' '}
+                          <span className="text-white font-black">{RPS_LABELS[m.lastRoundResult.m2]}</span> ·{' '}
                           <span className={lastWinnerName ? 'text-emerald-300 font-black' : 'text-amber-300 font-black'}>
                             {lastWinnerName ? `🏆 ${lastWinnerName} levou!` : '🤝 Empate!'}
                           </span>
@@ -1011,34 +1240,51 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
           {/* C. ⏱️ RELÓGIO CEGO (PAINEL LED 2.5D) */}
           {mg.type === 'blind_clock' && (
             <div className="w-full max-w-md space-y-4 text-center">
-              <div
-                className="rounded-3xl border-4 border-amber-400 bg-[#050814] py-6 px-5"
-                style={{
-                  boxShadow:
-                    'inset 0 6px 18px rgba(0, 0, 0, 0.92), 0 6px 0 #78350f, 0 18px 32px rgba(0, 0, 0, 0.65)'
-                }}
-              >
-                <div className="inline-block rounded-full border border-cyan-400/50 bg-cyan-950/60 px-3 py-0.5 text-xs font-black text-cyan-300 uppercase mb-2">
-                  {t('minigame.clock.exactTarget')}
-                </div>
-                <div
-                  className="mx-auto max-w-xs rounded-2xl border-2 border-amber-500/40 bg-black/90 py-3 px-4 text-5xl md:text-6xl font-black font-mono tabular-nums text-yellow-300"
-                  style={{ textShadow: '0 0 18px rgba(250, 204, 21, 0.65)' }}
-                >
-                  {clockElapsed < (mg.hideAfterMs || 1800)
-                    ? `${(clockElapsed / 1000).toFixed(2)}${t('secondsAbbr')}`
-                    : '??.??'}
-                </div>
-                {clockElapsed >= (mg.hideAfterMs || 1800) && (
-                  <div className="text-xs font-black text-rose-300 mt-2.5">
-                    🙈 {t('minigame.clock.hiddenHint')}
+              {(() => {
+                const isHidden = clockElapsed >= (mg.hideAfterMs || 1800);
+                return (
+                  <div
+                    className={`rounded-3xl border-4 bg-[#050814] py-6 px-5 transition-colors ${
+                      isHidden ? 'border-rose-400 mg-clock-pulse' : 'border-amber-400'
+                    }`}
+                    style={
+                      isHidden
+                        ? undefined
+                        : {
+                            boxShadow:
+                              'inset 0 6px 18px rgba(0, 0, 0, 0.92), 0 6px 0 #78350f, 0 18px 32px rgba(0, 0, 0, 0.65)'
+                          }
+                    }
+                  >
+                    <div className="inline-block rounded-full border border-cyan-400/50 bg-cyan-950/60 px-3 py-0.5 text-xs font-black text-cyan-300 uppercase mb-2">
+                      {isHidden ? '🔥 CONTANDO NO ESCURO' : t('minigame.clock.exactTarget')}
+                    </div>
+                    <div
+                      className={`mx-auto max-w-xs rounded-2xl border-2 bg-black/90 py-3 px-4 text-5xl md:text-6xl font-black font-mono tabular-nums ${
+                        isHidden ? 'border-rose-500/60 text-rose-300' : 'border-amber-500/40 text-yellow-300'
+                      }`}
+                      style={{
+                        textShadow: isHidden
+                          ? '0 0 18px rgba(251, 113, 133, 0.7)'
+                          : '0 0 18px rgba(250, 204, 21, 0.65)'
+                      }}
+                    >
+                      {!isHidden
+                        ? `${(clockElapsed / 1000).toFixed(2)}${t('secondsAbbr')}`
+                        : '??.??'}
+                    </div>
+                    {isHidden && (
+                      <div className="text-xs font-black text-rose-300 mt-2.5">
+                        🙈 {t('minigame.clock.hiddenHint')}
+                      </div>
+                    )}
                   </div>
-                )}
-              </div>
+                );
+              })()}
 
               {canPlayAsPlayer && mg.participants?.includes(myId) && (
                 myMg?.myChoice ? (
-                  <div className="p-4 rounded-2xl bg-emerald-900/75 border-2 border-emerald-300 font-black text-sm tabular-nums">
+                  <div className="p-4 rounded-2xl bg-emerald-900/75 border-2 border-emerald-300 font-black text-sm tabular-nums pop-in">
                     🛑 {t('minigame.clock.stoppedAt', { time: (myMg.myChoice.elapsedMs / 1000).toFixed(2) })}
                   </div>
                 ) : (
@@ -1057,36 +1303,45 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                 participantIds={mg.participants}
                 committedIds={committedIds}
                 resolvePlayer={resolvePlayer}
+                doneLabel="🛑 Parou!"
+                waitingLabel="⏱️ Contando..."
               />
             </div>
           )}
 
           {/* D. 👑 MENOR NÚMERO ÚNICO (1 A 10) */}
           {mg.type === 'lowest_unique' && (
-            <div className="w-full max-w-lg space-y-4 text-center">
+            <div className="w-full max-w-xl space-y-4 text-center">
               <div className="text-xs md:text-sm font-black text-amber-200">
                 {t('minigame.lowestUnique.instructions', { attempt: mg.attempt, max: mg.maxAttempts })}
               </div>
               {canPlayAsPlayer && mg.participants?.includes(myId) ? (
-                <div className="grid grid-cols-5 gap-2">
-                  {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((num) => {
-                    const picked = myMg?.myChoice?.number === num;
-                    return (
-                      <button
-                        key={num}
-                        type="button"
-                        onClick={() => emitWithFeedback('player:miniGameLowestUnique', { number: num })}
-                        className={`py-4 rounded-2xl border-3 font-black text-2xl transition cursor-pointer ${
-                          picked
-                            ? 'bg-yellow-400 text-black border-white scale-105'
-                            : 'bg-indigo-800 hover:bg-indigo-700 border-cyan-300 text-white'
-                        }`}
-                        style={{ boxShadow: '0 4px 0 #1e1b4b' }}
-                      >
-                        {num}
-                      </button>
-                    );
-                  })}
+                <div className="space-y-3">
+                  <div className="grid grid-cols-5 gap-2 max-w-lg mx-auto">
+                    {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((num) => {
+                      const picked = myMg?.myChoice?.number === num;
+                      return (
+                        <button
+                          key={num}
+                          type="button"
+                          onClick={() => emitWithFeedback('player:miniGameLowestUnique', { number: num })}
+                          className={`py-4 rounded-2xl border-3 font-black text-2xl transition cursor-pointer ${
+                            picked
+                              ? 'bg-yellow-400 text-black border-white scale-105 ring-4 ring-yellow-200/70'
+                              : 'bg-indigo-800 hover:bg-indigo-700 border-cyan-300 text-white active:scale-95'
+                          }`}
+                          style={{ boxShadow: picked ? '0 4px 0 #a16207' : '0 4px 0 #1e1b4b' }}
+                        >
+                          {num}
+                        </button>
+                      );
+                    })}
+                  </div>
+                  {myMg?.myChoice?.number && (
+                    <div className="max-w-lg mx-auto p-2.5 rounded-2xl bg-emerald-900/75 border-2 border-emerald-300 text-xs font-black text-emerald-100 pop-in">
+                      🔒 Número #{myMg.myChoice.number} travado! Torcendo para ninguém repetir...
+                    </div>
+                  )}
                 </div>
               ) : (
                 <div className="text-sm font-black text-cyan-200">
@@ -1098,6 +1353,7 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                 participantIds={mg.participants}
                 committedIds={committedIds}
                 resolvePlayer={resolvePlayer}
+                cardMode={isHostScreen}
               />
             </div>
           )}
@@ -1118,9 +1374,9 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                       type="button"
                       disabled={!canPick}
                       onClick={() => canPick && emitWithFeedback('player:miniGameBombVault', { vaultIndex: idx })}
-                      className={`relative py-5 rounded-2xl border-t-2 border-l-2 border-r-2 border-b-[5px] font-black text-xl md:text-2xl transition ${
+                      className={`relative py-4 rounded-2xl border-t-2 border-l-2 border-r-2 border-b-[5px] font-black text-xl md:text-2xl transition flex flex-col items-center justify-center gap-0.5 ${
                         picked
-                          ? 'bg-gradient-to-b from-yellow-300 to-amber-500 text-black border-white scale-105 shadow-xl'
+                          ? 'bg-gradient-to-b from-yellow-300 to-amber-500 text-black border-white scale-105 shadow-xl ring-4 ring-yellow-200/70'
                           : canPick
                             ? 'bg-gradient-to-b from-slate-700 to-slate-900 hover:from-slate-600 hover:to-slate-800 border-amber-400/80 text-yellow-100 cursor-pointer active:translate-y-0.5'
                             : 'bg-slate-900/80 border-slate-600/60 text-white/80 cursor-default'
@@ -1131,7 +1387,12 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                           : '0 5px 0 #020617, 0 10px 18px rgba(0, 0, 0, 0.5)'
                       }}
                     >
-                      <span>🔐 #{idx + 1}</span>
+                      <span>{picked ? '🔓' : '🔐'} #{idx + 1}</span>
+                      {picked && (
+                        <span className="px-1.5 py-0.5 rounded bg-black/80 text-yellow-300 text-xs font-black">
+                          ✓ Seu cofre
+                        </span>
+                      )}
                     </button>
                   );
                 })}
@@ -1141,6 +1402,7 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                 participantIds={mg.participants}
                 committedIds={committedIds}
                 resolvePlayer={resolvePlayer}
+                doneLabel="🔐 Escolheu"
               />
             </div>
           )}
@@ -1157,7 +1419,7 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
               fallbackTitle={t('minigame.legendaryEventBadge')}
             />
           ) : (
-            <div className="text-5xl">{mg.result.isDraw ? '🤝' : '🏆'}</div>
+            <div className="text-5xl pop-in">{mg.result.isDraw ? '🤝' : '🏆'}</div>
           )}
 
           <div className="text-lg md:text-2xl font-black text-yellow-300 telop-text">
@@ -1165,7 +1427,7 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
           </div>
 
           {mg.result.oddEvenDetail && (
-            <div className="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-2 rounded-2xl bg-black/55 border border-cyan-400 text-sm font-black">
+            <div className="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-2 rounded-2xl bg-black/55 border-2 border-cyan-400 text-sm font-black pop-in">
               <span className="inline-flex items-center gap-1.5">
                 <AvatarArt character={challengerProfile} size="xs" />
                 <span>
@@ -1200,8 +1462,8 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                     />
                   ))}
                   <div
-                    className="absolute top-0 bottom-0 w-3.5 -ml-1.5 rounded-full bg-yellow-300 shadow-[0_0_14px_#fde047]"
-                    style={{ left: `${mg.result.ball}%` }}
+                    className="absolute top-0 bottom-0 w-3.5 -ml-1.5 rounded-full bg-yellow-300 shadow-[0_0_14px_#fde047] transition-all duration-700 ease-out"
+                    style={{ left: `${ballRevealed ? mg.result.ball : 0}%` }}
                   />
                 </div>
                 <div className="flex justify-between text-xs font-black text-cyan-200/80 tabular-nums mt-1 px-1">
@@ -1219,19 +1481,20 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
           )}
 
           {Array.isArray(mg.result.vaults) && (
-            <div className="grid grid-cols-3 gap-2 w-56">
+            <div className="grid grid-cols-3 gap-2 w-64 pop-in">
               {mg.result.vaults.map((v, i) => (
                 <div
                   key={i}
-                  className={`py-2.5 rounded-xl border-b-4 border text-center text-lg font-black ${
+                  className={`py-2.5 rounded-xl border-b-4 border text-center font-black flex flex-col items-center ${
                     v === 'treasure'
-                      ? 'bg-yellow-400/95 border-white text-black'
+                      ? 'bg-yellow-400/95 border-white text-black shadow-[0_0_14px_rgba(250,204,21,0.55)]'
                       : v === 'bomb'
-                        ? 'bg-red-800/95 border-red-300'
-                        : 'bg-slate-800/85 border-white/25'
+                        ? 'bg-red-800/95 border-red-300 text-white'
+                        : 'bg-slate-800/85 border-white/25 text-white/75'
                   }`}
                 >
-                  {v === 'treasure' ? '🏆' : v === 'bomb' ? '💣' : '📦'}
+                  <span className="text-lg leading-none">{v === 'treasure' ? '🏆' : v === 'bomb' ? '💣' : '📦'}</span>
+                  <span className="text-xs font-black opacity-80">#{i + 1}</span>
                 </div>
               ))}
             </div>

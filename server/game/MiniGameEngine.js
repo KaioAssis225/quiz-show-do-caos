@@ -108,6 +108,7 @@ export class MiniGameEngine {
   }
 
   spinTigrinho(playerId, tierIndex, betAmount) {
+    if (this.room.paused) return { error: 'paused' };
     if (this.room.phase !== 'MERCHANT' || !this.tigrinho) {
       return { error: 'O Tigrinho só funciona enquanto o Mercador está aberto!' };
     }
@@ -309,7 +310,7 @@ export class MiniGameEngine {
   }
 
   checkDuelBetAutoAdvance() {
-    if (this.room.phase !== 'MINIGAME_BET' || !this.active) return false;
+    if (this.room.paused || this.room.phase !== 'MINIGAME_BET' || !this.active) return false;
     const mg = this.active;
     if (mg.type !== 'odd_or_even' && mg.type !== 'tic_tac_toe') return false;
     if (!mg.duelBetLocked) return false;
@@ -331,6 +332,7 @@ export class MiniGameEngine {
   }
 
   placeBet(playerId, payload = {}) {
+    if (this.room.paused) return { error: 'paused' };
     if (this.room.phase !== 'MINIGAME_BET' || !this.active) {
       return { error: 'Apostas encerradas!' };
     }
@@ -694,7 +696,7 @@ export class MiniGameEngine {
     const ms = Math.max(200, Math.round(durationMs));
     this.active.turnEndTime = Date.now() + ms;
     this.turnTimer = setTimeout(() => {
-      if (this.room.destroyed || this.room.phase !== 'MINIGAME_PLAY' || !this.active) return;
+      if (this.room.destroyed || this.room.paused || this.room.phase !== 'MINIGAME_PLAY' || !this.active) return;
       const empties = this.active.board
         .map((v, i) => (v === null ? i : -1))
         .filter(i => i !== -1);
@@ -1214,8 +1216,14 @@ export class MiniGameEngine {
         m.winnerId = m.p2;
         m.finishedAt = Date.now();
       } else if (m.roundsPlayed >= 5) {
-        // Desempate de segurança após 5 mãos (evita loop infinito de empates)
-        m.winnerId = m.score1 >= m.score2 ? m.p1 : m.p2;
+        // Desempate de segurança após 5 mãos: maior placar vence; empate real decide 50/50 no PRNG da sala
+        if (m.score1 > m.score2) {
+          m.winnerId = m.p1;
+        } else if (m.score2 > m.score1) {
+          m.winnerId = m.p2;
+        } else {
+          m.winnerId = this.getRng()() < 0.5 ? m.p1 : m.p2;
+        }
         m.finishedAt = Date.now();
       }
       m.moves = {};
@@ -1308,15 +1316,39 @@ export class MiniGameEngine {
     this.room.botManager.clearTimers();
 
     const mg = this.active;
+    const participatedIds = mg.participants.filter(id => Boolean(mg.choices[id]));
+
+    if (participatedIds.length === 0) {
+      const breakdown = mg.participants.map((id) => {
+        const p = this.room.players.get(id);
+        return {
+          playerId: id,
+          name: p?.name || 'Jogador',
+          emoji: p?.emoji || '⏱️',
+          role: 'participant',
+          delta: 0,
+          newScore: p?.score || 0,
+          note: 'Não apertou o botão'
+        };
+      });
+      this.finishMiniGameReveal({
+        winnerId: null,
+        isDraw: true,
+        summary: '⏱️ RELÓGIO CEGO! Ninguém apertou o botão a tempo — nenhuma Carta Lendária entregue!',
+        breakdown
+      });
+      return;
+    }
+
     for (const id of mg.participants) {
       if (!mg.choices[id]) {
-        mg.choices[id] = { elapsedMs: 9000, diffMs: 4000 };
+        mg.choices[id] = { elapsedMs: 9000, diffMs: 4000, didNotPlay: true };
       }
     }
 
     const ranked = mg.participants
       .map(id => ({ id, ...mg.choices[id] }))
-      .sort((a, b) => a.diffMs - b.diffMs);
+      .sort((a, b) => Number(Boolean(a.didNotPlay)) - Number(Boolean(b.didNotPlay)) || a.diffMs - b.diffMs);
 
     const best = ranked[0];
     const award = this.room.awardLegendaryCard(best.id);
@@ -1332,8 +1364,9 @@ export class MiniGameEngine {
         role: idx === 0 ? 'winner' : 'participant',
         delta: idx === 0 && award?.convertedOld ? 100 : 0,
         newScore: p?.score || 0,
-        note:
-          idx === 0
+        note: r.didNotPlay
+          ? 'Não apertou o botão'
+          : idx === 0
             ? `${sec}s (erro ${r.diffMs}ms) → ✨ ${award?.card?.emoji} ${award?.card?.name}`
             : `${sec}s (erro ${r.diffMs}ms)`
       };

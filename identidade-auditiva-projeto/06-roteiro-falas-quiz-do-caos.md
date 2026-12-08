@@ -95,7 +95,7 @@ A narração que roda hoje no telão usa `speechSynthesis`. O projeto também te
 | `match_point_one-01` | Um concorrente em ponto decisivo | alerta tenso | “{{jogador}} já tá na cara do gol. Vão deixar ganhar fácil assim?” |
 | `match_point_one-02` | Um concorrente em ponto decisivo | provocado, rápido | “{{jogador}} bateu a meta. Se ninguém sabotar agora, eu vou ficar decepcionado.” |
 | `match_point_one-03` | Um concorrente em ponto decisivo | venenoso | “Olha {{jogador}} já se achando campeão. Pena que ainda falta uma rodada pra dar tudo errado.” |
-| `match_point_many-01` | Vários concorrentes em ponto decisivo | animado | “Tem mais de um na meta! Agora sim vai ter dedo voando.” |
+| `match_point_many-01` | Vários concorrentes em ponto decisivo | animado | “Tem mais de um no páreo! Agora eu quero dedo no cu e gritaria.” |
 | `match_point_many-02` | Vários concorrentes em ponto decisivo | cínico | “Vários na cara do troféu. Adoro quando a amizade acaba na última rodada.” |
 | `match_point_many-03` | Vários concorrentes em ponto decisivo | rápido pro estúdio | “Metade da sala empatada na meta! Segura o troféu aí, produção.” |
 | `normal_after_boss-01` | Primeira rodada normal após o chefão | aliviado falso | “Pronto, o bicho foi embora. Agora quem volta a mandar sou eu.” |
@@ -138,7 +138,7 @@ A narração que roda hoje no telão usa `speechSynthesis`. O projeto também te
 | `correct_answer-02` | Resposta correta revelada | seco, vaidoso | “Óbvio que era {{resposta}}, até eu sabia.” |
 | `correct_answer-03` | Resposta correta revelada | direto | “O gabarito confirma {{resposta}}.” |
 | `zero_correct-01` | Houve respostas, mas ninguém acertou | sarcasmo seco | “Ninguém acertou porra nenhuma. Parabéns pela consistência, seus animais.” |
-| `zero_correct-02` | Houve respostas, mas ninguém acertou | sarcasmo casual de Cosmo | “Zero acertos. Vocês estudaram na mesma escola de pedra?” |
+| `zero_correct-02` | Houve respostas, mas ninguém acertou | falsa gratidão seca e ameaçadora | “Zero acertos? Os senhores estão fazendo o seu apresentador muito feliz, muito obrigado.” |
 | `zero_correct-03` | Houve respostas, mas ninguém acertou | irônico | “Chutaram tudo errado com uma convicção linda.” |
 | `zero_correct-04` | Houve respostas, mas ninguém acertou | decepção calma | “A pergunta tava dada e mesmo assim erraram em grupo.” |
 | `zero_correct-05` | Houve respostas, mas ninguém acertou | surpresa seca | “Nem um acerto. Abaixa a nota dessa turma, produção.” |

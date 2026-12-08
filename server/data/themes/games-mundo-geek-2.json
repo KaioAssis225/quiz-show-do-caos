@@ -38,12 +38,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "No universo Marvel, qual super-herói bilionário construiu uma armadura de alta tecnologia para combater o mal?",
+    "question": "Em Splatoon, o que a equipe precisa cobrir com tinta no modo Turf War?",
     "options": [
-      "Homem de Ferro",
-      "Batman",
-      "Capitão América",
-      "Gavião Arqueiro"
+      "O chão da arena",
+      "Os uniformes rivais",
+      "O céu do cenário",
+      "A tela de placar"
     ],
     "correctIndex": 0
   },
@@ -74,24 +74,24 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "Qual herói dos quadrinhos da DC Comics é amplamente conhecido pelo codinome 'O Homem de Aço'?",
+    "question": "Em Luigi’s Mansion, o que Luigi captura com o aspirador?",
     "options": [
-      "Batman",
-      "Superman",
-      "Flash",
-      "Aquaman"
+      "Monstros de pedra",
+      "Fantasmas",
+      "Peixes",
+      "Robôs"
     ],
     "correctIndex": 1
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "Qual é o nome do jovem bruxo protagonista da famosa série literária de J.K. Rowling?",
+    "question": "Em Wii Sports, em qual esporte você derruba pinos com uma bola?",
     "options": [
-      "Percy Jackson",
-      "Harry Potter",
-      "Frodo Bolseiro",
-      "Luke Skywalker"
+      "Tênis",
+      "Boliche",
+      "Golfe",
+      "Boxe"
     ],
     "correctIndex": 1
   },
@@ -122,12 +122,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "Qual é a nave estelar clássica pilotada por Han Solo e Chewbacca na saga Star Wars?",
+    "question": "Em Stardew Valley, o que você herda do seu avô?",
     "options": [
-      "Enterprise",
-      "Millennium Falcon",
-      "X-Wing",
-      "Star Destroyer"
+      "Uma escola",
+      "Uma fazenda",
+      "Um navio",
+      "Um hotel"
     ],
     "correctIndex": 1
   },
@@ -158,12 +158,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "Qual é a verdadeira identidade do Cavaleiro das Trevas, o Batman?",
+    "question": "Em Rayman, que parte do corpo do herói flutua sem braços visíveis?",
     "options": [
-      "Clark Kent",
-      "Peter Parker",
-      "Bruce Wayne",
-      "Barry Allen"
+      "Os olhos",
+      "As orelhas",
+      "As mãos",
+      "O nariz"
     ],
     "correctIndex": 2
   },
@@ -182,12 +182,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "Qual é a cor do sabre de luz tradicional empunhado pelo Mestre Yoda em Star Wars?",
+    "question": "Em jogos da série Mario, qual animal costuma lançar tinta para atrapalhar a visão em Mario Kart?",
     "options": [
-      "Vermelho",
-      "Azul",
-      "Verde",
-      "Roxo"
+      "Goomba",
+      "Koopa Troopa",
+      "Blooper",
+      "Boo"
     ],
     "correctIndex": 2
   },
@@ -218,12 +218,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "Qual herói dos Vingadores é baseado no deus nórdico do trovão e filho de Odin?",
+    "question": "Em Animal Crossing: New Horizons, o que o jogador usa como moeda principal?",
     "options": [
-      "Loki",
-      "Hulk",
-      "Gavião Arqueiro",
-      "Thor"
+      "Estrelas",
+      "Diamantes",
+      "Rubis",
+      "Sinos"
     ],
     "correctIndex": 3
   },
@@ -242,24 +242,24 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "Em qual casa de Hogwarts Harry Potter, Hermione Granger e Rony Weasley foram selecionados?",
+    "question": "Em Pokémon, que objeto é arremessado para capturar uma criatura selvagem?",
     "options": [
-      "Sonserina",
-      "Lufa-Lufa",
-      "Corvinal",
-      "Grifinória"
+      "Pedra da Lua",
+      "Superpoção",
+      "Bicicleta",
+      "Poké Bola"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "Qual titã cósmico usou a Manopla do Infinito para eliminar metade da vida no universo em Vingadores: Guerra Infinita?",
+    "question": "Em Roblox, qual moeda virtual é usada em muitas compras no jogo?",
     "options": [
-      "Ultron",
-      "Loki",
-      "Kang",
-      "Thanos"
+      "V-Bucks",
+      "Minecoins",
+      "Gemas",
+      "Robux"
     ],
     "correctIndex": 3
   },
@@ -278,12 +278,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "Qual é a combinação de cores predominante no traje clássico do Homem-Aranha (Peter Parker)?",
+    "question": "Qual jogo clássico de arcade tem um personagem amarelo que come pontos enquanto foge de fantasmas?",
     "options": [
-      "Preto e Amarelo",
-      "Verde e Roxo",
-      "Azul e Branco",
-      "Vermelho e Azul"
+      "Frogger",
+      "Q*bert",
+      "Dig Dug",
+      "Pac-Man"
     ],
     "correctIndex": 3
   },
@@ -302,12 +302,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "Qual relíquia mágica concedida a Harry Potter em seu primeiro ano permite que ele ande por Hogwarts sem ser visto?",
+    "question": "Em Mario Kart, que item faz os carros escorregarem quando é deixado na pista?",
     "options": [
-      "Capa da Invisibilidade",
-      "Pedra Filosofal",
-      "Varinha das Varinhas",
-      "Vira-Tempo"
+      "Casca de banana",
+      "Cogumelo",
+      "Moeda",
+      "Estrela"
     ],
     "correctIndex": 0
   },
@@ -362,12 +362,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "A qual raça guerreira alienígena pertencem Goku, Vegeta e Broly no anime Dragon Ball Z?",
+    "question": "Em Hades, de qual lugar Zagreus tenta escapar?",
     "options": [
-      "Namekuseijins",
-      "Saiyajins",
-      "Kryptonianos",
-      "Czarnianos"
+      "Olimpo",
+      "Submundo",
+      "Atlântida",
+      "Labirinto de Creta"
     ],
     "correctIndex": 1
   },
@@ -410,12 +410,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "No universo Marvel, qual é o metal fictício raro e absorvedor de vibrações de Wakanda que compõe o escudo do Capitão América?",
+    "question": "Em Terraria, qual ferramenta é usada principalmente para extrair minério?",
     "options": [
-      "Adamantium",
-      "Vibranium",
-      "Mithril",
-      "Beskar"
+      "Machado",
+      "Picareta",
+      "Foice",
+      "Rede"
     ],
     "correctIndex": 1
   },
@@ -434,12 +434,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "Qual reino africano hipertecnológico é governado pelo herói Pantera Negra nos quadrinhos da Marvel?",
+    "question": "Em que jogo da série Zelda para Nintendo 64 o protagonista viaja sete anos no tempo depois de retirar a Espada Mestra?",
     "options": [
-      "Genosha",
-      "Latveria",
-      "Wakanda",
-      "Sokovia"
+      "Majora’s Mask",
+      "The Wind Waker",
+      "Ocarina of Time",
+      "Link’s Awakening"
     ],
     "correctIndex": 2
   },
@@ -482,36 +482,36 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "Qual besta lendária de caudas foi aprisionada dentro do corpo do ninja Naruto Uzumaki logo no dia do seu nascimento?",
+    "question": "Em Portal, qual objeto pesado acompanha o jogador em um dos testes e tem corações desenhados?",
     "options": [
-      "Shukaku",
-      "Gyuki",
-      "Kurama (Nove Caudas)",
-      "Matatabi"
+      "Torreta",
+      "Núcleo de personalidade",
+      "Cubo Companheiro",
+      "Plataforma de fé"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "Na série de ficção científica Doctor Who, qual é o planeta natal dos Senhores do Tempo e do próprio Doutor?",
+    "question": "Em Slay the Spire, que itens concedem efeitos passivos ao longo da partida?",
     "options": [
-      "Skaro",
-      "Tatooine",
-      "Gallifrey",
-      "Cybertron"
+      "Poções",
+      "Cartas de ataque",
+      "Relíquias",
+      "Cartas de perícia"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "Qual velocista dos quadrinhos da Marvel é irmão gêmeo da Feiticeira Escarlate (Wanda Maximoff)?",
+    "question": "Em Celeste, qual fruta opcional aparece para o jogador coletar?",
     "options": [
-      "Célere",
-      "Flash",
-      "Estrela Polar",
-      "Mercúrio (Pietro Maximoff)"
+      "Cereja",
+      "Maçã",
+      "Pêssego",
+      "Morango"
     ],
     "correctIndex": 3
   },
@@ -542,12 +542,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "Qual é o nome do heróico caminhão e líder dos Autobots na franquia de ficção Transformers?",
+    "question": "Em Cuphead, qual é o nome do irmão do personagem-título?",
     "options": [
-      "Bumblebee",
-      "Ironhide",
-      "Megatron",
-      "Optimus Prime"
+      "King Dice",
+      "Elder Kettle",
+      "Chalice",
+      "Mugman"
     ],
     "correctIndex": 3
   },
@@ -578,12 +578,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "Qual é o nome da espada ancestral reforjada dos reis de Gondor empunhada por Aragorn em O Senhor dos Anéis?",
+    "question": "Em Chrono Trigger, em que veículo o grupo pode viajar entre épocas?",
     "options": [
-      "Andúril",
-      "Glamdring",
-      "Ferroada (Sting)",
-      "Narsil"
+      "Epoch",
+      "Highwind",
+      "Ragnarok",
+      "Falcon"
     ],
     "correctIndex": 0
   },
@@ -602,12 +602,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "No anime e mangá Death Note, qual fruta suculenta do mundo humano é a predileta do deus da morte Ryuk?",
+    "question": "Em Ace Attorney, que grito Phoenix Wright costuma usar para contestar uma declaração no tribunal?",
     "options": [
-      "Maçã",
-      "Pera",
-      "Morango",
-      "Melancia"
+      "Objection!",
+      "Checkmate!",
+      "K.O.!",
+      "Finish him!"
     ],
     "correctIndex": 0
   },
@@ -674,12 +674,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "Em Star Trek, qual é a saudação vulcana tradicional acompanhada por um gesto com os dedos médios e anelares separados?",
+    "question": "Em Death Stranding, qual é o sobrenome usado por Sam, o protagonista?",
     "options": [
-      "Que a Força esteja com você",
-      "Vida longa e próspera",
-      "Pela honra de Grayskull",
-      "Ao infinito e além"
+      "Baker",
+      "Bridges",
+      "Wallace",
+      "Reed"
     ],
     "correctIndex": 1
   },
@@ -710,24 +710,24 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "No sistema de RPG de mesa Dungeons & Dragons (D&D), qual dado de vinte lados é a ferramenta central de resolução de ações?",
+    "question": "Em Katamari Damacy, o que acontece quando você rola a esfera por cima de algo suficientemente pequeno?",
     "options": [
-      "D12",
-      "D20",
-      "D100",
-      "D8"
+      "O objeto vira pontos na hora",
+      "O objeto gruda na esfera",
+      "O objeto é empurrado para fora do mapa",
+      "O objeto se transforma em moeda"
     ],
     "correctIndex": 1
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "Qual premiado escritor britânico é o aclamado criador da cultuada HQ Sandman e do livro Deuses Americanos?",
+    "question": "Em Baba Is You, como o jogador altera as regras de uma fase?",
     "options": [
-      "Alan Moore",
-      "Grant Morrison",
-      "Neil Gaiman",
-      "Warren Ellis"
+      "Comprando novas regras na loja",
+      "Trocando de personagem no menu",
+      "Movendo blocos de palavras",
+      "Completando a fase no tempo limite"
     ],
     "correctIndex": 2
   },
@@ -770,12 +770,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "No anime Fullmetal Alchemist, qual é o princípio fundamental da alquimia que afirma que nada se cria sem sacrificar algo de igual valor?",
+    "question": "Em Stardew Valley, em qual evento da primavera se disputa uma caça aos ovos coloridos na praça?",
     "options": [
-      "Lei da Inércia",
-      "Ação e Reação",
-      "Troca Equivalente",
-      "Princípio da Conservação"
+      "Dança das Flores",
+      "Luau",
+      "Festival do Ovo",
+      "Festival do Gelo"
     ],
     "correctIndex": 2
   },
@@ -806,12 +806,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "No anime One Piece, qual Akuma no Mi do tipo Paramecia concedeu ao protagonista Monkey D. Luffy um corpo de borracha?",
+    "question": "Em Pikmin, o que distingue os Pikmin azuis dos vermelhos e amarelos no primeiro jogo?",
     "options": [
-      "Mera Mera no Mi",
-      "Ope Ope no Mi",
-      "Gura Gura no Mi",
-      "Gomu Gomu no Mi"
+      "Eles resistem ao fogo",
+      "Eles carregam bombas",
+      "Eles quebram paredes de eletricidade",
+      "Eles se movem na água"
     ],
     "correctIndex": 3
   },
@@ -830,12 +830,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "Qual heroína dos quadrinhos Marvel é uma brilhante advogada chamada Jennifer Walters e prima carnal de Bruce Banner?",
+    "question": "Em Into the Breach, o jogador controla robôs gigantes para enfrentar qual ameaça?",
     "options": [
-      "Vespa",
-      "Mulher-Invisível",
-      "Capitã Marvel",
-      "Mulher-Hulk"
+      "Reapers",
+      "Zerg",
+      "Chimera",
+      "Vek"
     ],
     "correctIndex": 3
   },
@@ -854,12 +854,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "Qual diretor neozelandês foi o grande responsável por dirigir a monumental trilogia de filmes O Senhor dos Anéis nos cinemas?",
+    "question": "Em Papers, Please, em qual país fictício o jogador fiscaliza a fronteira?",
     "options": [
-      "Steven Spielberg",
-      "George Lucas",
-      "Guillermo del Toro",
-      "Peter Jackson"
+      "Kolechia",
+      "Obristan",
+      "Republia",
+      "Arstotzka"
     ],
     "correctIndex": 3
   },
@@ -938,12 +938,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "No anime Neon Genesis Evangelion, qual agência paramilitar especial sob comando de Gendo Ikari opera as unidades EVA?",
+    "question": "Em FTL: Faster Than Light, que sistema permite enviar sua tripulação diretamente para a nave adversária?",
     "options": [
-      "Gehirn",
-      "NERV",
-      "WILLE",
-      "SEELE"
+      "Controle de drones",
+      "Teletransportador",
+      "Sistema de cloaking",
+      "Sensores"
     ],
     "correctIndex": 1
   },
@@ -962,24 +962,24 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "Em qual clássica história em quadrinhos escrita por Alan Moore o Coringa atira em Barbara Gordon e tortura psicologicamente o Comissário Gordon?",
+    "question": "Em Super Metroid, qual melhoria viabiliza a manobra conhecida como shinespark?",
     "options": [
-      "Morte em Família",
-      "A Piada Mortal",
-      "O Cavaleiro das Trevas",
-      "Asilo Arkham"
+      "Screw Attack",
+      "Speed Booster",
+      "Space Jump",
+      "X-Ray Scope"
     ],
     "correctIndex": 1
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "Qual magnata industrial inescrupuloso e dono da Oscorp é a verdadeira identidade do vilão Duende Verde original?",
+    "question": "Em Return of the Obra Dinn, o que o relógio de bolso especial permite observar?",
     "options": [
-      "Harry Osborn",
-      "Norman Osborn",
-      "Otto Octavius",
-      "Ned Leeds"
+      "O futuro de um passageiro",
+      "O momento da morte de uma pessoa",
+      "A rota completa do navio",
+      "O conteúdo dos porões trancados"
     ],
     "correctIndex": 1
   },
@@ -1022,24 +1022,24 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "Em qual clássica revista em quadrinhos antológica da Marvel Comics o Homem-Aranha fez sua estreia oficial em agosto de 1962?",
+    "question": "Em Grim Fandango, qual é o nome do agente de viagens que protagoniza a história?",
     "options": [
-      "Action Comics #1",
-      "Detective Comics #27",
-      "Amazing Fantasy #15",
-      "Tales of Suspense #39"
+      "Glottis",
+      "Hector LeMans",
+      "Manny Calavera",
+      "Salvador Limones"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "Na tradição dos Lordes Sith em Star Wars, qual preceito fundamental estabelecido por Darth Bane determina que haja apenas um mestre e um aprendiz?",
+    "question": "Em Disco Elysium, em qual distrito Harry e Kim investigam o caso principal?",
     "options": [
-      "Código de Korriban",
-      "Pacto de Sangue",
-      "Regra de Dois",
-      "Ordem Obscura"
+      "Jamrock",
+      "Coal City",
+      "Martinaise",
+      "Le Royaume"
     ],
     "correctIndex": 2
   },
@@ -1058,12 +1058,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "No RPG de mesa Vampiro: A Máscara, qual clã vampírico é famoso por seu domínio esotérico sobre a magia de sangue conhecida como Taumaturgia?",
+    "question": "Em Braid, qual objeto precisa ser reunido para montar os quadros de cada mundo?",
     "options": [
-      "Ventrue",
-      "Toreador",
-      "Tremere",
-      "Malkaviano"
+      "Páginas de diário",
+      "Cartões-postais",
+      "Peças de quebra-cabeça",
+      "Fragmentos de espelho"
     ],
     "correctIndex": 2
   },
@@ -1106,12 +1106,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "No cultuado anime espacial Cowboy Bebop, qual é o nome do inteligente cachorro da raça Welsh Corgi acolhido pela tripulação?",
+    "question": "Em Dark Souls, qual aliança está associada a Solaire de Astora?",
     "options": [
-      "Spike",
-      "Jet",
-      "Faye",
-      "Ein"
+      "Forest Hunter",
+      "Darkwraith",
+      "Gravelord Servant",
+      "Warrior of Sunlight"
     ],
     "correctIndex": 3
   },
@@ -1130,12 +1130,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "Em qual cultuado romance de ficção científica lançado em 1984 o autor William Gibson popularizou a palavra 'ciberespaço' e a matriz virtual?",
+    "question": "Em System Shock 2, em qual nave o protagonista desperta da criogenia após o desastre?",
     "options": [
-      "Snow Crash",
-      "Do Androids Dream of Electric Sheep?",
-      "Fahrenheit 451",
-      "Neuromancer"
+      "Rickenbacker",
+      "USG Ishimura",
+      "Normandy",
+      "Von Braun"
     ],
     "correctIndex": 3
   },
@@ -1214,12 +1214,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 5,
-    "question": "Em qual renomada publicação semanal de mangás da editora Shueisha a épica saga JoJo's Bizarre Adventure iniciou sua publicação no final de 1986?",
+    "question": "Qual jogo de 1989 da Maxis consagrou a simulação de planejar uma cidade com zonas residenciais, comerciais e industriais?",
     "options": [
-      "Weekly Shonen Jump",
-      "Weekly Shonen Magazine",
-      "Young Jump",
-      "Ultra Jump"
+      "SimCity",
+      "Populous",
+      "Utopia",
+      "Cities in Motion"
     ],
     "correctIndex": 0
   },
@@ -1238,12 +1238,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 5,
-    "question": "No clássico romance Duna de Frank Herbert, qual misteriosa e influente irmandade matriarcal desenvolveu a técnica de comando vocal conhecida como A Voz?",
+    "question": "Qual jogo de estratégia dos Irmãos Gollop, lançado em 1994, combina uma base global com missões táticas contra alienígenas?",
     "options": [
-      "Fedaykin",
-      "Bene Gesserit",
-      "Ixians",
-      "Sardaukar"
+      "Syndicate",
+      "UFO: Enemy Unknown",
+      "Jagged Alliance",
+      "Laser Squad"
     ],
     "correctIndex": 1
   },
@@ -1274,12 +1274,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 5,
-    "question": "No anime Neon Genesis Evangelion, qual é o título dos textos proféticos arcanos que contêm o cronograma para o Projeto de Instrumentalidade Humana?",
+    "question": "Qual estúdio lançou Dune II em 1992, um dos jogos que definiu a estratégia em tempo real?",
     "options": [
-      "Códice de Lilith",
-      "Manuscritos Secretos do Mar Morto",
-      "Tabuletas Negras de Adão",
-      "Rolo das Chaves de Nebuchadnezzar"
+      "Bullfrog Productions",
+      "Westwood Studios",
+      "MicroProse",
+      "New World Computing"
     ],
     "correctIndex": 1
   },
@@ -1310,12 +1310,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 5,
-    "question": "Na mitologia de O Silmarillion de J.R.R. Tolkien, qual elfo Noldorin supremo forjou as três Silmarils aprisionando nelas a luz das Duas Árvores de Valinor?",
+    "question": "Em Ultima Underworld, em qual lugar o Avatar é jogado para resgatar a filha do barão?",
     "options": [
-      "Celebrimbor",
-      "Eärendil",
-      "Fëanor",
-      "Finwë"
+      "Skara Brae",
+      "Deceit",
+      "Stygian Abyss",
+      "Dungeon Doom"
     ],
     "correctIndex": 2
   },
@@ -1346,12 +1346,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 5,
-    "question": "Em qual romance filosófico de ficção científica de 1969 Philip K. Dick explorou o conceito de 'meia-vida' criogênica e uma substância mágica em lata?",
+    "question": "Qual arcade de 1982 da Williams ficou famoso por usar um joystick para movimentar e outro para atirar em oito direções?",
     "options": [
-      "O Homem do Castelo Alto",
-      "Androides Sonham com Ovelhas Elétricas?",
-      "Ubik",
-      "Valis"
+      "Defender",
+      "Stargate",
+      "Robotron: 2084",
+      "Joust"
     ],
     "correctIndex": 2
   },
@@ -1430,12 +1430,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 5,
-    "question": "No célebre mangá e longa de animação cyberpunk Akira de Katsuhiro Otomo, qual é o número de cobaia tatuado na mão de Tetsuo Shima?",
+    "question": "Qual jogo da Treasure usa a troca entre polaridade clara e escura para absorver projéteis?",
     "options": [
-      "28",
-      "25",
-      "26",
-      "41"
+      "Radiant Silvergun",
+      "Gradius V",
+      "Silhouette Mirage",
+      "Ikaruga"
     ],
     "correctIndex": 3
   }

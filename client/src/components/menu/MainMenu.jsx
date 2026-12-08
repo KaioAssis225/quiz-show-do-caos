@@ -1,15 +1,110 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowRight, CircleHelp, Crown, Layers, Play, Radio, Smartphone, Swords, Tv, Users, X } from 'lucide-react';
+import { ArrowRight, CircleHelp, Crown, Layers, Music, Play, Smartphone, Swords, Tv, Users, Volume2, VolumeX, X } from 'lucide-react';
 import { useI18n } from '../../context/I18nContext.jsx';
 import { soundEngine } from '../../utils/soundEngine.js';
 import { HOST_DEVICE_ID_KEY } from '../../utils/hostProgress.js';
+import { CHARACTERS_BY_ID } from '../../utils/avatars.js';
+import { isReducedMotionActive } from '../../utils/reduceFx.js';
+import { AvatarArt } from '../common/AvatarArt.jsx';
+import { CardBack } from '../common/CardBack.jsx';
 import { LanguageSelector } from '../common/LanguageSelector.jsx';
+import { CatalogModal } from './CatalogModal.jsx';
 import { MenuFrame } from './MenuFrame.jsx';
+
+const STAGE_CAST_TRIOS = [
+  {
+    buzz: 1,
+    cast: [
+      { id: 'supla', mood: 'feliz', score: 1250 },
+      { id: 'craque_filho', mood: 'implacavel', score: 2400 },
+      { id: 'xuxu', mood: 'maldoso', score: 980 }
+    ]
+  },
+  {
+    buzz: 0,
+    cast: [
+      { id: 'davi_britto', mood: 'implacavel', score: 3100 },
+      { id: 'betao', mood: 'feliz', score: 1720 },
+      { id: 'cachorro_orelha', mood: 'feliz', score: 650 }
+    ]
+  },
+  {
+    buzz: 2,
+    cast: [
+      { id: 'chorao', mood: 'implacavel', score: 1480 },
+      { id: 'mana_aria', mood: 'feliz', score: 2060 },
+      { id: 'lulu', mood: 'maldoso', score: 2890 }
+    ]
+  }
+];
+const PODIUM_SIDES = ['is-left', 'is-center', 'is-right'];
+const FAN_CARDS = [0, 1, 2];
+// Lâmpadas do letreiro: posições (%) ao redor da moldura, alternando fase A/B para o "chase".
+const MARQUEE_BULBS = [
+  ...Array.from({ length: 13 }, (_, i) => ({ left: (i / 12) * 100, top: 0 })),
+  ...Array.from({ length: 13 }, (_, i) => ({ left: 100 - (i / 12) * 100, top: 100 })),
+  ...[25, 50, 75].map((top) => ({ left: 0, top })),
+  ...[25, 50, 75].map((top) => ({ left: 100, top }))
+];
 
 export function MainMenu({ onSelect }) {
   const guide = useRef(null);
   const { t } = useI18n();
   const [season, setSeason] = useState(null);
+  const [castIndex, setCastIndex] = useState(0);
+  const [lobbyTrack, setLobbyTrack] = useState(() => soundEngine.getLobbyTrack());
+  const [muted, setMuted] = useState(() => soundEngine.muted);
+  const [catalogMode, setCatalogMode] = useState(null);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return undefined;
+    let started = false;
+    const unlockAndPlay = () => {
+      if (started || soundEngine.muted) return;
+      started = true;
+      soundEngine.init();
+      soundEngine.setRole('tv');
+      soundEngine.setPhaseMusic('LOBBY');
+    };
+    window.addEventListener('pointerdown', unlockAndPlay, { once: true });
+    window.addEventListener('keydown', unlockAndPlay, { once: true });
+    return () => {
+      window.removeEventListener('pointerdown', unlockAndPlay);
+      window.removeEventListener('keydown', unlockAndPlay);
+    };
+  }, []);
+
+  const cycleLobbyTrack = () => {
+    const next = lobbyTrack === 'lobby2' ? 'lobby1' : 'lobby2';
+    soundEngine.init();
+    soundEngine.setRole('tv');
+    if (soundEngine.muted) {
+      soundEngine.muted = false;
+      setMuted(false);
+    }
+    soundEngine.setLobbyTrack(next);
+    soundEngine.setPhaseMusic('LOBBY');
+    setLobbyTrack(next);
+  };
+
+  const toggleMenuMute = () => {
+    const nextMuted = !muted;
+    soundEngine.init();
+    soundEngine.setRole('tv');
+    soundEngine.muted = nextMuted;
+    if (!nextMuted) {
+      soundEngine.setPhaseMusic('LOBBY');
+    }
+    setMuted(nextMuted);
+  };
+
+  useEffect(() => {
+    if (isReducedMotionActive()) return undefined;
+    const timer = setInterval(() => {
+      setCastIndex((prev) => (prev + 1) % STAGE_CAST_TRIOS.length);
+    }, 4800);
+    return () => clearInterval(timer);
+  }, []);
 
   useEffect(() => {
     if (typeof window === 'undefined') return undefined;
@@ -50,6 +145,22 @@ export function MainMenu({ onSelect }) {
   return (
     <MenuFrame className="caos-home" actions={
       <>
+        <button
+          type="button"
+          className="caos-top-link"
+          onClick={cycleLobbyTrack}
+          title="Alternar trilha do estúdio (Fanfarra / Groove)"
+        >
+          <Music size={17} /> {lobbyTrack === 'lobby2' ? 'Fanfarra' : 'Groove'}
+        </button>
+        <button
+          type="button"
+          className="caos-top-link"
+          onClick={toggleMenuMute}
+          aria-label={muted ? 'Ativar som' : 'Silenciar som'}
+        >
+          {muted ? <VolumeX size={17} /> : <Volume2 size={17} />}
+        </button>
         <LanguageSelector id="main-menu-lang" />
         <button type="button" className="caos-top-link" onClick={() => guide.current.showModal()}>
           <CircleHelp size={19} /> {t('menu.howToPlay')}
@@ -57,19 +168,85 @@ export function MainMenu({ onSelect }) {
       </>
     }>
       <main className="caos-wrap caos-home-main">
-        <section className="caos-hero" aria-labelledby="menu-title">
-          <div className="caos-hero-art" aria-hidden="true" />
-          <div className="caos-hero-content">
-            <div className="caos-kicker"><Radio size={17} /> {t('menu.kicker')}</div>
-            <h1 id="menu-title" className="caos-title">{t('menu.heroTitlePrefix')} <strong>{t('menu.heroTitleStrong')}</strong></h1>
-            <p>{t('menu.heroTagline')}</p>
+        <section className="caos-hero caos-show" aria-labelledby="menu-title">
+          <div className="caos-show-head">
+            <div className="caos-onair">
+              <span className="caos-rec"><span className="caos-live-dot" aria-hidden="true" />REC</span>
+              <span className="caos-onair-label">{t('menu.kicker')}</span>
+            </div>
+            <div className="caos-marquee">
+              <span className="caos-marquee-bulbs" aria-hidden="true">
+                {MARQUEE_BULBS.map((bulb, idx) => (
+                  <i
+                    key={`${bulb.left}-${bulb.top}`}
+                    className={idx % 2 ? 'is-b' : 'is-a'}
+                    style={{ left: `${bulb.left}%`, top: `${bulb.top}%` }}
+                  />
+                ))}
+              </span>
+              <h1 id="menu-title" className="caos-title">{t('menu.heroTitlePrefix')} <strong>{t('menu.heroTitleStrong')}</strong></h1>
+            </div>
+            <p className="caos-tagline">{t('menu.heroTagline')}</p>
             <div className="caos-hero-actions">
-              <button type="button" onClick={() => select('host')} className="caos-button caos-primary">
-                <Play size={19} fill="currentColor" /> {t('menu.createRoomBtn')} <ArrowRight size={18} className="caos-button-tail" />
+              <button type="button" onClick={() => select('host')} className="caos-button caos-primary caos-studio-btn">
+                <span className="caos-studio-btn-lamp" aria-hidden="true"><Play size={17} fill="currentColor" /></span>
+                {t('menu.createRoomBtn')} <ArrowRight size={18} className="caos-button-tail" />
               </button>
-              <button type="button" onClick={() => select('player')} className="caos-button caos-secondary">
-                <Smartphone size={19} /> {t('menu.joinWithCodeBtn')}
+              <button type="button" onClick={() => select('player')} className="caos-button caos-secondary caos-studio-btn">
+                <span className="caos-studio-btn-lamp" aria-hidden="true"><Smartphone size={17} /></span>
+                {t('menu.joinWithCodeBtn')}
               </button>
+            </div>
+          </div>
+
+          <div className="caos-set">
+            {[
+              { side: 'is-left', mode: 'cards', label: 'Cartas', aria: 'Abrir coleção de cartas' },
+              { side: 'is-right', mode: 'bosses', label: 'Chefões', aria: 'Abrir coleção de chefões' }
+            ].map((fan) => (
+              <button
+                key={fan.side}
+                type="button"
+                className={`caos-fan ${fan.side}`}
+                aria-label={fan.aria}
+                title={fan.aria}
+                onClick={() => {
+                  soundEngine.playClick();
+                  setCatalogMode(fan.mode);
+                }}
+              >
+                {FAN_CARDS.map((k) => (
+                  <span key={k} className="caos-fan-card" style={{ '--k': k }} aria-hidden="true">
+                    <CardBack prismatic={k === 2} className="size-full" />
+                  </span>
+                ))}
+                <span className="caos-fan-badge">{fan.label}</span>
+              </button>
+            ))}
+            <div key={castIndex} className="caos-podiums" aria-hidden="true">
+              {STAGE_CAST_TRIOS[castIndex].cast.map((entry, idx) => {
+                const profile = CHARACTERS_BY_ID.get(entry.id);
+                if (!profile) return null;
+                const buzzing = STAGE_CAST_TRIOS[castIndex].buzz === idx;
+                return (
+                  <div
+                    key={entry.id}
+                    className={`caos-podium ${PODIUM_SIDES[idx]} ${buzzing ? 'is-buzzing' : ''}`}
+                    style={{ '--i': idx }}
+                  >
+                    <span className="caos-podium-pool" />
+                    <div className="caos-podium-actor">
+                      <AvatarArt character={profile} mood={entry.mood} className="caos-podium-avatar" />
+                    </div>
+                    <div className="caos-podium-desk">
+                      <span className="caos-podium-top" />
+                      <span className="caos-buzzer" />
+                      <span className="caos-led">{String(entry.score).padStart(4, '0')}</span>
+                      <span className="caos-podium-name">{profile.label}</span>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </section>
@@ -136,6 +313,8 @@ export function MainMenu({ onSelect }) {
         </ol>
         <button type="button" className="caos-button caos-primary" onClick={() => guide.current.close()}>{t('menu.gotIt')} <ArrowRight size={18} /></button>
       </dialog>
+
+      <CatalogModal mode={catalogMode} onClose={() => setCatalogMode(null)} />
     </MenuFrame>
   );
 }

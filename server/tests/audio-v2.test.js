@@ -168,7 +168,7 @@ test('W3-T04: matriz role x category bloqueia bgm/crowd/voice no phone e libera 
   assert.equal(canPlayOnRole('invalid_role', 'bgm'), false);
 });
 
-test('W3-T02/T05: cobertura em disco dos 9 chefões, 13 personagens, 5 plateia-real e roteiros 06/07', () => {
+test('W3-T02/T05: cobertura em disco dos 9 chefões, 12 personagens, 5 plateia-real e roteiros 06/07', () => {
   const bosses = readJson('server/data/bosses.json');
   assert.equal(bosses.length, 9);
   for (const boss of bosses) {
@@ -176,7 +176,7 @@ test('W3-T02/T05: cobertura em disco dos 9 chefões, 13 personagens, 5 plateia-r
     assert.ok(fs.existsSync(wavPath), `WAV do chefão ausente: ${boss.id}.wav`);
   }
 
-  assert.equal(CHARACTERS.length, 13);
+  assert.equal(CHARACTERS.length, 12);
   for (const char of CHARACTERS) {
     const wavPath = path.join(REPO_ROOT, 'identidade-auditiva-projeto', 'personagens-vozes', `${char.id}.wav`);
     assert.ok(fs.existsSync(wavPath), `WAV do personagem ausente: ${char.id}.wav`);
@@ -207,7 +207,7 @@ test('W3-T02/T05: cobertura em disco dos 9 chefões, 13 personagens, 5 plateia-r
 
   const ids07 = parseScriptLineIds(script07);
   const uniqueIds07 = parseScriptLineIds(script07, { unique: true });
-  assert.equal(ids07.length, 624, 'Roteiro 07 tem 624 takes fixos (13 x 48)');
+  assert.equal(ids07.length, 576, 'Roteiro 07 tem 576 takes fixos (12 x 48)');
   assert.equal(uniqueIds07.length, 48, 'Roteiro 07 tem 48 cue IDs por personagem');
   assert.ok(ids07.includes('lobby_join-01'));
   assert.ok(ids07.includes('solo_correct-02'));
@@ -292,14 +292,14 @@ test('tools/check-dist-size.mjs e tools/optimize-assets.mjs tratam áudio lazy e
   }
 
   const audioSources = collectAudioSources(REPO_ROOT);
-  assert.equal(audioSources.length, 27, '27 fontes reais de áudio (9 chefões + 13 personagens + 5 plateia)');
+  assert.equal(audioSources.length, 26, '26 fontes reais de áudio (9 chefões + 12 personagens + 5 plateia)');
 
   const entries = buildAudioManifestEntries({
     rootDir: REPO_ROOT,
     ffmpegAvailable: false,
     dryRun: true
   });
-  assert.equal(entries.length, 27);
+  assert.equal(entries.length, 26);
   for (const entry of entries) {
     assert.equal(entry.kind, 'audio');
     assert.equal(entry.qa_status, 'passed');

@@ -68,9 +68,9 @@ Cada chefão possui **1 Stinger curto (`0,5s`) + 1 Voz Única e Personalidade Pr
 
 ---
 
-## 5. Casting de Vozes dos 13 Personagens (`07-roteiro-falas-personagens-quiz-do-caos.md`)
+## 5. Casting de Vozes dos 12 Personagens (`07-roteiro-falas-personagens-quiz-do-caos.md`)
 
-Mapeamento recomendado de vozes **Gemini 3.8 Flash TTS** para os **13 competidores** (624 takes fixos), garantindo contraste de timbre entre personagens parecidos:
+Mapeamento recomendado de vozes **Gemini 3.8 Flash TTS** para os **12 competidores** (576 takes fixos), garantindo contraste de timbre entre personagens parecidos:
 
 | # | Personagem | `id` | Voz Gemini | Perfil Vocal (Resumo do Roteiro 07) |
 | :-: | :--- | :--- | :---: | :--- |
@@ -82,11 +82,10 @@ Mapeamento recomendado de vozes **Gemini 3.8 Flash TTS** para os **13 competidor
 | 6 | **Menina da Sandália** | `menina_sandalia` | `Kore` | Média projetada e precisa, pausa de passarela antes da tirada |
 | 7 | **Grávida de Itu** | `gravida_itu` | `Aoede` | Média suave e convincente demais ao vender exageros absurdos |
 | 8 | **Mana Aria** | `mana_aria` | `Callirrhoe` | Média quente e acolhedora de café da manhã falando com o papagaio |
-| 9 | **Sorrisão** | `sorrisao` | `Zephyr` | Média coloquial, solar e arejada de pista de skate |
-| 10 | **Cachorro Orelha** | `cachorro_orelha` | `Achird` | Média calorosa e curiosa + latidos breves escritos nos takes |
-| 11 | **Davi Britto** | `davi_britto` | `Sadachbia` | **Sotaque baiano forte (Salvador)**, jovem vigoroso/frontal, ritmo acelerado e teatralidade bem-humorada |
-| 12 | **Chorão** | `chorao` | `Algenib` | **Sotaque paulista do litoral (Santos)**, médio-grave firme e levemente áspero |
-| 13 | **Supla** | `supla` | `Umbriel` | **Sotaque paulistano bem anasalado**, brilhante/rascante e viradas em inglês |
+| 9 | **Cachorro Orelha** | `cachorro_orelha` | `Achird` | Média calorosa e curiosa + latidos breves escritos nos takes |
+| 10 | **Davi Britto** | `davi_britto` | `Sadachbia` | **Sotaque baiano forte (Salvador)**, jovem vigoroso/frontal, ritmo acelerado e teatralidade bem-humorada |
+| 11 | **Choris** | `chorao` | `Algenib` | **Sotaque paulista do litoral (Santos)**, médio-grave firme e levemente áspero |
+| 12 | **Supla** | `supla` | `Umbriel` | **Sotaque paulistano bem anasalado**, brilhante/rascante e viradas em inglês |
 
 ---
 

@@ -1,22 +1,21 @@
 # 🌟 Elenco Unificado de Personagens (Jogáveis & Bots)
 
 > **Regra de Elenco:** Todos os personagens abaixo podem ser **escolhidos pelos jogadores** E também **sorteados como Bots** (sem repetir personagem já em uso na mesma sala).  
-> **Nota de Revisão:** Os itens **#9 (Sorrisão)** e **#12 (Chorão)** referenciam o mesmo ícone — ambos estão listados abaixo conforme seu elenco, com aviso no #12 caso decida trocar por outro personagem depois.
 
 ---
 
 ### 1. Craque Filho (`craque_filho`) ⚽
 *Referência: Craque Neto*
-- **Paleta:** Preto `#18181B`, Branco `#F8FAFC`, Laranja Esporte `#F97316`.
-- **Visual & Figurino:** Terno de comentarista esportivo desabotoado com gravata torta, microfone de bancada na mão, expressão de comentarista revoltado de TV ao vivo.
-- **Prop Icônico:** Microfone de estúdio + pão francês voador (gag visual).
+- **Paleta:** Azul-marinho, branco e laranja-âmbar.
+- **Visual & Figurino:** Cabelo grisalho curto penteado para trás, barba rala, óculos retangulares âmbar e camisa azul-marinho aberta sobre camiseta branca.
+- **Prop Icônico:** Óculos âmbar e microfone de lapela.
 - **Bordão Telop:** `"BANDO DE ZÉ RUELA!"` / `"PÃO!"`
 - **Os 5 Estados de Humor:**
-  - 😐 **Neutro:** Braços cruzados na bancada, sobrancelha erguida analisando o jogo.
-  - 😄 **Feliz:** Aponta o dedo pro alto com sorrisão de gol e microfone erguido.
-  - 😢 **Triste:** Mão na testa indignado, ombros caídos como se o time tivesse tomado virada nos acréscimos.
-  - 😈 **Maldoso:** Dedo apontado direto pra câmera com sorriso sarcástico de "eu avisei!", pronto pra cornetar e sabotar o rival.
-  - 🔥 **Implacável:** Veia cartoon na testa, microfone pegando fogo dourado e pose épica de narração histórica.
+  - 😐 **Neutro:** Braços cruzados e olhar desconfiado.
+  - 😄 **Feliz:** Punho erguido e gargalhada de comemoração.
+  - 😢 **Triste:** Cabeça baixa e ombros caídos.
+  - 😈 **Maldoso:** Cabeça inclinada e sorriso de canto.
+  - 🔥 **Implacável:** Cara de bronca e dedo apontado para a câmera.
 
 ---
 
@@ -125,22 +124,7 @@
 
 ---
 
-### 9. Sorrisão (`sorrisao`) 🛹
-*Referência: Chorão*
-- **Paleta:** Laranja Skate `#F97316`, Grafite `#27272A`, Amarelo `#FACC15`.
-- **Visual & Figurino:** Boné pra trás, camiseta larga street, bermudão, skate estiloso debaixo do braço e um **sorrisão carismático enorme**.
-- **Prop Icônico:** Skate rabiscado de grafite + microfone de palco.
-- **Bordão Telop:** `"SKATE NA VEIA!"` / `"TICO-TICO!"`
-- **Os 5 Estados de Humor:**
-  - 😐 **Neutro:** Apoiado no skate com sorriso largo e postura relaxada.
-  - 😄 **Feliz:** Dando um pulinho *ollie* levantando o skate com energia positiva.
-  - 😢 **Triste:** Sentado na borda da bancada olhando pro skate virado de rodinhas pra cima.
-  - 😈 **Maldoso:** Boné puxado pros olhos com sorrisão maroto girando o skate antes de mandar sabotagem.
-  - 🔥 **Implacável:** Fazendo manobra radical com rastro de fogo laranja/dourado saindo das rodinhas.
-
----
-
-### 10. Cachorro Orelha (`cachorro_orelha`) 🐶
+### 9. Cachorro Orelha (`cachorro_orelha`) 🐶
 *Referência: Mascote Caramelo / Cachorro Orelhudo*
 - **Paleta:** Caramelo `#D97706`, Amarelo Coleira `#FACC15`, Marrom `#78350F`.
 - **Visual & Figurino:** Vira-lata caramelo super carismático com **orelhas absurdamente gigantes** que se mexem pra mostrar cada emoção, coleira dourada de participante VIP.
@@ -155,7 +139,7 @@
 
 ---
 
-### 11. Davi Britto (`davi_britto`) 🗣️
+### 10. Davi Britto (`davi_britto`) 🗣️
 *Referência: Davi Brito (BBB)*
 - **Paleta:** Azul Elétrico `#2563EB`, Amarelo `#FACC15`, Branco `#FFFFFF`.
 - **Visual & Figurino:** Camisa casual vibrante de reality show, cordão estiloso, mãos sempre gesticulando com máxima confiança em discussão de jogo da discórdia.
@@ -170,8 +154,8 @@
 
 ---
 
-### 12. Chorão (`chorao`) 🎤 *(⚠️ Nota: duplicado com #9 Sorrisão)*
-*Referência: Chorão — pronto pra manter como versão alternativa "Rock/Palco" OU substituir por outro ícone antes de gerar as artes.*
+### 11. Choris (`chorao`) 🎤
+*Referência: Chorão*
 - **Paleta:** Preto Rock `#09090B`, Vermelho `#EF4444`, Cinza Prata `#CBD5E1`.
 - **Visual & Figurino:** Boné aba reta, jaqueta/moletom street escuro, microfone com pegada de show de rock e atitude intensa de palco.
 - **Prop Icônico:** Microfone de show + caixa de som vibrando.
@@ -185,7 +169,7 @@
 
 ---
 
-### 13. Supla (`supla`) ⚡
+### 12. Supla (`supla`) ⚡
 *Referência: Supla / Papito*
 - **Paleta:** Amarelo Neon `#FDE047`, Preto Punk `#09090B`, Vermelho `#EF4444`.
 - **Visual & Figurino:** **Cabelo platinado espetado colossal**, jaqueta de couro punk com tachinhas, óculos escuros estilosos, mão fazendo símbolo do rock (`🤘`).

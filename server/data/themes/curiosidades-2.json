@@ -2,24 +2,24 @@
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual é o único mamífero que possui a capacidade de voar ativamente?",
+    "question": "Que brinquedo desce por um barbante e volta para a mão após um puxão?",
     "options": [
-      "Morcego",
-      "Esquilo-voador",
-      "Pato",
-      "Lêmure"
+      "Ioiô",
+      "Pião",
+      "Bilboquê",
+      "Cata-vento"
     ],
     "correctIndex": 0
   },
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual é o planeta mais próximo do Sol no nosso Sistema Solar?",
+    "question": "Em uma corrida de três pernas, como os participantes de uma dupla ficam ligados?",
     "options": [
-      "Mercúrio",
-      "Vênus",
-      "Marte",
-      "Terra"
+      "Uma perna de cada pessoa fica amarrada à da outra",
+      "Os dois braços direitos ficam amarrados",
+      "Os dois competidores ficam de mãos dadas",
+      "Os dois competidores usam a mesma venda"
     ],
     "correctIndex": 0
   },
@@ -38,24 +38,24 @@
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual é a cor predominante da clorofila encontrada nas folhas das plantas?",
+    "question": "Numa festa à fantasia, que acessório cobre parte do rosto e ajuda a esconder a identidade?",
     "options": [
-      "Verde",
-      "Azul",
-      "Vermelha",
-      "Amarela"
+      "Máscara",
+      "Pulseira",
+      "Colar",
+      "Cinto"
     ],
     "correctIndex": 0
   },
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual animal é popularmente conhecido como o 'Rei da Selva' na cultura popular?",
+    "question": "O que se costuma arremessar para fazer um pedido em uma fonte dos desejos?",
     "options": [
-      "Leão",
-      "Tigre",
-      "Elefante",
-      "Gorila"
+      "Uma moeda",
+      "Uma fita",
+      "Um anel",
+      "Uma flor"
     ],
     "correctIndex": 0
   },
@@ -74,12 +74,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual é a capital oficial do Brasil, inaugurada em 1960?",
+    "question": "Em um bolo de aniversário, o que se costuma apagar antes de cortar a primeira fatia?",
     "options": [
-      "Rio de Janeiro",
-      "Brasília",
-      "São Paulo",
-      "Salvador"
+      "Fósforos",
+      "Velas",
+      "Luzes de LED",
+      "Incensos"
     ],
     "correctIndex": 1
   },
@@ -110,24 +110,24 @@
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual animal marinho gigante com tentáculos possui bico semelhante ao de um papagaio?",
+    "question": "Em festas juninas, quais enfeites triangulares costumam ficar pendurados em barbantes?",
     "options": [
-      "Tubarão",
-      "Polvo",
-      "Baleia",
-      "Foca"
+      "Balões",
+      "Bandeirinhas",
+      "Máscaras",
+      "Sinos"
     ],
     "correctIndex": 1
   },
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual é o nome do satélite natural que orbita o planeta Terra?",
+    "question": "No chimarrão, qual peça funciona como filtro enquanto se bebe?",
     "options": [
-      "Fobos",
-      "Lua",
-      "Europa",
-      "Titã"
+      "Cuia",
+      "Bomba de chimarrão",
+      "Garrafa térmica",
+      "Porta-erva"
     ],
     "correctIndex": 1
   },
@@ -158,36 +158,36 @@
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual é o maior mamífero aquático existente nos oceanos do planeta Terra?",
+    "question": "Qual objeto é escondido dentro da massa de alguns bolos de Reis para escolher o rei ou a rainha da festa?",
     "options": [
-      "Tubarão-baleia",
-      "Orca",
-      "Baleia-azul",
-      "Cachalote"
+      "Um apito",
+      "Um dado",
+      "Uma pequena fava ou figura",
+      "Uma chave de casa"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual é o nome da estrela que fica no centro do nosso Sistema Solar e nos fornece luz?",
+    "question": "Qual recipiente costuma ser quebrado com um bastão em festas infantis para espalhar doces?",
     "options": [
-      "Próxima Centauri",
-      "Estrela Polar",
-      "Sol",
-      "Sírius"
+      "Cofrinho",
+      "Tambor",
+      "Pinhata",
+      "Balde"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual é a moeda oficial utilizada em circulação corrente no Brasil desde 1994?",
+    "question": "Em brincadeiras de amigo secreto, como o nome da pessoa que receberá o presente costuma ser definido?",
     "options": [
-      "Cruzeiro",
-      "Cruzado Novo",
-      "Real",
-      "Peso Brasileiro"
+      "Pela ordem de chegada",
+      "Pela data de aniversário",
+      "Por sorteio",
+      "Por uma prova de habilidade"
     ],
     "correctIndex": 2
   },
@@ -206,36 +206,36 @@
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual destes animais é um réptil conhecido por sua carapaça óssea e passos lentos?",
+    "question": "No Brasil, em que dia acontece a tradicional brincadeira do Dia da Mentira?",
     "options": [
-      "Sapo",
-      "Camaleão",
-      "Tartaruga",
-      "Salamandra"
+      "1º de maio",
+      "12 de junho",
+      "1º de abril",
+      "31 de outubro"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Quantos continentes são tradicionalmente reconhecidos nos modelos geográficos mais comuns?",
+    "question": "Em brincadeiras tradicionais de amarelinha, o que costuma ser jogado numa casa numerada antes dos pulos?",
     "options": [
-      "3 continentes",
-      "4 continentes",
-      "8 continentes",
-      "6 continentes"
+      "Uma corda",
+      "Um bambolê",
+      "Um pião",
+      "Uma pequena pedra"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual é o maior oceano do planeta Terra em extensão e volume de água?",
+    "question": "Que cor de roupa é tradicionalmente usada no Réveillon brasileiro para simbolizar a paz?",
     "options": [
-      "Atlântico",
-      "Índico",
-      "Ártico",
-      "Pacífico"
+      "Vermelha",
+      "Roxa",
+      "Laranja",
+      "Branca"
     ],
     "correctIndex": 3
   },
@@ -254,12 +254,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual animal herbívoro é o mamífero terrestre mais alto do planeta devido ao seu longo pescoço?",
+    "question": "O que costuma ser escondido para as crianças procurarem na manhã de Páscoa?",
     "options": [
-      "Elefante",
-      "Zebra",
-      "Rinoceronte",
-      "Girafa"
+      "Velas coloridas",
+      "Balões de papel",
+      "Laços de fita",
+      "Ovos de chocolate"
     ],
     "correctIndex": 3
   },
@@ -290,12 +290,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 2,
-    "question": "Qual é a velocidade aproximada da propagação da luz no vácuo em quilômetros por segundo?",
+    "question": "Que objeto doméstico deixa um rastro ondulado no papel quando usado para cortar com borda em zigue-zague?",
     "options": [
-      "300.000 km/s",
-      "150.000 km/s",
-      "50.000 km/s",
-      "1.000.000 km/s"
+      "Tesoura de picotar",
+      "Descosedor",
+      "Dedal",
+      "Agulha de tapeçaria"
     ],
     "correctIndex": 0
   },
@@ -326,12 +326,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 2,
-    "question": "Qual é o estado mais populoso de todo o Brasil segundo os dados do IBGE?",
+    "question": "Qual acessório de costura é aproveitado para fechar fraldas de pano e consertar roupas provisoriamente?",
     "options": [
-      "São Paulo",
-      "Minas Gerais",
-      "Rio de Janeiro",
-      "Bahia"
+      "Alfinete de segurança",
+      "Dedal",
+      "Descosedor",
+      "Carretel"
     ],
     "correctIndex": 0
   },
@@ -350,12 +350,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 2,
-    "question": "Qual é o único planeta do Sistema Solar conhecido por girar deitado de lado em seu eixo orbital?",
+    "question": "Por que estampas camufladas usam manchas de várias cores?",
     "options": [
-      "Urano",
-      "Netuno",
-      "Saturno",
-      "Marte"
+      "Para quebrar visualmente o contorno",
+      "Para deixar o tecido mais impermeável",
+      "Para impedir a descoloração",
+      "Para manter o tecido mais quente"
     ],
     "correctIndex": 0
   },
@@ -374,12 +374,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 2,
-    "question": "Qual é o maior deserto quente do planeta Terra em área contínua?",
+    "question": "Na tradição japonesa de desejar boa sorte com papel dobrado, qual ave é representada pelo tsuru?",
     "options": [
-      "Deserto de Gobi",
-      "Deserto do Saara",
-      "Deserto de Atacama",
-      "Deserto do Kalahari"
+      "Pardal",
+      "Grou",
+      "Andorinha",
+      "Águia"
     ],
     "correctIndex": 1
   },
@@ -422,24 +422,24 @@
   {
     "theme": "Curiosidades",
     "difficulty": 2,
-    "question": "Qual é a única ave do planeta que põe os maiores ovos em proporção absoluta de peso?",
+    "question": "Quem canta à janela de alguém numa homenagem musical está fazendo o quê?",
     "options": [
-      "Emu",
-      "Avestruz",
-      "Condor",
-      "Águia-real"
+      "Dueto",
+      "Serenata",
+      "Ensaio",
+      "Audição"
     ],
     "correctIndex": 1
   },
   {
     "theme": "Curiosidades",
     "difficulty": 2,
-    "question": "Qual é o menor país soberano e independente do mundo em área e população?",
+    "question": "Qual peça do dominó tem faces vazias dos dois lados?",
     "options": [
-      "Mônaco",
-      "Nauru",
-      "Vaticano",
-      "San Marino"
+      "Duplo zero com um ponto",
+      "Duplo seis",
+      "Duplo branco",
+      "Pedra coringa"
     ],
     "correctIndex": 2
   },
@@ -458,24 +458,24 @@
   {
     "theme": "Curiosidades",
     "difficulty": 2,
-    "question": "Qual é o mineral mais duro existente na escala de dureza de Mohs, com valor de referência 10?",
+    "question": "Em um relógio tradicional da Floresta Negra, que ave de madeira costuma saltar para marcar as horas?",
     "options": [
-      "Topázio",
-      "Coríndon",
-      "Diamante",
-      "Quartzo"
+      "Canário",
+      "Galo",
+      "Cuco",
+      "Pardal"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Curiosidades",
     "difficulty": 2,
-    "question": "Qual felino selvagem é o animal terrestre mais veloz do mundo em arrancadas curtas?",
+    "question": "Quando a borda de um envelope fica umedecida, qual parte ajuda a lacrá-lo?",
     "options": [
-      "Leopardo",
-      "Onça-pintada",
-      "Guepardo (Chita)",
-      "Lince"
+      "Janela plástica",
+      "Carimbo postal",
+      "Faixa de cola",
+      "Selo de envio"
     ],
     "correctIndex": 2
   },
@@ -518,12 +518,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 2,
-    "question": "Qual é a capital histórica e mais populosa do Japão localizada na ilha de Honshu?",
+    "question": "Qual objeto com duas rodas paralelas já foi vendido para passeios urbanos e dirigido inclinando o corpo?",
     "options": [
-      "Osaka",
-      "Quioto",
-      "Hiroshima",
-      "Tóquio"
+      "Bicicleta",
+      "Skate",
+      "Patinete comum",
+      "Segway"
     ],
     "correctIndex": 3
   },
@@ -554,24 +554,24 @@
   {
     "theme": "Curiosidades",
     "difficulty": 2,
-    "question": "Qual é o nome dado ao satélite natural gigante de Saturno que possui uma densa atmosfera e lagos de metano?",
+    "question": "O que faz o som de um copo mudar quando você bate de leve no vidro após colocar água?",
     "options": [
-      "Ganimedes",
-      "Calixto",
-      "Tritão",
-      "Titã"
+      "A cor do vidro muda a pressão do ar",
+      "O som passa a sair só pela base",
+      "A água elimina todos os sons graves",
+      "A água altera a vibração do copo"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Curiosidades",
     "difficulty": 2,
-    "question": "Qual é o osso mais longo do corpo humano, localizado na coxa?",
+    "question": "Que suporte perfurado armazenava as notas que uma pianola tocava automaticamente?",
     "options": [
-      "Tíbia",
-      "Fíbula",
-      "Úmero",
-      "Fêmur"
+      "Cilindro de cera",
+      "Fita magnética",
+      "Disco de vinil",
+      "Rolo de papel"
     ],
     "correctIndex": 3
   },
@@ -590,12 +590,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 3,
-    "question": "Qual é o único mamífero que bota ovos e possui ferrões venenosos nas patas traseiras dos machos?",
+    "question": "Qual peça de roupa de marinheiro inspirou a gola quadrada que aparece no uniforme escolar japonês chamado sailor fuku?",
     "options": [
-      "Ornitorrinco",
-      "Equidna",
-      "Pangolim",
-      "Tamanduá"
+      "Blusa naval",
+      "Casaco de chuva",
+      "Colete salva-vidas",
+      "Macacão de mergulho"
     ],
     "correctIndex": 0
   },
@@ -674,12 +674,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 3,
-    "question": "Qual é o país que possui a maior quantidade de fusos horários diferentes em seus territórios e possessões ultramarinas?",
+    "question": "Que objeto coberto de mosaicos de vidro espalha pontos de luz em uma pista de dança?",
     "options": [
-      "Rússia",
-      "França",
-      "Estados Unidos",
-      "China"
+      "Holofote Fresnel",
+      "Globo espelhado",
+      "Painel de LED",
+      "Prisma triangular"
     ],
     "correctIndex": 1
   },
@@ -770,24 +770,24 @@
   {
     "theme": "Curiosidades",
     "difficulty": 3,
-    "question": "Em qual órgão das plantas ocorre a maior parte do processo de fotossíntese?",
+    "question": "Qual método de desenho usa uma grade de quadrados para reproduzir uma imagem em escala?",
     "options": [
-      "Raiz",
-      "Caule",
-      "Folha",
-      "Flor"
+      "Perspectiva aérea",
+      "Papel-carbono",
+      "Método da quadrícula",
+      "Xilogravura"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Curiosidades",
     "difficulty": 3,
-    "question": "Qual é a cidade mais populosa de todo o continente africano?",
+    "question": "Em etiquetas tradicionais de cuidados com roupas, qual símbolo indica que se pode passar a peça a ferro?",
     "options": [
-      "Joanesburgo",
-      "Nairóbi",
-      "Cairo",
-      "Cidade do Cabo"
+      "Uma bacia",
+      "Um quadrado com círculo",
+      "Um ferro estilizado",
+      "Um triângulo"
     ],
     "correctIndex": 2
   },
@@ -830,36 +830,36 @@
   {
     "theme": "Curiosidades",
     "difficulty": 3,
-    "question": "Qual é o nome da substância escura presente no sangue dos crustáceos e polvos à base de cobre para transportar oxigênio?",
+    "question": "Que truque faz a voz soar metálica quando se canta diante de um ventilador ligado?",
     "options": [
-      "Hemoglobina",
-      "Mioglobina",
-      "Clorocruorina",
-      "Hemocianina"
+      "O motor cancela as frequências graves",
+      "A hélice altera a voz na garganta",
+      "O vento reduz permanentemente a frequência",
+      "As pás modulam o som periodicamente"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Curiosidades",
     "difficulty": 3,
-    "question": "Qual é a cordilheira montanhosa contínua mais extensa do planeta em extensão superficial terrestre?",
+    "question": "Como se chama o truque de pintura que simula uma janela ou outro objeto com aparência de estar realmente ali?",
     "options": [
-      "Himalaia",
-      "Montanhas Rochosas",
-      "Montes Urais",
-      "Cordilheira dos Andes"
+      "Pontilhismo",
+      "Grisaille",
+      "Anamorfose cilíndrica",
+      "Trompe-l’œil"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Curiosidades",
     "difficulty": 3,
-    "question": "Em qual cidade fica a famosa torre de sino com o lendário relógio conhecido popularmente como Big Ben?",
+    "question": "Em uma máquina de escrever tradicional, criar letras maiúsculas envolve pressionar qual tecla junto da letra?",
     "options": [
-      "Paris",
-      "Nova York",
-      "Berlim",
-      "Londres"
+      "Tab",
+      "Espaço",
+      "Retrocesso",
+      "Shift"
     ],
     "correctIndex": 3
   },
@@ -950,12 +950,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 4,
-    "question": "Qual é o único país africano que nunca foi colonizado por potências europeias em sua história, mantendo sua soberania milenar?",
+    "question": "Como se chama o sistema de sinos afinados dos quais um músico pode tocar melodias usando um teclado?",
     "options": [
-      "Libéria",
-      "Etiópia",
-      "Gana",
-      "Egito"
+      "Cravo",
+      "Carrilhão",
+      "Harmônio",
+      "Metalofone"
     ],
     "correctIndex": 1
   },
@@ -974,12 +974,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 4,
-    "question": "Qual é a maior ilha do planeta Terra que não é considerada um continente por si só?",
+    "question": "Qual brinquedo óptico tem um cilindro com fendas e transforma desenhos em movimento aparente ao girar?",
     "options": [
-      "Madagáscar",
-      "Groenlândia",
-      "Nova Guiné",
-      "Bornéu"
+      "Caleidoscópio",
+      "Zootrópio",
+      "Estereoscópio",
+      "Periscópio"
     ],
     "correctIndex": 1
   },
@@ -1082,12 +1082,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 4,
-    "question": "Qual é o tempo aproximado que a luz emitida pelo Sol leva para viajar pelo espaço e atingir os olhos de um observador na Terra?",
+    "question": "Em um relógio de sol horizontal, que peça tem a sombra usada para marcar as horas?",
     "options": [
-      "30 segundos",
-      "2 minutos",
-      "1 hora",
-      "8 minutos e 20 segundos"
+      "Pêndulo",
+      "Balanço",
+      "Coroa",
+      "Gnômon"
     ],
     "correctIndex": 3
   },
@@ -1142,12 +1142,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 4,
-    "question": "Qual é o maior arquipélago em número total de ilhas do planeta, compreendendo mais de 220.000 ilhas?",
+    "question": "Que objeto translúcido feito com óleo e cera virou item decorativo dos anos 1960?",
     "options": [
-      "Indonésia",
-      "Filipinas",
-      "Japão",
-      "Arquipélago da Suécia"
+      "Globo de plasma",
+      "Aquário de gel",
+      "Lanterna mágica",
+      "Lâmpada de lava"
     ],
     "correctIndex": 3
   },

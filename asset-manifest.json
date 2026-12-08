@@ -156,7 +156,7 @@
     "license": "proprietary-quiz-do-caos",
     "width": 384,
     "height": 384,
-    "bytes": 32288,
+    "bytes": 24134,
     "qa_status": "passed"
   },
   {
@@ -166,7 +166,7 @@
     "license": "proprietary-quiz-do-caos",
     "width": 384,
     "height": 384,
-    "bytes": 42120,
+    "bytes": 24022,
     "qa_status": "passed"
   },
   {
@@ -176,7 +176,7 @@
     "license": "proprietary-quiz-do-caos",
     "width": 384,
     "height": 384,
-    "bytes": 31326,
+    "bytes": 20856,
     "qa_status": "passed"
   },
   {
@@ -186,7 +186,7 @@
     "license": "proprietary-quiz-do-caos",
     "width": 384,
     "height": 384,
-    "bytes": 28506,
+    "bytes": 21996,
     "qa_status": "passed"
   },
   {
@@ -196,7 +196,7 @@
     "license": "proprietary-quiz-do-caos",
     "width": 384,
     "height": 384,
-    "bytes": 28168,
+    "bytes": 22270,
     "qa_status": "passed"
   },
   {
@@ -497,56 +497,6 @@
     "width": 384,
     "height": 384,
     "bytes": 31462,
-    "qa_status": "passed"
-  },
-  {
-    "path": "client/public/assets/characters/sorrisao/feliz.webp",
-    "source": "identidade-visual-personagens/sprites-originais/sorrisao/feliz.png",
-    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
-    "license": "proprietary-quiz-do-caos",
-    "width": 384,
-    "height": 384,
-    "bytes": 42948,
-    "qa_status": "passed"
-  },
-  {
-    "path": "client/public/assets/characters/sorrisao/implacavel.webp",
-    "source": "identidade-visual-personagens/sprites-originais/sorrisao/implacavel.png",
-    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
-    "license": "proprietary-quiz-do-caos",
-    "width": 384,
-    "height": 384,
-    "bytes": 43404,
-    "qa_status": "passed"
-  },
-  {
-    "path": "client/public/assets/characters/sorrisao/maldoso.webp",
-    "source": "identidade-visual-personagens/sprites-originais/sorrisao/maldoso.png",
-    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
-    "license": "proprietary-quiz-do-caos",
-    "width": 384,
-    "height": 384,
-    "bytes": 39382,
-    "qa_status": "passed"
-  },
-  {
-    "path": "client/public/assets/characters/sorrisao/neutro.webp",
-    "source": "identidade-visual-personagens/sprites-originais/sorrisao/neutro.png",
-    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
-    "license": "proprietary-quiz-do-caos",
-    "width": 384,
-    "height": 384,
-    "bytes": 31704,
-    "qa_status": "passed"
-  },
-  {
-    "path": "client/public/assets/characters/sorrisao/triste.webp",
-    "source": "identidade-visual-personagens/sprites-originais/sorrisao/triste.png",
-    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_sprite (q=75, alpha_q=85)",
-    "license": "proprietary-quiz-do-caos",
-    "width": 384,
-    "height": 384,
-    "bytes": 34410,
     "qa_status": "passed"
   },
   {

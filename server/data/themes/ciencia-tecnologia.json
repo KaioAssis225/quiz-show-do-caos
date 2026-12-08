@@ -26,12 +26,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual planeta do Sistema Solar é conhecido popularmente como o 'Planeta Vermelho'?",
+    "question": "Qual função do aplicativo de desenho preenche de uma vez uma região fechada?",
     "options": [
-      "Marte",
-      "Vênus",
-      "Júpiter",
-      "Mercúrio"
+      "Balde de tinta",
+      "Borracha",
+      "Conta-gotas",
+      "Lupa"
     ],
     "correctIndex": 0
   },
@@ -62,12 +62,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual é o planeta mais próximo do Sol?",
+    "question": "Qual dispositivo fornece energia temporária ao computador quando falta luz?",
     "options": [
-      "Vênus",
-      "Mercúrio",
-      "Terra",
-      "Marte"
+      "Repetidor",
+      "Nobreak",
+      "Hub USB",
+      "Adaptador Bluetooth"
     ],
     "correctIndex": 1
   },
@@ -110,12 +110,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual é a velocidade aproximada da luz no vácuo?",
+    "question": "Qual comando cria uma segunda via de um texto e deixa a original no lugar?",
     "options": [
-      "150.000 km/s",
-      "300.000 km/s",
-      "30.000 km/s",
-      "1.000.000 km/s"
+      "Recortar",
+      "Copiar",
+      "Desfazer",
+      "Excluir"
     ],
     "correctIndex": 1
   },
@@ -134,12 +134,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual é a estrela central do nosso Sistema Solar?",
+    "question": "Qual elemento, além do ferro, caracteriza os aços comuns?",
     "options": [
-      "Próxima Centauri",
-      "Estrela Polar",
-      "Sirius",
-      "Sol"
+      "Chumbo",
+      "Estanho",
+      "Mercúrio",
+      "Carbono"
     ],
     "correctIndex": 3
   },
@@ -170,12 +170,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual instrumento óptico é usado para observar estrelas, planetas e galáxias distantes?",
+    "question": "Que mudança de estado ocorre quando a parafina de uma vela derrete?",
     "options": [
-      "Telescópio",
-      "Microscópio",
-      "Periscópio",
-      "Estetoscópio"
+      "Fusão",
+      "Sublimação",
+      "Condensação",
+      "Solidificação"
     ],
     "correctIndex": 0
   },
@@ -206,12 +206,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual cientista formulou a Teoria da Relatividade?",
+    "question": "Qual processo causa o desgaste do ferro quando o metal é exposto ao ar e à umidade?",
     "options": [
-      "Isaac Newton",
-      "Albert Einstein",
-      "Galileu Galilei",
-      "Niels Bohr"
+      "Filtração",
+      "Corrosão",
+      "Ebulição",
+      "Fusão"
     ],
     "correctIndex": 1
   },
@@ -242,12 +242,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Quantos dias a Terra leva aproximadamente para dar uma volta completa ao redor do Sol?",
+    "question": "Qual símbolo costuma indicar que uma mensagem de e-mail tem um arquivo anexado?",
     "options": [
-      "30 dias",
-      "180 dias",
-      "365 dias",
-      "400 dias"
+      "Lupa",
+      "Estrela",
+      "Clipe",
+      "Relógio"
     ],
     "correctIndex": 2
   },
@@ -266,36 +266,36 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual famoso fundador da Microsoft liderou a revolução dos computadores pessoais junto com Paul Allen?",
+    "question": "Qual função de um editor de texto permite encontrar todas as ocorrências de uma palavra?",
     "options": [
-      "Bill Gates",
-      "Steve Jobs",
-      "Mark Zuckerberg",
-      "Jeff Bezos"
+      "Localizar",
+      "Salvar como",
+      "Imprimir",
+      "Renomear"
     ],
     "correctIndex": 0
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 2,
-    "question": "Qual planeta do Sistema Solar gira praticamente deitado (com inclinação axial de quase 98 graus)?",
+    "question": "Que função do editor salva o documento atual com outro nome?",
     "options": [
-      "Vênus",
-      "Saturno",
-      "Netuno",
-      "Urano"
+      "Abrir",
+      "Imprimir",
+      "Localizar",
+      "Salvar como"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 2,
-    "question": "Qual é o gás mais abundante na atmosfera da Terra?",
+    "question": "Qual componente permite capturar imagens por meio de um sensor acoplado ao computador?",
     "options": [
-      "Oxigênio",
-      "Gás Carbônico",
-      "Nitrogênio",
-      "Hidrogênio"
+      "Alto-falante",
+      "Projetor",
+      "Webcam",
+      "Repetidor"
     ],
     "correctIndex": 2
   },
@@ -338,12 +338,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 2,
-    "question": "Qual é o maior planeta do nosso Sistema Solar?",
+    "question": "Que recurso ajusta automaticamente o brilho da tela conforme a iluminação ao redor?",
     "options": [
-      "Saturno",
-      "Urano",
-      "Júpiter",
-      "Netuno"
+      "Giroscópio",
+      "Sensor magnético",
+      "Sensor de luz ambiente",
+      "Sensor de toque"
     ],
     "correctIndex": 2
   },
@@ -422,12 +422,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 2,
-    "question": "Qual é o nome da nossa galáxia?",
+    "question": "Qual processo forma um sólido a partir de uma solução saturada, como ocorre com cristais de sal?",
     "options": [
-      "Galáxia de Andrômeda",
-      "Galáxia do Triângulo",
-      "Nuvem de Magalhães",
-      "Via Láctea"
+      "Condensação",
+      "Fusão",
+      "Sublimação",
+      "Cristalização"
     ],
     "correctIndex": 3
   },
@@ -446,12 +446,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 2,
-    "question": "Qual camada da atmosfera absorve a maior parte da radiação ultravioleta prejudicial emitida pelo Sol?",
+    "question": "Que tipo de arquivo de áudio normalmente guarda som sem compressão em PCM?",
     "options": [
-      "Troposfera",
-      "Camada de Ozônio",
-      "Termosfera",
-      "Mesosfera"
+      "MP3",
+      "WAV",
+      "AAC",
+      "Opus"
     ],
     "correctIndex": 1
   },
@@ -470,12 +470,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 2,
-    "question": "Qual foi o primeiro satélite artificial enviado com sucesso ao espaço pela União Soviética em 1957?",
+    "question": "O que um repetidor de Wi-Fi ajuda a ampliar?",
     "options": [
-      "Vostok 1",
-      "Explorer 1",
-      "Luna 2",
-      "Sputnik 1"
+      "Espaço de armazenamento",
+      "Tamanho da tela",
+      "Carga da bateria",
+      "Área de cobertura"
     ],
     "correctIndex": 3
   },
@@ -506,24 +506,24 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 2,
-    "question": "Quem é conhecido pelas três leis clássicas do movimento e pela lei da gravitação universal?",
+    "question": "Em um composto de fórmula CO₂, quantos átomos de oxigênio há por molécula?",
     "options": [
-      "Isaac Newton",
-      "Galileu Galilei",
-      "René Descartes",
-      "Johannes Kepler"
+      "2",
+      "1",
+      "3",
+      "4"
     ],
     "correctIndex": 0
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 2,
-    "question": "Qual cientista propôs formalmente o modelo heliocêntrico, no qual a Terra e os planetas giram ao redor do Sol?",
+    "question": "Qual extensão costuma identificar o arquivo que guarda o código de uma página web?",
     "options": [
-      "Ptolomeu",
-      "Tycho Brahe",
-      "Aristóteles",
-      "Nicolau Copérnico"
+      ".mp3",
+      ".csv",
+      ".exe",
+      ".html"
     ],
     "correctIndex": 3
   },
@@ -566,24 +566,24 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual é o valor aproximado do zero absoluto na escala termométrica Celsius?",
+    "question": "Que método separa partículas dispersas por rotação em alta velocidade?",
     "options": [
-      "-100 °C",
-      "-314,15 °C",
-      "-459,67 °C",
-      "-273,15 °C"
+      "Destilação",
+      "Extração por solvente",
+      "Sublimação",
+      "Centrifugação"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual astrônomo formulou as três leis do movimento planetário, demonstrando que as órbitas dos planetas são elípticas?",
+    "question": "Qual propriedade mede quanto um líquido resiste ao escoamento?",
     "options": [
-      "Nicolau Copérnico",
-      "Galileu Galilei",
-      "Johannes Kepler",
-      "Tycho Brahe"
+      "Solubilidade",
+      "Densidade",
+      "Viscosidade",
+      "Volatilidade"
     ],
     "correctIndex": 2
   },
@@ -638,12 +638,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual telescópio espacial lançado em dezembro de 2021 opera principalmente no espectro infravermelho como sucessor do Hubble?",
+    "question": "Qual polímero corresponde à sigla PTFE?",
     "options": [
-      "Chandra",
-      "James Webb",
-      "Spitzer",
-      "Kepler"
+      "Poliestireno",
+      "Politetrafluoretileno",
+      "Polipropileno",
+      "Polietileno tereftalato"
     ],
     "correctIndex": 1
   },
@@ -698,12 +698,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual é a unidade padrão do Sistema Internacional (SI) para medir frequência de ondas?",
+    "question": "Ao fatiar uma lista em Python com [2:5], quantos elementos entram no resultado se a lista tiver pelo menos cinco itens?",
     "options": [
-      "Hertz",
-      "Watt",
-      "Joule",
-      "Newton"
+      "3",
+      "2",
+      "4",
+      "5"
     ],
     "correctIndex": 0
   },
@@ -734,24 +734,24 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual dispositivo de estado sólido revolucionou a eletrônica moderna ao ser inventado nos Bell Labs em 1947, substituindo as válvulas?",
+    "question": "Que tipo de arquivo vetorial pode ser ampliado sem tornar as bordas serrilhadas por aumento dos pixels?",
     "options": [
-      "Resistor",
-      "Transistor",
-      "Capacitor",
-      "Diodo de vácuo"
+      "BMP",
+      "SVG",
+      "JPEG",
+      "GIF"
     ],
     "correctIndex": 1
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual constante fundamental da física relaciona a energia de um fóton com sua frequência (h ≈ 6,626 x 10^-34 J·s)?",
+    "question": "Em química, que nome recebe uma reação em que a mesma espécie atua como oxidante e redutor?",
     "options": [
-      "Constante de Planck",
-      "Constante de Boltzmann",
-      "Constante de Avogadro",
-      "Constante de Coulomb"
+      "Desproporcionamento",
+      "Transesterificação",
+      "Polimerização",
+      "Hidrólise"
     ],
     "correctIndex": 0
   },
@@ -782,12 +782,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual é a velocidade de escape média aproximada necessária para um foguete escapar da atração gravitacional da Terra a partir da superfície?",
+    "question": "Que componente de um computador usa memória dedicada para trabalhar com renderização gráfica?",
     "options": [
-      "5 km/s",
-      "11,2 km/s",
-      "25 km/s",
-      "42 km/s"
+      "Placa de som",
+      "Placa de vídeo",
+      "Roteador",
+      "Fonte de alimentação"
     ],
     "correctIndex": 1
   },
@@ -806,12 +806,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Quem propôs a teoria eletromagnética clássica unificando eletricidade, magnetismo e luz através de um conjunto célebre de quatro equações?",
+    "question": "Que método separa uma substância ao transferi-la entre duas fases líquidas que não se misturam?",
     "options": [
-      "Michael Faraday",
-      "André-Marie Ampère",
-      "Heinrich Hertz",
-      "James Clerk Maxwell"
+      "Destilação a vapor",
+      "Peneiramento",
+      "Filtração simples",
+      "Extração líquido-líquido"
     ],
     "correctIndex": 3
   },
@@ -830,12 +830,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual efeito físico explica a mudança de frequência aparente percebida de uma onda emitida por uma fonte em movimento em relação a um observador?",
+    "question": "Qual garantia em bancos de dados faz uma transação ser concluída por inteiro ou inteiramente desfeita?",
     "options": [
-      "Efeito Fotoelétrico",
-      "Efeito Doppler",
-      "Efeito Compton",
-      "Efeito Zeeman"
+      "Consistência",
+      "Atomicidade",
+      "Isolamento",
+      "Durabilidade"
     ],
     "correctIndex": 1
   },
@@ -854,12 +854,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual é a partícula mediadora (bóson de calibre) responsável por transmitir a força nuclear forte entre os quarks?",
+    "question": "Que termo descreve o ponto no diagrama de fases em que deixa de haver distinção entre líquido e gás?",
     "options": [
-      "Fóton",
-      "Bóson W",
-      "Graviton",
-      "Glúon"
+      "Ponto triplo",
+      "Ponto eutético",
+      "Ponto de fusão",
+      "Ponto crítico"
     ],
     "correctIndex": 3
   },
@@ -878,24 +878,24 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual astrônomo descobriu em 1929 que as galáxias distantes estão se afastando de nós a velocidades proporcionais às suas distâncias?",
+    "question": "Em uma expressão regular, que símbolo indica zero ou mais repetições do elemento anterior?",
     "options": [
-      "Carl Sagan",
-      "Edwin Hubble",
-      "Arno Penzias",
-      "Arthur Eddington"
+      "+",
+      "*",
+      "?",
+      "^"
     ],
     "correctIndex": 1
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual princípio da mecânica quântica afirma que é impossível determinar simultaneamente e com precisão arbitrária a posição e o momento linear de uma partícula?",
+    "question": "Qual medida compara a potência de dois ácidos pela constante de dissociação em escala logarítmica?",
     "options": [
-      "Princípio da Incerteza de Heisenberg",
-      "Princípio da Exclusão de Pauli",
-      "Postulado de De Broglie",
-      "Teorema de Bell"
+      "pKa",
+      "pH",
+      "Ponto de fusão",
+      "Potencial zeta"
     ],
     "correctIndex": 0
   },
@@ -950,36 +950,36 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual cientista previu teoricamente em 1928 a existência da antimatéria (o pósitron) através de sua equação quântica relativística?",
+    "question": "Qual técnica transforma resíduos úmidos em material seco removendo o gelo por sublimação sob vácuo?",
     "options": [
-      "Erwin Schrödinger",
-      "Max Born",
-      "Wolfgang Pauli",
-      "Paul Dirac"
+      "Umidificação",
+      "Decantação",
+      "Eletrodeposição",
+      "Liofilização"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual é a temperatura teórica mais baixa possível em graus Kelvin?",
+    "question": "Em qual material de carbono os átomos formam camadas que podem deslizar, como no miolo de um lápis?",
     "options": [
-      "100 K",
-      "-273 K",
-      "0 K",
-      "2,7 K"
+      "Diamante",
+      "Carbeto de silício",
+      "Grafite",
+      "Calcita"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual partícula fundamental foi confirmada experimentalmente no Grande Colisor de Hádrons (LHC) em 2012, conferindo massa a outras partículas elementares?",
+    "question": "Em um compilador, que etapa transforma caracteres em unidades como palavras-chave e números?",
     "options": [
-      "Bóson Z",
-      "Bóson de Higgs",
-      "Top Quark",
-      "Neutrino do Tau"
+      "Análise sintática",
+      "Análise léxica",
+      "Otimização de código",
+      "Edição de ligações"
     ],
     "correctIndex": 1
   },
@@ -1022,12 +1022,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual é a teoria cosmológica que descreve a descoberta da Radiação Cósmica de Fundo em Micro-ondas feita por Penzias e Wilson em 1965 como prova?",
+    "question": "Em eletroquímica, que equação relaciona o potencial do eletrodo às atividades das espécies e à temperatura?",
     "options": [
-      "Teoria do Estado Estacionário",
-      "Teoria do Big Bang",
-      "Universo Oscilante",
-      "Teoria das Cordas"
+      "Lei de Hess",
+      "Equação de Nernst",
+      "Lei de Raoult",
+      "Equação de Van der Waals"
     ],
     "correctIndex": 1
   },
@@ -1046,12 +1046,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual astrônoma americana descobriu a relação período-luminosidade em estrelas variáveis Cefeidas, permitindo medir distâncias galácticas?",
+    "question": "Em circuitos digitais, qual componente armazena um bit e muda de estado em resposta a uma borda de clock?",
     "options": [
-      "Vera Rubin",
-      "Annie Jump Cannon",
-      "Jocelyn Bell",
-      "Henrietta Swan Leavitt"
+      "Multiplexador",
+      "Decodificador",
+      "Comparador",
+      "Flip-flop"
     ],
     "correctIndex": 3
   },
@@ -1070,24 +1070,24 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual tipo de estrela compacta ultradensa e altamente magnetizada emite feixes regulares de radiação eletromagnética como um farol cósmico?",
+    "question": "Como se chama a classe de materiais que se deformam com um campo elétrico e geram tensão sob deformação?",
     "options": [
-      "Anã branca",
-      "Pulsar (Estrela de nêutrons)",
-      "Buraco negro estelar",
-      "Magnetar passivo"
+      "Pirofóricos",
+      "Piezoelétricos",
+      "Ferromagnéticos",
+      "Termoplásticos"
     ],
     "correctIndex": 1
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual é a velocidade de propagação de uma onda sonora no ar seco a uma temperatura de 20 °C aproximadamente?",
+    "question": "Qual isótopo corresponde a exatamente 12 unidades de massa atômica?",
     "options": [
-      "343 m/s",
-      "150 m/s",
-      "680 m/s",
-      "1200 m/s"
+      "Carbono-12",
+      "Nitrogênio-14",
+      "Oxigênio-16",
+      "Magnésio-24"
     ],
     "correctIndex": 0
   },
@@ -1106,12 +1106,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual é o nome do limite teórico de massa máxima de uma estrela anã branca estável antes de colapsar (aproximadamente 1,4 massas solares)?",
+    "question": "Qual algoritmo para caminhos mínimos permite arestas negativas e pode sinalizar ciclos de peso negativo?",
     "options": [
-      "Limite de Roche",
-      "Limite de Oppenheimer-Volkoff",
-      "Limite de Chandrasekhar",
-      "Raio de Schwarzschild"
+      "Dijkstra",
+      "Prim",
+      "Bellman-Ford",
+      "Kruskal"
     ],
     "correctIndex": 2
   },
@@ -1142,12 +1142,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual é a solução exata das equações de campo de Einstein que descreve um buraco negro estacionário, com rotação e sem carga elétrica?",
+    "question": "Qual método de compressão substitui sequências repetidas por referências a posições anteriores numa janela deslizante?",
     "options": [
-      "Métrica de Schwarzschild",
-      "Métrica de Reissner-Nordström",
-      "Métrica de Kerr-Newman",
-      "Métrica de Kerr"
+      "Run-length encoding",
+      "Huffman estático",
+      "Codificação aritmética pura",
+      "LZ77"
     ],
     "correctIndex": 3
   },
@@ -1226,12 +1226,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual experiência crucial de 1887 demonstrou experimentalmente a não existência do 'éter luminífero' no espaço?",
+    "question": "Em mecânica da fratura, que parâmetro K mede a intensidade das tensões perto da ponta de uma trinca?",
     "options": [
-      "Experimento de Michelson-Morley",
-      "Experimento de Young (fenda dupla)",
-      "Experimento de Cavendish",
-      "Experimento de Davisson-Germer"
+      "Fator de intensidade de tensão mecânica",
+      "Coeficiente de Poisson",
+      "Limite de escoamento",
+      "Módulo de compressibilidade"
     ],
     "correctIndex": 0
   },
@@ -1250,24 +1250,24 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual fenômeno eletrodinâmico quântico faz com que duas placas condutoras neutras e paralelas no vácuo se atraiam devido às flutuações de vácuo quântico?",
+    "question": "Que lei relaciona absorvância à concentração do analito e ao caminho óptico numa solução diluída?",
     "options": [
-      "Efeito Fotoelétrico",
-      "Efeito Aharonov-Bohm",
-      "Efeito Casimir",
-      "Efeito Tunneling"
+      "Lei de Dalton",
+      "Lei de Faraday",
+      "Lei de Beer-Lambert",
+      "Lei de Graham"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual astrônoma britânica descobriu os primeiros pulsares em 1967 ao analisar registros de um radiotelescópio que ela mesma ajudou a construir?",
+    "question": "Qual técnica usa a diferença de temperatura entre uma amostra e um padrão inerte sob o mesmo programa de aquecimento?",
     "options": [
-      "Henrietta Leavitt",
-      "Jocelyn Bell Burnell",
-      "Vera Rubin",
-      "Cecilia Payne-Gaposchkin"
+      "Termogravimetria",
+      "Análise térmica diferencial",
+      "Difração de raios X",
+      "Análise elementar por combustão"
     ],
     "correctIndex": 1
   },
@@ -1346,24 +1346,24 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual é o nome da fronteira teórica em torno de um buraco negro além da qual nada, nem mesmo a luz, pode escapar da atração gravitacional?",
+    "question": "Que modelo representa um programa por estados e transições, sem uma pilha de memória adicional?",
     "options": [
-      "Ergosfera",
-      "Esfera de Fótons",
-      "Horizonte de Eventos",
-      "Singularidade"
+      "Autômato de pilha",
+      "Máquina de Turing",
+      "Autômato finito",
+      "Rede de Petri colorida"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual processo de nucleossíntese estelar gera energia fundindo quatro prótons em um núcleo de hélio em estrelas muito mais massivas que o Sol?",
+    "question": "Qual modelo descreve adsorção em uma monocamada com sítios equivalentes e independentes?",
     "options": [
-      "Cadeia Próton-Próton",
-      "Ciclo CNO (Carbono-Nitrogênio-Oxigênio)",
-      "Processo Triplo-Alfa",
-      "Fusão de Silício"
+      "Isoterma BET",
+      "Isoterma de Langmuir",
+      "Isoterma de Freundlich",
+      "Equação de Arrhenius"
     ],
     "correctIndex": 1
   },

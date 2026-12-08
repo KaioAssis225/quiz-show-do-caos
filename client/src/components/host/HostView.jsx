@@ -47,6 +47,7 @@ import { HostLobby } from '../menu/HostLobby.jsx';
 import { MenuFrame, MenuStatus } from '../menu/MenuFrame.jsx';
 import { soundEngine } from '../../utils/soundEngine.js';
 import { voiceHost } from '../../utils/voiceHost.js';
+import { pickNarratorCue, resolvePreparationCueGroup } from '../../utils/narratorCues.js';
 
 const HOST_SESSION_KEY = 'quiz_caos_host_session_v1';
 
@@ -115,7 +116,7 @@ function resolveCardFamily(item) {
 }
 
 function resolveSubtitleSpeaker(rawSpeaker, publicState, t) {
-  if (!rawSpeaker || rawSpeaker === 'Narrador' || rawSpeaker === 'narrator') {
+  if (!rawSpeaker || rawSpeaker === 'Narrador' || rawSpeaker === 'narrator' || rawSpeaker === 'narrador') {
     return t('audio.captionSpeakerHost');
   }
   const boss = publicState?.currentBoss;
@@ -432,6 +433,22 @@ export function HostView({ initialSource = 'menu', onBack }) {
     return undefined;
   }, [publicState?.phase, publicState?.isBossRound, publicState?.miniGame?.type]);
 
+  // Crescendo contínuo de volume + BPM durante o cronômetro da pergunta (QUESTION)
+  useEffect(() => {
+    if (publicState?.phase !== 'QUESTION' || !publicState?.phaseEndTime || publicState?.paused) {
+      return undefined;
+    }
+    const clockOffset = (publicState.serverNow || Date.now()) - Date.now();
+    const totalSeconds = Math.max(5, Number(publicState.settings?.questionTime) || 20);
+    const tick = () => {
+      const remainingSec = Math.max(0, (publicState.phaseEndTime - (Date.now() + clockOffset)) / 1000);
+      soundEngine.updateQuestionProgress(remainingSec, totalSeconds);
+    };
+    tick();
+    const timer = setInterval(tick, 250);
+    return () => clearInterval(timer);
+  }, [publicState?.phase, publicState?.phaseEndTime, publicState?.serverNow, publicState?.paused, publicState?.settings?.questionTime]);
+
   // Card stingers & heavy sabotage crowd reaction on new battleFeed entries
   useEffect(() => {
     const feed = publicState?.battleFeed;
@@ -501,29 +518,48 @@ export function HostView({ initialSource = 'menu', onBack }) {
       voiceHost.stop();
       return;
     }
+    const prevKey = prevPhaseRef.current;
     const phaseKey = `${publicState.code}:${publicState.round}:${publicState.phase}`;
-    if (prevPhaseRef.current === phaseKey) return;
+    if (prevKey === phaseKey) return;
     prevPhaseRef.current = phaseKey;
 
     const roomLang = publicState.language || 'pt';
     const roomSpeechLang =
       publicState.langMeta?.speechLang || getLanguageMeta(roomLang)?.speechLang || 'pt-BR';
+    const hasNarratorWav = (lineId) =>
+      voiceHost.hasCue({ lang: 'pt', speaker: 'narrador', lineId });
+    const playNarratorCueGroup = (groupKey, fallbackOverride = '', subtitlePrefix = '') => {
+      const cue = pickNarratorCue(groupKey, hasNarratorWav);
+      const text = cue?.text || fallbackOverride;
+      if (!cue) {
+        return voiceHost.speak(text, { language: roomSpeechLang });
+      }
+      return voiceHost.playCue({
+        lang: 'pt',
+        speaker: 'narrador',
+        lineId: cue.id,
+        fallbackText: subtitlePrefix ? `${subtitlePrefix}${text}` : text
+      });
+    };
 
     switch (publicState.phase) {
       case 'LOBBY':
         voiceHost.stop();
         prevMatchPointIdsRef.current = new Set();
+        if (roomLang === 'pt') {
+          const isRematch = Boolean(prevKey && prevKey.endsWith(':GAME_OVER'));
+          playNarratorCueGroup(isRematch ? 'rematch' : 'welcome');
+        }
         break;
       case 'VETO':
         voiceHost.stop();
         prevMatchPointIdsRef.current = new Set();
         soundEngine.playClick();
-        voiceHost.speak(
-          roomLang === 'pt'
-            ? 'Vetem até dois temas. Vou fingir que a opinião de vocês vale alguma coisa, olha como eu sou bonzinho.'
-            : t('veto.hostHeadline'),
-          { language: roomSpeechLang }
-        );
+        if (roomLang === 'pt') {
+          playNarratorCueGroup('veto_open');
+        } else {
+          voiceHost.speak(t('veto.hostHeadline'), { language: roomSpeechLang });
+        }
         break;
       case 'PREPARATION':
         voiceHost.stop();
@@ -547,19 +583,16 @@ export function HostView({ initialSource = 'menu', onBack }) {
           soundEngine.playCardPlay();
           const themeLabel = tTheme(publicState.currentTheme);
           if (roomLang === 'pt') {
-            const opening =
-              publicState.round === 1
-                ? 'Estamos no ar, queridos.'
-                : 'De volta ao meu palco.';
             const prepSecs =
               publicState.phaseEndTime && publicState.serverNow
                 ? Math.max(1, Math.round((publicState.phaseEndTime - publicState.serverNow) / 1000))
                 : publicState.settings.prepTime;
-            const prepLine =
-              prepSecs <= 4
-                ? `Tema ${themeLabel}! Vai logo.`
-                : `${opening} Caiu ${themeLabel}, e vocês têm ${prepSecs} segundos pra se sabotar.`;
-            voiceHost.speak(prepLine, { language: roomSpeechLang });
+            if (prepSecs <= 4) {
+              voiceHost.speak(`Tema ${themeLabel}! Vai logo.`, { language: roomSpeechLang });
+            } else {
+              const prepGroup = resolvePreparationCueGroup(publicState);
+              playNarratorCueGroup(prepGroup, '', `Tema: ${themeLabel} · `);
+            }
           } else {
             voiceHost.speak(`${t('preparation.nextThemeInline')} ${themeLabel}`, {
               language: roomSpeechLang
@@ -580,12 +613,12 @@ export function HostView({ initialSource = 'menu', onBack }) {
       case 'MINIGAME_BET':
         voiceHost.stop();
         soundEngine.playCardPlay();
-        voiceHost.speak(
-          roomLang === 'pt'
-            ? 'Apostas abertas pro minigame. Quem autorizou essa baixaria? Fui eu, claro.'
-            : t('minigame.betPhaseSub'),
-          { language: roomSpeechLang }
-        );
+        if (roomLang === 'pt') {
+          const isGroupBet = publicState.miniGame?.type === 'two_or_one' || publicState.miniGame?.isLegendaryEvent;
+          playNarratorCueGroup(isGroupBet ? 'group_bet' : 'duel_bet');
+        } else {
+          voiceHost.speak(t('minigame.betPhaseSub'), { language: roomSpeechLang });
+        }
         break;
       case 'MINIGAME_REVEAL':
         voiceHost.stop();
@@ -648,15 +681,40 @@ export function HostView({ initialSource = 'menu', onBack }) {
         if (!reveal?.correctText) break;
 
         if (roomLang === 'pt') {
-          let reaction = '';
-          if (!publicState.isBossRound && !reveal.breakdown.some(result => result.isCorrect)) {
-            reaction = reveal.breakdown.some(result => result.answered)
-              ? ' Ninguém acertou porra nenhuma. Parabéns pela consistência, seus animais.'
-              : ' Ninguém respondeu? Dormiram ou ficaram sem ar com o meu charme?';
+          const breakdown = reveal.breakdown || [];
+          const answeredAny = breakdown.some((result) => result.answered);
+          const correctCount = breakdown.filter((result) => result.isCorrect).length;
+          let revealCueGroup = null;
+          if (!publicState.isBossRound) {
+            if (correctCount === 0) {
+              revealCueGroup = answeredAny ? 'zero_correct' : 'no_answers';
+            } else if (correctCount === 1 && breakdown.length >= 2) {
+              revealCueGroup = 'one_correct';
+            } else if (correctCount === breakdown.length && breakdown.length >= 2) {
+              revealCueGroup = 'all_correct';
+            }
           }
-          voiceHost.speak(`No telão: a resposta era ${reveal.correctText}.${reaction}`, {
-            language: roomSpeechLang
-          });
+          const recordedCue = revealCueGroup
+            ? pickNarratorCue(revealCueGroup, hasNarratorWav)
+            : null;
+          if (recordedCue && hasNarratorWav(recordedCue.id)) {
+            voiceHost.playCue({
+              lang: 'pt',
+              speaker: 'narrador',
+              lineId: recordedCue.id,
+              fallbackText: `Resposta: ${reveal.correctText} · ${recordedCue.text}`
+            });
+          } else {
+            let reaction = '';
+            if (!publicState.isBossRound && correctCount === 0) {
+              reaction = answeredAny
+                ? ' Ninguém acertou porra nenhuma. Parabéns pela consistência, seus animais.'
+                : ' Ninguém respondeu? Dormiram ou ficaram sem ar com o meu charme?';
+            }
+            voiceHost.speak(`No telão: a resposta era ${reveal.correctText}.${reaction}`, {
+              language: roomSpeechLang
+            });
+          }
         } else {
           voiceHost.speak(`${t('reveal.correctAnswerPrefix')} ${reveal.correctText}`, {
             language: roomSpeechLang
@@ -667,12 +725,11 @@ export function HostView({ initialSource = 'menu', onBack }) {
       case 'MERCHANT':
         voiceHost.stop();
         soundEngine.playMerchant();
-        voiceHost.speak(
-          roomLang === 'pt'
-            ? 'O Mercador abriu. Comprem logo, e se pegarem fiado a cobrança vem com juros.'
-            : t('merchant.openedTitle'),
-          { language: roomSpeechLang }
-        );
+        if (roomLang === 'pt') {
+          playNarratorCueGroup('merchant_open');
+        } else {
+          voiceHost.speak(t('merchant.openedTitle'), { language: roomSpeechLang });
+        }
         break;
       case 'GAME_OVER': {
         voiceHost.stop();
@@ -1594,7 +1651,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
 
             {sortedPlayers.map((p, idx) => {
               const isFire = p.winStreak >= 2;
-              const isCold = p.missStreak >= 2 || Boolean(p.underdogActive);
+              const isCold = (publicState.round || 0) >= 3 && p.missStreak >= 3;
               const isVillain = p.sabotageCount >= 2;
               const auraClass = isFire ? 'aura-fire border-orange-400' : isCold ? 'aura-ice border-cyan-300' : isVillain ? 'aura-villain border-fuchsia-400' : '';
               const revealEntry =
@@ -1631,7 +1688,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                   </div>
                   <div className="min-w-0">
                     <div className="text-sm font-black truncate flex items-center gap-1.5">
-                      {idx === 0 && <span aria-hidden="true">👑</span>}
+                      {idx === 0 && p.score > 0 && <span aria-hidden="true">👑</span>}
                       <span>{p.name}</span>
                       {p.isBot && p.botArchetype && (
                         <span className="px-1.5 py-0.5 rounded bg-black/50 text-xs font-bold text-cyan-200">

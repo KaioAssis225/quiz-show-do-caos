@@ -170,12 +170,12 @@
   {
     "theme": "Animes & Mangás",
     "difficulty": 1,
-    "question": "Qual fruta mística conferiu a Monkey D. Luffy o poder de esticar seu corpo como borracha?",
+    "question": "Em One Piece, qual membro da tripulação de Luffy serve como navegador?",
     "options": [
-      "Mera Mera no Mi",
-      "Ope Ope no Mi",
-      "Gomu Gomu no Mi (Hito Hito no Mi, Modelo: Nika)",
-      "Hie Hie no Mi"
+      "Robin",
+      "Usopp",
+      "Nami",
+      "Sanji"
     ],
     "correctIndex": 2
   },
@@ -302,12 +302,12 @@
   {
     "theme": "Animes & Mangás",
     "difficulty": 2,
-    "question": "Qual clássico filme de ficção científica anime de 1988 dirigido por Katsuhiro Otomo se passa em uma futurista Neo-Tóquio pós-apocalíptica?",
+    "question": "Em Akira, qual é o nome do amigo de Kaneda que manifesta poderes psíquicos?",
     "options": [
-      "Ghost in the Shell",
-      "Akira",
-      "Patlabor",
-      "Memories"
+      "Kei",
+      "Tetsuo",
+      "Takashi",
+      "Kai"
     ],
     "correctIndex": 1
   },

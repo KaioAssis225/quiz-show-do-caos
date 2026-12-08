@@ -5,6 +5,7 @@ import { fileURLToPath } from 'url';
 import { CHARACTERS, CHARACTERS_BY_ID } from '../../shared/characters.mjs';
 import { CardDeck } from './CardDeck.js';
 import { CARD_HANDLERS, isSingleDebuffAlreadyActive } from './cards/handlers.js';
+import { DifficultyDirector } from './DifficultyDirector.js';
 import { QuestionBank, localizeCardData } from './QuestionBank.js';
 import { AIQuestionService } from './AIQuestionService.js';
 import { BotManager } from './BotManager.js';
@@ -456,6 +457,10 @@ export class GameRoom {
 
     this.deck = new CardDeck({ allowedIds: TIER_1_IDS, allowedLegendaryIds: [], rng: this.rng });
     this.questionBank = new QuestionBank(this.rng);
+    this.difficultyDirector = new DifficultyDirector({
+      preset: this.settings.preset || 'standard',
+      rng: this.rng
+    });
     this.botManager = new BotManager(this);
     this.miniGame = new MiniGameEngine(this);
 
@@ -469,6 +474,7 @@ export class GameRoom {
     this.questionFetchSeq = 0;
     this.isBossRound = false;
     this.currentBoss = null;
+    this._chaosJokerSwappedRound = 0;
     this.usedBossIds = [];
     this.questionHistory = [];
     this.recentRoundAccuracies = [];
@@ -689,23 +695,32 @@ export class GameRoom {
     if (this.phase === 'LOBBY' || this.phase === 'GAME_OVER') {
       return { error: 'Não é possível pausar nesta fase.' };
     }
-    if (!this.phaseTimer || !this.phaseEndTime || typeof this._activeTimerCallback !== 'function') {
+    const hasPhaseTimer = Boolean(
+      this.phaseTimer && this.phaseEndTime && typeof this._activeTimerCallback === 'function'
+    );
+    const isTttWithTurnTimer = Boolean(
+      this.phase === 'MINIGAME_PLAY' &&
+      this.miniGame.active?.type === 'tic_tac_toe' &&
+      this.miniGame.active.turnEndTime
+    );
+    if (!hasPhaseTimer && !isTttWithTurnTimer) {
       return { error: 'Nenhum cronômetro ativo para pausar.' };
     }
 
     const now = Date.now();
     this.pausedAt = now;
-    this.pausedRemainingMs = Math.max(200, this.phaseEndTime - now);
-    this.clearPhaseTimer();
+    if (hasPhaseTimer) {
+      this.pausedRemainingMs = Math.max(200, this.phaseEndTime - now);
+      this.clearPhaseTimer();
+    } else {
+      this.pausedRemainingMs = 0;
+    }
     this.botManager.clearTimers();
 
-    if (
-      this.phase === 'MINIGAME_PLAY' &&
-      this.miniGame.active?.type === 'tic_tac_toe' &&
-      this.miniGame.active.turnEndTime
-    ) {
+    if (isTttWithTurnTimer) {
       this.pausedTttRemainingMs = Math.max(200, this.miniGame.active.turnEndTime - now);
       this.miniGame.clearTimers();
+      this.miniGame.active.turnEndTime = null;
     } else {
       this.pausedTttRemainingMs = 0;
     }
@@ -713,7 +728,11 @@ export class GameRoom {
     this.paused = true;
     this.phaseEndTime = null;
     this.broadcastState();
-    return { ok: true, paused: true, pausedRemainingMs: this.pausedRemainingMs };
+    return {
+      ok: true,
+      paused: true,
+      pausedRemainingMs: this.pausedRemainingMs || this.pausedTttRemainingMs
+    };
   }
 
   resume() {
@@ -722,7 +741,7 @@ export class GameRoom {
 
     const now = Date.now();
     const pausedDurationMs = this.pausedAt ? Math.max(0, now - this.pausedAt) : 0;
-    const remainingMs = Math.max(200, this.pausedRemainingMs || 200);
+    const remainingMs = this.pausedRemainingMs > 0 ? Math.max(200, this.pausedRemainingMs) : 0;
     const savedCallback = this._activeTimerCallback;
 
     if (this.prepStartAt) this.prepStartAt += pausedDurationMs;
@@ -740,7 +759,18 @@ export class GameRoom {
     this.paused = false;
     this.pausedRemainingMs = 0;
     this.pausedAt = null;
-    this.setPhaseTimer(remainingMs / 1000, savedCallback, { preserveReady: true });
+    if (remainingMs > 0 && typeof savedCallback === 'function') {
+      this.setPhaseTimer(remainingMs / 1000, savedCallback, { preserveReady: true });
+    }
+
+    // Reavalia encerramentos que foram adiados durante a pausa (ex.: desconexões)
+    if (this.phase === 'QUESTION') {
+      this.finishQuestionIfEveryoneAnswered();
+    } else if (this.phase === 'PREPARATION' || this.phase === 'MERCHANT') {
+      this.checkAllHumansReady();
+    } else if (this.phase === 'MINIGAME_BET') {
+      this.miniGame.checkDuelBetAutoAdvance();
+    }
 
     if (this.phase === 'MINIGAME_PLAY' && this.miniGame.active?.type === 'tic_tac_toe') {
       this.miniGame.startTttTurnTimer(this.pausedTttRemainingMs || 5000);
@@ -812,6 +842,7 @@ export class GameRoom {
         ...PRESETS[newSettings.preset],
         preset: newSettings.preset
       };
+      this.difficultyDirector.reset(newSettings.preset);
     }
     const clamp = (val, min, max, fallback) => {
       const n = Number(val);
@@ -878,6 +909,7 @@ export class GameRoom {
       this.rng = createRng(this.matchSeed);
       this.deck.setRng(this.rng);
       this.questionBank.setRng(this.rng);
+      this.difficultyDirector.setRng(this.rng);
     }
     this.configureDeckForMatch();
     this.broadcastState();
@@ -1131,6 +1163,7 @@ export class GameRoom {
     this.recentRoundAccuracies = [];
     this.round = 0;
     this.winner = null;
+    this._chaosJokerSwappedRound = 0;
     this.usedBossIds = [];
     this.inflationPending = false;
     this.merchantInflation = 1;
@@ -1163,6 +1196,8 @@ export class GameRoom {
     this.deck.setRng(this.rng);
     if (typeof this.deck.resetSequences === 'function') this.deck.resetSequences();
     this.questionBank.setRng(this.rng);
+    this.difficultyDirector.setRng(this.rng);
+    this.difficultyDirector.reset(this.settings.preset || 'standard');
     this._feedSeq = 0;
     this.miniGame.reset();
 
@@ -1329,6 +1364,10 @@ export class GameRoom {
       }
     }
 
+    if (this.isBossRound && this.currentBoss?.id === 'chaos_joker') {
+      this.applyChaosJokerSwap();
+    }
+
     this.prefetchQuestion(this.round);
 
     const activeHumans = Array.from(this.players.values()).filter(p => !p.isBot && p.connected);
@@ -1346,6 +1385,58 @@ export class GameRoom {
       this.roundPhaseDurationsMs.preparation = Math.max(0, Date.now() - this.prepStartAt);
     }
     this.startQuestionReadingPhase();
+  }
+
+  applyChaosJokerSwap() {
+    if (!this.isBossRound || this.currentBoss?.id !== 'chaos_joker') return null;
+    if (this._chaosJokerSwappedRound === this.round) return null;
+    this._chaosJokerSwappedRound = this.round;
+
+    const active = [...this.players.values()].filter((p) => p.connected || p.isBot);
+    if (active.length < 2) return null;
+
+    // 1. Quem estiver sem nenhuma carta normal recebe 1 do baralho pra entrar na roda
+    let giftedCount = 0;
+    for (const p of active) {
+      const hasSwappable = p.hand.some((c) => !c.isLegendary);
+      if (!hasSwappable) {
+        const [drawn] = this.deck.draw(1);
+        if (drawn) {
+          p.hand.push(drawn);
+          giftedCount += 1;
+        }
+      }
+    }
+
+    // 2. Embaralha todos os participantes com carta normal e roda 1 carta entre todos
+    const participants = rngShuffle(
+      active.filter((p) => p.hand.some((c) => !c.isLegendary)),
+      this.rng
+    );
+    if (participants.length < 2) return null;
+
+    const pulled = participants.map((p) => {
+      const swappableIndices = [];
+      for (let i = 0; i < p.hand.length; i += 1) {
+        if (!p.hand[i].isLegendary) swappableIndices.push(i);
+      }
+      const chosenIdx = swappableIndices[Math.floor(this.rng() * swappableIndices.length)];
+      return p.hand.splice(chosenIdx, 1)[0];
+    });
+
+    for (let i = 0; i < participants.length; i += 1) {
+      const receiver = participants[(i + 1) % participants.length];
+      receiver.hand.push(pulled[i]);
+    }
+
+    const extraNote = giftedCount > 0
+      ? ` (${giftedCount} sem carta ${giftedCount === 1 ? 'recebeu' : 'receberam'} 1 do baralho!)`
+      : '';
+    this.pushFeed(
+      `🃏 TROCA DO CORINGA! O Coringa embaralhou e trocou 1 carta entre todos os ${participants.length} jogadores${extraNote}`,
+      'boss'
+    );
+    return { count: participants.length, giftedCount };
   }
 
   pickNextBoss() {
@@ -1417,9 +1508,15 @@ export class GameRoom {
    * e, dentro deles, a faixa progressiva da rodada/chefe.
    */
   drawQuestionForRound(expectedRound = this.round, theme = this.currentTheme) {
-    const diffRange = this.getDifficultyRangeForRound(expectedRound, this.isBossRound);
+    const plan = this.difficultyDirector.pickTargetDifficulty({
+      round: expectedRound,
+      isBoss: this.isBossRound,
+      allowedDifficulties: this.settings.allowedDifficulties
+    });
     return this.questionBank.drawQuestion(theme, {
-      ...diffRange,
+      targetDifficulty: plan.targetDifficulty,
+      minDifficulty: plan.minDifficulty,
+      maxDifficulty: plan.maxDifficulty,
       allowedDifficulties: this.settings.allowedDifficulties
     });
   }
@@ -1924,6 +2021,10 @@ export class GameRoom {
       this.roundEffects.mirrorRoomUntilMs = Math.min(7000, Math.round(roomEffTime * 500));
     }
 
+    if (bossId === 'chaos_joker') {
+      this.applyChaosJokerSwap();
+    }
+
     const correctIdx = this.currentQuestion.correctIndex;
 
     for (const p of this.players.values()) {
@@ -2244,7 +2345,7 @@ export class GameRoom {
   }
 
   finishQuestionIfEveryoneAnswered() {
-    if (this.phase !== 'QUESTION') return;
+    if (this.phase !== 'QUESTION' || this.paused) return;
     const activePlayers = Array.from(this.players.values()).filter(p => p.connected || p.isBot);
     if (activePlayers.length && activePlayers.every(p => this.answers.has(p.id))) {
       this.finishQuestionPhase();
@@ -2470,19 +2571,6 @@ export class GameRoom {
         }
 
         // Bônus flat pós-multiplicador
-        if (bossId === 'chaos_joker') {
-          const normalCount = player.hand.filter(c => !c.isLegendary).length;
-          if (normalCount < 5) {
-            const [drawn] = this.deck.draw(1);
-            if (drawn) {
-              player.hand.push(drawn);
-              notes.push(`🃏 +1 Carta (${drawn.emoji})`);
-            }
-          } else {
-            earned += 50;
-            notes.push('🃏 Mão cheia (+50 PTS)');
-          }
-        }
         if (bossId === 'casino_tycoon') {
           earned += 50;
           notes.push('🎰 Ficha VIP (+50)');
@@ -2850,6 +2938,16 @@ export class GameRoom {
     if (this.recentRoundAccuracies.length > adaptiveWindow) {
       this.recentRoundAccuracies.shift();
     }
+    const maxPlayerStreak = activePlayersForTelemetry.reduce(
+      (best, p) => Math.max(best, p.correctStreak || 0),
+      0
+    );
+    this.difficultyDirector.recordRound({
+      correctRatio: roundCorrectRatio,
+      maxPlayerStreak,
+      questionDifficulty: q.difficulty,
+      isBoss: Boolean(this.isBossRound)
+    });
 
     track('round_completed', {
       room_id: this.roomId,
@@ -3176,17 +3274,28 @@ export class GameRoom {
   isPlayerUnderdog(player) {
     if (!player || this.settings.underdogAssist === false) return false;
     if (!player.connected && !player.isBot) return false;
+    const minRound = BALANCE.underdog?.minRound ?? 3;
+    if ((this.round || 0) < minRound) return false;
+
+    const active = [...this.players.values()].filter((p) => p.connected || p.isBot);
+    if (active.length < 2) return false;
+
+    const sortedScores = active.map((p) => p.score).sort((a, b) => b - a);
+    const leaderScore = sortedScores[0];
+    // Líder (ou sala empatada no topo / sem pontos) NUNCA é Lanterna
+    if (leaderScore <= 0 || player.score >= leaderScore) return false;
+
+    // Em salas com 3+ jogadores, apenas a metade inferior do placar pode receber Lanterna
+    const higherCount = active.filter((p) => p.score > player.score).length;
+    const minHigherRequired = active.length >= 3 ? Math.ceil(active.length / 2) : 1;
+    if (higherCount < minHigherRequired) return false;
+
     const missThreshold = BALANCE.underdog?.missStreakThreshold ?? 2;
     if ((player.missStreak || 0) >= missThreshold) return true;
 
-    let leaderScore = 0;
-    for (const p of this.players.values()) {
-      if ((p.connected || p.isBot) && p.score > leaderScore) {
-        leaderScore = p.score;
-      }
-    }
-    const scoreRatio = BALANCE.underdog?.leaderScoreRatio ?? 0.4;
-    return leaderScore > 0 && player.score < leaderScore * scoreRatio;
+    const minLeaderScore = BALANCE.underdog?.minLeaderScore ?? 250;
+    const scoreRatio = BALANCE.underdog?.leaderScoreRatio ?? 0.5;
+    return leaderScore >= minLeaderScore && player.score < leaderScore * scoreRatio;
   }
 
   getEffectiveMerchantPrice(player, item) {
@@ -3202,46 +3311,57 @@ export class GameRoom {
 
   // ==================== WRAPPERS DO TIGRINHO & MINIGAMES ====================
   spinTigrinho(playerId, tierIndex, betAmount) {
+    if (this.paused) return { error: 'paused' };
     return this.miniGame.spinTigrinho(playerId, tierIndex, betAmount);
   }
 
   placeMiniGameBet(playerId, payload) {
+    if (this.paused) return { error: 'paused' };
     return this.miniGame.placeBet(playerId, payload);
   }
 
   submitTwoOrOne(playerId, value) {
+    if (this.paused) return { error: 'paused' };
     return this.miniGame.submitTwoOrOne(playerId, value);
   }
 
   submitOddOrEven(playerId, payload) {
+    if (this.paused) return { error: 'paused' };
     return this.miniGame.submitOddOrEven(playerId, payload);
   }
 
   submitTttMove(playerId, cellIndex) {
+    if (this.paused) return { error: 'paused' };
     return this.miniGame.submitTttMove(playerId, cellIndex);
   }
 
   submitRangeBall(playerId, min, max) {
+    if (this.paused) return { error: 'paused' };
     return this.miniGame.submitRangeBall(playerId, min, max);
   }
 
   submitRps(playerId, move) {
+    if (this.paused) return { error: 'paused' };
     return this.miniGame.submitRps(playerId, move);
   }
 
   submitBlindClock(playerId) {
+    if (this.paused) return { error: 'paused' };
     return this.miniGame.submitBlindClock(playerId);
   }
 
   submitLowestUnique(playerId, number) {
+    if (this.paused) return { error: 'paused' };
     return this.miniGame.submitLowestUnique(playerId, number);
   }
 
   submitBombVault(playerId, vaultIndex) {
+    if (this.paused) return { error: 'paused' };
     return this.miniGame.submitBombVault(playerId, vaultIndex);
   }
 
   buyMerchantCard(playerId, stockId, discardInput = null) {
+    if (this.paused) return { error: 'paused' };
     if (this.phase !== 'MERCHANT') return { error: 'O Mercador já fechou a barraca!' };
     const player = this.players.get(playerId);
     if (!player) return { error: 'Jogador não encontrado.' };
@@ -3395,6 +3515,7 @@ export class GameRoom {
     this.currentQuestion = null;
     this.isBossRound = false;
     this.currentBoss = null;
+    this._chaosJokerSwappedRound = 0;
     this.usedBossIds = [];
     this.questionHistory = [];
     this.roundEffects = this.createEmptyRoundEffects();
@@ -3428,6 +3549,7 @@ export class GameRoom {
     this.vetoVotes.clear();
     this.vetoThemes = [];
     this.recentRoundAccuracies = [];
+    this.difficultyDirector.reset(this.settings.preset || 'standard');
     this.phaseEndTime = null;
     this.questionStartTime = null;
 

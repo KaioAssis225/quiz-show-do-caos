@@ -8,7 +8,9 @@ import os from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
 import { createLeagueStorage, getPreviousSeasonWeek, getSeasonWeek } from '../storage.js';
+import { DifficultyDirector } from '../game/DifficultyDirector.js';
 import { QuestionBank } from '../game/QuestionBank.js';
+import { createRng } from '../game/rng.js';
 import { RoomManager } from '../game/RoomManager.js';
 import { app, attachSocketHandlers, roomManager as serverRoomManager } from '../server.js';
 
@@ -237,4 +239,88 @@ test('W4-T05: host:getSeason e /api/season retornam liga atual após finishGame 
   assert.strictEqual(payload.season.points, 100);
   assert.strictEqual(JSON.stringify(payload).includes('NomePrivado'), false);
 });
+
+test('DifficultyDirector: sobe com acertos/sequência, desce com erros, injeta respiro e varia níveis deterministicamente', () => {
+  const dir = new DifficultyDirector({ preset: 'standard', rng: createRng(1234) });
+  const initialLevel = dir.level;
+
+  // 1. Sequência de acertos altos sobe o nível progressivamente
+  dir.recordRound({ correctRatio: 1.0, maxPlayerStreak: 1, questionDifficulty: 2 });
+  assert.ok(dir.level > initialLevel, 'Acerto 100% sobe o nível');
+  const afterOne = dir.level;
+  dir.recordRound({ correctRatio: 0.9, maxPlayerStreak: 3, questionDifficulty: 3 });
+  assert.ok(dir.level > afterOne, 'Sequência de acertos + streak individual sobe ainda mais');
+  assert.strictEqual(dir.getSnapshot().trend, 'up');
+
+  // 2. Após 2 rodadas difíceis (>= 4) seguidas, injeta rodada de respiro (<= 3)
+  dir.recordRound({ correctRatio: 0.8, maxPlayerStreak: 4, questionDifficulty: 4 });
+  dir.recordRound({ correctRatio: 0.8, maxPlayerStreak: 5, questionDifficulty: 5 });
+  assert.strictEqual(dir.getSnapshot().breatherNext, true);
+  const breatherPlan = dir.pickTargetDifficulty({ round: 6, isBoss: false });
+  assert.strictEqual(breatherPlan.isBreather, true, 'Injeta rodada de respiro após 2 difíceis seguidas');
+  assert.ok(breatherPlan.targetDifficulty <= 3, 'Respiro entrega pergunta <= 3 estrelas');
+
+  // 3. Rodada de chefão continua sempre [4..5] mesmo com respiro pendente
+  const bossPlan = dir.pickTargetDifficulty({ round: 6, isBoss: true });
+  assert.ok(bossPlan.targetDifficulty >= 4 && bossPlan.targetDifficulty <= 5, 'Chefão preserva [4..5]');
+
+  // 4. Sequência de erros faz o nível cair claramente
+  const peakLevel = dir.level;
+  dir.recordRound({ correctRatio: 0, maxPlayerStreak: 0, questionDifficulty: 3 });
+  dir.recordRound({ correctRatio: 0.2, maxPlayerStreak: 0, questionDifficulty: 2 });
+  assert.ok(dir.level < peakLevel - 1.0, 'Erros em sequência reduzem o nível significativamente');
+  assert.strictEqual(dir.getSnapshot().trend, 'down');
+
+  // 5. Variação natural ao longo de 15 sorteios em nível médio (não fica travado num único nível)
+  const dirVar = new DifficultyDirector({ preset: 'standard', rng: createRng(77) });
+  dirVar.level = 3.0;
+  const seen = new Set();
+  for (let i = 0; i < 15; i += 1) {
+    const plan = dirVar.pickTargetDifficulty({ round: i + 2, isBoss: false });
+    seen.add(plan.targetDifficulty);
+  }
+  assert.ok(seen.size >= 2, `Deve variar dificuldades ao redor do alvo (visto: ${[...seen].join(',')})`);
+
+  // 6. Respeita allowedDifficulties do Host
+  const restricted = dirVar.pickTargetDifficulty({ round: 4, isBoss: false, allowedDifficulties: [1, 2] });
+  assert.ok([1, 2].includes(restricted.targetDifficulty), 'Respeita allowedDifficulties');
+});
+
+test('Coringa do Baralho (chaos_joker): dá 1 carta do baralho a quem está sem carta e troca 1 carta entre todos', (t) => {
+  const manager = new RoomManager(null);
+  const room = manager.createRoom('host_joker_swap');
+  t.after(() => manager.destroyRoom(room.code));
+
+  room.updateSettings({ preset: 'standard', bossInterval: 1, merchantInterval: 0, seed: 99 });
+  const p1 = room.addPlayer({ socketId: 'j1', name: 'A', avatar: 'supla' }).player;
+  const p2 = room.addPlayer({ socketId: 'j2', name: 'B', avatar: 'xuxu' }).player;
+  const p3 = room.addPlayer({ socketId: 'j3', name: 'C', avatar: 'lulu' }).player;
+  room.startVetoPhase({ skipVeto: true });
+
+  // Força rodada do Coringa com p1 (1 carta), p2 (1 carta) e p3 (0 cartas — mão vazia)
+  room.isBossRound = true;
+  room.currentBoss = { id: 'chaos_joker', name: 'O CORINGA DO BARALHO', emoji: '🃏' };
+  room._chaosJokerSwappedRound = 0;
+
+  const c1 = room.deck.draw(1)[0];
+  const c2 = room.deck.draw(1)[0];
+  p1.hand = [c1];
+  p2.hand = [c2];
+  p3.hand = [];
+
+  const result = room.applyChaosJokerSwap();
+  assert.strictEqual(result.count, 3, 'Todos os 3 jogadores participaram da troca');
+  assert.strictEqual(result.giftedCount, 1, '1 jogador sem carta recebeu 1 do baralho antes da troca');
+  assert.strictEqual(p1.hand.length, 1);
+  assert.strictEqual(p2.hand.length, 1);
+  assert.strictEqual(p3.hand.length, 1, 'Jogador sem carta terminou com 1 carta vinda da roda');
+
+  // Ninguém ficou com a própria carta original
+  assert.notStrictEqual(p1.hand[0].instanceId, c1.instanceId, 'p1 recebeu carta de outro jogador');
+  assert.notStrictEqual(p2.hand[0].instanceId, c2.instanceId, 'p2 recebeu carta de outro jogador');
+
+  // Idempotente na mesma rodada (não troca duas vezes)
+  assert.strictEqual(room.applyChaosJokerSwap(), null);
+});
+
 

@@ -5,7 +5,7 @@ import { CHARACTERS } from '../../shared/characters.mjs';
 import { ARCHETYPES } from '../game/BotManager.js';
 import { RoomManager } from '../game/RoomManager.js';
 
-test('W4-T04: os 13 personagens possuem botArchetype válido e pickBotOption respeita accuracy ±5%', (t) => {
+test('W4-T04: os 12 personagens possuem botArchetype válido e pickBotOption respeita accuracy ±5%', (t) => {
   for (const ch of CHARACTERS) {
     assert.ok(ch.botArchetype && ARCHETYPES[ch.botArchetype], `${ch.id} deve ter botArchetype válido`);
   }
@@ -144,10 +144,20 @@ test('W4-T04: Ajuda ao Lanterna aplica desconto de 25% no Mercador, entrega cart
   room.startVetoPhase({ skipVeto: true });
 
   leader.score = 1000;
-  trailer.score = 300; // < 40% de 1000 (400)
+  trailer.score = 300; // < 50% de 1000 (500)
   trailer.missStreak = 0;
 
-  assert.strictEqual(room.isPlayerUnderdog(leader), false);
+  // Nos primeiros rounds (R1 e R2) não ativa Lanterna/Underdog
+  room.round = 1;
+  assert.strictEqual(room.isPlayerUnderdog(trailer), false, 'R1 não ativa Lanterna');
+  room.round = 2;
+  assert.strictEqual(room.isPlayerUnderdog(trailer), false, 'R2 não ativa Lanterna');
+
+  // A partir da R3 ativa normalmente (e líder NUNCA vira Lanterna mesmo com missStreak >= 2)
+  room.round = 3;
+  leader.missStreak = 3;
+  assert.strictEqual(room.isPlayerUnderdog(leader), false, 'Líder nunca vira Lanterna mesmo errando seguidas');
+  leader.missStreak = 0;
   assert.strictEqual(room.isPlayerUnderdog(trailer), true);
   assert.strictEqual(room.getPrivateState(trailer.id).underdogActive, true);
   assert.strictEqual(
@@ -167,10 +177,10 @@ test('W4-T04: Ajuda ao Lanterna aplica desconto de 25% no Mercador, entrega cart
   trailer.missStreak = 2;
   assert.strictEqual(room.isPlayerUnderdog(trailer), true);
 
-  // Recebe 1 carta grátis ao entrar em PREPARATION (round >= 2) com mão vazia
+  // Recebe 1 carta grátis ao entrar em PREPARATION (round >= 3) com mão vazia
   trailer.hand = [];
   room.startPreparationPhase();
-  assert.strictEqual(room.round, 2);
+  assert.strictEqual(room.round, 4);
   assert.strictEqual(trailer.hand.length, 1, 'Lanterna de mão vazia ganha 1 carta grátis');
 
   // Com underdogAssist = false, nada disso ativa
@@ -329,23 +339,26 @@ test('Equilíbrio P0/P1: dificuldade nos bots, quórum/piso 0 no Chefe, Torcida 
   room.submitAnswer(bot.id, (cBoss2 + 1) % 4);
   assert.strictEqual(room.bossesDefeatedCount, 1, '2/4 (50%) derrota o Chefe');
 
-  // 5. Underdog em ladder dá carta grátis quando hand.length === 1 com cooldown de 2 rodadas
+  // 5. Underdog em ladder dá carta grátis quando hand.length === 1 com cooldown de 2 rodadas (a partir da R3)
   room.resetToLobby();
   room.updateSettings({ preset: 'standard', deckMode: 'ladder', bossInterval: 0, merchantInterval: 0 });
   room.startVetoPhase({ skipVeto: true }); // round = 1
+  room.round = 2;
   p1.score = 1200;
+  p3.score = 900;
+  bot.score = 800;
   p2.score = 100;
   p2.hand = room.deck.draw(1);
   p2._lastUnderdogCardRound = 0;
-  room.startPreparationPhase(); // round = 2
-  assert.strictEqual(p2.hand.length, 2, 'Underdog no ladder com 1 carta ganha +1 carta na R2');
+  room.startPreparationPhase(); // round = 3
+  assert.strictEqual(p2.hand.length, 2, 'Underdog no ladder com 1 carta ganha +1 carta na R3');
 
   p2.hand = room.deck.draw(1);
-  room.startPreparationPhase(); // round = 3 (cooldown 3 - 2 = 1 < 2)
-  assert.strictEqual(p2.hand.length, 1, 'Cooldown de 2 rodadas bloqueia entrega na R3');
+  room.startPreparationPhase(); // round = 4 (cooldown 4 - 3 = 1 < 2)
+  assert.strictEqual(p2.hand.length, 1, 'Cooldown de 2 rodadas bloqueia entrega na R4');
 
-  room.startPreparationPhase(); // round = 4 (4 - 2 = 2 >= 2)
-  assert.strictEqual(p2.hand.length, 2, 'Após cooldown de 2 rodadas volta a entregar na R4');
+  room.startPreparationPhase(); // round = 5 (5 - 3 = 2 >= 2)
+  assert.strictEqual(p2.hand.length, 2, 'Após cooldown de 2 rodadas volta a entregar na R5');
 });
 
 test('Ajustes pós-200 sims: atos por preset, aceleração reta final, bônus Underdog no acerto e maxQuorum=3 em 8p', (t) => {
@@ -383,8 +396,9 @@ test('Ajustes pós-200 sims: atos por preset, aceleração reta final, bônus Un
   room.updateSettings({ preset: 'marathon', deckMode: 'ladder', bossInterval: 0, merchantInterval: 0 });
   room.startVetoPhase({ skipVeto: true });
   p[0].score = 1000;
-  p[1].score = 400; // < 50% de 1000 -> underdog
-  room.round = 1;
+  for (let i = 2; i < p.length; i += 1) p[i].score = 800;
+  p[1].score = 400; // último lugar e < 50% de 1000 -> underdog
+  room.round = 3;
   room.startQuestionReadingPhase();
   room.startQuestionPhase();
   const c1 = room.currentQuestion.correctIndex;

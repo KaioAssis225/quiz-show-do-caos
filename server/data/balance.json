@@ -219,6 +219,8 @@
   },
   "underdog": {
     "defaultEnabled": true,
+    "minRound": 3,
+    "minLeaderScore": 250,
     "missStreakThreshold": 2,
     "leaderScoreRatio": 0.5,
     "merchantDiscount": 0.25,
@@ -264,6 +266,22 @@
     "highAccuracyThreshold": 0.8,
     "lowAccuracyThreshold": 0.35,
     "maxDelta": 1
+  },
+  "difficultyDirector": {
+    "windowRounds": 5,
+    "highAccuracyThreshold": 0.8,
+    "goodAccuracyThreshold": 0.6,
+    "lowAccuracyThreshold": 0.35,
+    "stepHighAccuracy": 0.65,
+    "stepGoodAccuracy": 0.3,
+    "stepLowAccuracy": -0.5,
+    "stepZeroAccuracy": -0.85,
+    "hitStreakBonus": 0.2,
+    "missStreakPenalty": -0.3,
+    "playerStreakThreshold": 3,
+    "playerStreakBonus": 0.2,
+    "maxConsecutiveHard": 2,
+    "hardDifficultyFloor": 4
   },
   "leagues": {
     "enabled": true,

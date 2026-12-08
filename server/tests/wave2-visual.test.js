@@ -145,7 +145,7 @@ test('W2-T08: orderPodium ordena corretamente para 2, 3, 8 jogadores e empates',
 
 test('W2-T02: varredura estática em client/src/ garante 0 renderizações de .emoji de jogador/candidato/minigame e AVATARS = CHARACTERS', () => {
   assert.deepStrictEqual(AVATARS, CHARACTERS);
-  assert.equal(AVATARS.length, 13);
+  assert.equal(AVATARS.length, 12);
 
   const allowedInternalEmojiFiles = new Set([
     path.normalize('client/src/components/common/AvatarArt.jsx'),

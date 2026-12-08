@@ -69,8 +69,8 @@ test('asset-manifest.json existe e valida todos os WebPs de cartas, personagens 
     assert.strictEqual(entry.height, 672, `Altura 672 em ${rel}`);
   }
 
-  // 13 personagens × 5 humores = 65 WebPs
-  assert.strictEqual(CHARACTERS.length, 13, '13 personagens em shared/characters.mjs');
+  // 12 personagens × 5 humores = 60 WebPs
+  assert.strictEqual(CHARACTERS.length, 12, '12 personagens em shared/characters.mjs');
   const charsDir = path.join(PUBLIC_DIR, 'assets', 'characters');
   const leftoverCharPngs = walkFiles(charsDir).filter(f => f.toLowerCase().endsWith('.png'));
   assert.deepStrictEqual(leftoverCharPngs, [], 'Nenhum .png antigo deve permanecer em client/public/assets/characters/');

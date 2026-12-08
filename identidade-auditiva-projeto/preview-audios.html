@@ -212,6 +212,7 @@
       <h2>🎵 1. Trilha Adaptativa por Fase (BGM Procedural)</h2>
       <div class="grid" id="bgmGrid">
         <button class="pad" data-bgm="lobby"><span class="title">📺 Lobby / Estúdio</span><span class="desc">Groove funk 116 BPM</span></button>
+        <button class="pad tag-gold" data-bgm="lobby2"><span class="title">🎺 Lobby / Estúdio 2</span><span class="desc">Fanfarra + marcha cômica 112 BPM</span></button>
         <button class="pad" data-bgm="prep"><span class="title">🃏 Preparação (Heist)</span><span class="desc">Ritmo travesso 132 BPM</span></button>
         <button class="pad" data-bgm="reading"><span class="title">🎙️ Leitura (Suspense)</span><span class="desc">Drone + Low-Pass 650Hz</span></button>
         <button class="pad" data-bgm="question"><span class="title">⏱️ Pergunta (Acelera!)</span><span class="desc">Acelera até o máximo nos 5s finais</span></button>
@@ -292,9 +293,9 @@
       </div>
     </section>
 
-    <!-- 6. OS 13 PERSONAGENS -->
+    <!-- 6. OS 12 PERSONAGENS -->
     <section>
-      <h2>🎭 6. Os 13 Personagens (Voz Própria & Personalidade — Roteiro 07)</h2>
+      <h2>🎭 6. Os 12 Personagens (Voz Própria & Personalidade — Roteiro 07)</h2>
       <div class="grid">
         <button class="pad tag-gold" onclick="playFile('./personagens-vozes/craque_filho.wav?v=1', '⚽ Craque Filho (Orus)')"><span class="title">⚽ Craque Filho</span><span class="desc">Orus • Comentarista esportivo</span></button>
         <button class="pad tag-gold" onclick="playFile('./personagens-vozes/betao.wav?v=1', '📺 Betão (Charon)')"><span class="title">📺 Betão</span><span class="desc">Charon • Palco de domingo</span></button>
@@ -304,10 +305,9 @@
         <button class="pad tag-purple" onclick="playFile('./personagens-vozes/menina_sandalia.wav?v=1', '👡 Menina da Sandália (Kore)')"><span class="title">👡 Menina da Sandália</span><span class="desc">Kore • Passarela ácida</span></button>
         <button class="pad tag-gold" onclick="playFile('./personagens-vozes/gravida_itu.wav?v=1', '📏 Grávida de Itu (Aoede)')"><span class="title">📏 Grávida de Itu</span><span class="desc">Aoede • Exageros teatrais</span></button>
         <button class="pad tag-gold" onclick="playFile('./personagens-vozes/mana_aria.wav?v=1', '🦜 Mana Aria (Callirrhoe)')"><span class="title">🦜 Mana Aria</span><span class="desc">Callirrhoe • Café + papagaio</span></button>
-        <button class="pad tag-cyan" onclick="playFile('./personagens-vozes/sorrisao.wav?v=1', '🛹 Sorrisão (Zephyr)')"><span class="title">🛹 Sorrisão</span><span class="desc">Zephyr • Skatista solar</span></button>
         <button class="pad tag-gold" onclick="playFile('./personagens-vozes/cachorro_orelha.wav?v=1', '🐶 Cachorro Orelha (Achird)')"><span class="title">🐶 Cachorro Orelha</span><span class="desc">Achird • Caramelo curioso</span></button>
         <button class="pad tag-red" onclick="playFile('./personagens-vozes/davi_britto.wav?v=3', '🎥 Davi Britto (Sadachbia · Baiano Vigoroso)')"><span class="title">🎥 Davi Britto</span><span class="desc">Sadachbia • Baiano acelerado e expansivo!</span></button>
-        <button class="pad tag-red" onclick="playFile('./personagens-vozes/chorao.wav?v=2', '🎤 Chorão (Algenib · Paulista do Litoral)')"><span class="title">🎤 Chorão</span><span class="desc">Algenib • Paulista do litoral</span></button>
+        <button class="pad tag-red" onclick="playFile('./personagens-vozes/chorao.wav?v=2', '🎤 Choris (Algenib · Paulista do Litoral)')"><span class="title">🎤 Choris</span><span class="desc">Algenib • Paulista do litoral</span></button>
         <button class="pad tag-purple" onclick="playFile('./personagens-vozes/supla.wav?v=2', '⚡ Supla (Umbriel · Paulistano Anasalado)')"><span class="title">⚡ Supla</span><span class="desc">Umbriel • Paulistano anasalado</span></button>
       </div>
     </section>
@@ -316,18 +316,320 @@
     <section>
       <h2>🎙️ 7. Dublagem do Narrador — Lobby (12 takes)</h2>
       <div class="grid">
-        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/lobby/welcome-01.wav', 'welcome-01')"><span class="title">welcome-01</span><span class="desc">Entramos ao vivo assim que a produção achar o botão</span></button>
-        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/lobby/welcome-02.wav', 'welcome-02')"><span class="title">welcome-02</span><span class="desc">Ensaiada três vezes. No meu pensamento</span></button>
-        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/lobby/welcome-03.wav', 'welcome-03')"><span class="title">welcome-03</span><span class="desc">Luz vermelha piscou duas vezes...</span></button>
-        <button class="pad" onclick="playFile('./dublagem/narrador/lobby/welcome-04.wav', 'welcome-04')"><span class="title">welcome-04</span><span class="desc">Escolham seu lugar no palco</span></button>
-        <button class="pad" onclick="playFile('./dublagem/narrador/lobby/welcome-05.wav', 'welcome-05')"><span class="title">welcome-05</span><span class="desc">A produção aceita qualquer cara de inocente</span></button>
-        <button class="pad" onclick="playFile('./dublagem/narrador/lobby/welcome-06.wav', 'welcome-06')"><span class="title">welcome-06</span><span class="desc">A cara de culpado vem no pacote</span></button>
-        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/lobby/lobby_wait-01.wav', 'lobby_wait-01')"><span class="title">lobby_wait-01</span><span class="desc">Falta descobrir quem vem aprontar</span></button>
-        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/lobby/lobby_wait-02.wav', 'lobby_wait-02')"><span class="title">lobby_wait-02</span><span class="desc">Quem falta pra completar a bagunça?</span></button>
-        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/lobby/lobby_wait-03.wav', 'lobby_wait-03')"><span class="title">lobby_wait-03</span><span class="desc">A campainha já pode tocar</span></button>
-        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/lobby/rematch-01.wav', 'rematch-01')"><span class="title">rematch-01</span><span class="desc">De volta ao estúdio! Revanche</span></button>
-        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/lobby/rematch-02.wav', 'rematch-02')"><span class="title">rematch-02</span><span class="desc">Quero ver quem pediu revanche</span></button>
-        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/lobby/rematch-03.wav', 'rematch-03')"><span class="title">rematch-03</span><span class="desc">Voltamos ao camarim</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/lobby/welcome-01.wav?v=2', 'welcome-01')"><span class="title">welcome-01</span><span class="desc">Bem-vindos ao Quiz do Caos, queridos...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/lobby/welcome-02.wav?v=2', 'welcome-02')"><span class="title">welcome-02</span><span class="desc">Ensaiei essa abertura no espelho...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/lobby/welcome-03.wav?v=2', 'welcome-03')"><span class="title">welcome-03</span><span class="desc">A luz vermelha acendeu, o palco já é meu</span></button>
+        <button class="pad" onclick="playFile('./dublagem/narrador/lobby/welcome-04.wav?v=2', 'welcome-04')"><span class="title">welcome-04</span><span class="desc">Sentem nos banquinhos, meus anjos...</span></button>
+        <button class="pad" onclick="playFile('./dublagem/narrador/lobby/welcome-05.wav?v=2', 'welcome-05')"><span class="title">welcome-05</span><span class="desc">Tanto faz quando todo mundo vai errar igual</span></button>
+        <button class="pad" onclick="playFile('./dublagem/narrador/lobby/welcome-06.wav?v=2', 'welcome-06')"><span class="title">welcome-06</span><span class="desc">Já pegou o seu? Que pena</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/lobby/lobby_wait-01.wav?v=2', 'lobby_wait-01')"><span class="title">lobby_wait-01</span><span class="desc">Ainda falta gente nessa porra?</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/lobby/lobby_wait-02.wav?v=2', 'lobby_wait-02')"><span class="title">lobby_wait-02</span><span class="desc">Tem cadeira vazia no meu palco...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/lobby/lobby_wait-03.wav?v=2', 'lobby_wait-03')"><span class="title">lobby_wait-03</span><span class="desc">Segurando o carisma sozinho faz tempo</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/lobby/rematch-01.wav?v=2', 'rematch-01')"><span class="title">rematch-01</span><span class="desc">Adoro quando vocês pedem bis da derrota</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/lobby/rematch-02.wav?v=2', 'rematch-02')"><span class="title">rematch-02</span><span class="desc">A surra anterior não foi suficiente?</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/lobby/rematch-03.wav?v=2', 'rematch-03')"><span class="title">rematch-03</span><span class="desc">Cortina aberta de novo, escolham logo</span></button>
+      </div>
+    </section>
+
+    <!-- 8. DUBLAGEM DO NARRADOR — VETO -->
+    <section>
+      <h2>🚫 8. Dublagem do Narrador — Veto (9 takes)</h2>
+      <div class="grid">
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/veto/veto_open-01.wav?v=2', 'veto_open-01')"><span class="title">veto_open-01</span><span class="desc">Vou fingir que a opinião de vocês vale algo</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/veto/veto_open-02.wav?v=2', 'veto_open-02')"><span class="title">veto_open-02</span><span class="desc">Escolham dois assuntos pra jogar fora</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/veto/veto_open-03.wav?v=2', 'veto_open-03')"><span class="title">veto_open-03</span><span class="desc">Cortem o que dá medo e não enrolem</span></button>
+        <button class="pad" onclick="playFile('./dublagem/narrador/veto/veto_open-04.wav?v=2', 'veto_open-04')"><span class="title">veto_open-04</span><span class="desc">Olha eu sendo generoso com a minha pauta</span></button>
+        <button class="pad" onclick="playFile('./dublagem/narrador/veto/veto_open-05.wav?v=2', 'veto_open-05')"><span class="title">veto_open-05</span><span class="desc">Mandem dois temas pro lixo de uma vez</span></button>
+        <button class="pad" onclick="playFile('./dublagem/narrador/veto/veto_open-06.wav?v=2', 'veto_open-06')"><span class="title">veto_open-06</span><span class="desc">Qual matéria faz vocês suarem frio?</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/veto/veto_done-01.wav?v=2', 'veto_done-01')"><span class="title">veto_done-01</span><span class="desc">Chega de escolha. O que sobrou vai pro telão</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/veto/veto_done-02.wav?v=2', 'veto_done-02')"><span class="title">veto_done-02</span><span class="desc">Acabou a democracia, agora eu mando de novo</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/veto/veto_done-03.wav?v=2', 'veto_done-03')"><span class="title">veto_done-03</span><span class="desc">Fechou! Roda esse sorteio, produção</span></button>
+      </div>
+    </section>
+
+    <!-- 9. DUBLAGEM DO NARRADOR — PREPARAÇÃO -->
+    <section>
+      <h2>🃏 9. Dublagem do Narrador — Preparação (33 takes — completo)</h2>
+      <div class="grid">
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/preparation/first_round-01.wav?v=2', 'first_round-01')"><span class="title">first_round-01</span><span class="desc">Estamos no ar. Tentem não me entediar</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/preparation/first_round-02.wav?v=2', 'first_round-02')"><span class="title">first_round-02</span><span class="desc">Façam cara de quem sabe alguma coisa</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/preparation/first_round-03.wav?v=2', 'first_round-03')"><span class="title">first_round-03</span><span class="desc">Quem joga sujo antes da primeira pergunta?</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/preparation/round_early-01.wav?v=2', 'round_early-01')"><span class="title">round_early-01</span><span class="desc">Aproveitem enquanto ainda são amigos</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/preparation/round_early-02.wav?v=2', 'round_early-02')"><span class="title">round_early-02</span><span class="desc">Alguém taca uma carta no coleguinha</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/preparation/round_early-03.wav?v=2', 'round_early-03')"><span class="title">round_early-03</span><span class="desc">Depois não vem reclamar que foi pesado</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/preparation/round_early-04.wav?v=2', 'round_early-04')"><span class="title">round_early-04</span><span class="desc">Olhando mais pras cartas do que pra mim</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/preparation/round_early-05.wav?v=2', 'round_early-05')"><span class="title">round_early-05</span><span class="desc">Todo mundo sorrindo antes da primeira facada</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/preparation/round_early-06.wav?v=2', 'round_early-06')"><span class="title">round_early-06</span><span class="desc">Vão jogar certinho ou já tem trapaça?</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/preparation/round_mid-01.wav?v=2', 'round_mid-01')"><span class="title">round_mid-01</span><span class="desc">Metade do programa e o clima já azedou</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/preparation/round_mid-02.wav?v=2', 'round_mid-02')"><span class="title">round_mid-02</span><span class="desc">Essa carta parada tá criando mofo pra quê?</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/preparation/round_mid-03.wav?v=2', 'round_mid-03')"><span class="title">round_mid-03</span><span class="desc">Líder insuportável e lanterna desesperado</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/preparation/round_mid-04.wav?v=2', 'round_mid-04')"><span class="title">round_mid-04</span><span class="desc">Placar sério, cara de vocês uma piada</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/preparation/round_mid-05.wav?v=2', 'round_mid-05')"><span class="title">round_mid-05</span><span class="desc">Vai esperar perder pra usar essa carta?</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/preparation/round_mid-06.wav?v=2', 'round_mid-06')"><span class="title">round_mid-06</span><span class="desc">Quero ver traição barata quando apertar</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/preparation/round_late-01.wav?v=2', 'round_late-01')"><span class="title">round_late-01</span><span class="desc">Reta final, meus amores, agora cada ponto dói</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/preparation/round_late-02.wav?v=2', 'round_late-02')"><span class="title">round_late-02</span><span class="desc">Quem errar agora vai dormir pensando nisso</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/preparation/round_late-03.wav?v=2', 'round_late-03')"><span class="title">round_late-03</span><span class="desc">Basta uma cagada do líder pra virar tudo</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/preparation/round_late-04.wav?v=2', 'round_late-04')"><span class="title">round_late-04</span><span class="desc">Parem de olhar pro lado, confiram as cartas</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/preparation/round_late-05.wav?v=2', 'round_late-05')"><span class="title">round_late-05</span><span class="desc">Guardou carta pro grande momento? É agora</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/preparation/round_late-06.wav?v=2', 'round_late-06')"><span class="title">round_late-06</span><span class="desc">Se for pra fazer merda, façam rápido</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/preparation/boss_tease-01.wav?v=2', 'boss_tease-01')"><span class="title">boss_tease-01</span><span class="desc">Caiu a energia? Só chamei um chefão</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/preparation/boss_tease-02.wav?v=2', 'boss_tease-02')"><span class="title">boss_tease-02</span><span class="desc">Baixem a luz, queridos. Tem visita chegando</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/preparation/boss_tease-03.wav?v=2', 'boss_tease-03')"><span class="title">boss_tease-03</span><span class="desc">Silêncio no palco. O chefão acabou de entrar</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/preparation/boss_tease-04.wav?v=2', 'boss_tease-04')"><span class="title">boss_tease-04</span><span class="desc">Trouxe um convidado especial pra dar trabalho</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/preparation/boss_tease-05.wav?v=2', 'boss_tease-05')"><span class="title">boss_tease-05</span><span class="desc">Quando fica fácil demais, eu chamo um chefão</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/preparation/boss_tease-06.wav?v=2', 'boss_tease-06')"><span class="title">boss_tease-06</span><span class="desc">Tem visita e ela não veio pra bater papo</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/preparation/match_point_many-01.wav?v=3', 'match_point_many-01')"><span class="title">match_point_many-01</span><span class="desc">Tem mais de um no páreo! Dedo no cu e gritaria</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/preparation/match_point_many-02.wav?v=2', 'match_point_many-02')"><span class="title">match_point_many-02</span><span class="desc">Vários na cara do troféu. Amizade acaba agora</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/preparation/match_point_many-03.wav?v=2', 'match_point_many-03')"><span class="title">match_point_many-03</span><span class="desc">Metade empatada na meta! Segura o troféu, produção</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/preparation/normal_after_boss-01.wav?v=2', 'normal_after_boss-01')"><span class="title">normal_after_boss-01</span><span class="desc">O bicho foi embora. Quem volta a mandar sou eu</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/preparation/normal_after_boss-02.wav?v=2', 'normal_after_boss-02')"><span class="title">normal_after_boss-02</span><span class="desc">Sobreviveram ao chefão? Milagre. O jogo continua</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/preparation/normal_after_boss-03.wav?v=2', 'normal_after_boss-03')"><span class="title">normal_after_boss-03</span><span class="desc">Passou o susto. Podem voltar pras cartas agora</span></button>
+      </div>
+    </section>
+
+    <!-- 10. DUBLAGEM DO NARRADOR — LEITURA & PERGUNTA -->
+    <section>
+      <h2>⏱️ 10. Dublagem do Narrador — Leitura e Pergunta (15 takes — completo)</h2>
+      <div class="grid">
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/question_reading/suspense_intro-01.wav?v=2', 'suspense_intro-01')"><span class="title">suspense_intro-01</span><span class="desc">Silêncio e escutem até o fim</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/question_reading/suspense_intro-02.wav?v=2', 'suspense_intro-02')"><span class="title">suspense_intro-02</span><span class="desc">Presta atenção nessa aqui</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/question_reading/suspense_intro-03.wav?v=2', 'suspense_intro-03')"><span class="title">suspense_intro-03</span><span class="desc">Ouçam tudo antes de sair clicando igual doido</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/question/go-01.wav?v=2', 'go-01')"><span class="title">go-01</span><span class="desc">Valendo!</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/question/go-02.wav?v=2', 'go-02')"><span class="title">go-02</span><span class="desc">Responde logo!</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/question/go-03.wav?v=2', 'go-03')"><span class="title">go-03</span><span class="desc">Já!</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/question/go-04.wav?v=2', 'go-04')"><span class="title">go-04</span><span class="desc">Vai!</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/question/go-05.wav?v=2', 'go-05')"><span class="title">go-05</span><span class="desc">Clica logo!</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/question/go-06.wav?v=2', 'go-06')"><span class="title">go-06</span><span class="desc">Manda ver!</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/question/time_low-01.wav?v=2', 'time_low-01')"><span class="title">time_low-01</span><span class="desc">Tá acabando o tempo, seus lerdos</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/question/time_low-02.wav?v=2', 'time_low-02')"><span class="title">time_low-02</span><span class="desc">Segundos finais! Vão ficar olhando pro nada?</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/question/time_low-03.wav?v=2', 'time_low-03')"><span class="title">time_low-03</span><span class="desc">Bora, o relógio não vai esperar vocês pensarem</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/question/all_locked-01.wav?v=2', 'all_locked-01')"><span class="title">all_locked-01</span><span class="desc">Todo mundo clicou. Agora vamos ver o estrago</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/question/all_locked-02.wav?v=2', 'all_locked-02')"><span class="title">all_locked-02</span><span class="desc">Fechou. Ninguém mais muda nada</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/question/all_locked-03.wav?v=2', 'all_locked-03')"><span class="title">all_locked-03</span><span class="desc">Palpites travados. Hora de ver quem passou vergonha</span></button>
+      </div>
+    </section>
+
+    <!-- 11. DUBLAGEM DO NARRADOR — REVELAÇÃO -->
+    <section>
+      <h2>💥 11. Dublagem do Narrador — Revelação (42 takes — completo)</h2>
+      <div class="grid">
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/reveal/zero_correct-01.wav?v=4', 'zero_correct-01')"><span class="title">zero_correct-01</span><span class="desc">Ninguém acertou porra nenhuma. Parabéns pela consistênc...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/reveal/zero_correct-02.wav?v=4', 'zero_correct-02')"><span class="title">zero_correct-02</span><span class="desc">Zero acertos? Os senhores estão fazendo o seu apresenta...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/reveal/zero_correct-03.wav?v=4', 'zero_correct-03')"><span class="title">zero_correct-03</span><span class="desc">Chutaram tudo errado com uma convicção linda.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/reveal/zero_correct-04.wav?v=4', 'zero_correct-04')"><span class="title">zero_correct-04</span><span class="desc">A pergunta tava dada e mesmo assim erraram em grupo.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/reveal/zero_correct-05.wav?v=4', 'zero_correct-05')"><span class="title">zero_correct-05</span><span class="desc">Nem um acerto. Abaixa a nota dessa turma, produção.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/reveal/zero_correct-06.wav?v=4', 'zero_correct-06')"><span class="title">zero_correct-06</span><span class="desc">Quatro opções na tela e conseguiram errar todas as certas.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/reveal/no_answers-01.wav?v=4', 'no_answers-01')"><span class="title">no_answers-01</span><span class="desc">Ninguém respondeu? Dormiram ou ficaram sem ar com o meu...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/reveal/no_answers-02.wav?v=4', 'no_answers-02')"><span class="title">no_answers-02</span><span class="desc">Zero cliques. Travou o cérebro de todo mundo ao mesmo t...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/reveal/no_answers-03.wav?v=4', 'no_answers-03')"><span class="title">no_answers-03</span><span class="desc">Acabou o tempo e ninguém apertou nada. Excelente partic...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/reveal/one_correct-01.wav?v=4', 'one_correct-01')"><span class="title">one_correct-01</span><span class="desc">Um único acerto. Joga um confete solitário aí, produção.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/reveal/one_correct-02.wav?v=4', 'one_correct-02')"><span class="title">one_correct-02</span><span class="desc">Aleluia, um cérebro funcionando nessa sala.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/reveal/one_correct-03.wav?v=4', 'one_correct-03')"><span class="title">one_correct-03</span><span class="desc">Um acertou e o resto ficou com cara de tacho.</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/reveal/one_correct-04.wav?v=4', 'one_correct-04')"><span class="title">one_correct-04</span><span class="desc">Uma pessoa salvou a pátria no meio desse bando de anta.</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/reveal/one_correct-05.wav?v=4', 'one_correct-05')"><span class="title">one_correct-05</span><span class="desc">Por um triz não dava zero de novo. Pelo menos alguém leu.</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/reveal/one_correct-06.wav?v=4', 'one_correct-06')"><span class="title">one_correct-06</span><span class="desc">Um único sobrevivente no gabarito. Que vergonha pros ou...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/reveal/all_correct-01.wav?v=4', 'all_correct-01')"><span class="title">all_correct-01</span><span class="desc">Todo mundo acertou? Que merda é essa, quem vazou a cola?</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/reveal/all_correct-02.wav?v=4', 'all_correct-02')"><span class="title">all_correct-02</span><span class="desc">Acerto geral. Parem de ir bem que estraga a minha graça.</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/reveal/all_correct-03.wav?v=4', 'all_correct-03')"><span class="title">all_correct-03</span><span class="desc">Todo mundo acertou junto? Tão colando no grupo, né?</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/reveal/all_correct-04.wav?v=4', 'all_correct-04')"><span class="title">all_correct-04</span><span class="desc">Acertaram todos. Calma que a próxima aperta.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/reveal/all_correct-05.wav?v=4', 'all_correct-05')"><span class="title">all_correct-05</span><span class="desc">Gabarito completo? Sobe o nível dessas perguntas, produ...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/reveal/all_correct-06.wav?v=4', 'all_correct-06')"><span class="title">all_correct-06</span><span class="desc">Parabéns pra sala inteira. Aproveitem enquanto tá fácil.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/reveal/mixed-01.wav?v=4', 'mixed-01')"><span class="title">mixed-01</span><span class="desc">Metade riu, metade se fodeu. Equilíbrio perfeito.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/reveal/mixed-02.wav?v=4', 'mixed-02')"><span class="title">mixed-02</span><span class="desc">Uns comemoram, outros já tão inventando desculpa.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/reveal/mixed-03.wav?v=4', 'mixed-03')"><span class="title">mixed-03</span><span class="desc">O palco rachou no meio. Adoro quem erra olhando feio pr...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/reveal/lead_swap-01.wav?v=4', 'lead_swap-01')"><span class="title">lead_swap-01</span><span class="desc">Olha a virada no placar! Mudou quem manda aqui.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/reveal/lead_swap-03.wav?v=4', 'lead_swap-03')"><span class="title">lead_swap-03</span><span class="desc">Tem líder novo na área. O antigo já pode descer do salto.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/reveal/lead_swap-04.wav?v=4', 'lead_swap-04')"><span class="title">lead_swap-04</span><span class="desc">Puxaram o tapete lá em cima. Acende o telão, produção.</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/reveal/lead_tie-01.wav?v=4', 'lead_tie-01')"><span class="title">lead_tie-01</span><span class="desc">Empate no topo! Briguem aí pra ver quem fica.</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/reveal/lead_tie-02.wav?v=4', 'lead_tie-02')"><span class="title">lead_tie-02</span><span class="desc">Empatados em primeiro. Dois teimosos dividindo o mesmo ...</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/reveal/lead_tie-03.wav?v=4', 'lead_tie-03')"><span class="title">lead_tie-03</span><span class="desc">Empate lá em cima. Traz só um troféu, produção, quero v...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/reveal/streak_three-01.wav?v=4', 'streak_three-01')"><span class="title">streak_three-01</span><span class="desc">Três seguidas! Alguém taca uma carta aí antes que fique...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/reveal/streak_three-02.wav?v=4', 'streak_three-02')"><span class="title">streak_three-02</span><span class="desc">Três certas em sequência. Já tá se achando gênio, né?</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/reveal/streak_three-03.wav?v=4', 'streak_three-03')"><span class="title">streak_three-03</span><span class="desc">Uma, duas, três seguidas. Parem de olhar e sabotem logo.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/reveal/comeback-01.wav?v=4', 'comeback-01')"><span class="title">comeback-01</span><span class="desc">Milagre no estúdio, acertou uma depois de tanto vexame.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/reveal/comeback-02.wav?v=4', 'comeback-02')"><span class="title">comeback-02</span><span class="desc">Olha quem acordou. Finalmente saiu um acerto.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/reveal/comeback-03.wav?v=4', 'comeback-03')"><span class="title">comeback-03</span><span class="desc">Voltou pro jogo. Achei que tinha esquecido como lê.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/reveal/sabotage_backfire-01.wav?v=4', 'sabotage_backfire-01')"><span class="title">sabotage_backfire-01</span><span class="desc">Refletiu na cara! Quem mandou tentar ser malandro sem o...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/reveal/sabotage_backfire-02.wav?v=4', 'sabotage_backfire-02')"><span class="title">sabotage_backfire-02</span><span class="desc">A carta voltou pro remetente. Toma essa de troco.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/reveal/sabotage_backfire-03.wav?v=4', 'sabotage_backfire-03')"><span class="title">sabotage_backfire-03</span><span class="desc">Bateu e voltou. Ai, como é bom quando o feitiço vira.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/reveal/winner_pending-01.wav?v=4', 'winner_pending-01')"><span class="title">winner_pending-01</span><span class="desc">O placar fechou. Segura o nome só mais um segundo.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/reveal/winner_pending-02.wav?v=4', 'winner_pending-02')"><span class="title">winner_pending-02</span><span class="desc">Temos um vencedor, mas eu gosto de fazer suspense antes...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/reveal/winner_pending-03.wav?v=4', 'winner_pending-03')"><span class="title">winner_pending-03</span><span class="desc">Acabou a disputa. Vamos pro pódio.</span></button>
+      </div>
+    </section>
+
+    <section>
+      <h2>🛒 12. Dublagem do Narrador — Mercador e Tigrinho (21 takes — completo)</h2>
+      <div class="grid">
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/merchant/merchant_open-01.wav?v=4', 'merchant_open-01')"><span class="title">merchant_open-01</span><span class="desc">O Mercador abriu. Comprem logo, e se pegarem fiado a co...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/merchant/merchant_open-02.wav?v=4', 'merchant_open-02')"><span class="title">merchant_open-02</span><span class="desc">Banca aberta! Gastem esses pontos antes que o vizinho l...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/merchant/merchant_open-03.wav?v=4', 'merchant_open-03')"><span class="title">merchant_open-03</span><span class="desc">O Mercador chegou com estoque novo. Vai resistir ou vai...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/merchant/merchant_open-04.wav?v=4', 'merchant_open-04')"><span class="title">merchant_open-04</span><span class="desc">Balcão aberto. Aqui você troca ponto por maldade.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/merchant/merchant_open-05.wav?v=4', 'merchant_open-05')"><span class="title">merchant_open-05</span><span class="desc">Escolham logo as cartas que o Mercador não tem o dia todo.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/merchant/merchant_open-06.wav?v=4', 'merchant_open-06')"><span class="title">merchant_open-06</span><span class="desc">Promoção imperdível: tudo caro e tudo sujo, do jeito qu...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/merchant/merchant_closed-01.wav?v=4', 'merchant_closed-01')"><span class="title">merchant_closed-01</span><span class="desc">Fechou a lojinha. Agora vão lá usar essas porcarias.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/merchant/merchant_closed-02.wav?v=4', 'merchant_closed-02')"><span class="title">merchant_closed-02</span><span class="desc">O Mercador foi embora. Espero que ninguém tenha ficado ...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/merchant/merchant_closed-03.wav?v=4', 'merchant_closed-03')"><span class="title">merchant_closed-03</span><span class="desc">Acabou as compras. De volta pro jogo.</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/merchant/tigrinho_win-01.wav?v=4', 'tigrinho_win-01')"><span class="title">tigrinho_win-01</span><span class="desc">Eita porra, o Tigrinho pagou mesmo? Confere se não bugou.</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/merchant/tigrinho_win-02.wav?v=4', 'tigrinho_win-02')"><span class="title">tigrinho_win-02</span><span class="desc">Soltou a carta! O Tigrinho ficou com pena e deu pontos.</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/merchant/tigrinho_win-03.wav?v=4', 'tigrinho_win-03')"><span class="title">tigrinho_win-03</span><span class="desc">Ganhou no giro. Cuidado que a sorte cobra depois.</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/merchant/tigrinho_loss-01.wav?v=4', 'tigrinho_loss-01')"><span class="title">tigrinho_loss-01</span><span class="desc">O Tigrinho comeu tudo. Quem mandou confiar num tigre?</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/merchant/tigrinho_loss-02.wav?v=4', 'tigrinho_loss-02')"><span class="title">tigrinho_loss-02</span><span class="desc">Rodou, brilhou e perdeu os pontos. Pelo menos a música ...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/merchant/tigrinho_loss-03.wav?v=4', 'tigrinho_loss-03')"><span class="title">tigrinho_loss-03</span><span class="desc">Perdeu no giro de novo. O vício tá bonito hoje.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/merchant/debt-01.wav?v=4', 'debt-01')"><span class="title">debt-01</span><span class="desc">Pegou fiado, é? Agora seu nome tá no caderninho.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/merchant/debt-02.wav?v=4', 'debt-02')"><span class="title">debt-02</span><span class="desc">Abriu dívida com o Mercador. Adoro ver gente enrolada e...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/merchant/debt-03.wav?v=4', 'debt-03')"><span class="title">debt-03</span><span class="desc">Entrou no fiado. Boa sorte tentando pagar isso sem chorar.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/merchant/rematch_debt-01.wav?v=4', 'rematch_debt-01')"><span class="title">rematch_debt-01</span><span class="desc">Pagou o fiado! Que sem graça, eu já tava preparando a c...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/merchant/rematch_debt-02.wav?v=4', 'rematch_debt-02')"><span class="title">rematch_debt-02</span><span class="desc">Quitou a dívida? Quem diria que existe gente honesta aqui.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/merchant/rematch_debt-03.wav?v=4', 'rematch_debt-03')"><span class="title">rematch_debt-03</span><span class="desc">Conta paga. Pode tirar o nome do Serasa do Caos.</span></button>
+      </div>
+    </section>
+
+    <section>
+      <h2>🎲 13. Dublagem do Narrador — Minigame (Apostas) (6 takes — completo)</h2>
+      <div class="grid">
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/minigame_bet/duel_bet-01.wav?v=4', 'duel_bet-01')"><span class="title">duel_bet-01</span><span class="desc">Tem duelo no palco. Apostem os pontos pra ver dois dese...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/minigame_bet/duel_bet-02.wav?v=4', 'duel_bet-02')"><span class="title">duel_bet-02</span><span class="desc">Duelo armado. Quem tiver coragem bota ponto na mesa.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/minigame_bet/duel_bet-03.wav?v=4', 'duel_bet-03')"><span class="title">duel_bet-03</span><span class="desc">Dois no palco e o resto apostando. Adoro quando lucram ...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_bet/group_bet-01.wav?v=4', 'group_bet-01')"><span class="title">group_bet-01</span><span class="desc">Apostas abertas pro minigame! Quem autorizou essa baixa...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_bet/group_bet-02.wav?v=4', 'group_bet-02')"><span class="title">group_bet-02</span><span class="desc">Minigame coletivo na tela. Apostem antes que a sorte mude.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_bet/group_bet-03.wav?v=4', 'group_bet-03')"><span class="title">group_bet-03</span><span class="desc">Vai todo mundo pro minigame agora. Podem apostar seus p...</span></button>
+      </div>
+    </section>
+
+    <section>
+      <h2>⚡ 14. Dublagem do Narrador — Minigame (Em Andamento) (9 takes — completo)</h2>
+      <div class="grid">
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/duel_go-01.wav?v=4', 'duel_go-01')"><span class="title">duel_go-01</span><span class="desc">Desafiantes prontos? Comecem logo.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/duel_go-02.wav?v=4', 'duel_go-02')"><span class="title">duel_go-02</span><span class="desc">Começou o duelo. Sem choro.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/duel_go-03.wav?v=4', 'duel_go-03')"><span class="title">duel_go-03</span><span class="desc">Caiam dentro.</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/minigame_play/group_go-01.wav?v=4', 'group_go-01')"><span class="title">group_go-01</span><span class="desc">Valendo o minigame! Tentem não fazer papel de bobo.</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/minigame_play/group_go-02.wav?v=4', 'group_go-02')"><span class="title">group_go-02</span><span class="desc">Começou! Dedo rápido e zero dignidade.</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/minigame_play/group_go-03.wav?v=4', 'group_go-03')"><span class="title">group_go-03</span><span class="desc">Todo mundo pronto? Já tá valendo.</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/minigame_play/blind_clock-01.wav?v=4', 'blind_clock-01')"><span class="title">blind_clock-01</span><span class="desc">Silêncio agora e contem na cabeça. Quero ver esse relóg...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/minigame_play/blind_clock-02.wav?v=4', 'blind_clock-02')"><span class="title">blind_clock-02</span><span class="desc">Contem em silêncio, meus anjos. Se errarem por pouco, e...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/minigame_play/blind_clock-03.wav?v=4', 'blind_clock-03')"><span class="title">blind_clock-03</span><span class="desc">Agora é só vocês e a contagem na cabeça. Boa sorte.</span></button>
+      </div>
+    </section>
+
+    <section>
+      <h2>🏅 15. Dublagem do Narrador — Minigame (Resultado) (6 takes — completo)</h2>
+      <div class="grid">
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/minigame_result/duel_draw-01.wav?v=4', 'duel_draw-01')"><span class="title">duel_draw-01</span><span class="desc">Empatou? Sério que não serviram nem pra se derrotar dir...</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/minigame_result/duel_draw-02.wav?v=4', 'duel_draw-02')"><span class="title">duel_draw-02</span><span class="desc">Deu empate no duelo. Que desperdício de disputa.</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/narrador/minigame_result/duel_draw-03.wav?v=4', 'duel_draw-03')"><span class="title">duel_draw-03</span><span class="desc">Empataram. Podem dividir o constrangimento pela metade.</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/minigame_result/minigame_result-01.wav?v=4', 'minigame_result-01')"><span class="title">minigame_result-01</span><span class="desc">Resultado no telão. Que bagunça bonita de assistir.</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/minigame_result/minigame_result-02.wav?v=4', 'minigame_result-02')"><span class="title">minigame_result-02</span><span class="desc">Fechou o minigame. Olhem no telão quem se deu bem e que...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/minigame_result/minigame_result-03.wav?v=4', 'minigame_result-03')"><span class="title">minigame_result-03</span><span class="desc">Acabou a prova. Confiram o estrago no placar.</span></button>
+      </div>
+    </section>
+
+    <section>
+      <h2>🏆 16. Dublagem do Narrador — Pódio (9 takes — completo)</h2>
+      <div class="grid">
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/podium/winner_intro-01.wav?v=4', 'winner_intro-01')"><span class="title">winner_intro-01</span><span class="desc">Solta esse confete, produção! O Quiz do Caos tem campeão.</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/podium/winner_intro-02.wav?v=4', 'winner_intro-02')"><span class="title">winner_intro-02</span><span class="desc">Depois de tanta traição e chute torto, alguém sobrevive...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/narrador/podium/winner_intro-03.wav?v=4', 'winner_intro-03')"><span class="title">winner_intro-03</span><span class="desc">Chegamos ao pódio. Pena que o show principal ainda seja...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/podium/winner_intro-04.wav?v=4', 'winner_intro-04')"><span class="title">winner_intro-04</span><span class="desc">Chegamos ao fim. Vamos revelar logo quem levou.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/podium/winner_intro-05.wav?v=4', 'winner_intro-05')"><span class="title">winner_intro-05</span><span class="desc">Acende o pódio, produção. Hora do nome.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/narrador/podium/winner_intro-06.wav?v=4', 'winner_intro-06')"><span class="title">winner_intro-06</span><span class="desc">Acabaram as cartas, acabou a desculpa. Vamos entregar o...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/podium/podium-01.wav?v=4', 'podium-01')"><span class="title">podium-01</span><span class="desc">Sobreviveram ao palco de hoje. Agora podem ir até a pró...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/podium/podium-02.wav?v=4', 'podium-02')"><span class="title">podium-02</span><span class="desc">Obrigado pela audiência e pelas humilhações. Até o próx...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/narrador/podium/podium-03.wav?v=4', 'podium-03')"><span class="title">podium-03</span><span class="desc">Palmas pro campeão! Os derrotados ganham um abraço e a ...</span></button>
+      </div>
+    </section>
+
+    <!-- 17. DUBLAGEM DOS CHEFÕES -->
+    <section>
+      <h2>🐉 17. Dublagem — Dragão da Inflação (42 takes — completo)</h2>
+      <div class="grid">
+        <button class="pad tag-red" onclick="playFile('./dublagem/inflation_dragon/preparation/first_entry-01.wav?v=1', 'inflation_dragon/first_entry-01')"><span class="title">🎬 first_entry-01</span><span class="desc">Assinem aqui, é só uma perguntinha. O resto tá nas letr...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/inflation_dragon/preparation/first_entry-02.wav?v=1', 'inflation_dragon/first_entry-02')"><span class="title">🎬 first_entry-02</span><span class="desc">A agência abriu! Uma resposta, por gentileza, e leiam a...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/inflation_dragon/preparation/first_entry-03.wav?v=1', 'inflation_dragon/first_entry-03')"><span class="title">🎬 first_entry-03</span><span class="desc">Dragão da Inflação, muito prazer. Entrem na fila, que a...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/inflation_dragon/preparation/second_entry-01.wav?v=1', 'inflation_dragon/second_entry-01')"><span class="title">🎬 second_entry-01</span><span class="desc">Voltei, e a saudade de vocês rendeu juros.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/inflation_dragon/preparation/second_entry-02.wav?v=1', 'inflation_dragon/second_entry-02')"><span class="title">🎬 second_entry-02</span><span class="desc">A primeira visita era cortesia de abertura, hein? Essa ...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/inflation_dragon/preparation/second_entry-03.wav?v=1', 'inflation_dragon/second_entry-03')"><span class="title">🎬 second_entry-03</span><span class="desc">Que bom rever os clientes! A conta ficou esperando você...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/inflation_dragon/preparation/second_after_zero-01.wav?v=1', 'inflation_dragon/second_after_zero-01')"><span class="title">🎬 second_after_zero-01</span><span class="desc">Na outra visita até o gabarito saiu devedor.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/inflation_dragon/preparation/second_after_zero-02.wav?v=1', 'inflation_dragon/second_after_zero-02')"><span class="title">🎬 second_after_zero-02</span><span class="desc">Zero acertos da última vez, e o meu relatório chamou is...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/inflation_dragon/preparation/second_after_zero-03.wav?v=1', 'inflation_dragon/second_after_zero-03')"><span class="title">🎬 second_after_zero-03</span><span class="desc">Já voltei. Da outra vez vocês deixaram o campo dos acer...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/inflation_dragon/preparation/third_plus_entry-01.wav?v=1', 'inflation_dragon/third_plus_entry-01')"><span class="title">🎬 third_plus_entry-01</span><span class="desc">A essa altura eu já posso cobrar taxa de manutenção do ...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/inflation_dragon/preparation/third_plus_entry-02.wav?v=1', 'inflation_dragon/third_plus_entry-02')"><span class="title">🎬 third_plus_entry-02</span><span class="desc">Com tanta frequência, a agência já pode oferecer um pac...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/inflation_dragon/preparation/third_plus_entry-03.wav?v=1', 'inflation_dragon/third_plus_entry-03')"><span class="title">🎬 third_plus_entry-03</span><span class="desc">Tantas visitas e ninguém me pediu cartão de cliente ainda?</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/inflation_dragon/preparation/third_plus_after_solo-01.wav?v=1', 'inflation_dragon/third_plus_after_solo-01')"><span class="title">🎬 third_plus_after_solo-01</span><span class="desc">Da última vez só um acertou, então pode abrir a agência...</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/inflation_dragon/preparation/third_plus_after_solo-02.wav?v=1', 'inflation_dragon/third_plus_after_solo-02')"><span class="title">🎬 third_plus_after_solo-02</span><span class="desc">Um acerto no último atendimento? Anotei como movimentaç...</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/inflation_dragon/preparation/third_plus_after_solo-03.wav?v=1', 'inflation_dragon/third_plus_after_solo-03')"><span class="title">🎬 third_plus_after_solo-03</span><span class="desc">Só um cliente acertou da última vez, e o meu contador p...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/inflation_dragon/preparation/third_plus_after_all-01.wav?v=1', 'inflation_dragon/third_plus_after_all-01')"><span class="title">🎬 third_plus_after_all-01</span><span class="desc">Da última vez todo mundo acertou, e o meu gerente ainda...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/inflation_dragon/preparation/third_plus_after_all-02.wav?v=1', 'inflation_dragon/third_plus_after_all-02')"><span class="title">🎬 third_plus_after_all-02</span><span class="desc">Todos acertaram da última vez? O banco abre investigaçã...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/inflation_dragon/preparation/third_plus_after_all-03.wav?v=1', 'inflation_dragon/third_plus_after_all-03')"><span class="title">🎬 third_plus_after_all-03</span><span class="desc">A última visita fechou com acerto geral. Dia difícil pr...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/inflation_dragon/preparation/late_entry-01.wav?v=1', 'inflation_dragon/late_entry-01')"><span class="title">🎬 late_entry-01</span><span class="desc">Reta final, e até o troféu já pediu empréstimo.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/inflation_dragon/preparation/late_entry-02.wav?v=1', 'inflation_dragon/late_entry-02')"><span class="title">🎬 late_entry-02</span><span class="desc">Na reta final eu acompanho esse saldo bem de pertinho.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/inflation_dragon/preparation/late_entry-03.wav?v=1', 'inflation_dragon/late_entry-03')"><span class="title">🎬 late_entry-03</span><span class="desc">Tão vendo o troféu? Meu banco já separou um gerente só ...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/inflation_dragon/reveal/zero_correct-01.wav?v=1', 'inflation_dragon/zero_correct-01')"><span class="title">💥 zero_correct-01</span><span class="desc">O gabarito venceu hoje, e vocês pagam no mês que vem.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/inflation_dragon/reveal/zero_correct-02.wav?v=1', 'inflation_dragon/zero_correct-02')"><span class="title">💥 zero_correct-02</span><span class="desc">Conferi os palpites um por um e nenhum passou na anális...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/inflation_dragon/reveal/zero_correct-03.wav?v=1', 'inflation_dragon/zero_correct-03')"><span class="title">💥 zero_correct-03</span><span class="desc">A agência recebeu as respostas e o saldo de acertos fic...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/inflation_dragon/reveal/no_answers-01.wav?v=1', 'inflation_dragon/no_answers-01')"><span class="title">💥 no_answers-01</span><span class="desc">Nem uma resposta? Então eu cobro pela consulta.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/inflation_dragon/reveal/no_answers-02.wav?v=1', 'inflation_dragon/no_answers-02')"><span class="title">💥 no_answers-02</span><span class="desc">Nenhum cliente atendeu, e eu registro como visita impro...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/inflation_dragon/reveal/no_answers-03.wav?v=1', 'inflation_dragon/no_answers-03')"><span class="title">💥 no_answers-03</span><span class="desc">Nem um palpite entrou no sistema. E o meu expediente, q...</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/inflation_dragon/reveal/one_correct-01.wav?v=1', 'inflation_dragon/one_correct-01')"><span class="title">💥 one_correct-01</span><span class="desc">Um acerto. Eu tinha calculado um pouquinho menos.</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/inflation_dragon/reveal/one_correct-02.wav?v=1', 'inflation_dragon/one_correct-02')"><span class="title">💥 one_correct-02</span><span class="desc">Um acerto aprovado, pode guardar o comprovante.</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/inflation_dragon/reveal/one_correct-03.wav?v=1', 'inflation_dragon/one_correct-03')"><span class="title">💥 one_correct-03</span><span class="desc">Uma resposta certa? Coisa rara até no meu extrato.</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/inflation_dragon/reveal/all_correct-01.wav?v=1', 'inflation_dragon/all_correct-01')"><span class="title">💥 all_correct-01</span><span class="desc">Todo mundo acertou? Vou demitir a calculadora.</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/inflation_dragon/reveal/all_correct-02.wav?v=1', 'inflation_dragon/all_correct-02')"><span class="title">💥 all_correct-02</span><span class="desc">Acerto geral, e essa planilha volta direto pro financeiro.</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/inflation_dragon/reveal/all_correct-03.wav?v=1', 'inflation_dragon/all_correct-03')"><span class="title">💥 all_correct-03</span><span class="desc">A agência aprovou todo mundo? Tragam o contador antes q...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/inflation_dragon/reveal/mixed-01.wav?v=1', 'inflation_dragon/mixed-01')"><span class="title">💥 mixed-01</span><span class="desc">Teve lucro e teve prejuízo, agora eu quero ver o extrato.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/inflation_dragon/reveal/mixed-02.wav?v=1', 'inflation_dragon/mixed-02')"><span class="title">💥 mixed-02</span><span class="desc">Alguns fecharam no azul. Os outros já conhecem o caminh...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/inflation_dragon/reveal/mixed-03.wav?v=1', 'inflation_dragon/mixed-03')"><span class="title">💥 mixed-03</span><span class="desc">Uns acertaram, e os outros ficaram na fila esperando se...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/inflation_dragon/reveal/special-01.wav?v=1', 'inflation_dragon/special-01')"><span class="title">💥 special-01</span><span class="desc">Ouviu esse barulho? Foi o boleto caindo.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/inflation_dragon/reveal/special-02.wav?v=1', 'inflation_dragon/special-02')"><span class="title">💥 special-02</span><span class="desc">Aviso do banco: a penalidade pesou no saldo de alguém.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/inflation_dragon/reveal/special-03.wav?v=1', 'inflation_dragon/special-03')"><span class="title">💥 special-03</span><span class="desc">O desconto foi gordo. Confiram o extrato com calma, que...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/inflation_dragon/reveal/exit-01.wav?v=1', 'inflation_dragon/exit-01')"><span class="title">💥 exit-01</span><span class="desc">A agência fecha, mas os juros ficam de plantão.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/inflation_dragon/reveal/exit-02.wav?v=1', 'inflation_dragon/exit-02')"><span class="title">💥 exit-02</span><span class="desc">Fechou o atendimento, e os encargos fazem hora extra.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/inflation_dragon/reveal/exit-03.wav?v=1', 'inflation_dragon/exit-03')"><span class="title">💥 exit-03</span><span class="desc">Vou recolher o balcão. Bom descanso pra quem ainda cons...</span></button>
+      </div>
+    </section>
+
+    <section>
+      <h2>🐙 18. Dublagem — Polvo do Prazo (39/42 takes gravados)</h2>
+      <div class="grid">
+        <button class="pad tag-gold" onclick="playFile('./dublagem/deadline_octopus/preparation/first_entry-01.wav?v=1', 'deadline_octopus/first_entry-01')"><span class="title">🎬 first_entry-01</span><span class="desc">Olho no relógio! Trouxe oito braços e nenhum minuto de ...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/deadline_octopus/preparation/first_entry-02.wav?v=1', 'deadline_octopus/first_entry-02')"><span class="title">🎬 first_entry-02</span><span class="desc">Oito braços e um cronômetro, adivinhem qual eu vou vigiar.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/deadline_octopus/preparation/first_entry-03.wav?v=1', 'deadline_octopus/first_entry-03')"><span class="title">🎬 first_entry-03</span><span class="desc">Primeira pauta: quero resposta dentro do prazo, e o pra...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/deadline_octopus/preparation/second_entry-01.wav?v=1', 'deadline_octopus/second_entry-01')"><span class="title">🎬 second_entry-01</span><span class="desc">Ainda aqui? A próxima entrega já tá atrasada.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/deadline_octopus/preparation/second_entry-02.wav?v=1', 'deadline_octopus/second_entry-02')"><span class="title">🎬 second_entry-02</span><span class="desc">Tô de volta, então tirem da agenda aquele tempo que voc...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/deadline_octopus/preparation/second_entry-03.wav?v=1', 'deadline_octopus/second_entry-03')"><span class="title">🎬 second_entry-03</span><span class="desc">Segunda chamada! O cronômetro já tá em cima da mesa.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/deadline_octopus/preparation/second_after_zero-01.wav?v=1', 'deadline_octopus/second_after_zero-01')"><span class="title">🎬 second_after_zero-01</span><span class="desc">Da outra vez ninguém entregou direito, então agora eu f...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/deadline_octopus/preparation/second_after_zero-02.wav?v=1', 'deadline_octopus/second_after_zero-02')"><span class="title">🎬 second_after_zero-02</span><span class="desc">Zero acertos na última entrega. Reunião curta, por favo...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/deadline_octopus/preparation/second_after_zero-03.wav?v=1', 'deadline_octopus/second_after_zero-03')"><span class="title">🎬 second_after_zero-03</span><span class="desc">Voltei pra cobrar a revisão, porque da outra vez nenhum...</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/deadline_octopus/preparation/third_plus_entry-01.wav?v=1', 'deadline_octopus/third_plus_entry-01')"><span class="title">🎬 third_plus_entry-01</span><span class="desc">Outra reunião sobre prazo? Eu devia ter mandado um bilh...</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/deadline_octopus/preparation/third_plus_entry-02.wav?v=1', 'deadline_octopus/third_plus_entry-02')"><span class="title">🎬 third_plus_entry-02</span><span class="desc">Vocês de novo! Já marquei esse encontro como recorrente...</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/deadline_octopus/preparation/third_plus_entry-03.wav?v=1', 'deadline_octopus/third_plus_entry-03')"><span class="title">🎬 third_plus_entry-03</span><span class="desc">Outra reunião, que ótimo, eu tava quase conseguindo res...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/deadline_octopus/preparation/third_plus_after_solo-01.wav?v=1', 'deadline_octopus/third_plus_after_solo-01')"><span class="title">🎬 third_plus_after_solo-01</span><span class="desc">Da última vez um entregou certo. Alguém anotou como foi?</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/deadline_octopus/preparation/third_plus_after_solo-02.wav?v=1', 'deadline_octopus/third_plus_after_solo-02')"><span class="title">🎬 third_plus_after_solo-02</span><span class="desc">Só uma entrega passou da última vez, e quem fez vai pas...</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/deadline_octopus/preparation/third_plus_after_solo-03.wav?v=1', 'deadline_octopus/third_plus_after_solo-03')"><span class="title">🎬 third_plus_after_solo-03</span><span class="desc">Um acerto na última visita... vamos ver se alguém leu a...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/deadline_octopus/preparation/third_plus_after_all-01.wav?v=1', 'deadline_octopus/third_plus_after_all-01')"><span class="title">🎬 third_plus_after_all-01</span><span class="desc">Todo mundo entregou certo da última vez? Quem mexeu no ...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/deadline_octopus/preparation/third_plus_after_all-02.wav?v=1', 'deadline_octopus/third_plus_after_all-02')"><span class="title">🎬 third_plus_after_all-02</span><span class="desc">A turma toda acertou da última vez e eu ainda tô procur...</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/deadline_octopus/preparation/third_plus_after_all-03.wav?v=1', 'deadline_octopus/third_plus_after_all-03')"><span class="title">🎬 third_plus_after_all-03</span><span class="desc">Acerto geral na última entrega, então hoje eu mesma con...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/deadline_octopus/preparation/late_entry-01.wav?v=1', 'deadline_octopus/late_entry-01')"><span class="title">🎬 late_entry-01</span><span class="desc">Último trecho e o meu calendário piscando em vermelho!</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/deadline_octopus/preparation/late_entry-02.wav?v=1', 'deadline_octopus/late_entry-02')"><span class="title">🎬 late_entry-02</span><span class="desc">Último trecho! Quero o foco de quem acabou de ouvir ‘é ...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/deadline_octopus/preparation/late_entry-03.wav?v=1', 'deadline_octopus/late_entry-03')"><span class="title">🎬 late_entry-03</span><span class="desc">Reta final, para de olhar pra minha agenda e anda!</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/deadline_octopus/reveal/zero_correct-01.wav?v=1', 'deadline_octopus/zero_correct-01')"><span class="title">💥 zero_correct-01</span><span class="desc">Recebi as respostas. Cadê a versão que funciona?</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/deadline_octopus/reveal/zero_correct-02.wav?v=1', 'deadline_octopus/zero_correct-02')"><span class="title">💥 zero_correct-02</span><span class="desc">Respostas recebidas, zero aprovadas. Quem revisou essa ...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/deadline_octopus/reveal/zero_correct-03.wav?v=1', 'deadline_octopus/zero_correct-03')"><span class="title">💥 zero_correct-03</span><span class="desc">Li os palpites inteiros e não achei um acerto sequer.</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/deadline_octopus/reveal/no_answers-01.wav?v=1', 'deadline_octopus/no_answers-01')"><span class="title">💥 no_answers-01</span><span class="desc">Meu relógio trabalhou sozinho nessa?</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/deadline_octopus/reveal/no_answers-02.wav?v=1', 'deadline_octopus/no_answers-02')"><span class="title">💥 no_answers-02</span><span class="desc">Nem uma resposta? Podiam pelo menos ter cancelado a reu...</span></button>
+        <button class="pad tag-legend" onclick="playFile('./dublagem/deadline_octopus/reveal/no_answers-03.wav?v=1', 'deadline_octopus/no_answers-03')"><span class="title">💥 no_answers-03</span><span class="desc">Cronômetro encerrado e a caixa de entrada nem abriu.</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/deadline_octopus/reveal/one_correct-01.wav?v=1', 'deadline_octopus/one_correct-01')"><span class="title">💥 one_correct-01</span><span class="desc">Uma entrega certa! Quem foi que achou tempo?</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/deadline_octopus/reveal/one_correct-02.wav?v=1', 'deadline_octopus/one_correct-02')"><span class="title">💥 one_correct-02</span><span class="desc">Passou uma! Alguém aqui revisou o trabalho, que milagre.</span></button>
+        <button class="pad tag-red" onclick="playFile('./dublagem/deadline_octopus/reveal/one_correct-03.wav?v=1', 'deadline_octopus/one_correct-03')"><span class="title">💥 one_correct-03</span><span class="desc">Um acerto, olha só, o prazo serviu pra alguém.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/deadline_octopus/reveal/all_correct-01.wav?v=1', 'deadline_octopus/all_correct-01')"><span class="title">💥 all_correct-01</span><span class="desc">Todo mundo entregou? Pronto, agora a atrasada sou eu.</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/deadline_octopus/reveal/all_correct-02.wav?v=1', 'deadline_octopus/all_correct-02')"><span class="title">💥 all_correct-02</span><span class="desc">A equipe toda acertou, e eu vou dar bronca em quem agora?</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/deadline_octopus/reveal/all_correct-03.wav?v=1', 'deadline_octopus/all_correct-03')"><span class="title">💥 all_correct-03</span><span class="desc">Entrega certa de todo mundo? Lá se vai a minha reunião ...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/deadline_octopus/reveal/mixed-01.wav?v=1', 'deadline_octopus/mixed-01')"><span class="title">💥 mixed-01</span><span class="desc">Parte da equipe passou, o resto ganhou outra reunião.</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/deadline_octopus/reveal/mixed-02.wav?v=1', 'deadline_octopus/mixed-02')"><span class="title">💥 mixed-02</span><span class="desc">Algumas entregas passaram. Quem errou, gabarito na tela...</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/deadline_octopus/reveal/mixed-03.wav?v=1', 'deadline_octopus/mixed-03')"><span class="title">💥 mixed-03</span><span class="desc">Já sei quem vai ficar pra reunião de revisão, e não foi...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/deadline_octopus/reveal/special-01.wav?v=1', 'deadline_octopus/special-01')"><span class="title">💥 special-01</span><span class="desc">Essa entrega chegou quente, nem deu tempo de cobrar.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/deadline_octopus/reveal/special-02.wav?v=1', 'deadline_octopus/special-02')"><span class="title">💥 special-02</span><span class="desc">Certa e rápida? Tem bônus nessa entrega, vai.</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/deadline_octopus/reveal/special-03.wav?v=1', 'deadline_octopus/special-03')"><span class="title">💥 special-03</span><span class="desc">Saiu bônus de velocidade! Até eu respeitei esse prazo.</span></button>
       </div>
     </section>
 
@@ -470,6 +772,7 @@
 
       const configs = {
         lobby:       { bpm: 116, bass: [110,0,110,130.8,146.8,0,164.8,146.8], lead: [440,0,523.2,0,587.3,659.2,0,523.2], wave: 'triangle' },
+        lobby2:      { bpm: 112, bass: [130.8,0,196,0,164.8,0,196,174.6, 146.8,0,196,0,155.6,0,196,146.8], lead: [0,523.2,0,659.2,0,587.3,0,523.2, 0,587.3,0,698.4,784,0,659.2,523.2], wave: 'sawtooth' },
         prep:        { bpm: 132, bass: [130.8,130.8,0,155.5,174.6,0,155.5,130.8], lead: [523.2,0,622.2,523.2,698.4,0,622.2,0], wave: 'sawtooth' },
         reading:     { bpm: 90,  bass: [73.4,0,0,0,73.4,0,82.4,0], lead: [220,0,0,0,233.1,0,0,0], wave: 'sine' },
         question:    { bpm: 112, bass: [98,0,98,0,116.5,0,130.8,98], lead: [392,0,466.1,0,523.2,0,466.1,392], wave: 'triangle' },
@@ -481,9 +784,24 @@
       const cfg = configs[mode];
       setStatus(`BGM: ${mode.toUpperCase()} (${cfg.bpm} BPM)`);
 
+      if (mode === 'lobby2') {
+        // Intro curta de fanfarra teatral (caixa + acorde de metais + crash) antes de entrar no vamp
+        [0, 0.09, 0.18, 0.27, 0.36].forEach(d =>
+          noise({ dur: 0.05, vol: 0.14, filterFreq: 2400, delay: d, bus: 'bgm' })
+        );
+        [261.63, 329.63, 392.0, 523.25].forEach(f =>
+          tone({ freq: f, dur: 0.22, type: 'sawtooth', vol: 0.11, delay: 0.42, bus: 'bgm' })
+        );
+        [293.66, 349.23, 440.0, 587.33].forEach(f =>
+          tone({ freq: f, dur: 0.48, type: 'sawtooth', vol: 0.12, delay: 0.68, bus: 'bgm' })
+        );
+        noise({ dur: 0.55, vol: 0.16, filterFreq: 5200, filterType: 'highpass', delay: 0.68, bus: 'bgm' });
+      }
+
       const tick = () => {
         if (currentBgm !== mode) return;
-        const i = bgmStep % 8;
+        const len = cfg.bass.length;
+        const i = bgmStep % len;
         const b = cfg.bass[i];
         const l = cfg.lead[i];
 
@@ -508,12 +826,35 @@
           );
         }
 
-        if (b) tone({ freq: b * pitchBoost, dur: urgent ? 0.09 : 0.16, type: (mode === 'boss' || urgent) ? 'sawtooth' : 'triangle', vol: 0.24, bus: 'bgm' });
-        if (l) tone({ freq: l * pitchBoost, dur: urgent ? 0.07 : 0.12, type: cfg.wave, vol: 0.11, bus: 'bgm' });
+        if (mode === 'lobby2') {
+          // Pula os 4 primeiros steps enquanto a intro de fanfarra toca
+          if (bgmStep >= 4) {
+            if (b) tone({ freq: b, dur: 0.14, type: 'triangle', vol: 0.28, bus: 'bgm' }); // Tuba/baixo saltitante
+            // Piano staccato no contratempo
+            if (i % 2 === 1 && l) {
+              tone({ freq: l * 0.5, dur: 0.08, type: 'triangle', vol: 0.11, bus: 'bgm' });
+              tone({ freq: l * 0.75, dur: 0.08, type: 'triangle', vol: 0.08, bus: 'bgm' });
+            }
+            // Caixa de marcha (2 e 4 + ghost notes leves)
+            if (i % 4 === 2) noise({ dur: 0.07, vol: 0.14, filterFreq: 2200, bus: 'bgm' });
+            else if (i % 4 === 0) tone({ freq: 115, endFreq: 42, dur: 0.11, type: 'sine', vol: 0.3, bus: 'bgm' });
+            else if (i === 11 || i === 15) noise({ dur: 0.035, vol: 0.07, filterFreq: 2800, bus: 'bgm' });
 
-        if (i % 4 === 0 && mode !== 'reading') tone({ freq: 120, endFreq: 38, dur: 0.1, type: 'sine', vol: 0.3, bus: 'bgm' });
-        if ((i % 2 === 1 || urgent || mode === 'boss') && mode !== 'reading') {
-          noise({ dur: 0.035, vol: urgent ? 0.15 : 0.06, filterFreq: 7500, filterType: 'highpass', bus: 'bgm' });
+            // Resposta cômica de metais só no fim do ciclo (compasso 4)
+            if (i === 12) {
+              [392.0, 493.88, 587.33].forEach(f => tone({ freq: f, dur: 0.12, type: 'sawtooth', vol: 0.08, bus: 'bgm' }));
+            } else if (i === 14) {
+              [349.23, 440.0, 523.25].forEach(f => tone({ freq: f, dur: 0.16, type: 'sawtooth', vol: 0.09, bus: 'bgm' }));
+            }
+          }
+        } else {
+          if (b) tone({ freq: b * pitchBoost, dur: urgent ? 0.09 : 0.16, type: (mode === 'boss' || urgent) ? 'sawtooth' : 'triangle', vol: 0.24, bus: 'bgm' });
+          if (l) tone({ freq: l * pitchBoost, dur: urgent ? 0.07 : 0.12, type: cfg.wave, vol: 0.11, bus: 'bgm' });
+
+          if (i % 4 === 0 && mode !== 'reading') tone({ freq: 120, endFreq: 38, dur: 0.1, type: 'sine', vol: 0.3, bus: 'bgm' });
+          if ((i % 2 === 1 || urgent || mode === 'boss') && mode !== 'reading') {
+            noise({ dur: 0.035, vol: urgent ? 0.15 : 0.06, filterFreq: 7500, filterType: 'highpass', bus: 'bgm' });
+          }
         }
         bgmStep++;
         const nextMs = Math.max(95, (60 / curBpm / 2) * 1000);

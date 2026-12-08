@@ -2,12 +2,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual é o satélite natural da Terra?",
+    "question": "Qual sensor de movimento de um celular mede acelerações nos seus eixos?",
     "options": [
-      "Lua",
-      "Titã",
-      "Europa",
-      "Fobos"
+      "Acelerômetro",
+      "Microfone",
+      "Sensor de luz",
+      "Leitor de digitais"
     ],
     "correctIndex": 0
   },
@@ -38,12 +38,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual empresa desenvolveu o mecanismo de busca mais usado na web e o navegador Chrome?",
+    "question": "Qual periférico digitaliza uma folha de papel?",
     "options": [
-      "Yahoo",
-      "Microsoft",
-      "Apple",
-      "Google"
+      "Projetor",
+      "Roteador",
+      "Monitor",
+      "Scanner"
     ],
     "correctIndex": 3
   },
@@ -62,12 +62,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual é o segundo planeta mais próximo do Sol no nosso Sistema Solar?",
+    "question": "Qual material é atraído com facilidade por um ímã comum?",
     "options": [
-      "Mercúrio",
-      "Vênus",
-      "Marte",
-      "Terra"
+      "Vidro",
+      "Ferro",
+      "Isopor",
+      "Borracha"
     ],
     "correctIndex": 1
   },
@@ -86,12 +86,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual é o principal componente do ar atmosférico da Terra, compondo cerca de 78% do volume?",
+    "question": "Que ação reúne vários arquivos em um único pacote .zip?",
     "options": [
-      "Oxigênio",
-      "Argônio",
-      "Gás carbônico",
-      "Nitrogênio"
+      "Imprimir",
+      "Criptografar",
+      "Renomear",
+      "Compactar"
     ],
     "correctIndex": 3
   },
@@ -134,12 +134,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual dispositivo periférico é utilizado para apontar e clicar em itens na tela do computador?",
+    "question": "Qual comando corta um trecho de texto e o envia para a área de transferência?",
     "options": [
-      "Teclado",
-      "Impressora",
-      "Caixa de som",
-      "Mouse"
+      "Copiar",
+      "Desfazer",
+      "Selecionar tudo",
+      "Recortar"
     ],
     "correctIndex": 3
   },
@@ -170,24 +170,24 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual força atrai todos os objetos em direção ao centro da Terra?",
+    "question": "Que equipamento transforma uma página digital em uma folha impressa?",
     "options": [
-      "Magnetismo",
-      "Atrito",
-      "Gravidade",
-      "Força nuclear"
+      "Scanner",
+      "Monitor",
+      "Impressora",
+      "Projetor"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual empresa fabrica o videogame PlayStation?",
+    "question": "Qual componente guarda os arquivos do computador mesmo depois de desligado?",
     "options": [
-      "Nintendo",
-      "Microsoft",
-      "Sega",
-      "Sony"
+      "Memória RAM",
+      "Ventoinha",
+      "Fonte de alimentação",
+      "Unidade de armazenamento"
     ],
     "correctIndex": 3
   },
@@ -230,24 +230,24 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual instrumento médico é utilizado para escutar os batimentos cardíacos e sons pulmonares?",
+    "question": "Qual recipiente de laboratório alto e estreito tem graduação para medir volume com mais precisão que um béquer?",
     "options": [
-      "Termômetro",
-      "Esfigmomanômetro",
-      "Bisturi",
-      "Estetoscópio"
+      "Funil",
+      "Almofariz",
+      "Placa de Petri",
+      "Proveta graduada"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 1,
-    "question": "Qual planeta do Sistema Solar é famoso por seus grandes anéis visíveis?",
+    "question": "Que utensílio separa pedrinhas da areia com uma malha?",
     "options": [
-      "Saturno",
-      "Júpiter",
-      "Urano",
-      "Netuno"
+      "Peneira",
+      "Jarra",
+      "Balança",
+      "Espátula"
     ],
     "correctIndex": 0
   },
@@ -314,12 +314,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 2,
-    "question": "Qual é a unidade padrão de medida de força no Sistema Internacional (SI)?",
+    "question": "Qual propriedade explica por que o óleo não se mistura espontaneamente com a água?",
     "options": [
-      "Joule",
-      "Watt",
-      "Newton",
-      "Pascal"
+      "Diferença de cor",
+      "Diferença de transparência",
+      "Diferença de polaridade",
+      "Diferença de temperatura"
     ],
     "correctIndex": 2
   },
@@ -374,12 +374,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 2,
-    "question": "Qual astro celeste é considerado um planeta anão pelo sistema da UAI desde 2006?",
+    "question": "Qual tipo de ligação ocorre pela atração entre íons de cargas opostas?",
     "options": [
-      "Ceres",
-      "Éris",
-      "Haumea",
-      "Plutão"
+      "Covalente",
+      "Metálica",
+      "Ligação de hidrogênio",
+      "Iônica"
     ],
     "correctIndex": 3
   },
@@ -422,12 +422,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 2,
-    "question": "Qual tipo de lente curva é mais espessa no centro do que nas bordas e converge os raios de luz?",
+    "question": "Qual formato de arquivo é típico para fotos compactadas e não oferece transparência padrão?",
     "options": [
-      "Plana",
-      "Côncava",
-      "Divergente",
-      "Convexa"
+      "PNG",
+      "GIF",
+      "WebP",
+      "JPEG"
     ],
     "correctIndex": 3
   },
@@ -470,12 +470,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 2,
-    "question": "Qual cientista italiano inventou a pilha voltaica no ano 1800?",
+    "question": "Em soluções aquosas à temperatura ambiente, que faixa de pH caracteriza um ácido?",
     "options": [
-      "Luigi Galvani",
-      "Enrico Fermi",
-      "Guglielmo Marconi",
-      "Alessandro Volta"
+      "Exatamente 7",
+      "Acima de 7",
+      "Acima de 14",
+      "Abaixo de 7"
     ],
     "correctIndex": 3
   },
@@ -494,12 +494,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 2,
-    "question": "Qual é a unidade do Sistema Internacional usada para medir trabalho mecânico e energia?",
+    "question": "Ao aquecer uma mistura de água e sal até que toda a água vire vapor, o que resta no recipiente?",
     "options": [
-      "Watt",
-      "Joule",
-      "Pascal",
-      "Newton"
+      "Água pura",
+      "Sal sólido",
+      "Sal gasoso",
+      "Uma camada de gelo"
     ],
     "correctIndex": 1
   },
@@ -566,24 +566,24 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 2,
-    "question": "Qual unidade de medida do SI é usada para quantificar resistência elétrica?",
+    "question": "Qual componente encaminha dados entre redes, como a rede doméstica e a internet?",
     "options": [
-      "Volt",
-      "Siemens",
-      "Farad",
-      "Ohm"
+      "Teclado",
+      "Placa de som",
+      "Webcam",
+      "Roteador"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual constante física fundamental representa a aceleração aproximada da gravidade na superfície da Terra?",
+    "question": "Que tipo de armazenamento usa células de memória flash no lugar de discos giratórios?",
     "options": [
-      "9,8 m/s²",
-      "6,67 m/s²",
-      "3,0 m/s²",
-      "1,62 m/s²"
+      "SSD",
+      "HDD",
+      "DVD",
+      "Fita magnética"
     ],
     "correctIndex": 0
   },
@@ -614,24 +614,24 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual astrônomo italiano foi processado pela Inquisição em 1633 por defender o heliocentrismo copernicano?",
+    "question": "Que estrutura guarda dados em pares de chave e valor, como acontece num dicionário em Python?",
     "options": [
-      "Giordano Bruno",
-      "Tycho Brahe",
-      "Johannes Kepler",
-      "Galileu Galilei"
+      "Pilha",
+      "Fila",
+      "Matriz",
+      "Mapa"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual é a unidade de capacitância elétrica no Sistema Internacional de Unidades (SI)?",
+    "question": "Em uma planilha, o que o sinal de cifrão faz em uma referência como $A$1?",
     "options": [
-      "Farad",
-      "Henry",
-      "Tesla",
-      "Weber"
+      "Fixa a coluna e a linha",
+      "Multiplica o valor da célula",
+      "Mostra o valor como moeda",
+      "Transforma o valor em texto"
     ],
     "correctIndex": 0
   },
@@ -650,12 +650,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual é a camada mais externa do Sol, visível a olho nu apenas durante um eclipse solar total?",
+    "question": "Em aritmética binária, qual é o resultado de 101 + 11?",
     "options": [
-      "Fotosfera",
-      "Cromosfera",
-      "Coroa solar",
-      "Zona convectiva"
+      "110",
+      "1001",
+      "1000",
+      "111"
     ],
     "correctIndex": 2
   },
@@ -698,12 +698,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual tipo de onda eletromagnética possui frequência imediatamente superior à da luz visível?",
+    "question": "Que processo separa substâncias dissolvidas por sua migração diferente através de um material, como a tinta no papel?",
     "options": [
-      "Infravermelho",
-      "Micro-ondas",
-      "Ultravioleta",
-      "Raios X"
+      "Destilação",
+      "Decantação",
+      "Cromatografia",
+      "Cristalização"
     ],
     "correctIndex": 2
   },
@@ -734,12 +734,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual é a unidade padrão de medida de pressão no Sistema Internacional (equivalente a 1 N/m²)?",
+    "question": "Em desenvolvimento web, qual formato de texto organiza valores em listas e objetos com pares nome-valor?",
     "options": [
-      "Bar",
-      "Pascal",
-      "Atmosfera",
-      "Torr"
+      "CSV",
+      "JSON",
+      "JPEG",
+      "Markdown"
     ],
     "correctIndex": 1
   },
@@ -758,12 +758,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual cientista dinamarquês formulou o modelo atômico em que os elétrons orbitam em níveis de energia quantizados?",
+    "question": "Em química, qual fórmula informa a menor proporção inteira entre os átomos de um composto?",
     "options": [
-      "Ernest Rutherford",
-      "J.J. Thomson",
-      "John Dalton",
-      "Niels Bohr"
+      "Fórmula molecular",
+      "Fórmula estrutural",
+      "Fórmula de Lewis",
+      "Fórmula empírica"
     ],
     "correctIndex": 3
   },
@@ -806,12 +806,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual astrônomo do século XVII formulou a Lei da Gravitação Universal e as três leis clássicas do movimento?",
+    "question": "Qual técnica separa líquidos miscíveis com diferentes pontos de ebulição?",
     "options": [
-      "René Descartes",
-      "Christiaan Huygens",
-      "Robert Hooke",
-      "Isaac Newton"
+      "Filtração a vácuo",
+      "Sedimentação",
+      "Separação magnética",
+      "Destilação fracionada"
     ],
     "correctIndex": 3
   },
@@ -854,12 +854,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 3,
-    "question": "Qual unidade de medida do Sistema Internacional é utilizada para quantificar a intensidade do fluxo magnético (densidade de fluxo)?",
+    "question": "Em um banco de dados relacional, o que identifica unicamente uma linha de uma tabela?",
     "options": [
-      "Weber",
-      "Henry",
-      "Gauss",
-      "Tesla"
+      "Chave estrangeira",
+      "Nome da tabela",
+      "Tipo da coluna",
+      "Chave primária"
     ],
     "correctIndex": 3
   },
@@ -890,12 +890,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual é a unidade de medida padrão do Sistema Internacional para o fluxo magnético total?",
+    "question": "Que modelo de ligação usa estruturas contribuindo para descrever elétrons deslocalizados no benzeno?",
     "options": [
-      "Tesla",
-      "Gauss",
-      "Weber",
-      "Henry"
+      "Hibridização iônica",
+      "Interação dipolo-dipolo",
+      "Ressonância",
+      "Isomeria geométrica"
     ],
     "correctIndex": 2
   },
@@ -926,12 +926,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual é a teoria desenvolvida por Louis de Broglie postulando que todas as partículas com matéria exibem propriedades de onda?",
+    "question": "Qual propriedade do software permite trocar a implementação interna sem expor seus detalhes aos usuários de uma interface?",
     "options": [
-      "Teoria das Cordas",
-      "Dualidade onda-partícula",
-      "Efeito Fotoelétrico",
-      "Catástrofe do Ultravioleta"
+      "Recursão",
+      "Encapsulamento",
+      "Ordenação",
+      "Serialização"
     ],
     "correctIndex": 1
   },
@@ -950,12 +950,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual fenômeno óptico explica a separação da luz branca em um arco de cores ao atravessar um prisma de vidro?",
+    "question": "Em ciência dos materiais, como se chama a deformação permanente de um metal após retirar a carga?",
     "options": [
-      "Difração",
-      "Polarização",
-      "Reflexão total",
-      "Dispersão refrativa"
+      "Deformação elástica",
+      "Dilatação térmica",
+      "Fadiga térmica",
+      "Deformação plástica"
     ],
     "correctIndex": 3
   },
@@ -1034,12 +1034,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual astrônomo francês calculou a órbita e previu matematicamente a posição de Netuno, cujas coordenadas enviadas a Johann Galle permitiram sua descoberta em 1846?",
+    "question": "Qual método calcula a concentração de uma solução medindo o volume de reagente necessário para atingir o ponto de equivalência?",
     "options": [
-      "John Couch Adams",
-      "Johann Galle",
-      "Urbain Le Verrier",
-      "William Herschel"
+      "Sublimação",
+      "Centrifugação",
+      "Titulação",
+      "Liofilização"
     ],
     "correctIndex": 2
   },
@@ -1130,12 +1130,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 4,
-    "question": "Qual astrônoma descobriu a presença de matéria escura em galáxias espirais medindo suas curvas de rotação anômalas na década de 1970?",
+    "question": "Qual propriedade distingue dois enantiômeros num polarímetro?",
     "options": [
-      "Henrietta Leavitt",
-      "Cecilia Payne",
-      "Vera Rubin",
-      "Jocelyn Bell"
+      "Massa molar",
+      "Fórmula molecular",
+      "Sentido da rotação da luz polarizada",
+      "Número de elétrons"
     ],
     "correctIndex": 2
   },
@@ -1190,12 +1190,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual é o único bóson escalar (spin 0) previsto no Modelo Padrão da física de partículas, descoberto no CERN em 2012?",
+    "question": "Em espectrometria de massas, qual grandeza é representada por m/z?",
     "options": [
-      "Bóson W",
-      "Bóson Z",
-      "Glúon",
-      "Bóson de Higgs"
+      "Produto massa-carga",
+      "Razão massa-volume",
+      "Produto carga-volume",
+      "Razão massa-carga"
     ],
     "correctIndex": 3
   },
@@ -1226,12 +1226,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual métrica da relatividade geral descreve o espaço-tempo em torno de um buraco negro sem rotação e com carga elétrica?",
+    "question": "Que árvore de busca usa rotações para manter a diferença de altura entre subárvores em no máximo um?",
     "options": [
-      "Métrica de Schwarzschild",
-      "Métrica de Kerr",
-      "Métrica de Reissner-Nordström",
-      "Métrica de Kerr-Newman"
+      "Árvore binária perfeita",
+      "Árvore de Huffman",
+      "Árvore AVL",
+      "Árvore de Merkle"
     ],
     "correctIndex": 2
   },
@@ -1250,12 +1250,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual constante astrofísica quantifica a taxa de expansão atual do universo por megaparsec de distância (H0)?",
+    "question": "Qual diagrama de ciência dos materiais mostra as transformações durante o resfriamento contínuo de um aço?",
     "options": [
-      "Constante de Hubble",
-      "Constante cosmológica",
-      "Constante de Stefan-Boltzmann",
-      "Constante de Wien"
+      "Diagrama CCT",
+      "Diagrama de Pareto",
+      "Diagrama polar",
+      "Diagrama de Hasse"
     ],
     "correctIndex": 0
   },
@@ -1274,12 +1274,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual estado termodinâmico da matéria ocorre quando férmions ou bósons em temperaturas próximas ao zero absoluto ocupam o mesmo estado quântico fundamental?",
+    "question": "Qual instrumento identifica elementos em uma amostra pela luz característica de átomos excitados em um plasma?",
     "options": [
-      "Plasma de quarks-glúons",
-      "Fluido supercrítico",
-      "Condensado de Bose-Einstein",
-      "Gás degenerado de Fermi"
+      "Refratômetro",
+      "Viscosímetro",
+      "Espectrômetro de emissão óptica",
+      "Polarímetro"
     ],
     "correctIndex": 2
   },
@@ -1298,12 +1298,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual paradoxo da mecânica quântica de 1935 questionou a completude da teoria demonstrando o fenômeno do emaranhamento quântico à distância?",
+    "question": "Qual forma normal de bancos relacionais exige que todo determinante de uma dependência funcional não trivial seja uma superchave?",
     "options": [
-      "Paradoxo de Einstein-Podolsky-Rosen (EPR)",
-      "Paradoxo de Fermi",
-      "Paradoxo de Olbers",
-      "Gato de Schrödinger"
+      "Forma normal de Boyce-Codd",
+      "Primeira forma normal",
+      "Segunda forma normal",
+      "Terceira forma normal"
     ],
     "correctIndex": 0
   },
@@ -1322,24 +1322,24 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual é o limite teórico de Chandrasekhar para a massa máxima sustentável por pressão de degenerescência eletrônica em uma anã branca antes do colapso em estrela de nêutrons?",
+    "question": "Qual técnica usa pirólise sem oxigênio e detecção por cromatografia gasosa para caracterizar polímeros que não volatilizam intactos?",
     "options": [
-      "3,0 massas solares",
-      "2,1 massas solares",
-      "1,44 massa solar",
-      "0,8 massa solar"
+      "Eletroforese capilar",
+      "Absorção atômica",
+      "Pi-GC/MS",
+      "Titulação potenciométrica"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual modelo cosmológico postula que frações de segundo após a singularidade inicial o universo sofreu uma expansão exponencial impulsionada por um campo escalar inflaton?",
+    "question": "Que algoritmo de compressão cria códigos sem prefixo com comprimentos diferentes segundo a frequência de cada símbolo?",
     "options": [
-      "Cosmologia Cíclica Conforme",
-      "Universo Estacionário",
-      "Universo Holográfico",
-      "Inflação Cósmica de Guth"
+      "Prim",
+      "Kruskal",
+      "Bellman-Ford",
+      "Huffman"
     ],
     "correctIndex": 3
   },
@@ -1370,12 +1370,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual experimento de física de partículas realizado em 1956 pela cientista Chien-Shiung Wu comprovou a quebra da simetria de paridade na força nuclear fraca?",
+    "question": "Qual método numérico aproxima uma raiz usando a reta tangente no ponto atual?",
     "options": [
-      "Experimento de Franck-Hertz",
-      "Experimento de Stern-Gerlach",
-      "Experimento de Wu",
-      "Experimento de Davisson-Germer"
+      "Bisseção",
+      "Euler explícito",
+      "Newton-Raphson",
+      "Monte Carlo"
     ],
     "correctIndex": 2
   },
@@ -1406,12 +1406,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual princípio da mecânica quântica formulado por Wolfgang Pauli em 1925 impede que dois férmions idênticos compartilhem os mesmos quatro números quânticos?",
+    "question": "Qual método constrói um interpolador por diferenças divididas a partir de pontos com espaçamento irregular?",
     "options": [
-      "Regra de Hund",
-      "Princípio de Exclusão de Pauli",
-      "Princípio da Correspondência",
-      "Relação de De Broglie"
+      "Regra de Simpson",
+      "Interpolação de Newton",
+      "Método da potência",
+      "Integração de Romberg"
     ],
     "correctIndex": 1
   },
@@ -1430,12 +1430,12 @@
   {
     "theme": "Ciência & Tecnologia",
     "difficulty": 5,
-    "question": "Qual teoria de gauge não abeliana fundamentada no grupo de simetria SU(3) descreve com sucesso a cromodinâmica quântica (QCD) e a força forte?",
+    "question": "Que efeito dificulta a recuperação de um sinal amostrado abaixo da frequência de Nyquist?",
     "options": [
-      "Eletrodinâmica Quântica",
-      "Teoria Eletrofraca de Weinberg-Salam",
-      "Teoria de Kaluza-Klein",
-      "Cromodinâmica Quântica de Yang-Mills"
+      "Quantização uniforme",
+      "Atraso de propagação",
+      "Reflexão difusa",
+      "Sobreposição espectral"
     ],
     "correctIndex": 3
   }

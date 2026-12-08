@@ -331,3 +331,117 @@ test('bônus de correctStreak (+10/+20/+30 flat, desligado com hot_streak) e pub
   p1.winStreak = 0;
   assert.strictEqual(runRound(true), 150);
 });
+
+test('Regressões do teste de estresse: pausa (desconexão, Mercador/Tigrinho/aposta, Velha), Relógio Cego sem ação e desempate justo no PPT', (t) => {
+  // 1. Desconexão durante pausa NÃO cancela pausa nem encerra QUESTION; só conclui ao retomar
+  const manager = new RoomManager(null);
+  const room = manager.createRoom('host_stress');
+  t.after(() => manager.destroyRoom(room.code));
+  room.updateSettings({ preset: 'standard', bossInterval: 0, merchantInterval: 0, seed: 101 });
+  const p1 = room.addPlayer({ socketId: 'st1', name: 'P1', avatar: 'supla' }).player;
+  const p2 = room.addPlayer({ socketId: 'st2', name: 'P2', avatar: 'xuxu' }).player;
+  const p3 = room.addPlayer({ socketId: 'st3', name: 'P3', avatar: 'lulu' }).player;
+  room.startVetoPhase({ skipVeto: true });
+  room.startQuestionReadingPhase();
+  room.startQuestionPhase();
+  const correctIdx = room.currentQuestion.correctIndex;
+  assert.strictEqual(room.submitAnswer(p1.id, correctIdx).ok, true);
+  assert.strictEqual(room.submitAnswer(p2.id, correctIdx).ok, true);
+  assert.strictEqual(room.pause().ok, true);
+  const p1ScoreBefore = p1.score;
+
+  room.handleDisconnect(p3.socketId);
+  assert.strictEqual(room.paused, true, 'Desconexão não pode cancelar a pausa');
+  assert.strictEqual(room.phase, 'QUESTION', 'Rodada permanece pausada em QUESTION até o anfitrião retomar');
+  assert.strictEqual(p1.score, p1ScoreBefore, 'Pontos não são creditados durante a pausa');
+
+  assert.strictEqual(room.resume().ok, true);
+  assert.strictEqual(room.phase, 'REVEAL', 'Ao retomar, pergunta com todos os conectados respondidos conclui para REVEAL');
+
+  // 2. Mercador, Tigrinho e aposta de duelo bloqueados durante a pausa
+  p1.score = 400;
+  p2.score = 400;
+  p3.connected = true;
+  room.startMerchantPhase();
+  assert.strictEqual(room.pause().ok, true);
+  const stockId = room.merchantStock[0].stockId;
+  assert.strictEqual(room.buyMerchantCard(p1.id, stockId).error, 'paused');
+  assert.strictEqual(room.spinTigrinho(p1.id, 0, 50).error, 'paused');
+  assert.strictEqual(p1.score, 400, 'Saldo permanece intacto durante pausa no Mercador');
+  assert.strictEqual(room.resume().ok, true);
+
+  room.miniGame.startMiniGame({
+    type: 'odd_or_even',
+    challengerId: p1.id,
+    defenderId: p2.id,
+    nextPhase: 'PREPARATION'
+  });
+  assert.strictEqual(room.phase, 'MINIGAME_BET');
+  assert.strictEqual(room.pause().ok, true);
+  assert.strictEqual(room.placeMiniGameBet(p1.id, { amount: 50 }).error, 'paused');
+  assert.strictEqual(room.paused, true);
+  assert.strictEqual(room.phase, 'MINIGAME_BET', 'Aposta durante pausa não inicia duelo');
+  assert.strictEqual(room.resume().ok, true);
+
+  // 3. Jogo da Velha (tic_tac_toe) pausa e retoma reconhecendo o turnTimer próprio
+  room.miniGame.startMiniGame({
+    type: 'tic_tac_toe',
+    challengerId: p1.id,
+    defenderId: p2.id,
+    nextPhase: 'PREPARATION'
+  });
+  room.miniGame.startPlaySubphase();
+  assert.strictEqual(room.phase, 'MINIGAME_PLAY');
+  assert.strictEqual(room.miniGame.active.type, 'tic_tac_toe');
+  const pauseTtt = room.pause();
+  assert.strictEqual(pauseTtt.ok, true, 'Jogo da Velha deve pausar sem erro de cronômetro ausente');
+  assert.strictEqual(room.paused, true);
+  assert.strictEqual(room.miniGame.turnTimer, null, 'turnTimer é limpo durante a pausa');
+  assert.strictEqual(room.submitTttMove(room.miniGame.active.currentTurnId, 0).error, 'paused');
+  assert.strictEqual(room.resume().ok, true);
+  assert.ok(room.miniGame.turnTimer, 'turnTimer é restaurado ao retomar');
+
+  // 4. Relógio Cego sem participação não entrega Carta Lendária
+  p1.hand = [];
+  p2.hand = [];
+  p3.hand = [];
+  room.miniGame.startMiniGame({
+    type: 'blind_clock',
+    nextPhase: 'PREPARATION',
+    triggeredBy: 'LEGENDARY_EVENT'
+  });
+  assert.strictEqual(room.phase, 'MINIGAME_PLAY');
+  room.miniGame.resolveBlindClock();
+  assert.strictEqual(room.phase, 'MINIGAME_REVEAL');
+  assert.strictEqual(room.miniGame.active.result.winnerId, null);
+  assert.strictEqual(room.miniGame.active.result.isDraw, true);
+  assert.strictEqual(p1.hand.length + p2.hand.length + p3.hand.length, 0, 'Nenhuma lendária entregue sem participação');
+
+  // 5. Cinco empates no Pedra, Papel e Tesoura distribuem vitórias entre p1 e p2 (não 100% p1)
+  let p1Wins = 0;
+  let p2Wins = 0;
+  for (let seed = 1; seed <= 40; seed += 1) {
+    const rpsMgr = new RoomManager(null);
+    const rpsRoom = rpsMgr.createRoom(`host_rps_${seed}`);
+    t.after(() => rpsMgr.destroyRoom(rpsRoom.code));
+    rpsRoom.updateSettings({ preset: 'standard', bossInterval: 0, merchantInterval: 0, seed });
+    rpsRoom.addPlayer({ socketId: `ra_${seed}`, name: 'A', avatar: 'supla' });
+    rpsRoom.addPlayer({ socketId: `rb_${seed}`, name: 'B', avatar: 'xuxu' });
+    rpsRoom.startVetoPhase({ skipVeto: true });
+    rpsRoom.miniGame.startMiniGame({
+      type: 'rps_md3',
+      nextPhase: 'PREPARATION',
+      triggeredBy: 'LEGENDARY_EVENT'
+    });
+    const match = rpsRoom.miniGame.active.matches[0];
+    const firstId = match.p1;
+    const secondId = match.p2;
+    for (let hand = 0; hand < 5; hand += 1) {
+      rpsRoom.submitRps(firstId, 'rock');
+      rpsRoom.submitRps(secondId, 'rock');
+    }
+    if (match.winnerId === firstId) p1Wins += 1;
+    else if (match.winnerId === secondId) p2Wins += 1;
+  }
+  assert.ok(p1Wins > 0 && p2Wins > 0, `Desempate após 5 empates deve dar chance às duas posições (p1=${p1Wins}, p2=${p2Wins})`);
+});

@@ -1,14 +1,14 @@
 # 🎪 Documentação Mestre do Projeto — QUIZ DO CAOS!
 
 > **Show do Milhão × Game Show Japonês × Munchkin**  
-> Documento vivo consolidado com a arquitetura real do repositório pós-Ondas 1, 2 e 3: máquina de estados (11 fases), Modos de Baralho (Escada Progressiva / Clássico 18 / Caos Total 63), Copa da Noite Melhor de 3 & Revanche em 1 clique, Ritmo/Pausar/Escaleta, Anti-Focus-Fire & Torcida Grátis, elenco de **13 personagens** & **5 humores**, catálogo de **63 cartas** (48 normais / 110 cópias + 15 lendárias), Momento de Duelo automático, **9 chefões** com artes 2×2 & vozes lazy, Palco 2.5D + Game-Feel + A11y completa (Onda 2), Audio Engine v2 Web Audio + Plateia Real + Dual-Screen + Legendas (Onda 3), **11 idiomas** (i18n com **684 chaves** + RTL), pipeline WebP `< 12 MB`, Telemetria anônima opt-out (`TELEMETRY=off`), deploy único e **16 suítes de teste**.
+> Documento vivo consolidado com a arquitetura real do repositório pós-Ondas 1, 2 e 3: máquina de estados (11 fases), Modos de Baralho (Escada Progressiva / Clássico 18 / Caos Total 63), Copa da Noite Melhor de 3 & Revanche em 1 clique, Ritmo/Pausar/Escaleta, Anti-Focus-Fire & Torcida Grátis, elenco de **12 personagens** & **5 humores**, catálogo de **63 cartas** (48 normais / 110 cópias + 15 lendárias), Momento de Duelo automático, **9 chefões** com artes 2×2 & vozes lazy, Palco 2.5D + Game-Feel + A11y completa (Onda 2), Audio Engine v2 Web Audio + Plateia Real + Dual-Screen + Legendas (Onda 3), **11 idiomas** (i18n com **684 chaves** + RTL), pipeline WebP `< 12 MB`, Telemetria anônima opt-out (`TELEMETRY=off`), deploy único e **21 suítes de teste**.
 
 ---
 
 ## 📑 Índice
 1. [Visão Geral & Pilares de Design](#1-visão-geral--pilares-de-design)
 2. [Arquitetura Técnica & Máquina de Estados (11 Fases)](#2-arquitetura-técnica--máquina-de-estados-11-fases)
-3. [Menu, Lobby, Personagens (13) & Sistema de Humores (5)](#3-menu-lobby-personagens-13--sistema-de-humores-5)
+3. [Menu, Lobby, Personagens (12) & Sistema de Humores (5)](#3-menu-lobby-personagens-12--sistema-de-humores-5)
 4. [Modos de Baralho, Atos 1–3 & Pacotes](#4-modos-de-baralho-atos-13--pacotes)
 5. [Copa da Noite, Revanche Expressa & Prêmios da Noite](#5-copa-da-noite-revanche-expressa--prêmios-da-noite)
 6. [Ritmo, Botão Pronto, Pausar & Orçamento de Interrupção](#6-ritmo-botão-pronto-pausar--orçamento-de-interrupção)
@@ -43,7 +43,7 @@
 ### Stack Tecnológica
 - **Servidor:** Node.js (ESM) + Express (`server/server.js`) + Socket.IO + `node:test` + telemetria JSONL (`server/telemetry.js`).
 - **Cliente:** React 19 + Vite 6 + Tailwind CSS 4 (`client/`), consumindo estáticos WebP/JS/CSS otimizados em `client/dist/` em produção e áudio lazy sob demanda.
-- **Módulo Compartilhado:** `shared/characters.mjs` (fonte única da verdade para os 13 personagens).
+- **Módulo Compartilhado:** `shared/characters.mjs` (fonte única da verdade para os 12 personagens).
 
 ### Máquina de Estados (`GameRoom.phase` + `MiniGameEngine` — 11 Fases)
 1. `LOBBY` — Configuração de preset, modo de baralho (`ladder`, `classic_18`, `chaos_total_63`), Copa da Noite (`nightCup`), Modo Festa (`partyModeUnlockAll`), regras avançadas, idioma da sala (`settings.language`), áudio (`AudioMixerPopover`) e entrada de jogadores.
@@ -63,22 +63,22 @@
 - `QuestionBank.js` — Carregamento e cache das 4.657 perguntas base, pacotes i18n de 11 idiomas (`languages.json`, `ui.json`, `themes.json`, `cards.json`, `questions.<lang>.json`), sorteio com exclusão do idioma da sala e helpers de localização.
 - `CardDeck.js` — Catálogo das **48 cartas normais (110 cópias)** e **15 lendárias exclusivas**, filtragem progressiva por `allowedIds`/`allowedLegendaryIds`, `expandPool()` dinâmico para os Atos, geração do estoque do Mercador e instâncias por `instanceId`.
 - `MiniGameEngine.js` — Motor server-side dos duelos, minigames, eventos lendários, **Torcida Grátis** e roleta do Tigrinho.
-- `BotManager.js` — Inteligência dos bots adaptada às 63 cartas, respeitando `focusFireCap` em `pickTargetForCard()`, `hand_swap` (auto-gatilho de `hand_lock`/`decoy_card`), duelo e veto, usando exclusivamente os **13 personagens** de `CHARACTERS`.
+- `BotManager.js` — Inteligência dos bots adaptada às 63 cartas, respeitando `focusFireCap` em `pickTargetForCard()`, `hand_swap` (auto-gatilho de `hand_lock`/`decoy_card`), duelo e veto, usando exclusivamente os **12 personagens** de `CHARACTERS`.
 - `RoomManager.js` — Criação/destruição de salas, reconexão por token, limpeza automática em memória (`idle_ttl` de 30 min e `orphan_host` de 5 min) e repasse do motivo para telemetria.
 - `AIQuestionService.js` — Integração opcional com API Gemini respeitando `questionFetchSeq` contra respostas atrasadas.
 - `telemetry.js` — Logger append-only de 7 eventos de funil sem PII em JSONL (`TELEMETRY=off` para desabilitar).
 
 ---
 
-## 3. Menu, Lobby, Personagens (13) & Sistema de Humores (5)
+## 3. Menu, Lobby, Personagens (12) & Sistema de Humores (5)
 
 ### Novo Menu & Lobby (`client/src/components/menu/`)
 - `MenuFrame.jsx`: moldura de estúdio unificada para entrada e espera, exibindo status de conexão e seletor de idioma.
 - `MainMenu.jsx`: tela inicial unificada com acesso a criar telão (`Host`) ou entrar como jogador (`Player`), regras rápidas e preferência de idioma local.
 - `HostLobby.jsx`: lobby completo do Host com QR Code (`/api/qr`), lista de jogadores/bots, presets (destacando que `fast` não inclui Eventos Lendários), seletor de **Modo de Baralho** (*Escada Progressiva / Clássico 18 / Caos Total 63*), barra de progresso de pacotes, toggle **Copa da Noite (Melhor de 3)**, toggle **Reduzir efeitos** (`a11y.reduceFxToggle`), mixer de áudio `AudioMixerPopover`, configurações avançadas (incluindo **Modo Festa** e **Pular Veto na Revanche**), **seletor dos 11 idiomas** e aviso discreto de telemetria anônima.
-- `PlayerMenu.jsx`: entrada por código da sala, escolha de avatar entre os **13 personagens** e lobby de espera do jogador (sincronizado ao idioma da sala ao entrar).
+- `PlayerMenu.jsx`: entrada por código da sala, escolha de avatar entre os **12 personagens** e lobby de espera do jogador (sincronizado ao idioma da sala ao entrar).
 
-### Elenco Unificado de 13 Personagens (`shared/characters.mjs`)
+### Elenco Unificado de 12 Personagens (`shared/characters.mjs`)
 1. `craque_filho` — Craque Filho (`⚽`)
 2. `betao` — Betão (`⌚`)
 3. `lulu` — Lulu (`🛁`)
@@ -87,14 +87,13 @@
 6. `menina_sandalia` — Menina da Sandália (`👡`)
 7. `gravida_itu` — Grávida de Itu (`🤰`)
 8. `mana_aria` — Mana Aria (`🦜`)
-9. `sorrisao` — Sorrisão (`🛹`)
-10. `cachorro_orelha` — Cachorro Orelha (`🐶`)
-11. `davi_britto` — Davi Britto (`🗣️`)
-12. `chorao` — Chorão (`🎤`)
-13. `supla` — Supla (`⚡`)
+9. `cachorro_orelha` — Cachorro Orelha (`🐶`)
+10. `davi_britto` — Davi Britto (`🗣️`)
+11. `chorao` — Choris (`🎤`)
+12. `supla` — Supla (`⚡`)
 
 ### Sistema de 5 Humores Dinâmicos
-Cada um dos 13 personagens possui 5 sprites individuais em `client/public/assets/characters/<id>/<mood>.webp` (`384×384` com canal alpha), renderizados em `AvatarArt.jsx` com auras visuais dirigidas por `data-mood` conforme estado calculado por `GameRoom.getPlayerMood(player)`:
+Cada um dos 12 personagens possui 5 sprites individuais em `client/public/assets/characters/<id>/<mood>.webp` (`384×384` com canal alpha), renderizados em `AvatarArt.jsx` com auras visuais dirigidas por `data-mood` conforme estado calculado por `GameRoom.getPlayerMood(player)`:
 - `neutro` — Estado padrão de palco/lobby.
 - `feliz` — Acerto na rodada, vitória recente ou recuperação positiva.
 - `triste` — Erro na rodada, perda por sabotagem/dívida ou queda de sequência.
@@ -279,12 +278,12 @@ Todos os 9 chefões possuem sprites em grade `2×2` otimizados em WebP (`client/
 ## 12. Pipeline de Assets WebP, Lazy Load & A11y Crítica
 
 ### Pipeline WebP (`tools/optimize-assets.mjs` & `tools/check-dist-size.mjs`)
-- **`tools/optimize-assets.mjs`** (executa `tools/optimize_assets.py` sobre os originais em `identidade-*` e o pipeline de áudio `--audio-only` quando acionado) gera **146 arquivos `.webp`** e grava **`asset-manifest.json`** na raiz (147 entradas de imagens: 146 `.webp` + `client/public/assets/menu/quiz-buzzer.jpg` com metadados `path`, `source`, `tool`, `license`, `width`, `height`, `bytes`, `qa_status`):
-  - **Personagens:** 65 sprites (13 × 5 humores) redimensionados para `384×384` WebP com canal alpha em `client/public/assets/characters/<id>/<mood>.webp`.
+- **`tools/optimize-assets.mjs`** (executa `tools/optimize_assets.py` sobre os originais em `identidade-*` e o pipeline de áudio `--audio-only` quando acionado) gera **141 arquivos `.webp`** e grava **`asset-manifest.json`** na raiz (142 entradas de imagens: 141 `.webp` + `client/public/assets/menu/quiz-buzzer.jpg` com metadados `path`, `source`, `tool`, `license`, `width`, `height`, `bytes`, `qa_status`):
+  - **Personagens:** 60 sprites (12 × 5 humores) redimensionados para `384×384` WebP com canal alpha em `client/public/assets/characters/<id>/<mood>.webp`.
   - **Cartas:** 63 artes (48 normais + 15 lendárias) em `480×672` WebP em `client/public/card-art/<id>.webp`.
   - **Chefões:** 18 sprites (9 em `1254×1254` `<id>.webp` para o Telão + 9 em `627×627` `<id>@627.webp` para o celular) em `client/public/assets/bosses/`.
 - **Lazy Load Estrito:** `client/src/` tem **zero** chamadas `import.meta.glob(..., { eager: true })`. `BossRoundBanner.jsx` carrega os chefões sob demanda via `srcSet` + `loading="lazy"` (com prefetch apenas na `PREPARATION` de rodada de Chefe), `voiceHost.js` usa `import.meta.glob` lazy para `chefoes-vozes/*.wav`, `personagens-vozes/*.wav` e `dublagem/**/*.wav`, e `soundEngine.js` usa `import.meta.glob` lazy para `plateia-real/*.{wav,mp3,ogg,opus}`.
-- **Orçamento de Payload (`< 12 MB`):** `node tools/check-dist-size.mjs` valida após `npm run build` que o payload não-áudio de `client/dist/` fica abaixo de **12 MB** (atualmente **11.21 MB**, com **27 arquivos de áudio lazy** `.wav`/`.mp3`/`.ogg`/`.opus` excluídos do orçamento) e falha em caso de `import.meta.glob` com `eager: true`.
+- **Orçamento de Payload (`< 12 MB`):** `node tools/check-dist-size.mjs` valida após `npm run build` que o payload não-áudio de `client/dist/` fica abaixo de **12 MB** e exclui os arquivos de áudio desse orçamento e falha em caso de `import.meta.glob` com `eager: true`.
 
 ### Acessibilidade Crítica (A11y)
 - **Safe Areas Móveis:** `client/index.html` inclui `viewport-fit=cover` e `PlayerView.jsx` aplica `env(safe-area-inset-*)` no container principal e barras de ação inferiores.
@@ -316,8 +315,8 @@ Implementada em `client/src/utils/{audioMixerMath.js, soundEngine.js, voiceHost.
   - **`phone`** (`PlayerView` padrão): bloqueia BGM, plateia e narrador para evitar cacofonia e executa micro-SFX táteis (`click`, `card_throw`, `answer_lock`, `ice_tap`, `ink_scrub`, `sabotage_hit`, `merchant_buy`, `ui_denied`) + vibração; popover exibe toggle **Som tátil no celular** (`qdc.phoneSound.v1`) e **Modo Remoto (Discord)**.
   - **`remote`** (`localStorage['qdc.remoteAudio']`): libera todas as camadas localmente (BGM atenuada em `0.65x`) para jogadores à distância.
   - Desbloqueio automático do `AudioContext` no primeiro `pointerdown` / `keydown` em `App.jsx`.
-- **Dublagem Lazy & Legendas (`W3-T05`):** `voiceHost.js` v2 conecta em lazy load os **9 chefões** (`chefoes-vozes/*.wav`), os **13 personagens** (`personagens-vozes/*.wav` — tocado no `GAME_OVER` para o campeão), suporte opcional a `dublagem/**/*.wav` via `playCue()` e barra acessível de legendas no rodapé do Telão (`onSubtitle` / `qdc.subtitles`), com fallback automático para `window.speechSynthesis`.
-- **Transcodificação & Dublagem Adicional (Opcionais):** a transcodificação `ffmpeg` (Opus 48k / MP3 96k) e a geração adicional de falas dos roteiros `06` (`564` takes / `216` IDs únicos) e `07` (`624` takes / `48` cues × 13 personagens) ficam prontas via `node tools/optimize-assets.mjs` (quando `ffmpeg` está no `PATH`) e `identidade-auditiva-projeto/gerar-dublagem-gemini.mjs` (`GEMINI_API_KEY`).
+- **Dublagem Lazy & Legendas (`W3-T05`):** `voiceHost.js` v2 conecta em lazy load os **9 chefões** (`chefoes-vozes/*.wav`), os **12 personagens** (`personagens-vozes/*.wav` — tocado no `GAME_OVER` para o campeão), suporte opcional a `dublagem/**/*.wav` via `playCue()` e barra acessível de legendas no rodapé do Telão (`onSubtitle` / `qdc.subtitles`), com fallback automático para `window.speechSynthesis`.
+- **Transcodificação & Dublagem Adicional (Opcionais):** a transcodificação `ffmpeg` (Opus 48k / MP3 96k) e a geração adicional de falas dos roteiros `06` (`564` takes / `216` IDs únicos) e `07` (`576` takes / `48` cues × 12 personagens) ficam prontas via `node tools/optimize-assets.mjs` (quando `ffmpeg` está no `PATH`) e `identidade-auditiva-projeto/gerar-dublagem-gemini.mjs` (`GEMINI_API_KEY`).
 
 ---
 
@@ -357,7 +356,7 @@ Implementada nas Sub-Ondas 4A, 4B e 4C e validada por 5 novas suítes automatiza
 | :--- | :--- |
 | `identidade-visual-projeto/` | Estúdio 2.5D, paleta, iluminação narrativa, tipografia/HUD e motion design. |
 | `identidade-visual-cartas/` | Direção de arte das 5 famílias e catálogo visual completo das 63 cartas (fontes originais para `client/public/card-art/*.webp`). |
-| `identidade-visual-personagens/` | Standees 2.5D, elenco de 13 personagens e sistema de 5 humores (fontes originais para `client/public/assets/characters/*.webp`). |
+| `identidade-visual-personagens/` | Standees 2.5D, elenco de 12 personagens e sistema de 5 humores (fontes originais para `client/public/assets/characters/*.webp`). |
 | `identidade-visual-chefoes/` | Sprites 2×2 dos 9 chefões (`*.png`, convertidos para `client/public/assets/bosses/*.webp`). |
 | `identidade-auditiva-projeto/` | Arquitetura dual-screen, BGM adaptativa, roteiros 06/07, `plateia-real/` (5 sons), `personagens-vozes/` (13 `.wav`), `chefoes-vozes/` (9 `.wav`) e `gerar-dublagem-gemini.mjs`. |
 
@@ -368,7 +367,7 @@ Implementada nas Sub-Ondas 4A, 4B e 4C e validada por 5 novas suítes automatiza
 ### Estrutura Resumida
 ```text
 VIckKaio/
-├─ asset-manifest.json            # Manifesto dos 146 WebPs + quiz-buzzer.jpg (147 entradas)
+├─ asset-manifest.json            # Manifesto dos 141 WebPs + quiz-buzzer.jpg (142 entradas)
 ├─ server/
 │  ├─ server.js                   # Express, Socket.IO, rotas /api/health, /api/network, /api/qr, /api/season, /api/i18n/* (+ debug:* em DEBUG=1)
 │  ├─ telemetry.js                # Logger JSONL anônimo de 7 eventos (desligável com TELEMETRY=off)
@@ -377,9 +376,9 @@ VIckKaio/
 │  ├─ data/                       # questions.json (4.657), cards.json (48), legendaryCards.json (15), cardTiers.json (63), balance.json, bosses.json (9), i18n/ (11 idiomas)
 │  └─ tests/                      # 21 suítes automatizadas (node --test)
 ├─ shared/
-│  └─ characters.mjs              # Fonte única dos 13 personagens
+│  └─ characters.mjs              # Fonte única dos 12 personagens
 ├─ client/
-│  ├─ public/                     # card-art/ (63 WebPs), assets/characters/ (65 WebPs), assets/bosses/ (18 WebPs), assets/menu/
+│  ├─ public/                     # card-art/ (63 WebPs), assets/characters/ (60 WebPs), assets/bosses/ (18 WebPs), assets/menu/
 │  └─ src/
 │     ├─ context/                 # SocketContext.jsx, I18nContext.jsx
 │     ├─ utils/                   # i18n.js, voiceHost.js, avatars.js, soundEngine.js, audioMixerMath.js, hostProgress.js, bossVisuals.js, feedback.js, lighting.js, reduceFx.js
@@ -419,7 +418,7 @@ Para hospedagem em domínio HTTPS ou proxy reverso:
 
 ### Suítes de Teste (`npm test` — 21 Arquivos)
 1. `server/tests/game.test.js` — Fluxo completo, economia, Tigrinho, Duelos, 9 Chefões e segurança.
-2. `server/tests/characters.test.js` — Integridade dos 13 personagens, seleção e sistema de 5 humores.
+2. `server/tests/characters.test.js` — Integridade dos 12 personagens, seleção e sistema de 5 humores.
 3. `server/tests/room-recovery.test.js` — Reconexão, limpeza de sala e fallback quando tradução específica foi descartada.
 4. `server/tests/cards63.test.js` — Catálogo completo das 63 cartas (`48` normais / `110` cópias + `15` lendárias), Momento de Duelo e compatibilidade de Bots.
 5. `server/tests/i18n.test.js` — Troca de idioma (`pt`, `en`, `ja`, `ar`), `langMeta.dir === 'rtl'`, localização de perguntas/cartas/mercador, `mirror_room` não-latino, `purple_owl` + `babel_curse` em sala estrangeira e rotas `/api/i18n/*`.
@@ -428,30 +427,30 @@ Para hospedagem em domínio HTTPS ou proxy reverso:
 8. `server/tests/pace.test.js` — Botão Pronto (`player:ready`), `prepTime` de `3s` sem cartas, fechamento automático do Mercador (`2s`) e apostas 1v1, `pause()`/`resume()`, `skipPhase` completo (`REVEAL` e `tic_tac_toe`), orçamento de interrupção `<= 1` (`nextSegments` vs `resolveRoundSegment`) e bônus `correctStreak`.
 9. `server/tests/ladder.test.js` — Integridade de `cardTiers.json` (63 IDs), Ato 1 no modo `ladder` (3 cartas → 5 após 1º `REVEAL`, sem tier 2/3 nem lendárias), transições para Atos 2 e 3, filtro de pacotes, `partyModeUnlockAll` e `classic_18`.
 10. `server/tests/focusfire.test.js` — Trava `focusFireCap = 2` (preserva carta na mão, reseta por rodada, libera globais/`legend_leader_meteor` e respeita `cap = 0`) + **Torcida Grátis** (`+30 PTS` na vitória / `0 PTS` na derrota) para jogadores `inDebt`.
-11. `server/tests/assets.test.js` — Integridade completa de `asset-manifest.json` (`147` entradas), existência dos `146` WebPs (63 cartas `480×672`, 65 personagens `384×384`, 18 chefões `1254` e `627`), ausência de `.jpg`/`.png` antigos em `client/public/` e zero `import.meta.glob` com `eager: true`.
+11. `server/tests/assets.test.js` — Integridade completa de `asset-manifest.json` (`142` entradas), existência dos `141` WebPs (63 cartas `480×672`, 60 personagens `384×384`, 18 chefões `1254` e `627`), ausência de `.jpg`/`.png` antigos em `client/public/` e zero `import.meta.glob` com `eager: true`.
 12. `server/tests/a11y-css.test.js` — `viewport-fit=cover` em `client/index.html`, proteção `@media (prefers-reduced-motion: reduce)` em `index.css` e `menu.css` cobrindo animações `infinite`, e `.boss-bg` limitado a `3` ciclos.
 13. `server/tests/wave2-backend.test.js` — Fallback de avatares legados para `CHARACTERS`, `hasAnswered` em `QUESTION`, `battleFeed` estruturado (`{ cardId, authorId, targetId, ts }`) e `computeNightAwards` com os Prêmios de Auditório (`audienceAwards`).
 14. `server/tests/wave2-visual.test.js` — Cobertura de `bossVisuals.js` (9 chefões), `phaseToLighting` (11 fases + boss), `compressCutInDuration`, `orderPodium` (2/3/8 jogadores e empates), 0 `.emoji` de jogador, 0 `text-[9px]`/`text-[10px]`, limite de hexes literais, `CardBack.jsx` (`#0B1033` + `CAOS!`) e alinhamento de `cardHelpers.js` com `ui.json`.
-15. `server/tests/audio-v2.test.js` — `sliderToGain`/`dbToGain`, `mapPhaseToTrackState` (11 fases + boss + `blind_clock`), `mapEventToCrowdCategory` (5 categorias reais), matriz dual-screen `tv`/`phone`/`remote`, cobertura em disco (9 chefões, 13 personagens, 5 `plateia-real`, roteiros 06/07), 0 `eager: true` e API pública de `soundEngine.js` / `voiceHost.js`, e execução segura de `optimize-assets.mjs --audio-only --dry-run` + `check-dist-size.mjs`.
+15. `server/tests/audio-v2.test.js` — `sliderToGain`/`dbToGain`, `mapPhaseToTrackState` (11 fases + boss + `blind_clock`), `mapEventToCrowdCategory` (5 categorias reais), matriz dual-screen `tv`/`phone`/`remote`, cobertura em disco (9 chefões, 12 personagens, 5 `plateia-real`, roteiros 06/07), 0 `eager: true` e API pública de `soundEngine.js` / `voiceHost.js`, e execução segura de `optimize-assets.mjs --audio-only --dry-run` + `check-dist-size.mjs`.
 16. `server/tests/card-handlers-property.test.js` — Cobertura `63/63` de `CARD_HANDLERS`, liberação da zona `limbo` em `try/finally` sob exceção e propriedade de conservação de `instanceId`s em `10.000` jogadas aleatórias.
 17. `server/tests/determinism.test.js` — Determinismo por seed (`seed = 42`), ocultação de `seed` em `getPublicState()`, varredura garantindo `Math.random` exclusivamente em `RoomManager.js`, e qui-quadrado do `CardDeck.shuffle` em `20.000` amostras.
 18. `server/tests/bots.test.js` — Precisão (`±5%`) e distribuições distintas dos `4` arquétipos de bots, timeout real sem `safeCap` (`>= 30%` sob `4` sabotagens), simulação calibrada de `200` partidas, e **Ajuda ao Lanterna** (`-25%` + carta grátis sem mão + toggle).
 19. `server/tests/leagues.test.js` — Virada semanal ISO UTC, persistência `node:sqlite` + fallback JSON sem PII, pareamento de `100` Hosts em ligas `<= 20` (Top 5 sobem / Bottom 5 descem), dificuldade adaptativa limitada por preset e endpoints `host:getSeason` / `/api/season`.
 20. `server/tests/debug-and-onboarding.test.js` — Isolamento estrito de `debug:*` sem `DEBUG=1` (e autorização exclusiva do Host com `DEBUG=1`) e Veto rápido (`vetoPoolSize = 8` temas distintos e `0` para pular).
-21. `server/tests/docs-sync.test.js` — Valida sincronização contínua de contagens reais (`48`, `15`, `63`, `110`, `9 chefões`, `13 personagens`, `11 idiomas`, `4.657`, `20 temas`, `711 chaves`, `146`/`147`, `21 suítes`) e tópicos/suítes entre o código/JSONs e `README.md` / `docs/DOCUMENTACAO_PROJETO.md`.
+21. `server/tests/docs-sync.test.js` — Valida sincronização contínua de contagens reais (`48`, `15`, `63`, `110`, `9 chefões`, `12 personagens`, `11 idiomas`, `4.657`, `20 temas`, `711 chaves`, `141`/`142`, `21 suítes`) e tópicos/suítes entre o código/JSONs e `README.md` / `docs/DOCUMENTACAO_PROJETO.md`.
 
 ---
 
 ## 18. Status Atual & Próximos Passos
 
 ### ✅ Concluído & Verificado (Baseline + Ondas 1, 2, 3 e 4)
-- Elenco unificado de **13 personagens** com **5 humores** (`neutro`, `feliz`, `triste`, `maldoso`, `implacavel`).
+- Elenco unificado de **12 personagens** com **5 humores** (`neutro`, `feliz`, `triste`, `maldoso`, `implacavel`).
 - **9 Chefões** com artes `2×2`, 9 climas em `bossVisuals.js` e vozes dubladas em lazy load (incluindo **A Coruja Roxa**).
 - **63 cartas oficiais** (48 normais / 110 cópias + 15 lendárias) e promoção dos **Duelos** para **Momento Especial** automático fora do baralho.
 - **11 idiomas** conectados ponta a ponta no servidor, API `/api/i18n/*`, React UI (**711 chaves**), cartas, temas, perguntas (`51.227`), TTS e layout **RTL** em Árabe.
-- **Onda 1 completa:** Telemetria JSONL de 7 eventos com `TELEMETRY=off`, Revanche Expressa + Copa da Noite Melhor de 3 + Prêmios da Noite + CTA convidado → Host, pipeline WebP `< 12 MB` (`11.21 MB` não-áudio) com `asset-manifest.json`, `RaceBar` + Escaleta + `correctStreak`, Botão Pronto + `prepTime 3s` sem cartas + Pausar + orçamento de 1 segmento/rodada, Escada Progressiva (`ladder` / `classic_18` / `chaos_total_63`, `cardTiers.json`, `hostProgress.js`, Modo Festa), `focusFireCap = 2` + Torcida Grátis (`+30 PTS`), e A11y crítica (`prefers-reduced-motion` + `safe-area-inset` + `viewport-fit=cover`).
+- **Onda 1 completa:** Telemetria JSONL de 7 eventos com `TELEMETRY=off`, Revanche Expressa + Copa da Noite Melhor de 3 + Prêmios da Noite + CTA convidado → Host, pipeline WebP `< 12 MB` com `asset-manifest.json`, `RaceBar` + Escaleta + `correctStreak`, Botão Pronto + `prepTime 3s` sem cartas + Pausar + orçamento de 1 segmento/rodada, Escada Progressiva (`ladder` / `classic_18` / `chaos_total_63`, `cardTiers.json`, `hostProgress.js`, Modo Festa), `focusFireCap = 2` + Torcida Grátis (`+30 PTS`), e A11y crítica (`prefers-reduced-motion` + `safe-area-inset` + `viewport-fit=cover`).
 - **Onda 2 completa:** Tokens unificados Menu ↔ Partida (`--studio-*` / `--caos-*`, 9 modos `data-lighting`), `StudioStage` 6 camadas, `CardArt` 5:7 full-bleed + `CardBack`, `CardCutIn` FIFO, `REVEAL` em 3 tempos, Mega-Chefões `192–256px` + 9 climas, pódio físico `2-1-3` + 7 Prêmios (com Prêmios de Auditório), Tigrinho daltônico-safe, atalhos `1–4`/`Espaço`/`Enter`, toggle `Reduzir efeitos` (`qdc.reduceFx`) e piso tipográfico `>= 12px` (`0` `text-[9px]`/`text-[10px]` e `0` `.emoji` legados).
-- **Onda 3 completa:** Audio Engine v2 Web Audio (`audioMixerMath.js`, `soundEngine.js` com 5 buses + compressor + *ducking* `-9 dB`), `plateia-real/` lazy (5 sons, cooldown 2s), BGM adaptativa nas 11 fases + silêncio no `blind_clock`, matriz dual-screen `tv`/`phone`/`remote`, `AudioMixerPopover.jsx`, micro-SFX táteis no celular, `voiceHost.js` v2 conectando lazy os 9 chefes + 13 personagens + sistema de legendas no Telão (`qdc.subtitles`).
+- **Onda 3 completa:** Audio Engine v2 Web Audio (`audioMixerMath.js`, `soundEngine.js` com 5 buses + compressor + *ducking* `-9 dB`), `plateia-real/` lazy (5 sons, cooldown 2s), BGM adaptativa nas 11 fases + silêncio no `blind_clock`, matriz dual-screen `tv`/`phone`/`remote`, `AudioMixerPopover.jsx`, micro-SFX táteis no celular, `voiceHost.js` v2 conectando lazy os 9 chefes + 12 personagens + sistema de legendas no Telão (`qdc.subtitles`).
 - **Onda 4 completa:** motor declarativo (`CARD_HANDLERS` 63/63 + zona `limbo`), PRNG Mulberry32 com seed por partida (`rng.js` + `balance.json`, zero `Math.random` em gameplay), `DebugDrawer` restrito a `import.meta.env.DEV` + `DEBUG=1`, 4 arquétipos de bots sem `safeCap` + Ajuda ao Lanterna (`-25%` + carta grátis), Temporada da Mesa / Ligas Semanais (`storage.js`, `node:sqlite` + fallback JSON) + dificuldade adaptativa, e Veto rápido (`vetoPoolSize = 8`) + `FirstTimeTip` (`qdc.seenTips.v1`) + `docs/PLAYTEST_PROTOCOLO.md`.
 - Deploy unificado via `npm run build` + `npm start` + `PUBLIC_ORIGIN` e **21 suítes de testes** automatizadas.
 

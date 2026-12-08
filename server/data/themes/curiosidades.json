@@ -50,24 +50,24 @@
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual é o maior mamífero existente e o maior animal que já viveu em todo o planeta Terra?",
+    "question": "Que objeto é usado para passar tinta por cima de um molde vazado e repetir a mesma figura?",
     "options": [
-      "Baleia-azul",
-      "Tubarão-baleia",
-      "Elefante-africano",
-      "Cachalote"
+      "Estêncil",
+      "Compasso",
+      "Agulha",
+      "Grampeador"
     ],
     "correctIndex": 0
   },
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Quantos corações tem um polvo comum no fundo do mar?",
+    "question": "Qual tipo de livro usa abas e figuras que se levantam quando a página é aberta?",
     "options": [
-      "1 coração",
-      "3 corações",
-      "2 corações",
-      "4 corações"
+      "Livro de bolso",
+      "Livro pop-up",
+      "Livro sanfonado",
+      "Livro de colorir"
     ],
     "correctIndex": 1
   },
@@ -98,12 +98,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual é o metal líquido em temperatura ambiente que já foi comumente utilizado em termômetros clínicos antigos?",
+    "question": "O que dá à embalagem de plástico-bolha o estalo típico ao ser apertada?",
     "options": [
-      "Mercúrio",
-      "Chumbo",
-      "Prata",
-      "Cálcio"
+      "Bolsas de ar se rompem",
+      "A cola da embalagem abre",
+      "Uma camada de papel se rasga",
+      "A luz aquece o plástico"
     ],
     "correctIndex": 0
   },
@@ -158,12 +158,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual é o órgão mais pesado e extenso do corpo humano adulto?",
+    "question": "Que objeto de mesa se gira para passar o prato a alguém em outro lado da mesa?",
     "options": [
-      "Fígado",
-      "Pele",
-      "Cérebro",
-      "Intestino grosso"
+      "Travessa funda",
+      "Bandeja giratória",
+      "Descanso de panela",
+      "Escorredor de louça"
     ],
     "correctIndex": 1
   },
@@ -218,12 +218,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 1,
-    "question": "Qual é o osso mais longo e resistente do esqueleto do corpo humano, localizado na coxa?",
+    "question": "O que a tira de feltro de uma lousa tradicional serve para retirar?",
     "options": [
-      "Úmero",
-      "Tíbia",
-      "Fêmur",
-      "Fíbula"
+      "Cola",
+      "Tinta permanente",
+      "Giz",
+      "Argila seca"
     ],
     "correctIndex": 2
   },
@@ -278,12 +278,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 2,
-    "question": "Qual é a velocidade aproximada com que a luz viaja no vácuo no universo?",
+    "question": "Que peça permite tocar discos de 45 rotações com furo central grande em um eixo estreito?",
     "options": [
-      "100.000 km/s",
-      "500.000 km/s",
-      "1.000.000 km/s",
-      "300.000 km/s (aprox. 299.792 km/s)"
+      "Capa interna",
+      "Rótulo de disco",
+      "Escova antiestática",
+      "Adaptador central"
     ],
     "correctIndex": 3
   },
@@ -386,12 +386,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 2,
-    "question": "Qual animal mamífero bizarro da Austrália põe ovos e possui bico achatado semelhante ao de um pato?",
+    "question": "Em uma embalagem de biscoito, para que serve o picote na borda?",
     "options": [
-      "Ornitorrinco",
-      "Equidna",
-      "Canguru",
-      "Diabo-da-tasmânia"
+      "Guiar o rasgo",
+      "Absorver gordura",
+      "Vedá-la novamente",
+      "Indicar o sabor"
     ],
     "correctIndex": 0
   },
@@ -410,12 +410,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 2,
-    "question": "Qual é o único mamífero no reino animal verdadeiramente capaz de voar de forma contínua e ativa batendo asas?",
+    "question": "Que dia a tradição britânica e de outros países chama de Boxing Day?",
     "options": [
-      "Esquilo-voador",
-      "Lêmure-voador",
-      "Morcego",
-      "Pato"
+      "24 de dezembro",
+      "31 de dezembro",
+      "26 de dezembro",
+      "1º de janeiro"
     ],
     "correctIndex": 2
   },
@@ -470,12 +470,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 2,
-    "question": "Qual é o país do mundo que abriga a maior quantidade de ilhas dentro de suas fronteiras soberanas (mais de 260.000 ilhas)?",
+    "question": "Em uma máquina fotográfica instantânea, o que acontece com o papel especial após sair da câmera?",
     "options": [
-      "Indonésia",
-      "Filipinas",
-      "Canadá",
-      "Suécia"
+      "É preciso escanear o papel para ver a imagem",
+      "O papel precisa voltar à câmera",
+      "É preciso cobrir o papel com tinta",
+      "A imagem se revela no próprio papel"
     ],
     "correctIndex": 3
   },
@@ -698,12 +698,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 3,
-    "question": "Qual inseto produz mel e é responsável pela polinização de mais de 70% das principais culturas agrícolas que alimentam a humanidade?",
+    "question": "Qual numeral romano muitos relógios analógicos mostram na posição do quatro?",
     "options": [
-      "Vespa",
-      "Borboleta",
-      "Abelha (Apis mellifera)",
-      "Formiga-cortadeira"
+      "VI",
+      "VIII",
+      "IIII",
+      "XI"
     ],
     "correctIndex": 2
   },
@@ -1346,12 +1346,12 @@
   {
     "theme": "Curiosidades",
     "difficulty": 5,
-    "question": "Em qual oceano se encontra o 'Ponto Nemo', o polo de inacessibilidade oceânica mais distante de qualquer terra firme no planeta, usado como cemitério de espaçonaves desativadas?",
+    "question": "Qual livro de 1499 é célebre por combinar um enredo onírico com xilogravuras refinadas da oficina de Aldo Manúcio?",
     "options": [
-      "Oceano Pacífico Sul",
-      "Oceano Índico Sul",
-      "Oceano Atlântico Norte",
-      "Oceano Glacial Ártico"
+      "Hypnerotomachia Poliphili",
+      "De re aedificatoria",
+      "Liber Chronicarum",
+      "O Príncipe"
     ],
     "correctIndex": 0
   },

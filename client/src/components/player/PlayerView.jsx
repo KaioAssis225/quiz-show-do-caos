@@ -764,7 +764,7 @@ export function PlayerView({ initialCode = '', onBack }) {
               <div className="text-sm md:text-base font-black leading-none flex items-center gap-1.5 flex-wrap">
                 {me?.name}
                 {me?.winStreak >= 2 && <span className="px-1.5 py-0.5 rounded bg-orange-600 text-xs font-black">🔥 x{me.winStreak}</span>}
-                {(me?.missStreak >= 2 || me?.underdogActive || privateState.underdogActive) && (
+                {(publicState.round || 0) >= 3 && me?.missStreak >= 3 && (
                   <span className="px-1.5 py-0.5 rounded bg-sky-600 text-xs font-black">
                     🥶 {t('badges.coldZicado')}
                   </span>

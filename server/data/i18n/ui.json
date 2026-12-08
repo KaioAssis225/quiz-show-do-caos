@@ -676,8 +676,8 @@
       "chaos_joker": {
         "name": "O CORINGA DO BARALHO",
         "tagline": "Cartas voando pela sala inteira!",
-        "powerName": "Mão Cheia de Caos",
-        "powerDesc": "Quem acertar compra +1 carta normal grátis (ou +50 PTS se a mão já estiver 5/5)!"
+        "powerName": "Troca do Coringa",
+        "powerDesc": "Embaralha e troca 1 carta entre todos os jogadores! Quem estiver sem carta recebe 1 do baralho pra entrar na roda!"
       },
       "sudden_judge": {
         "name": "O JUIZ DO CRONÔMETRO",

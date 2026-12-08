@@ -12,6 +12,7 @@ import {
 
 const MIX_STORAGE_KEY = 'qdc.audioMix.v1';
 const PHONE_SOUND_STORAGE_KEY = 'qdc.phoneSound.v1';
+const LOBBY_TRACK_STORAGE_KEY = 'qdc.lobbyTrack.v1';
 const CROWD_COOLDOWN_MS = 2000;
 const SFX_DEBOUNCE_MS = 45;
 const CARD_STINGER_STAGGER_S = 0.09;
@@ -63,6 +64,11 @@ function loadSavedPhoneSound() {
   const raw = safeReadStorage(PHONE_SOUND_STORAGE_KEY);
   if (raw === null) return true;
   return raw !== 'false' && raw !== '0';
+}
+
+function loadSavedLobbyTrack() {
+  const raw = safeReadStorage(LOBBY_TRACK_STORAGE_KEY);
+  return raw === 'lobby1' ? 'lobby1' : 'lobby2';
 }
 
 function resolveCrowdLoader(category) {
@@ -123,6 +129,9 @@ class SoundEngine {
     this._currentPhase = null;
     this._currentPhaseOpts = {};
     this._trackState = mapPhaseToTrackState(null);
+    this._lobbyTrack = loadSavedLobbyTrack();
+    this._lobby2IntroRemaining = 0;
+    this._questionProgress = 0;
     this._tensionLevel = 0;
     this._bgmTimer = null;
     this._bgmStep = 0;
@@ -1000,6 +1009,54 @@ class SoundEngine {
     }
   }
 
+  getLobbyTrack() {
+    return this._lobbyTrack;
+  }
+
+  setLobbyTrack(track) {
+    const normalized = track === 'lobby1' ? 'lobby1' : 'lobby2';
+    this._lobbyTrack = normalized;
+    safeWriteStorage(LOBBY_TRACK_STORAGE_KEY, normalized);
+    if (this._trackState?.state === 'lobby_groove' && !this._muted) {
+      this.init();
+      this._bgmStep = 0;
+      this._syncBGMState(280, { forceFanfare: normalized === 'lobby2' });
+    }
+    return this._lobbyTrack;
+  }
+
+  _playLobby2FanfareIntro(layer) {
+    if (!this.ctx || !layer) return;
+    const noteOpts = {
+      bus: 'bgm',
+      category: 'bgm',
+      targetNode: layer,
+      exact: true
+    };
+    const intensity = this._trackState?.intensity || 0.55;
+    // Rufar curto de caixa + acorde de metais + prato crash antes do vamp
+    [0, 0.09, 0.18, 0.27, 0.36].forEach((d) => {
+      this._noiseBurst(0.05, 0.14 * intensity, d, {
+        filterHz: 2400,
+        filterType: 'bandpass',
+        bus: 'bgm',
+        targetNode: layer
+      });
+    });
+    [261.63, 329.63, 392.0, 523.25].forEach((f) => {
+      this.tone(f, 0.22, 'sawtooth', 0.11 * intensity, 0.42, noteOpts);
+    });
+    [293.66, 349.23, 440.0, 587.33].forEach((f) => {
+      this.tone(f, 0.48, 'sawtooth', 0.12 * intensity, 0.68, noteOpts);
+    });
+    this._noiseBurst(0.55, 0.16 * intensity, 0.68, {
+      filterHz: 5200,
+      filterType: 'highpass',
+      bus: 'bgm',
+      targetNode: layer
+    });
+  }
+
   setPhaseMusic(phase, opts = {}) {
     const prevState = this._trackState?.state;
     this._currentPhase = phase;
@@ -1010,14 +1067,35 @@ class SoundEngine {
       this._tensionLevel = 1;
     } else if (phase !== 'QUESTION') {
       this._tensionLevel = 0;
+      this._questionProgress = 0;
     }
 
+    const enteringLobby2 = prevState !== 'lobby_groove' && this._trackState.state === 'lobby_groove' && this._lobbyTrack === 'lobby2';
     const crossfadeMs = prevState === this._trackState.state ? 120 : 500;
-    this._syncBGMState(crossfadeMs);
+    this._syncBGMState(crossfadeMs, { forceFanfare: enteringLobby2 });
     return { ...this._trackState };
   }
 
-  _syncBGMState(crossfadeMs = 500) {
+  updateQuestionProgress(secondsLeft, totalSeconds) {
+    if (this._currentPhase !== 'QUESTION') return;
+    const total = Math.max(1, Number(totalSeconds) || 20);
+    const left = Math.max(0, Number(secondsLeft) || 0);
+    const progress = clamp01(1 - left / total);
+    this._questionProgress = progress;
+    this._tensionLevel = left <= 5 ? 1 : 0;
+    this._trackState = mapPhaseToTrackState('QUESTION', {
+      isBossRound: Boolean(this._currentPhaseOpts?.isBossRound),
+      secondsLeft: left,
+      totalSeconds: total
+    });
+    if (this._bgmActiveLayer && this.ctx && !this._muted && this._canPlayCategory('bgm')) {
+      // Crescendo progressivo: começa mais contido (0.68) e sobe até 1.50 (+6.8 dB) nos segundos finais
+      const crescendoGain = 0.68 + Math.pow(progress, 1.35) * 0.82;
+      this._setGainSmooth(this._bgmActiveLayer.gain, crescendoGain, 220);
+    }
+  }
+
+  _syncBGMState(crossfadeMs = 500, { forceFanfare = false } = {}) {
     if (!this._canPlayCategory('bgm') || this._trackState.muted) {
       this.stopBGM(Math.min(350, crossfadeMs));
       this._applyBusGains(120);
@@ -1034,6 +1112,7 @@ class SoundEngine {
     }
 
     const prevLayer = this._bgmActiveLayer;
+    const isFreshStart = !prevLayer;
     if (!prevLayer || crossfadeMs >= 250) {
       const nextLayer = this.ctx.createGain();
       const now = this.ctx.currentTime;
@@ -1054,6 +1133,13 @@ class SoundEngine {
       }
     }
 
+    if ((forceFanfare || isFreshStart) && this._trackState.state === 'lobby_groove' && this._lobbyTrack === 'lobby2') {
+      this._lobby2IntroRemaining = 4;
+      this._playLobby2FanfareIntro(this._bgmActiveLayer);
+    } else if (this._trackState.state !== 'lobby_groove') {
+      this._lobby2IntroRemaining = 0;
+    }
+
     if (!this._bgmTimer) {
       this._bgmStep = 0;
       this._bgmNextNoteTime = this.ctx.currentTime + 0.04;
@@ -1068,7 +1154,10 @@ class SoundEngine {
     }
     if (this.ctx.state === 'suspended') return;
 
-    const bpm = Math.max(60, Math.min(240, this._trackState.tempoBpm || 116));
+    const rawBpm = (this._trackState.state === 'lobby_groove' && this._lobbyTrack === 'lobby2')
+      ? 112
+      : (this._trackState.tempoBpm || 116);
+    const bpm = Math.max(60, Math.min(240, rawBpm));
     const eighthNoteSec = 60 / bpm / 2;
     const lookaheadEnd = this.ctx.currentTime + 0.18;
 
@@ -1122,13 +1211,23 @@ class SoundEngine {
     }
 
     if (state === 'question_tension') {
-      const bass = [130.81, 130.81, 155.56, 174.61][Math.floor(step / 2) % 4];
+      const pitchBoost = Math.pow(2, (this._questionProgress * 3) / 12);
+      const bass = [130.81, 130.81, 155.56, 174.61][Math.floor(step / 2) % 4] * pitchBoost;
+      const urgent = this._tensionLevel === 1;
       if (step % 2 === 0) {
-        this.tone(bass, 0.14, 'triangle', 0.13 * intensity, delay, noteOpts);
+        this.tone(bass, urgent ? 0.11 : 0.14, urgent ? 'sawtooth' : 'triangle', (0.14 + this._questionProgress * 0.1) * intensity, delay, noteOpts);
       }
       // Metallic clock tick on every eighth note (or double when urgent)
-      if (step % 2 === 1 || this._tensionLevel === 1) {
-        this.tone(1320, 0.035, 'sine', 0.05 * intensity, delay, noteOpts);
+      if (step % 2 === 1 || urgent) {
+        this.tone(1320 * pitchBoost, 0.035, 'sine', (0.055 + this._questionProgress * 0.055) * intensity, delay, noteOpts);
+      }
+      if (urgent && step % 2 === 1) {
+        this._noiseBurst(0.03, 0.08 * intensity, delay, {
+          filterHz: 7500,
+          filterType: 'highpass',
+          bus: 'bgm',
+          targetNode: layer
+        });
       }
       return;
     }
@@ -1142,7 +1241,66 @@ class SoundEngine {
       return;
     }
 
-    // Default funky game-show groove (LOBBY, VETO, PREPARATION, MERCHANT, REVEAL, GAME_OVER)
+    if (state === 'lobby_groove') {
+      if (this._lobbyTrack === 'lobby2') {
+        if (this._lobby2IntroRemaining > 0) {
+          this._lobby2IntroRemaining -= 1;
+          return;
+        }
+        const bassSeq = [130.8, 0, 196, 0, 164.8, 0, 196, 174.6, 146.8, 0, 196, 0, 155.6, 0, 196, 146.8];
+        const leadSeq = [0, 523.2, 0, 659.2, 0, 587.3, 0, 523.2, 0, 587.3, 0, 698.4, 784, 0, 659.2, 523.2];
+        const i = step % 16;
+        const b = bassSeq[i];
+        const l = leadSeq[i];
+        if (b) this.tone(b, 0.14, 'triangle', 0.28 * intensity, delay, noteOpts);
+        if (i % 2 === 1 && l) {
+          this.tone(l * 0.5, 0.08, 'triangle', 0.11 * intensity, delay, noteOpts);
+          this.tone(l * 0.75, 0.08, 'triangle', 0.08 * intensity, delay, noteOpts);
+        }
+        if (i % 4 === 2) {
+          this._noiseBurst(0.07, 0.14 * intensity, delay, {
+            filterHz: 2200,
+            filterType: 'bandpass',
+            bus: 'bgm',
+            targetNode: layer
+          });
+        } else if (i % 4 === 0) {
+          this.tone(115, 0.11, 'sine', 0.26 * intensity, delay, { ...noteOpts, endFreq: 42 });
+        } else if (i === 11 || i === 15) {
+          this._noiseBurst(0.035, 0.07 * intensity, delay, {
+            filterHz: 2800,
+            filterType: 'bandpass',
+            bus: 'bgm',
+            targetNode: layer
+          });
+        }
+        if (i === 12) {
+          [392.0, 493.88, 587.33].forEach((f) => this.tone(f, 0.12, 'sawtooth', 0.08 * intensity, delay, noteOpts));
+        } else if (i === 14) {
+          [349.23, 440.0, 523.25].forEach((f) => this.tone(f, 0.16, 'sawtooth', 0.09 * intensity, delay, noteOpts));
+        }
+        return;
+      }
+
+      // Trilha 1 — Groove Funk 116 BPM
+      const bassSeq = [110, 0, 110, 130.8, 146.8, 0, 164.8, 146.8];
+      const leadSeq = [440, 0, 523.2, 0, 587.3, 659.2, 0, 523.2];
+      const i = step % 8;
+      if (bassSeq[i]) this.tone(bassSeq[i], 0.16, 'triangle', 0.22 * intensity, delay, noteOpts);
+      if (leadSeq[i]) this.tone(leadSeq[i], 0.12, 'triangle', 0.11 * intensity, delay, noteOpts);
+      if (i % 4 === 0) this.tone(120, 0.1, 'sine', 0.25 * intensity, delay, { ...noteOpts, endFreq: 38 });
+      if (i % 2 === 1) {
+        this._noiseBurst(0.035, 0.06 * intensity, delay, {
+          filterHz: 7500,
+          filterType: 'highpass',
+          bus: 'bgm',
+          targetNode: layer
+        });
+      }
+      return;
+    }
+
+    // Default funky game-show groove (VETO, PREPARATION, MERCHANT, REVEAL, GAME_OVER)
     const bassRoot = state === 'merchant_casino' ? 146.83 : state === 'game_over_fanfare' ? 130.81 : 110;
     const bassSeq = [bassRoot, 0, bassRoot * 1.189, 0, bassRoot * 1.498, 0, bassRoot * 1.335, bassRoot];
     const bassFreq = bassSeq[step % bassSeq.length];

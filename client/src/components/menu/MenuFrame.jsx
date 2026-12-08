@@ -1,22 +1,29 @@
+import { useRef } from 'react';
 import { ArrowLeft, Zap } from 'lucide-react';
 import { useI18n } from '../../context/I18nContext.jsx';
+import { AuditoriumStage25D, useStageParallax } from './AuditoriumStage25D.jsx';
 import './menu.css';
 
 export function MenuFrame({ children, onBack, actions, className = '' }) {
   const { t } = useI18n();
+  const root = useRef(null);
+  useStageParallax(root);
   const brand = <><span className="caos-mark"><Zap size={19} fill="currentColor" /></span> {t('common.brandName')}</>;
 
   return (
-    <div className={`caos-menu ${className}`}>
-      <header className="caos-top">
-        {onBack ? (
-          <button type="button" className="caos-brand" onClick={onBack} aria-label={t('common.backToMainMenu')}>{brand}</button>
-        ) : (
-          <span className="caos-brand">{brand}</span>
-        )}
-        {actions && <div className="caos-top-actions">{actions}</div>}
-      </header>
-      {children}
+    <div ref={root} className={`caos-menu ${className}`}>
+      <AuditoriumStage25D />
+      <div className="caos-menu-shell">
+        <header className="caos-top">
+          {onBack ? (
+            <button type="button" className="caos-brand" onClick={onBack} aria-label={t('common.backToMainMenu')}>{brand}</button>
+          ) : (
+            <span className="caos-brand">{brand}</span>
+          )}
+          {actions && <div className="caos-top-actions">{actions}</div>}
+        </header>
+        {children}
+      </div>
     </div>
   );
 }

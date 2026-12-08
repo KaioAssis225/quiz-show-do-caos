@@ -1,8 +1,8 @@
 /**
- * Gerador de amostras de voz dos 13 Personagens — lê diretamente 07-roteiro-falas-personagens-quiz-do-caos.md
+ * Gerador de amostras de voz dos 12 Personagens — lê diretamente 07-roteiro-falas-personagens-quiz-do-caos.md
  * Uso:
  *   $env:GEMINI_API_KEY="sua-chave"
- *   node identidade-auditiva-projeto/gerar-personagens-gemini.mjs            # gera todos os 13 (take lobby_join-01)
+ *   node identidade-auditiva-projeto/gerar-personagens-gemini.mjs            # gera todos os 12 (take lobby_join-01)
  *   node identidade-auditiva-projeto/gerar-personagens-gemini.mjs betao lulu # gera apenas os listados
  */
 import fs from 'fs';
@@ -25,7 +25,6 @@ const CASTING = {
   menina_sandalia: 'Kore',
   gravida_itu: 'Aoede',
   mana_aria: 'Callirrhoe',
-  sorrisao: 'Zephyr',
   cachorro_orelha: 'Achird',
   davi_britto: 'Sadachbia',
   chorao: 'Algenib',

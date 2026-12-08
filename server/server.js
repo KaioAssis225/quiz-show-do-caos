@@ -62,6 +62,21 @@ app.get('/api/network', (_req, res) => {
   res.json({ lanIp: getLocalLanIp() });
 });
 
+let cachedCatalog = null;
+app.get('/api/catalog', (_req, res) => {
+  if (!cachedCatalog) {
+    const cardsPath = fileURLToPath(new URL('./data/cards.json', import.meta.url));
+    const legendaryPath = fileURLToPath(new URL('./data/legendaryCards.json', import.meta.url));
+    cachedCatalog = {
+      ok: true,
+      cards: JSON.parse(fs.readFileSync(cardsPath, 'utf-8')),
+      legendaryCards: JSON.parse(fs.readFileSync(legendaryPath, 'utf-8')),
+      bosses: BOSS_MONSTERS
+    };
+  }
+  res.json(cachedCatalog);
+});
+
 app.get('/api/season', (req, res) => {
   const rawDeviceId = typeof req.query.hostDeviceId === 'string' ? req.query.hostDeviceId : '';
   const rawHash = typeof req.query.hostDeviceHash === 'string' ? req.query.hostDeviceHash : '';

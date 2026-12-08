@@ -98,60 +98,60 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "Qual é a identidade secreta do super-herói Batman?",
+    "question": "Em Crash Bandicoot, o que a máscara Aku Aku faz quando é coletada?",
     "options": [
-      "Bruce Wayne",
-      "Clark Kent",
-      "Peter Parker",
-      "Tony Stark"
+      "Protege Crash de um golpe",
+      "Aumenta a altura do pulo",
+      "Acrescenta tempo à fase",
+      "Destranca uma fase secreta"
     ],
     "correctIndex": 0
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "Qual super-herói da Marvel ganha poderes após ser picado por uma aranha radioativa?",
+    "question": "Em The Sims, que forma tem o símbolo verde sobre o personagem selecionado?",
     "options": [
-      "Homem-Formiga",
-      "Homem-Aranha",
-      "Hulk",
-      "Demolidor"
+      "Círculo",
+      "Losango",
+      "Quadrado",
+      "Estrela"
     ],
     "correctIndex": 1
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "Em 'Dragon Ball', o que acontece se você reunir as 7 Esferas do Dragão?",
+    "question": "Em Just Dance, o que você deve imitar para marcar pontos?",
     "options": [
-      "Você ganha dinheiro infinito",
-      "Você vira Super Saiyajin",
-      "O dragão Shenlong realiza um desejo",
-      "O mundo é destruído"
+      "A letra da música",
+      "As falas do narrador",
+      "Os movimentos do dançarino",
+      "O som dos instrumentos"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "Qual é a frase icônica do Homem-Aranha herdada de seu Tio Ben?",
+    "question": "Em Rocket League, com o que os jogadores empurram a bola?",
     "options": [
-      "Eu sou a vingança",
-      "Para o alto e avante",
-      "Que a Força esteja com você",
-      "Com grandes poderes vêm grandes responsabilidades"
+      "Patins",
+      "Bicicletas",
+      "Skates",
+      "Carros"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "Em 'Star Wars', qual é a arma clássica luminosa empunhada pelos cavaleiros Jedi?",
+    "question": "Qual série de jogos de futebol ficou conhecida pelo modo Ultimate Team?",
     "options": [
-      "Sabre de luz",
-      "Blaster de plasma",
-      "Varinha mágica",
-      "Batarangue"
+      "FIFA",
+      "PES",
+      "Virtua Striker",
+      "FIFA Street"
     ],
     "correctIndex": 0
   },
@@ -170,12 +170,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "No universo de 'Harry Potter', qual é a casa de Hogwarts representada por um leão?",
+    "question": "Em Super Mario Odyssey, que peça de roupa Mario arremessa para capturar inimigos?",
     "options": [
-      "Sonserina",
-      "Corvinal",
-      "Grifinória",
-      "Lufa-Lufa"
+      "Luva",
+      "Bota",
+      "Boné",
+      "Capa"
     ],
     "correctIndex": 2
   },
@@ -230,12 +230,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 1,
-    "question": "Qual personagem dos Vingadores empunha o martelo mágico Mjolnir?",
+    "question": "Em Kirby, que ação permite copiar poderes de inimigos?",
     "options": [
-      "Capitão América",
-      "Gavião Arqueiro",
-      "Homem de Ferro",
-      "Thor"
+      "Acertar inimigos com um martelo",
+      "Pular sobre inimigos",
+      "Empurrar inimigos para fora da tela",
+      "Engolir inimigos"
     ],
     "correctIndex": 3
   },
@@ -290,12 +290,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "Em 'Dragon Ball Z', qual é o planeta natal dos Saiyajins?",
+    "question": "Em The Legend of Zelda: Breath of the Wild, que equipamento permite planar depois de saltar?",
     "options": [
-      "Planeta Vegeta",
-      "Namekusei",
-      "Planeta Freeza",
-      "Terra"
+      "Paravela",
+      "Bumerangue",
+      "Escudo",
+      "Arco"
     ],
     "correctIndex": 0
   },
@@ -326,12 +326,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "Qual é o nome da inteligência artificial companheira de Master Chief na franquia 'Halo'?",
+    "question": "Em Halo, qual é o número de identificação do Spartan conhecido como Master Chief?",
     "options": [
-      "Siri",
-      "GLADoS",
-      "Gwen",
-      "Cortana"
+      "087",
+      "052",
+      "312",
+      "117"
     ],
     "correctIndex": 3
   },
@@ -350,12 +350,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "No universo de 'Star Wars', quem é o verdadeiro pai biológico de Luke Skywalker?",
+    "question": "Em Persona 5, como é chamado o grupo de que Joker faz parte?",
     "options": [
-      "Obi-Wan Kenobi",
-      "Darth Vader (Anakin Skywalker)",
-      "Mestre Yoda",
-      "Imperador Palpatine"
+      "SEES",
+      "Phantom Thieves",
+      "Investigation Team",
+      "Shadow Operatives"
     ],
     "correctIndex": 1
   },
@@ -374,24 +374,24 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "Qual é o nome da cidade fictícia sombria onde se passam as aventuras do Batman?",
+    "question": "Em Super Smash Bros., o que aumenta quando um personagem recebe golpes?",
     "options": [
-      "Metrópolis",
-      "Star City",
-      "Central City",
-      "Gotham City"
+      "O número de vidas",
+      "O tamanho da arena",
+      "O contador de moedas",
+      "O percentual de dano"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "Qual vilão roxo reuniu as seis Joias do Infinito no Universo Cinematográfico Marvel?",
+    "question": "Em NieR: Automata, qual é o nome da androide que protagoniza o primeiro percurso?",
     "options": [
-      "Thanos",
-      "Loki",
-      "Ultron",
-      "Kang"
+      "2B",
+      "9S",
+      "A2",
+      "6O"
     ],
     "correctIndex": 0
   },
@@ -410,12 +410,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "Qual é o nome do reino fictício governado pelo Pantera Negra na Marvel?",
+    "question": "Em Monster Hunter, que recurso costuma ser necessário para afiar uma arma depois de usá-la?",
     "options": [
-      "Latvéria",
-      "Genosha",
-      "Wakanda",
-      "Atlantis"
+      "Rede de captura",
+      "Bomba de luz",
+      "Pedra de amolar",
+      "Armadilha de choque"
     ],
     "correctIndex": 2
   },
@@ -434,24 +434,24 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "No jogo 'Overwatch', qual heroína britânica que viaja no tempo tem a habilidade 'Recordar' e diz 'Cheers, love!'?",
+    "question": "Em Overwatch, que heroína usa um cajado para curar ou aumentar o dano dos aliados?",
     "options": [
-      "Tracer",
-      "Pharah",
       "Mercy",
-      "D.Va"
+      "Tracer",
+      "D.Va",
+      "Pharah"
     ],
     "correctIndex": 0
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "Qual anime conta a história de Monkey D. Luffy em busca do maior tesouro do mundo pirata?",
+    "question": "Em Pikmin, que item atrai os Pikmin próximos de volta ao seu líder?",
     "options": [
-      "Naruto",
-      "One Piece",
-      "Bleach",
-      "Fairy Tail"
+      "Machado",
+      "Apito",
+      "Mapa",
+      "Lanterna"
     ],
     "correctIndex": 1
   },
@@ -482,12 +482,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "Qual vilão robótico e ciborgue lidera os Decepticons na franquia 'Transformers'?",
+    "question": "Em It Takes Two, em que os protagonistas são transformados?",
     "options": [
-      "Megatron",
-      "Optimus Prime",
-      "Starscream",
-      "Bumblebee"
+      "Bonecos",
+      "Robôs",
+      "Animais",
+      "Fantasmas"
     ],
     "correctIndex": 0
   },
@@ -530,12 +530,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 2,
-    "question": "Em 'Naruto', qual criatura lendária com caudas está selada dentro do protagonista?",
+    "question": "Em Sea of Thieves, que objeto ajuda a seguir uma direção sem precisar abrir o mapa?",
     "options": [
-      "Raposa de Nove Caudas (Kurama)",
-      "Touro de Oito Caudas (Gyuki)",
-      "Tanuki de Uma Cauda (Shukaku)",
-      "Macaco de Quatro Caudas (Son Goku)"
+      "Bússola",
+      "Balde",
+      "Pá",
+      "Lanterna"
     ],
     "correctIndex": 0
   },
@@ -566,36 +566,36 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "Qual é o nome do planeta desértico onde Luke Skywalker cresceu em 'Star Wars'?",
+    "question": "Qual jogo de ritmo da PlayStation tem um cachorro que aprende rap com um mestre cebola?",
     "options": [
-      "Hoth",
-      "Endor",
-      "Coruscant",
-      "Tatooine"
+      "Bust a Groove",
+      "Space Channel 5",
+      "Gitaroo Man",
+      "PaRappa the Rapper"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "Em 'Portal', qual é o nome da inteligência artificial sarcástica que comanda os testes com portais?",
+    "question": "Em Portal 2, qual personagem robótico tem um olho azul e acompanha Chell no começo?",
     "options": [
+      "Wheatley",
       "GLaDOS",
-      "SHODAN",
-      "Cortana",
-      "Wheatley"
+      "ATLAS",
+      "P-Body"
     ],
     "correctIndex": 0
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "No RPG de mesa 'Dungeons & Dragons' (D&D), qual é o dado de 20 faces mais emblemático para testes?",
+    "question": "Em Transistor, que personagem carrega a espada que dá nome ao jogo?",
     "options": [
-      "d6",
-      "d20",
-      "d12",
-      "d100"
+      "Sybil",
+      "Red",
+      "Asher",
+      "Grant"
     ],
     "correctIndex": 1
   },
@@ -614,36 +614,36 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "Qual é o nome da corporação responsável pelo vazamento do T-Vírus na franquia 'Resident Evil'?",
+    "question": "Em Resident Evil 2, como se chama o policial novato que chega a Raccoon City?",
     "options": [
-      "Aperture Science",
-      "Shinra Electric Power",
-      "Weyland-Yutani",
-      "Umbrella Corporation"
+      "Chris Redfield",
+      "Carlos Oliveira",
+      "Billy Coen",
+      "Leon S. Kennedy"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "Em 'God of War' (2018), que tipo de arma Kratos usa principalmente no lugar de suas lâminas clássicas?",
+    "question": "Em God of War, qual é o nome do filho de Kratos que o acompanha na jornada de 2018?",
     "options": [
-      "Machado Leviatã",
-      "Martelo da Tempestade",
-      "Lança de Leônidas",
-      "Espada do Olimpo"
+      "Atreus",
+      "Baldur",
+      "Magni",
+      "Modi"
     ],
     "correctIndex": 0
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "No universo de 'O Senhor dos Anéis', qual é o nome da montanha onde o Um Anel foi forjado e destruído?",
+    "question": "Em Hollow Knight, qual personagem enfrenta o protagonista com uma agulha e um fio?",
     "options": [
-      "Montanha Solitária (Erebor)",
-      "Montanha da Perdição (Orodruin)",
-      "Caradhras",
-      "Gundabad"
+      "Quirrel",
+      "Hornet",
+      "Zote",
+      "Cloth"
     ],
     "correctIndex": 1
   },
@@ -674,12 +674,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "No mangá e anime 'Death Note', qual alimento os Shinigamis, especialmente Ryuk, adoram comer no mundo humano?",
+    "question": "Em Fire Emblem: Three Houses, em qual mosteiro o jogador passa boa parte do jogo?",
     "options": [
-      "Maçãs",
-      "Bananas",
-      "Morangos",
-      "Chocolates"
+      "Garreg Mach",
+      "Rhea",
+      "Enbarr",
+      "Fhirdiad"
     ],
     "correctIndex": 0
   },
@@ -698,12 +698,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "No universo Marvel, de qual liga de metal praticamente indestrutível é feito o esqueleto de Wolverine?",
+    "question": "Em Subnautica, qual pequeno submarino pode transportar o jogador sozinho?",
     "options": [
-      "Vibranium",
-      "Uru",
-      "Adamantium",
-      "Carbonadium"
+      "Cyclops",
+      "Neptune",
+      "Seamoth",
+      "Aurora"
     ],
     "correctIndex": 2
   },
@@ -722,12 +722,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "No card game 'Magic: The Gathering', quais são as cinco cores de mana do jogo?",
+    "question": "Em Spelunky, em que se gasta uma corda do inventário?",
     "options": [
-      "Branco, Azul, Preto, Vermelho e Verde",
-      "Amarelo, Roxo, Azul, Verde e Vermelho",
-      "Luz, Trevas, Fogo, Água e Terra",
-      "Ouro, Prata, Bronze, Cobre e Ferro"
+      "Criar um caminho para subir",
+      "Desarmar uma armadilha de flechas",
+      "Comprar itens na loja",
+      "Revelar tesouros atrás de paredes"
     ],
     "correctIndex": 0
   },
@@ -746,48 +746,48 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "Em 'World of Warcraft', quais são as duas grandes facções rivais em conflito constante?",
+    "question": "Em Warcraft III, qual líder orc atravessa o mar e chega a Kalimdor seguindo o conselho de um profeta?",
     "options": [
-      "Jedi e Sith",
-      "Terran e Zerg",
-      "Aliança e Horda",
-      "Templários e Assassinos"
+      "Grommash",
+      "Cairne",
+      "Thrall",
+      "Vol’jin"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "No universo de 'Doctor Who', qual é o nome da cabine telefônica policial que viaja no tempo e no espaço?",
+    "question": "Em Splinter Cell, qual é o nome do agente que usa os conhecidos óculos de visão noturna?",
     "options": [
-      "DeLorean",
-      "USS Enterprise",
-      "Millennium Falcon",
-      "TARDIS"
+      "Solid Snake",
+      "Gabe Logan",
+      "Leon Kennedy",
+      "Sam Fisher"
     ],
     "correctIndex": 3
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "Em 'Bloodborne', qual cidade gótica amaldiçoada serve de cenário principal para a caçada?",
+    "question": "Em Bloodborne, qual é a área que serve de refúgio e permite melhorar armas?",
     "options": [
-      "Yharnam",
-      "Boletaria",
-      "Lordran",
-      "Lothric"
+      "Sonho do Caçador",
+      "Aldeia Invisível",
+      "Pesadelo de Mensis",
+      "Antiga Yharnam"
     ],
     "correctIndex": 0
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "Qual é o nome do irmão mais novo do protagonista Edward Elric no anime 'Fullmetal Alchemist'?",
+    "question": "Em ICO, qual personagem Ico conduz pela mão para sair do castelo?",
     "options": [
-      "Roy Mustang",
-      "Alphonse Elric",
-      "Van Hohenheim",
-      "Scar"
+      "Wander",
+      "Yorda",
+      "Agro",
+      "Mono"
     ],
     "correctIndex": 1
   },
@@ -806,12 +806,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 3,
-    "question": "Qual é a nave espacial pilotada por Han Solo e Chewbacca em 'Star Wars'?",
+    "question": "Em Titanfall 2, qual é a designação do Titã que acompanha Jack Cooper?",
     "options": [
-      "X-Wing",
-      "TIE Fighter",
-      "Star Destroyer",
-      "Millennium Falcon"
+      "FS-1041",
+      "MRVN",
+      "Viper",
+      "BT-7274"
     ],
     "correctIndex": 3
   },
@@ -842,12 +842,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "No universo de 'Duna', de Frank Herbert, qual é o nome nativo da perigosa substância geriátrica e psicoativa 'especiaria'?",
+    "question": "Em The Witness, qual é a ação principal nos painéis espalhados pela ilha?",
     "options": [
-      "Tibério",
-      "Unobtainium",
-      "Melange",
-      "Bacta"
+      "Montar palavras",
+      "Reordenar plataformas móveis",
+      "Traçar um caminho na grade",
+      "Ajustar engrenagens"
     ],
     "correctIndex": 2
   },
@@ -878,12 +878,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "Em 'Chrono Trigger', qual é o nome original do enigmático mago Magus quando ele era uma criança no Reino de Zeal?",
+    "question": "Em qual missão inicial de GoldenEye 007, para Nintendo 64, Bond salta de bungee jump no fim?",
     "options": [
-      "Glenn",
-      "Janus",
-      "Cyrus",
-      "Belthasar"
+      "Facility",
+      "Dam",
+      "Runway",
+      "Bunker"
     ],
     "correctIndex": 1
   },
@@ -914,24 +914,24 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "Em 'Silent Hill 2', qual é a manifestação monstruosa com um capacete triangular que persegue James Sunderland?",
+    "question": "Em Silent Hill 2, qual é o primeiro nome da mulher cuja carta leva James à cidade?",
     "options": [
-      "Pyramid Head (Red Pyramid Thing)",
-      "Nemesis",
-      "Mr. X",
-      "Scissorman"
+      "Mary",
+      "Maria",
+      "Angela",
+      "Laura"
     ],
     "correctIndex": 0
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "Qual linguagem fictícia completa foi criada pelo linguista Marc Okrand para o universo de 'Star Trek'?",
+    "question": "Em A Link to the Past, o que impede Link de se transformar em coelho no Mundo das Trevas?",
     "options": [
-      "Vulcano",
-      "Klingon",
-      "Élfico Sindarin",
-      "Dothraki"
+      "Espelho Mágico",
+      "Pérola da Lua",
+      "Livro de Mudora",
+      "Varinha de Somaria"
     ],
     "correctIndex": 1
   },
@@ -962,12 +962,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "No anime 'Evangelion', qual é o nome do computador bio-mecânico de três cérebros (Magi) que governa a NERV?",
+    "question": "Em Xenogears, quem é o piloto do Weltall no começo da história?",
     "options": [
-      "Melchior, Balthasar e Casper",
-      "Alpha, Beta e Ômega",
-      "Zeus, Poseidon e Hades",
-      "Adam, Lilith e Eva"
+      "Fei Fong Wong",
+      "Citan Uzuki",
+      "Bart Fatima",
+      "Rico Banderas"
     ],
     "correctIndex": 0
   },
@@ -1058,12 +1058,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "Qual anime da década de 1980 popularizou os mechas com uma clássica moto vermelha futurista pilotada por Kaneda?",
+    "question": "Em Suikoden II, qual é o nome do amigo de infância do protagonista que recebe a Black Sword Rune?",
     "options": [
-      "Akira",
-      "Ghost in the Shell",
-      "Mobile Suit Gundam",
-      "Macross"
+      "Jowy",
+      "Viktor",
+      "Flik",
+      "Luc"
     ],
     "correctIndex": 0
   },
@@ -1082,24 +1082,24 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "No universo de 'Matrix', qual é a nave comandada por Morpheus onde a tripulação viaja no mundo real?",
+    "question": "Em Skies of Arcadia, qual é o nome do navio de guerra que se torna o principal navio do grupo de Vyse?",
     "options": [
-      "Osiris",
-      "Logos",
-      "Nebuchadnezzar",
-      "Mjolnir"
+      "Little Jack",
+      "Albatross",
+      "Delphinus",
+      "Moonstone Cannon"
     ],
     "correctIndex": 2
   },
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 4,
-    "question": "Em 'Deus Ex' (2000), qual é o nome do protagonista agente da UNATCO aprimorado por nanotecnologia?",
+    "question": "Em Deus Ex, qual é o nome do irmão de JC Denton?",
     "options": [
-      "Adam Jensen",
-      "Paul Denton",
-      "Alex D",
-      "JC Denton"
+      "Alex",
+      "Morgan",
+      "Walton",
+      "Paul"
     ],
     "correctIndex": 3
   },
@@ -1130,12 +1130,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 5,
-    "question": "Em 'Metal Gear Solid 2: Sons of Liberty', qual inteligência artificial dos Patriots utilizava o codinome baseado na nave histórica de George Washington?",
+    "question": "Em Metal Gear Solid 2, como se chama a plataforma onde se passa boa parte da campanha de Raiden?",
     "options": [
-      "TJ (Thomas Jefferson)",
-      "TR (Teddy Roosevelt)",
-      "GW (George Washington)",
-      "AL (Abraham Lincoln)"
+      "Shadow Moses",
+      "Outer Haven",
+      "Big Shell",
+      "Mother Base"
     ],
     "correctIndex": 2
   },
@@ -1166,12 +1166,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 5,
-    "question": "No RPG de tabuleiro 'Vampiro: A Máscara', qual clã de vampiros foi amaldiçoado com insanidade incurável por sua própria linhagem?",
+    "question": "Qual adventure da LucasArts, lançado em 1993, acompanha Bernard, Hoagie e Laverne em épocas diferentes?",
     "options": [
-      "Tremere",
-      "Malkaviano",
-      "Nosferatu",
-      "Tzimisce"
+      "Loom",
+      "Day of the Tentacle",
+      "Sam & Max Hit the Road",
+      "Full Throttle"
     ],
     "correctIndex": 1
   },
@@ -1214,12 +1214,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 5,
-    "question": "No universo de 'O Senhor dos Anéis' (Silmarillion), qual Vala decaído era o mestre supremo de Sauron e a fonte original de todo o mal em Arda?",
+    "question": "Em qual jogo foi lançado originalmente o motor 3D que passou a ser chamado de id Tech 3?",
     "options": [
-      "Manwë",
-      "Melkor (Morgoth)",
-      "Aulë",
-      "Gothmog"
+      "Quake II",
+      "Quake III Arena",
+      "Doom 3",
+      "Return to Castle Wolfenstein"
     ],
     "correctIndex": 1
   },
@@ -1262,12 +1262,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 5,
-    "question": "No anime 'Serial Experiments Lain', qual é o nome do sistema operacional revolucionário e protocolo de rede que conecta o mundo real à Wired?",
+    "question": "Qual CPU projetada pela Sony controla o subsistema de áudio do Super Nintendo?",
     "options": [
-      "Copland OS Enterprise",
-      "Navi / Protocol 7",
-      "CyberGate 2.0",
-      "Tachyon OS"
+      "YM2612",
+      "SPC700",
+      "MOS 6581",
+      "OPL2"
     ],
     "correctIndex": 1
   },
@@ -1334,12 +1334,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 5,
-    "question": "No universo de ficção científica 'Warhammer 40,000', qual evento cataclísmico de traição civil dividiu as legiões de Space Marines e feriu mortalmente o Imperador?",
+    "question": "Qual foi o primeiro jogo da trilogia Marathon da Bungie a sair também para Windows?",
     "options": [
-      "A Queda dos Eldar",
-      "A Cruzada Negra de Abaddon",
-      "O Despertar dos Necrons",
-      "A Heresia de Horus"
+      "Marathon",
+      "Marathon Infinity",
+      "Pathways into Darkness",
+      "Marathon 2: Durandal"
     ],
     "correctIndex": 3
   },
@@ -1358,12 +1358,12 @@
   {
     "theme": "Games & Mundo Geek",
     "difficulty": 5,
-    "question": "Qual foi o primeiro console doméstico comercial de videogame da história, lançado por Ralph Baer e Magnavox em 1972?",
+    "question": "Em qual console o RPG Panzer Dragoon Saga foi lançado originalmente?",
     "options": [
-      "Atari 2600",
-      "Magnavox Odyssey",
-      "Coleco Telstar",
-      "Fairchild Channel F"
+      "Sega Dreamcast",
+      "Sega Saturn",
+      "PlayStation",
+      "Nintendo 64"
     ],
     "correctIndex": 1
   },

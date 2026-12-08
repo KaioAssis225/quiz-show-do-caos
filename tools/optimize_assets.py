@@ -95,7 +95,7 @@ def load_json(path: Path):
 
 
 def collect_character_sources() -> list[tuple[str, str, Path]]:
-    """Collect the 65 character PNG sources (13 characters x 5 moods)."""
+    """Collect the PNG sources for the active characters and their moods."""
     sources_by_key: dict[tuple[str, str], Path] = {}
     for base_dir in (CHARS_RECORTES_DIR, CHARS_ORIGINALS_DIR):
         if not base_dir.exists():
@@ -106,9 +106,10 @@ def collect_character_sources() -> list[tuple[str, str, Path]]:
             if mood in VALID_MOODS:
                 sources_by_key[(char_id, mood)] = png
 
-    if len(sources_by_key) != 65:
+    expected_sources = 12 * len(VALID_MOODS)
+    if len(sources_by_key) != expected_sources:
         raise RuntimeError(
-            f"Expected 65 character PNGs across {CHARS_ORIGINALS_DIR}, found {len(sources_by_key)}"
+            f"Expected {expected_sources} character PNGs across {CHARS_ORIGINALS_DIR}, found {len(sources_by_key)}"
         )
 
     return [

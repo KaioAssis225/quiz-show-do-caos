@@ -39,6 +39,7 @@ export function AudioMixerPopover({
 
   const [open, setOpen] = useState(false);
   const [mix, setMix] = useState(() => soundEngine.getMix());
+  const [lobbyTrack, setLobbyTrack] = useState(() => soundEngine.getLobbyTrack());
   const [subtitlesOn, setSubtitlesOn] = useState(() => voiceHost.getSubtitlesEnabled());
   const [phoneSoundOn, setPhoneSoundOn] = useState(() => soundEngine.isPhoneSoundEnabled());
   const [remoteModeOn, setRemoteModeOn] = useState(
@@ -49,6 +50,7 @@ export function AudioMixerPopover({
   useEffect(() => {
     if (!open) return;
     setMix(soundEngine.getMix());
+    setLobbyTrack(soundEngine.getLobbyTrack());
     setSubtitlesOn(voiceHost.getSubtitlesEnabled());
     setPhoneSoundOn(soundEngine.isPhoneSoundEnabled());
     setRemoteModeOn(readRemoteAudioEnabled() || soundEngine.getRole() === 'remote');
@@ -195,6 +197,36 @@ export function AudioMixerPopover({
                     </label>
                   );
                 })}
+              </div>
+
+              <div className="rounded-xl border border-[var(--studio-border)] bg-black/35 px-3 py-2.5">
+                <div className="mb-1.5 text-xs font-extrabold text-[var(--studio-text)]">
+                  🎵 Trilha do Menu / Lobby
+                </div>
+                <div className="grid grid-cols-2 gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setLobbyTrack(soundEngine.setLobbyTrack('lobby2'))}
+                    className={`rounded-lg border px-2 py-1.5 text-xs font-black transition cursor-pointer ${
+                      lobbyTrack === 'lobby2'
+                        ? 'border-[var(--gold-show)] bg-amber-500/20 text-[var(--gold-show)]'
+                        : 'border-[var(--studio-border)] bg-white/5 text-[var(--studio-muted)] hover:text-white'
+                    }`}
+                  >
+                    🎺 Fanfarra
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setLobbyTrack(soundEngine.setLobbyTrack('lobby1'))}
+                    className={`rounded-lg border px-2 py-1.5 text-xs font-black transition cursor-pointer ${
+                      lobbyTrack === 'lobby1'
+                        ? 'border-[var(--neon-cyan)] bg-cyan-500/20 text-[var(--neon-cyan)]'
+                        : 'border-[var(--studio-border)] bg-white/5 text-[var(--studio-muted)] hover:text-white'
+                    }`}
+                  >
+                    📺 Groove
+                  </button>
+                </div>
               </div>
 
               <label className="flex cursor-pointer items-start gap-2.5 rounded-xl border border-[var(--studio-border)] bg-black/35 px-3 py-2.5">

@@ -405,6 +405,10 @@ class VoiceHost {
     }
   }
 
+  hasCue({ lang = 'pt', speaker = 'narrador', lineId } = {}) {
+    return Boolean(resolveDubbingLoader({ lang, speaker, lineId }));
+  }
+
   async playCue({ lang = 'pt', speaker = 'narrator', lineId, fallbackText = '', reading = false } = {}) {
     if (!this._canPlayVoice()) return false;
     const speechLang = resolveSpeechLang(lang);

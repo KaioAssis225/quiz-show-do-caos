@@ -48,16 +48,16 @@ test('fontes de dados reais mantêm integridade estrutural pós-Onda 1', () => {
     'cardTiers.json cobre todas as 63 cartas'
   );
   assert.strictEqual(bosses.length, 9, '9 chefões em bosses.json');
-  assert.strictEqual(CHARACTERS.length, 13, '13 personagens em shared/characters.mjs');
+  assert.strictEqual(CHARACTERS.length, 12, '12 personagens em shared/characters.mjs');
   assert.strictEqual(languages.length, 11, '11 idiomas em languages.json');
   assert.strictEqual(Object.keys(ui).length, languages.length, 'ui.json cobre os 11 idiomas');
   assert.strictEqual(questions.length, 4657, '4.657 perguntas base em questions.json');
   assert.strictEqual(new Set(questions.map(q => q.theme)).size, 20, '20 temas em questions.json');
-  assert.strictEqual(manifest.length, 147, '147 entradas em asset-manifest.json');
+  assert.strictEqual(manifest.length, 142, '142 entradas em asset-manifest.json');
   assert.strictEqual(
     manifest.filter(entry => entry.path.endsWith('.webp')).length,
-    146,
-    '146 arquivos WebP no asset-manifest.json'
+    141,
+    '141 arquivos WebP no asset-manifest.json'
   );
 });
 

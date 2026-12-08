@@ -218,12 +218,12 @@
   {
     "theme": "Esportes",
     "difficulty": 1,
-    "question": "Quantos tempos de 15 minutos de intervalo padrão tem uma partida de futebol americano da NFL (dividida em 4 quartos)?",
+    "question": "Na NFL, quantas jardas uma equipe normalmente precisa avançar para renovar as tentativas?",
     "options": [
-      "2 tempos",
-      "3 tempos",
-      "4 quartos",
-      "5 tempos"
+      "5",
+      "15",
+      "10",
+      "20"
     ],
     "correctIndex": 2
   },
@@ -362,12 +362,12 @@
   {
     "theme": "Esportes",
     "difficulty": 2,
-    "question": "Quantos pontos são atribuídos a um 'Touchdown' no futebol americano da NFL (sem contar o ponto extra)?",
+    "question": "No futebol americano, quantos pontos vale um safety?",
     "options": [
-      "3 pontos",
-      "7 pontos",
-      "6 pontos",
-      "2 pontos"
+      "1",
+      "3",
+      "2",
+      "6"
     ],
     "correctIndex": 2
   },

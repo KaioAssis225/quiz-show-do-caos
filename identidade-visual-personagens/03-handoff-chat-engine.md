@@ -18,11 +18,10 @@ Preciso que você implemente duas mecânicas no servidor e no estado enviado par
   6. `menina_sandalia` — Menina da Sandália
   7. `gravida_itu` — Grávida de Itu
   8. `mana_aria` — Mana Aria
-  9. `sorrisao` — Sorrisão
-  10. `cachorro_orelha` — Cachorro Orelha
-  11. `davi_britto` — Davi Britto
-  12. `chorao` — Chorão *(verificar se vamos manter ou trocar pela duplicidade com Sorrisão)*
-  13. `supla` — Supla
+  9. `cachorro_orelha` — Cachorro Orelha
+  10. `davi_britto` — Davi Britto
+  11. `chorao` — Choris
+  12. `supla` — Supla
 
 ### 2. Mecânica de 5 Estados de Humor (`mood`) por Jogador/Bot
 Cada jogador (humano ou bot) deve manter um campo `mood` no estado do servidor, sincronizado em `publicState.players` e `privateState`:

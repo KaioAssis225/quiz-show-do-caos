@@ -1,6 +1,6 @@
 # Roteiro de voz dos personagens do Quiz do Caos
 
-Os 13 competidores ganharam uma personalidade de palco e três falas para cada uma de 16 situações. São **624 takes fixos em português do Brasil**. O mesmo repertório serve para personagens escolhidos por jogadores e personagens controlados pelo jogo.
+Os 12 competidores ganharam uma personalidade de palco e três falas para cada uma de 16 situações. São **576 takes fixos em português do Brasil**. O mesmo repertório serve para personagens escolhidos por jogadores e personagens controlados pelo jogo.
 
 ## Direção de gravação
 
@@ -781,100 +781,6 @@ O humor da tabela indica a interpretação do take. O retrato da bancada continu
 | `match_loss-02` | Outro participante venceu em GAME_OVER | Triste. Reconheça a vitória e encerre. | “Vou pendurar o avental e aplaudir quem ganhou direito!” |
 | `match_loss-03` | Outro participante venceu em GAME_OVER | Triste. Reconheça a vitória e encerre. | “Meu café ainda tá quentinho, na próxima eu volto pra buscar essa taça!” |
 
-### Sorrisão
-
-**ID** `sorrisao`
-
-**Personalidade.** Skatista solar e parceiro de pista. Conta a partida como uma sessão de skate: lê o obstáculo, ri do próprio tombo e volta pra tentar. Provoca pelo prazer do desafio, com energia de amizade de rua.
-
-**Voz.** Média coloquial e arejada, sorriso franco e ritmo solto de conversa. Prefira frases de um fôlego. Shape, base, corrimão e manobra dão o vocabulário.
-
-| Humor | Como interpretar |
-| --- | --- |
-| Neutro | Troca ideia apoiado no skate. |
-| Feliz | Comemora como quem acertou a manobra. |
-| Triste | Ri baixinho do próprio tombo. |
-| Maldoso | Inclina o boné e desafia com cumplicidade. |
-| Implacável | Planta os pés na base e acelera. |
-
-#### Lobby
-
-| ID do take | Disparo | Humor e atuação | Fala para gravar |
-| --- | --- | --- | --- |
-| `lobby_join-01` | Personagem confirmado no lobby | Neutro. Receba a sala com naturalidade. | “Salve, galera! Encostei o skate ali do lado, bora jogar!” |
-| `lobby_join-02` | Personagem confirmado no lobby | Neutro. Receba a sala com naturalidade. | “Pista aberta já? Deixa eu dar uma alongada no sorriso!” |
-| `lobby_join-03` | Personagem confirmado no lobby | Neutro. Receba a sala com naturalidade. | “Vim pro rolê pronto pra acertar ou pra cair dando risada!” |
-
-#### Preparação
-
-| ID do take | Disparo | Humor e atuação | Fala para gravar |
-| --- | --- | --- | --- |
-| `first_round-01` | Primeira rodada da partida | Neutro. Entre com energia de estreia. | “Primeira volta, pé na base e olho no telão!” |
-| `first_round-02` | Primeira rodada da partida | Neutro. Entre com energia de estreia. | “Bora abrir a sessão que essa pergunta já é o primeiro corrimão!” |
-| `first_round-03` | Primeira rodada da partida | Neutro. Entre com energia de estreia. | “Solta o ombro, mano, começou a parada!” |
-| `boss_arrival-01` | Chefão anunciado e entrada concluída | Neutro. Reaja à presença da visita. | “Ó o chefão pintando na pista querendo mandar no pico!” |
-| `boss_arrival-02` | Chefão anunciado e entrada concluída | Neutro. Reaja à presença da visita. | “Chegou o dono da ladeira, quero ver se ele aguenta o tranco!” |
-| `boss_arrival-03` | Chefão anunciado e entrada concluída | Neutro. Reaja à presença da visita. | “O obstáculo cresceu, beleza, a gente acha outra linha!” |
-
-#### Revelação
-
-| ID do take | Disparo | Humor e atuação | Fala para gravar |
-| --- | --- | --- | --- |
-| `correct-01` | Acerto individual em resultado misto | Feliz. Celebre em um fôlego. | “Acertei liso demais!” |
-| `correct-02` | Acerto individual em resultado misto | Feliz. Celebre em um fôlego. | “Desci bonito com os dois pés na base, toma!” |
-| `correct-03` | Acerto individual em resultado misto | Feliz. Celebre em um fôlego. | “Essa manobra encaixou sem nem raspar!” |
-| `solo_correct-01` | Único acerto com ao menos dois elegíveis | Feliz. Reconheça o feito com surpresa. | “Caraca, essa pista tava embaçada pra vocês, só eu passei!” |
-| `solo_correct-02` | Único acerto com ao menos dois elegíveis | Feliz. Reconheça o feito com surpresa. | “Acertei sozinho, valeu, galera!” |
-| `solo_correct-03` | Único acerto com ao menos dois elegíveis | Feliz. Reconheça o feito com surpresa. | “Fui o único a fechar a volta inteira em pé!” |
-| `all_correct-01` | Todos os elegíveis acertaram, com ao menos dois | Feliz. Divida a comemoração com a sala. | “A pista inteira acertou, sessão pesada demais!” |
-| `all_correct-02` | Todos os elegíveis acertaram, com ao menos dois | Feliz. Divida a comemoração com a sala. | “Caiu todo mundo em pé, da hora!” |
-| `all_correct-03` | Todos os elegíveis acertaram, com ao menos dois | Feliz. Divida a comemoração com a sala. | “Acerto geral, hoje o bonde tá voando!” |
-| `zero_correct-01` | Alguém respondeu e ninguém acertou | Triste. Inclua-se no erro coletivo com ironia. | “Foi o bonde inteiro pro chão, que tombo feio!” |
-| `zero_correct-02` | Alguém respondeu e ninguém acertou | Triste. Inclua-se no erro coletivo com ironia. | “Zero acertos, essa rampa tava zicada pra caramba!” |
-| `zero_correct-03` | Alguém respondeu e ninguém acertou | Triste. Inclua-se no erro coletivo com ironia. | “Bora rir pra não chorar, ninguém acertou porra nenhuma!” |
-| `wrong-01` | Resposta registrada e incorreta | Triste. Assuma o erro e feche a reação. | “Comi asfalto bonito agora, haha!” |
-| `wrong-02` | Resposta registrada e incorreta | Triste. Assuma o erro e feche a reação. | “O shape foi prum lado e eu pro outro, que vacilo!” |
-| `wrong-03` | Resposta registrada e incorreta | Triste. Assuma o erro e feche a reação. | “Sacode a poeira, errei, bora pra próxima!” |
-| `no_answer-01` | Prazo encerrado sem resposta desse jogador | Triste. Reaja à oportunidade perdida. | “Fiquei escolhendo a manobra e perdi o tempo todo!” |
-| `no_answer-02` | Prazo encerrado sem resposta desse jogador | Triste. Reaja à oportunidade perdida. | “Nem tirei o pé do chão e o relógio zerou!” |
-| `no_answer-03` | Prazo encerrado sem resposta desse jogador | Triste. Reaja à oportunidade perdida. | “Vacilei na entrada e fiquei sem responder, droga!” |
-| `streak_three-01` | Terceiro acerto consecutivo confirmado | Implacável. Destaque o terceiro acerto. | “Três seguidas na linha, hoje eu tô impossível!” |
-| `streak_three-02` | Terceiro acerto consecutivo confirmado | Implacável. Destaque o terceiro acerto. | “Encaixei a terceira, o shape tá falando comigo!” |
-| `streak_three-03` | Terceiro acerto consecutivo confirmado | Implacável. Destaque o terceiro acerto. | “Três em sequência sem nem parar pra beber água!” |
-
-#### Cartas e defesa
-
-| ID do take | Disparo | Humor e atuação | Fala para gravar |
-| --- | --- | --- | --- |
-| `sabotage_applied-01` | Sabotagem do personagem atingiu o alvo | Maldoso. Entregue a provocação depois do efeito. | “Botei uma pedrinha bem no meio da sua roda, segura!” |
-| `sabotage_applied-02` | Sabotagem do personagem atingiu o alvo | Maldoso. Entregue a provocação depois do efeito. | “Quero ver você segurar a base com essa carta aí!” |
-| `sabotage_applied-03` | Sabotagem do personagem atingiu o alvo | Maldoso. Entregue a provocação depois do efeito. | “Mandei na amizade, só pra testar seu equilíbrio!” |
-| `sabotage_received-01` | Sabotagem afetou o personagem | Triste. Mostre o susto antes da resposta. | “Ei, sacanagem bater no shape no meio da descida!” |
-| `sabotage_received-02` | Sabotagem afetou o personagem | Triste. Mostre o susto antes da resposta. | “Dei uma sambada feia aqui com essa carta, quase caí!” |
-| `sabotage_received-03` | Sabotagem afetou o personagem | Triste. Mostre o susto antes da resposta. | “Pegou de lado bonito, mas eu ainda tô de pé!” |
-| `defense_success-01` | O personagem bloqueou ou refletiu a sabotagem | Feliz. Mostre alívio e encerre a troca. | “Base firme, mano, essa sua carta não me derrubou!” |
-| `defense_success-02` | O personagem bloqueou ou refletiu a sabotagem | Feliz. Mostre alívio e encerre a troca. | “Pulei por cima da sua armadilha rindo!” |
-| `defense_success-03` | O personagem bloqueou ou refletiu a sabotagem | Feliz. Mostre alívio e encerre a troca. | “Defesa no timing certo, sigo inteiro na pista!” |
-
-#### Resultado do minigame
-
-| ID do take | Disparo | Humor e atuação | Fala para gravar |
-| --- | --- | --- | --- |
-| `minigame_win-01` | Vitória do participante confirmada no minigame | Feliz. Celebre a prova com energia curta. | “Minigame é nosso! Desce a ladeira comigo!” |
-| `minigame_win-02` | Vitória do participante confirmada no minigame | Feliz. Celebre a prova com energia curta. | “Terminei a prova em pé, é tudo nosso!” |
-| `minigame_win-03` | Vitória do participante confirmada no minigame | Feliz. Celebre a prova com energia curta. | “Ganhei fácil, manda um ollie pra comemorar!” |
-
-#### Pódio
-
-| ID do take | Disparo | Humor e atuação | Fala para gravar |
-| --- | --- | --- | --- |
-| `match_win-01` | Campeão confirmado em GAME_OVER | Implacável. Entregue a celebração do título. | “A taça veio de skate direto pra minha mão, porra!” |
-| `match_win-02` | Campeão confirmado em GAME_OVER | Implacável. Entregue a celebração do título. | “Campeão! Sessão histórica demais!” |
-| `match_win-03` | Campeão confirmado em GAME_OVER | Implacável. Entregue a celebração do título. | “Ganhei na pista e no sorriso, valeu todo mundo!” |
-| `match_loss-01` | Outro participante venceu em GAME_OVER | Triste. Reconheça a vitória e encerre. | “Pódio merecido demais, na próxima a gente se tromba na pista!” |
-| `match_loss-02` | Outro participante venceu em GAME_OVER | Triste. Reconheça a vitória e encerre. | “Perdi essa sessão, mas foi da hora pra caramba!” |
-| `match_loss-03` | Outro participante venceu em GAME_OVER | Triste. Reconheça a vitória e encerre. | “Bati o shape no chão pra aplaudir, mandou bem!” |
-
 ### Cachorro Orelha
 
 **ID** `cachorro_orelha`
@@ -1063,7 +969,7 @@ O humor da tabela indica a interpretação do take. O retrato da bancada continu
 | `match_loss-02` | Outro participante venceu em GAME_OVER | Triste. Reconheça a vitória e encerre. | “Hoje eu saio sem o prêmio, mas assumo meu jogo de cabeça erguida!” |
 | `match_loss-03` | Outro participante venceu em GAME_OVER | Triste. Reconheça a vitória e encerre. | “Vitória justa, mas já tô pensando na revanche!” |
 
-### Chorão
+### Choris
 
 **ID** `chorao`
 

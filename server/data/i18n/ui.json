@@ -269,7 +269,7 @@
       "soldBadge": "VENDIDO!",
       "secretBuyer": "Comprador: ❓ SECRETO",
       "creditBadge": "FIADO (+25)",
-      "creditWithCost": "FIADO ({cost}+25)",
+      "creditWithCost": "FIADO ({cost}+{fee})",
       "freeBadge": "GRÁTIS (0 PTS)",
       "couponBadge": "VALE -50%",
       "inflationBanner": "INFLAÇÃO 2X ATIVA! Preços dobrados nesta loja!",
@@ -278,7 +278,9 @@
       "discardBtn": "DESCARTAR",
       "cancelBuy": "Cancelar compra",
       "playCouponHere": "Usar Vale-Desconto (-50%)",
-      "playMidasHere": "Usar Mão de Midas (1 Grátis)"
+      "playMidasHere": "Usar Mão de Midas (1 Grátis)",
+      "creditFeeLabel": "Taxa do fiado",
+      "balanceAfter": "Saldo após a compra"
     },
     "minigame": {
       "title": "Duelo na Arena!",
@@ -565,7 +567,10 @@
         "nicknameLabel": "Seu apelido",
         "nicknamePlaceholder": "Como vão te chamar?",
         "chooseCharacter": "Escolha seu personagem",
-        "submitBtn": "Entrar na partida"
+        "submitBtn": "Entrar na partida",
+        "codeFormat": "Use 4 caracteres, entre letras e números.",
+        "characterTaken": "{character} já está no palco. Escolha outro personagem.",
+        "gameStarted": "A partida já começou."
       },
       "playerLobby": {
         "roomTag": "Sala {code}",
@@ -575,7 +580,27 @@
         "participantsRatio": "{count}/8 participantes",
         "targetGoal": "Meta de {score} pts",
         "leaveRoom": "Sair da sala"
-      }
+      },
+      "homeMenu": "Menu",
+      "catalog": {
+        "cards": "Cartas",
+        "bosses": "Chefões",
+        "cardsTitle": "Coleção de cartas ({count})",
+        "bossesTitle": "Os {count} chefões do Caos",
+        "close": "Fechar",
+        "loadError": "Não foi possível carregar o catálogo.",
+        "filters": "Filtrar cartas",
+        "all": "Todas",
+        "sabotage": "Sabotagem",
+        "buff": "Conhecimento",
+        "defense": "Defesa",
+        "global": "Caos global",
+        "legendary": "Lendária",
+        "voice": "Ouvir voz do chefão"
+      },
+      "studioTrack": "Fanfarras e trilhas do estúdio",
+      "mute": "Silenciar som",
+      "unmute": "Ativar som"
     },
     "moods": {
       "neutro": "Neutro",
@@ -848,6 +873,42 @@
       },
       "promotionZone": "Zona de promoção (Top 5)",
       "relegationZone": "Zona de queda (Bottom 5)"
+    },
+    "account": {
+      "title": "Entrar no Quiz do Caos",
+      "signedInTitle": "Sua conta Google",
+      "saveError": "Não foi possível salvar o apelido.",
+      "edit": "Editar",
+      "connected": "Conta Google conectada · Partidas valem para o ranking",
+      "totalScore": "Pontos totais",
+      "nightCups": "Copas da Noite",
+      "signOut": "Sair e continuar como convidado",
+      "intro": "Entre com Google para salvar vitórias, precisão e aparecer no ranking. Você também pode jogar como convidado sem cadastro.",
+      "or": "Ou",
+      "continueGuest": "Continuar como convidado",
+      "guest": "Convidado",
+      "playingSignedIn": "Conta Google: {name} · com ranking",
+      "playingGuest": "Jogando como convidado · sem ranking",
+      "manage": "Gerenciar",
+      "signInGoogle": "Entrar com Google",
+      "googleContinue": "Continuar com Google",
+      "googleValidating": "Validando conta Google…",
+      "googleUnavailable": "O login com Google está indisponível. Você pode jogar como convidado.",
+      "googleError": "Não foi possível entrar com Google. Tente novamente.",
+      "signIn": "Entrar"
+    },
+    "ranking": {
+      "title": "Ranking do estúdio",
+      "wins": "Vitórias",
+      "score": "Pontos",
+      "accuracy": "Precisão",
+      "cups": "Copas",
+      "loadError": "Não foi possível carregar o ranking. Feche e abra novamente para tentar de novo.",
+      "empty": "O pódio ainda está vazio",
+      "emptyHelp": "Entre com Google e jogue uma partida com pelo menos dois jogadores humanos para entrar no ranking.",
+      "you": "(Você)",
+      "games": "Partidas: {count}",
+      "label": "Ranking"
     }
   },
   "en": {
@@ -1120,7 +1181,7 @@
       "soldBadge": "SOLD!",
       "secretBuyer": "Buyer: ❓ SECRET",
       "creditBadge": "LOAN (+25)",
-      "creditWithCost": "LOAN ({cost}+25)",
+      "creditWithCost": "LOAN ({cost}+{fee})",
       "freeBadge": "FREE (0 PTS)",
       "couponBadge": "50% OFF",
       "inflationBanner": "2X INFLATION ACTIVE! Shop prices are doubled!",
@@ -1129,7 +1190,9 @@
       "discardBtn": "DISCARD",
       "cancelBuy": "Cancel purchase",
       "playCouponHere": "Use Discount Coupon (-50%)",
-      "playMidasHere": "Use Midas Touch (1 Free)"
+      "playMidasHere": "Use Midas Touch (1 Free)",
+      "creditFeeLabel": "Credit fee",
+      "balanceAfter": "Balance after purchase"
     },
     "minigame": {
       "title": "Arena Duel!",
@@ -1416,7 +1479,10 @@
         "nicknameLabel": "Your nickname",
         "nicknamePlaceholder": "What should we call you?",
         "chooseCharacter": "Choose your character",
-        "submitBtn": "Join match"
+        "submitBtn": "Join match",
+        "codeFormat": "Use 4 letters or numbers.",
+        "characterTaken": "{character} is already taken. Choose another character.",
+        "gameStarted": "The game has already started."
       },
       "playerLobby": {
         "roomTag": "Room {code}",
@@ -1426,7 +1492,27 @@
         "participantsRatio": "{count}/8 players",
         "targetGoal": "Goal: {score} pts",
         "leaveRoom": "Leave room"
-      }
+      },
+      "homeMenu": "Menu",
+      "catalog": {
+        "cards": "Cards",
+        "bosses": "Bosses",
+        "cardsTitle": "Card collection ({count})",
+        "bossesTitle": "The {count} bosses of Chaos",
+        "close": "Close",
+        "loadError": "Could not load the catalog.",
+        "filters": "Filter cards",
+        "all": "All",
+        "sabotage": "Sabotage",
+        "buff": "Knowledge",
+        "defense": "Defense",
+        "global": "Global chaos",
+        "legendary": "Legendary",
+        "voice": "Play boss voice"
+      },
+      "studioTrack": "Switch studio soundtrack",
+      "mute": "Mute sound",
+      "unmute": "Unmute sound"
     },
     "moods": {
       "neutro": "Neutral",
@@ -1699,6 +1785,42 @@
       },
       "promotionZone": "Promotion Zone (Top 5)",
       "relegationZone": "Relegation Zone (Bottom 5)"
+    },
+    "account": {
+      "title": "Sign in to Chaos Quiz",
+      "signedInTitle": "Your Google account",
+      "saveError": "Couldn’t save your nickname.",
+      "edit": "Edit",
+      "connected": "Google account linked · Matches count toward the leaderboard",
+      "totalScore": "Total points",
+      "nightCups": "Night Cups",
+      "signOut": "Sign out and continue as a guest",
+      "intro": "Sign in with Google to track your wins and accuracy and join the leaderboard. You can also play as a guest without signing up.",
+      "or": "Or",
+      "continueGuest": "Continue as a guest",
+      "guest": "Guest",
+      "playingSignedIn": "Google account: {name} · ranked play",
+      "playingGuest": "Playing as a guest · unranked",
+      "manage": "Manage",
+      "signInGoogle": "Sign in with Google",
+      "googleContinue": "Continue with Google",
+      "googleValidating": "Verifying your Google account…",
+      "googleUnavailable": "Google sign-in is unavailable. You can still play as a guest.",
+      "googleError": "Couldn’t sign in with Google. Try again.",
+      "signIn": "Sign in"
+    },
+    "ranking": {
+      "title": "Studio leaderboard",
+      "wins": "Wins",
+      "score": "Points",
+      "accuracy": "Accuracy",
+      "cups": "Cups",
+      "loadError": "Couldn’t load the leaderboard. Close it and open it again to retry.",
+      "empty": "The leaderboard is empty",
+      "emptyHelp": "Sign in with Google and play a match with at least two human players to join the leaderboard.",
+      "you": "(You)",
+      "games": "Matches: {count}",
+      "label": "Leaderboard"
     }
   },
   "es": {
@@ -1971,7 +2093,7 @@
       "soldBadge": "¡VENDIDO!",
       "secretBuyer": "Comprador: ❓ SECRETO",
       "creditBadge": "FIADO (+25)",
-      "creditWithCost": "FIADO ({cost}+25)",
+      "creditWithCost": "FIADO ({cost}+{fee})",
       "freeBadge": "GRATIS (0 PTS)",
       "couponBadge": "VALE -50%",
       "inflationBanner": "¡INFLACIÓN 2X ACTIVA! ¡Precios duplicados en esta tienda!",
@@ -1980,7 +2102,9 @@
       "discardBtn": "DESCARTAR",
       "cancelBuy": "Cancelar compra",
       "playCouponHere": "Usar Vale de Descuento (-50%)",
-      "playMidasHere": "Usar Toque de Midas (1 Gratis)"
+      "playMidasHere": "Usar Toque de Midas (1 Gratis)",
+      "creditFeeLabel": "Cargo por crédito",
+      "balanceAfter": "Saldo después de la compra"
     },
     "minigame": {
       "title": "¡Duelo en la Arena!",
@@ -2267,7 +2391,10 @@
         "nicknameLabel": "Tu apodo",
         "nicknamePlaceholder": "¿Cómo te llamaremos?",
         "chooseCharacter": "Elige tu personaje",
-        "submitBtn": "Entrar a la partida"
+        "submitBtn": "Entrar a la partida",
+        "codeFormat": "Usa 4 letras o números.",
+        "characterTaken": "{character} ya está en escena. Elige otro personaje.",
+        "gameStarted": "La partida ya ha comenzado."
       },
       "playerLobby": {
         "roomTag": "Sala {code}",
@@ -2277,7 +2404,27 @@
         "participantsRatio": "{count}/8 participantes",
         "targetGoal": "Meta de {score} pts",
         "leaveRoom": "Salir de la sala"
-      }
+      },
+      "homeMenu": "Menú",
+      "catalog": {
+        "cards": "Cartas",
+        "bosses": "Jefes",
+        "cardsTitle": "Colección de cartas ({count})",
+        "bossesTitle": "Los {count} jefes del Caos",
+        "close": "Cerrar",
+        "loadError": "No se pudo cargar el catálogo.",
+        "filters": "Filtrar cartas",
+        "all": "Todas",
+        "sabotage": "Sabotaje",
+        "buff": "Conocimiento",
+        "defense": "Defensa",
+        "global": "Caos global",
+        "legendary": "Legendaria",
+        "voice": "Escuchar al jefe"
+      },
+      "studioTrack": "Cambiar la música del estudio",
+      "mute": "Silenciar sonido",
+      "unmute": "Activar sonido"
     },
     "moods": {
       "neutro": "Neutral",
@@ -2822,7 +2969,7 @@
       "soldBadge": "ПРОДАНО!",
       "secretBuyer": "Покупатель: ❓ СЕКРЕТ",
       "creditBadge": "В ДОЛГ (+25)",
-      "creditWithCost": "В ДОЛГ ({cost}+25)",
+      "creditWithCost": "В ДОЛГ ({cost}+{fee})",
       "freeBadge": "БЕСПЛАТНО (0)",
       "couponBadge": "СКИДКА 50%",
       "inflationBanner": "ИНФЛЯЦИЯ 2X! Цены в магазине удвоены!",
@@ -2831,7 +2978,9 @@
       "discardBtn": "СБРОСИТЬ",
       "cancelBuy": "Отменить покупку",
       "playCouponHere": "Использовать купон (-50%)",
-      "playMidasHere": "Использовать Мидаса (1 бесплатно)"
+      "playMidasHere": "Использовать Мидаса (1 бесплатно)",
+      "creditFeeLabel": "Комиссия за кредит",
+      "balanceAfter": "Баланс после покупки"
     },
     "minigame": {
       "title": "Дуэль на арене!",
@@ -3118,7 +3267,10 @@
         "nicknameLabel": "Ваш никнейм",
         "nicknamePlaceholder": "Как вас называть?",
         "chooseCharacter": "Выберите персонажа",
-        "submitBtn": "Войти в игру"
+        "submitBtn": "Войти в игру",
+        "codeFormat": "Введите 4 латинские буквы или цифры.",
+        "characterTaken": "Персонаж {character} уже занят. Выберите другого.",
+        "gameStarted": "Игра уже началась."
       },
       "playerLobby": {
         "roomTag": "Комната {code}",
@@ -3128,7 +3280,27 @@
         "participantsRatio": "{count}/8 участников",
         "targetGoal": "Цель: {score} очк.",
         "leaveRoom": "Покинуть комнату"
-      }
+      },
+      "homeMenu": "Меню",
+      "catalog": {
+        "cards": "Карты",
+        "bosses": "Боссы",
+        "cardsTitle": "Коллекция карт ({count})",
+        "bossesTitle": "Боссы хаоса ({count})",
+        "close": "Закрыть",
+        "loadError": "Не удалось загрузить каталог.",
+        "filters": "Фильтр карт",
+        "all": "Все",
+        "sabotage": "Саботаж",
+        "buff": "Знания",
+        "defense": "Защита",
+        "global": "Общий хаос",
+        "legendary": "Легендарная",
+        "voice": "Послушать голос босса"
+      },
+      "studioTrack": "Сменить музыку студии",
+      "mute": "Выключить звук",
+      "unmute": "Включить звук"
     },
     "moods": {
       "neutro": "Нейтральный",
@@ -3673,7 +3845,7 @@
       "soldBadge": "売り切れ！",
       "secretBuyer": "購入者：❓ 秘密",
       "creditBadge": "ツケ払い (+25)",
-      "creditWithCost": "ツケ ({cost}+25)",
+      "creditWithCost": "ツケ ({cost}+{fee})",
       "freeBadge": "無料 (0 PTS)",
       "couponBadge": "50%オフ",
       "inflationBanner": "インフレ2X発動中！ショップ価格が2倍になっています！",
@@ -3682,7 +3854,9 @@
       "discardBtn": "捨てる",
       "cancelBuy": "購入をやめる",
       "playCouponHere": "割引クーポンを使う (-50%)",
-      "playMidasHere": "ミダスの黄金手を使う (1枚無料)"
+      "playMidasHere": "ミダスの黄金手を使う (1枚無料)",
+      "creditFeeLabel": "後払い手数料",
+      "balanceAfter": "購入後の残高"
     },
     "minigame": {
       "title": "アリーナ決闘！",
@@ -3969,7 +4143,10 @@
         "nicknameLabel": "ニックネーム",
         "nicknamePlaceholder": "表示名を入力",
         "chooseCharacter": "キャラクターを選択",
-        "submitBtn": "ゲームに参加"
+        "submitBtn": "ゲームに参加",
+        "codeFormat": "半角英数字を4文字入力してください。",
+        "characterTaken": "{character}は選択済みです。別のキャラクターを選んでください。",
+        "gameStarted": "ゲームはすでに始まっています。"
       },
       "playerLobby": {
         "roomTag": "ルーム {code}",
@@ -3979,7 +4156,27 @@
         "participantsRatio": "{count}/8 参加者",
         "targetGoal": "目標 {score} pts",
         "leaveRoom": "退出する"
-      }
+      },
+      "homeMenu": "メニュー",
+      "catalog": {
+        "cards": "カード",
+        "bosses": "ボス",
+        "cardsTitle": "カードコレクション（{count}）",
+        "bossesTitle": "カオスのボス（{count}体）",
+        "close": "閉じる",
+        "loadError": "カタログを読み込めませんでした。",
+        "filters": "カードを絞り込む",
+        "all": "すべて",
+        "sabotage": "妨害",
+        "buff": "知識",
+        "defense": "防御",
+        "global": "全体カオス",
+        "legendary": "レジェンド",
+        "voice": "ボスの声を聞く"
+      },
+      "studioTrack": "スタジオの曲を切り替え",
+      "mute": "消音",
+      "unmute": "消音を解除"
     },
     "moods": {
       "neutro": "平常",
@@ -4524,7 +4721,7 @@
       "soldBadge": "품절!",
       "secretBuyer": "구매자: ❓ 비밀",
       "creditBadge": "외상 (+25)",
-      "creditWithCost": "외상 ({cost}+25)",
+      "creditWithCost": "외상 ({cost}+{fee})",
       "freeBadge": "무료 (0 PTS)",
       "couponBadge": "50% 할인",
       "inflationBanner": "인플레이션 2X 발동! 상점 가격이 2배입니다!",
@@ -4533,7 +4730,9 @@
       "discardBtn": "버리기",
       "cancelBuy": "구매 취소",
       "playCouponHere": "할인 쿠폰 사용 (-50%)",
-      "playMidasHere": "미다스의 손 사용 (1장 무료)"
+      "playMidasHere": "미다스의 손 사용 (1장 무료)",
+      "creditFeeLabel": "외상 수수료",
+      "balanceAfter": "구매 후 잔액"
     },
     "minigame": {
       "title": "투기장 결투!",
@@ -4820,7 +5019,10 @@
         "nicknameLabel": "닉네임",
         "nicknamePlaceholder": "사용할 이름을 입력하세요",
         "chooseCharacter": "캐릭터 선택",
-        "submitBtn": "게임 입장"
+        "submitBtn": "게임 입장",
+        "codeFormat": "영문 또는 숫자 4자를 입력하세요.",
+        "characterTaken": "{character}은(는) 이미 선택되었습니다. 다른 캐릭터를 선택하세요.",
+        "gameStarted": "게임이 이미 시작되었습니다."
       },
       "playerLobby": {
         "roomTag": "방 {code}",
@@ -4830,7 +5032,27 @@
         "participantsRatio": "{count}/8명 참여",
         "targetGoal": "목표 {score}점",
         "leaveRoom": "방 나가기"
-      }
+      },
+      "homeMenu": "메뉴",
+      "catalog": {
+        "cards": "카드",
+        "bosses": "보스",
+        "cardsTitle": "카드 컬렉션 ({count})",
+        "bossesTitle": "카오스의 보스 {count}명",
+        "close": "닫기",
+        "loadError": "카탈로그를 불러올 수 없습니다.",
+        "filters": "카드 필터",
+        "all": "전체",
+        "sabotage": "방해",
+        "buff": "지식",
+        "defense": "방어",
+        "global": "전체 혼란",
+        "legendary": "전설",
+        "voice": "보스 음성 듣기"
+      },
+      "studioTrack": "스튜디오 음악 변경",
+      "mute": "음소거",
+      "unmute": "음소거 해제"
     },
     "moods": {
       "neutro": "보통",
@@ -5375,7 +5597,7 @@
       "soldBadge": "已售罄！",
       "secretBuyer": "买家：❓ 保密",
       "creditBadge": "赊账 (+25)",
-      "creditWithCost": "赊账 ({cost}+25)",
+      "creditWithCost": "赊账 ({cost}+{fee})",
       "freeBadge": "免费 (0 PTS)",
       "couponBadge": "五折优惠",
       "inflationBanner": "2倍恶性通胀生效中！本店商品价格已翻倍！",
@@ -5384,7 +5606,9 @@
       "discardBtn": "弃置",
       "cancelBuy": "取消购买",
       "playCouponHere": "使用五折优惠券 (-50%)",
-      "playMidasHere": "使用点金手 (免费 1 张)"
+      "playMidasHere": "使用点金手 (免费 1 张)",
+      "creditFeeLabel": "赊购手续费",
+      "balanceAfter": "购买后余额"
     },
     "minigame": {
       "title": "决斗竞技场！",
@@ -5671,7 +5895,10 @@
         "nicknameLabel": "你的昵称",
         "nicknamePlaceholder": "大家怎么称呼你？",
         "chooseCharacter": "选择你的角色",
-        "submitBtn": "进入比赛"
+        "submitBtn": "进入比赛",
+        "codeFormat": "请输入4位英文字母或数字。",
+        "characterTaken": "{character}已被选用。请选择其他角色。",
+        "gameStarted": "游戏已经开始。"
       },
       "playerLobby": {
         "roomTag": "房间 {code}",
@@ -5681,7 +5908,27 @@
         "participantsRatio": "{count}/8 名玩家",
         "targetGoal": "目标 {score} 分",
         "leaveRoom": "离开房间"
-      }
+      },
+      "homeMenu": "菜单",
+      "catalog": {
+        "cards": "卡牌",
+        "bosses": "首领",
+        "cardsTitle": "卡牌收藏（{count}）",
+        "bossesTitle": "混乱首领（{count}位）",
+        "close": "关闭",
+        "loadError": "无法加载目录。",
+        "filters": "筛选卡牌",
+        "all": "全部",
+        "sabotage": "干扰",
+        "buff": "知识",
+        "defense": "防御",
+        "global": "全局混乱",
+        "legendary": "传说",
+        "voice": "播放首领语音"
+      },
+      "studioTrack": "切换演播室音乐",
+      "mute": "静音",
+      "unmute": "取消静音"
     },
     "moods": {
       "neutro": "平静",
@@ -6226,7 +6473,7 @@
       "soldBadge": "VENDU !",
       "secretBuyer": "Acheteur : ❓ SECRET",
       "creditBadge": "CRÉDIT (+25)",
-      "creditWithCost": "CRÉDIT ({cost}+25)",
+      "creditWithCost": "CRÉDIT ({cost}+{fee})",
       "freeBadge": "GRATUIT (0 PTS)",
       "couponBadge": "BON -50%",
       "inflationBanner": "INFLATION 2X ACTIVE ! Prix doublés dans cette boutique !",
@@ -6235,7 +6482,9 @@
       "discardBtn": "DÉFAUSSER",
       "cancelBuy": "Annuler l'achat",
       "playCouponHere": "Utiliser Bon de Réduction (-50%)",
-      "playMidasHere": "Utiliser Main de Midas (1 Gratuit)"
+      "playMidasHere": "Utiliser Main de Midas (1 Gratuit)",
+      "creditFeeLabel": "Frais de crédit",
+      "balanceAfter": "Solde après achat"
     },
     "minigame": {
       "title": "Duel dans l'Arène !",
@@ -6522,7 +6771,10 @@
         "nicknameLabel": "Votre pseudo",
         "nicknamePlaceholder": "Comment doit-on vous appeler ?",
         "chooseCharacter": "Choisissez votre personnage",
-        "submitBtn": "Entrer dans la partie"
+        "submitBtn": "Entrer dans la partie",
+        "codeFormat": "Saisissez 4 lettres ou chiffres.",
+        "characterTaken": "{character} est déjà pris. Choisissez un autre personnage.",
+        "gameStarted": "La partie a déjà commencé."
       },
       "playerLobby": {
         "roomTag": "Salle {code}",
@@ -6532,7 +6784,27 @@
         "participantsRatio": "{count}/8 participants",
         "targetGoal": "Objectif : {score} pts",
         "leaveRoom": "Quitter la salle"
-      }
+      },
+      "homeMenu": "Menu",
+      "catalog": {
+        "cards": "Cartes",
+        "bosses": "Boss",
+        "cardsTitle": "Collection de cartes ({count})",
+        "bossesTitle": "Les {count} boss du Chaos",
+        "close": "Fermer",
+        "loadError": "Impossible de charger le catalogue.",
+        "filters": "Filtrer les cartes",
+        "all": "Toutes",
+        "sabotage": "Sabotage",
+        "buff": "Connaissance",
+        "defense": "Défense",
+        "global": "Chaos global",
+        "legendary": "Légendaire",
+        "voice": "Écouter le boss"
+      },
+      "studioTrack": "Changer la musique du studio",
+      "mute": "Couper le son",
+      "unmute": "Rétablir le son"
     },
     "moods": {
       "neutro": "Neutre",
@@ -7077,7 +7349,7 @@
       "soldBadge": "VERKAUFT!",
       "secretBuyer": "Käufer: ❓ GEHEIM",
       "creditBadge": "KREDIT (+25)",
-      "creditWithCost": "KREDIT ({cost}+25)",
+      "creditWithCost": "KREDIT ({cost}+{fee})",
       "freeBadge": "GRATIS (0 PTS)",
       "couponBadge": "-50% RABATT",
       "inflationBanner": "2X INFLATION AKTIV! Alle Shop-Preise sind verdoppelt!",
@@ -7086,7 +7358,9 @@
       "discardBtn": "ABWERFEN",
       "cancelBuy": "Kauf abbrechen",
       "playCouponHere": "Rabattgutschein nutzen (-50%)",
-      "playMidasHere": "Midas-Berührung nutzen (1 Gratis)"
+      "playMidasHere": "Midas-Berührung nutzen (1 Gratis)",
+      "creditFeeLabel": "Kreditgebühr",
+      "balanceAfter": "Punktestand nach dem Kauf"
     },
     "minigame": {
       "title": "Arena-Duell!",
@@ -7373,7 +7647,10 @@
         "nicknameLabel": "Dein Spitzname",
         "nicknamePlaceholder": "Wie sollen wir dich nennen?",
         "chooseCharacter": "Wähle deinen Charakter",
-        "submitBtn": "Partie beitreten"
+        "submitBtn": "Partie beitreten",
+        "codeFormat": "Verwende 4 Buchstaben oder Ziffern.",
+        "characterTaken": "{character} ist bereits vergeben. Wähle eine andere Figur.",
+        "gameStarted": "Das Spiel hat bereits begonnen."
       },
       "playerLobby": {
         "roomTag": "Raum {code}",
@@ -7383,7 +7660,27 @@
         "participantsRatio": "{count}/8 Teilnehmer",
         "targetGoal": "Ziel: {score} Pkt.",
         "leaveRoom": "Raum verlassen"
-      }
+      },
+      "homeMenu": "Menü",
+      "catalog": {
+        "cards": "Karten",
+        "bosses": "Bosse",
+        "cardsTitle": "Kartensammlung ({count})",
+        "bossesTitle": "Die {count} Bosse des Chaos",
+        "close": "Schließen",
+        "loadError": "Der Katalog konnte nicht geladen werden.",
+        "filters": "Karten filtern",
+        "all": "Alle",
+        "sabotage": "Sabotage",
+        "buff": "Wissen",
+        "defense": "Verteidigung",
+        "global": "Globales Chaos",
+        "legendary": "Legendär",
+        "voice": "Bossstimme abspielen"
+      },
+      "studioTrack": "Studiomusik wechseln",
+      "mute": "Ton ausschalten",
+      "unmute": "Ton einschalten"
     },
     "moods": {
       "neutro": "Neutral",
@@ -7928,7 +8225,7 @@
       "soldBadge": "SATILDI!",
       "secretBuyer": "Alıcı: ❓ GİZLİ",
       "creditBadge": "VERESİYE (+25)",
-      "creditWithCost": "VERESİYE ({cost}+25)",
+      "creditWithCost": "VERESİYE ({cost}+{fee})",
       "freeBadge": "ÜCRETSİZ (0 PTS)",
       "couponBadge": "%50 İNDİRİM",
       "inflationBanner": "2X ENFLASYON AKTİF! Bu dükkandaki fiyatlar ikiye katlandı!",
@@ -7937,7 +8234,9 @@
       "discardBtn": "AT",
       "cancelBuy": "Satın almayı iptal et",
       "playCouponHere": "İndirim Kuponu Kullan (-%50)",
-      "playMidasHere": "Midas Dokunuşu Kullan (1 Ücretsiz)"
+      "playMidasHere": "Midas Dokunuşu Kullan (1 Ücretsiz)",
+      "creditFeeLabel": "Kredi ücreti",
+      "balanceAfter": "Satın alma sonrası bakiye"
     },
     "minigame": {
       "title": "Arena Düellosu!",
@@ -8224,7 +8523,10 @@
         "nicknameLabel": "Takma adın",
         "nicknamePlaceholder": "Sana ne diyelim?",
         "chooseCharacter": "Karakterini seç",
-        "submitBtn": "Maça katıl"
+        "submitBtn": "Maça katıl",
+        "codeFormat": "4 harf veya rakam kullan.",
+        "characterTaken": "{character} zaten seçilmiş. Başka bir karakter seç.",
+        "gameStarted": "Oyun zaten başladı."
       },
       "playerLobby": {
         "roomTag": "Oda {code}",
@@ -8234,7 +8536,27 @@
         "participantsRatio": "{count}/8 katılımcı",
         "targetGoal": "Hedef {score} puan",
         "leaveRoom": "Odadan ayrıl"
-      }
+      },
+      "homeMenu": "Menü",
+      "catalog": {
+        "cards": "Kartlar",
+        "bosses": "Patronlar",
+        "cardsTitle": "Kart koleksiyonu ({count})",
+        "bossesTitle": "Kaosun {count} patronu",
+        "close": "Kapat",
+        "loadError": "Katalog yüklenemedi.",
+        "filters": "Kartları filtrele",
+        "all": "Tümü",
+        "sabotage": "Sabotaj",
+        "buff": "Bilgi",
+        "defense": "Savunma",
+        "global": "Genel kaos",
+        "legendary": "Efsanevi",
+        "voice": "Patronun sesini dinle"
+      },
+      "studioTrack": "Stüdyo müziğini değiştir",
+      "mute": "Sesi kapat",
+      "unmute": "Sesi aç"
     },
     "moods": {
       "neutro": "Nötr",
@@ -8779,7 +9101,7 @@
       "soldBadge": "مباع!",
       "secretBuyer": "المشتري: ❓ سري",
       "creditBadge": "بالدين (+25)",
-      "creditWithCost": "بالدين ({cost}+25)",
+      "creditWithCost": "بالدين ({cost}+{fee})",
       "freeBadge": "مجاني (0 نقطة)",
       "couponBadge": "خصم 50%",
       "inflationBanner": "التضخم 2X نشط! الأسعار مضاعفة في هذا المتجر!",
@@ -8788,7 +9110,9 @@
       "discardBtn": "تخلّص",
       "cancelBuy": "إلغاء الشراء",
       "playCouponHere": "استخدام قسيمة خصم (-50%)",
-      "playMidasHere": "استخدام لمسة ميداس (1 مجانية)"
+      "playMidasHere": "استخدام لمسة ميداس (1 مجانية)",
+      "creditFeeLabel": "رسوم الشراء بالدين",
+      "balanceAfter": "الرصيد بعد الشراء"
     },
     "minigame": {
       "title": "مبارزة الحلبة!",
@@ -9075,7 +9399,10 @@
         "nicknameLabel": "لقبك",
         "nicknamePlaceholder": "بماذا نناديك؟",
         "chooseCharacter": "اختر شخصيتك",
-        "submitBtn": "دخول المباراة"
+        "submitBtn": "دخول المباراة",
+        "codeFormat": "أدخل 4 أحرف لاتينية أو أرقام.",
+        "characterTaken": "تم اختيار {character} بالفعل. اختر شخصية أخرى.",
+        "gameStarted": "بدأت المباراة بالفعل."
       },
       "playerLobby": {
         "roomTag": "غرفة {code}",
@@ -9085,7 +9412,27 @@
         "participantsRatio": "{count}/8 مشاركين",
         "targetGoal": "الهدف: {score} نقطة",
         "leaveRoom": "مغادرة الغرفة"
-      }
+      },
+      "homeMenu": "القائمة",
+      "catalog": {
+        "cards": "البطاقات",
+        "bosses": "الزعماء",
+        "cardsTitle": "مجموعة البطاقات ({count})",
+        "bossesTitle": "زعماء الفوضى ({count})",
+        "close": "إغلاق",
+        "loadError": "تعذّر تحميل الدليل.",
+        "filters": "تصفية البطاقات",
+        "all": "الكل",
+        "sabotage": "التخريب",
+        "buff": "المعرفة",
+        "defense": "الدفاع",
+        "global": "فوضى عامة",
+        "legendary": "أسطورية",
+        "voice": "استمع إلى صوت الزعيم"
+      },
+      "studioTrack": "تبديل موسيقى الاستوديو",
+      "mute": "كتم الصوت",
+      "unmute": "تشغيل الصوت"
     },
     "moods": {
       "neutro": "محايد",

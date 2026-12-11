@@ -22,11 +22,18 @@ CHARS_ORIGINALS_DIR = PROJECT / "identidade-visual-personagens" / "sprites-origi
 CHARS_RECORTES_DIR = PROJECT / "identidade-visual-personagens" / "recortes"
 CHARS_OUT_DIR = PROJECT / "client" / "public" / "assets" / "characters"
 
-CARDS_ORIGINALS_DIR = PROJECT / "identidade-visual-cartas" / "cartas"
+CARDS_ORIGINALS_DIR = PROJECT / "identidade-visual-cartas" / "referencias-v2"
 CARDS_OUT_DIR = PROJECT / "client" / "public" / "card-art"
 
 BOSSES_ORIGINALS_DIR = PROJECT / "identidade-visual-chefoes"
 BOSSES_OUT_DIR = PROJECT / "client" / "public" / "assets" / "bosses"
+BOSS_PORTRAITS_SOURCE = BOSSES_ORIGINALS_DIR / "retratos-catalogo.png"
+BOSS_PORTRAITS_OUT_DIR = PROJECT / "client" / "public" / "assets" / "boss-portraits"
+BOSS_PORTRAIT_IDS = (
+    "inflation_dragon", "deadline_octopus", "wifi_hydra",
+    "yeti_freeze", "tax_lion", "chaos_joker",
+    "sudden_judge", "casino_tycoon", "purple_owl",
+)
 
 MENU_HERO_PATH = PROJECT / "client" / "public" / "assets" / "menu" / "quiz-buzzer.jpg"
 MANIFEST_PATH = PROJECT / "asset-manifest.json"
@@ -171,18 +178,14 @@ def collect_card_sources() -> list[tuple[str, Path]]:
     legendary_cards = load_json(PROJECT / "server" / "data" / "legendaryCards.json")
     expected_ids = sorted({c["id"] for c in (*normal_cards, *legendary_cards)})
 
-    png_by_id: dict[str, Path] = {}
-    if CARDS_ORIGINALS_DIR.exists():
-        for png in sorted(CARDS_ORIGINALS_DIR.rglob("*.png")):
-            png_by_id[png.stem] = png
+    png_by_id = {
+        png.stem.split("-", 1)[1]: png
+        for png in sorted(CARDS_ORIGINALS_DIR.glob("[0-9][0-9]-*.png"))
+    }
 
     resolved: list[tuple[str, Path]] = []
     for card_id in expected_ids:
         src = png_by_id.get(card_id)
-        if src is None:
-            fallback_jpg = CARDS_OUT_DIR / f"{card_id}.jpg"
-            if fallback_jpg.exists():
-                src = fallback_jpg
         if src is None:
             raise RuntimeError(f"Missing card source art for '{card_id}'")
         resolved.append((card_id, src))
@@ -190,12 +193,27 @@ def collect_card_sources() -> list[tuple[str, Path]]:
     return resolved
 
 
+def clean_card_labels(image: Image.Image) -> Image.Image:
+    """Keep the painted frame and replace label pixels with their plaque background."""
+    if image.size != (1024, 1434):
+        raise ValueError(f"Expected the 1024×1434 card template, got {image.size}")
+
+    pixels = np.array(image.convert("RGB"))
+    # The two sampling columns are inside each plaque and outside its lettering.
+    for left, top, right, bottom in ((242, 38, 784, 126), (230, 140, 797, 209), (95, 1241, 929, 1363)):
+        start = pixels[top:bottom, left - 1:left].astype(np.float32)
+        end = pixels[top:bottom, right:right + 1].astype(np.float32)
+        fraction = np.linspace(0, 1, right - left + 2)[None, 1:-1, None]
+        pixels[top:bottom, left:right] = np.rint(start * (1 - fraction) + end * fraction)
+    return Image.fromarray(pixels)
+
+
 def _process_card(item: tuple[str, Path]) -> tuple[dict, int, int]:
     card_id, src = item
     dest = CARDS_OUT_DIR / f"{card_id}.webp"
     src_size = src.stat().st_size
     with Image.open(src) as img:
-        rgb = img.convert("RGB")
+        rgb = clean_card_labels(img)
         resized = rgb.resize((480, 672), Image.Resampling.LANCZOS)
         width, height, nbytes = encode_webp(
             resized, dest, quality=CARD_QUALITY, preserve_alpha=False
@@ -208,7 +226,7 @@ def _process_card(item: tuple[str, Path]) -> tuple[dict, int, int]:
     entry = {
         "path": rel_posix(dest),
         "source": rel_posix(src),
-        "tool": f"{PILLOW_TOOL} (q={CARD_QUALITY})",
+        "tool": f"{PILLOW_TOOL} + clean_card_labels (q={CARD_QUALITY})",
         "license": LICENSE_TAG,
         "width": width,
         "height": height,
@@ -302,6 +320,36 @@ def optimize_bosses() -> tuple[list[dict], int, int]:
     return manifest, source_bytes, output_bytes
 
 
+def optimize_boss_portraits() -> list[dict]:
+    bosses = load_json(PROJECT / "server" / "data" / "bosses.json")
+    if set(BOSS_PORTRAIT_IDS) != {boss["id"] for boss in bosses}:
+        raise ValueError("The catalog portrait sheet must cover every boss.")
+
+    entries = []
+    with Image.open(BOSS_PORTRAITS_SOURCE) as source:
+        sheet = source.convert("RGB")
+        for index, boss_id in enumerate(BOSS_PORTRAIT_IDS):
+            row, col = divmod(index, 3)
+            # Trim a few pixels on each side to exclude neighboring crops.
+            portrait = sheet.crop((
+                col * sheet.width // 3 + 3, row * sheet.height // 3 + 3,
+                (col + 1) * sheet.width // 3 - 3, (row + 1) * sheet.height // 3 - 3,
+            )).resize((384, 384), Image.Resampling.LANCZOS)
+            destination = BOSS_PORTRAITS_OUT_DIR / f"{boss_id}.webp"
+            width, height, size = encode_webp(portrait, destination, quality=80, preserve_alpha=False)
+            entries.append({
+                "path": rel_posix(destination),
+                "source": rel_posix(BOSS_PORTRAITS_SOURCE),
+                "tool": f"{PILLOW_TOOL} + catalog portrait crop (q=80)",
+                "license": LICENSE_TAG,
+                "width": width,
+                "height": height,
+                "bytes": size,
+                "qa_status": "passed",
+            })
+    return entries
+
+
 def menu_hero_entry() -> list[dict]:
     if not MENU_HERO_PATH.exists():
         return []
@@ -325,18 +373,19 @@ def main() -> int:
     char_entries, char_src_b, char_out_b = optimize_characters()
     card_entries, card_src_b, card_out_b = optimize_cards()
     boss_entries, boss_src_b, boss_out_b = optimize_bosses()
+    boss_portrait_entries = optimize_boss_portraits()
     menu_entries = menu_hero_entry()
 
-    manifest = [*char_entries, *card_entries, *boss_entries, *menu_entries]
+    manifest = [*char_entries, *card_entries, *boss_entries, *boss_portrait_entries, *menu_entries]
     MANIFEST_PATH.write_text(
         json.dumps(manifest, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
 
     mb = 1024 * 1024
-    webp_count = len(char_entries) + len(card_entries) + len(boss_entries)
-    total_src_b = char_src_b + card_src_b + boss_src_b
-    total_out_b = char_out_b + card_out_b + boss_out_b
+    webp_count = len(char_entries) + len(card_entries) + len(boss_entries) + len(boss_portrait_entries)
+    total_src_b = char_src_b + card_src_b + boss_src_b + BOSS_PORTRAITS_SOURCE.stat().st_size
+    total_out_b = char_out_b + card_out_b + boss_out_b + sum(entry["bytes"] for entry in boss_portrait_entries)
 
     print(f"Characters: {len(char_entries)} WebP | {char_src_b / mb:.2f} MB -> {char_out_b / mb:.2f} MB")
     print(f"Cards:      {len(card_entries)} WebP | {card_src_b / mb:.2f} MB -> {card_out_b / mb:.2f} MB")

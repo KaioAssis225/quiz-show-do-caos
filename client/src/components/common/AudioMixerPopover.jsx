@@ -1,5 +1,5 @@
 import React, { useEffect, useId, useRef, useState } from 'react';
-import { Captions, Headphones, SlidersHorizontal, Smartphone, X } from 'lucide-react';
+import { Bot, Captions, Headphones, SlidersHorizontal, Smartphone, X } from 'lucide-react';
 import { useI18n } from '../../context/I18nContext.jsx';
 import { AUDIO_BUSES } from '../../utils/audioMixerMath.js';
 import { soundEngine } from '../../utils/soundEngine.js';
@@ -41,6 +41,7 @@ export function AudioMixerPopover({
   const [mix, setMix] = useState(() => soundEngine.getMix());
   const [lobbyTrack, setLobbyTrack] = useState(() => soundEngine.getLobbyTrack());
   const [subtitlesOn, setSubtitlesOn] = useState(() => voiceHost.getSubtitlesEnabled());
+  const [robozaoOn, setRobozaoOn] = useState(() => voiceHost.getRobozaoEnabled());
   const [phoneSoundOn, setPhoneSoundOn] = useState(() => soundEngine.isPhoneSoundEnabled());
   const [remoteModeOn, setRemoteModeOn] = useState(
     () => readRemoteAudioEnabled() || soundEngine.getRole() === 'remote'
@@ -52,6 +53,7 @@ export function AudioMixerPopover({
     setMix(soundEngine.getMix());
     setLobbyTrack(soundEngine.getLobbyTrack());
     setSubtitlesOn(voiceHost.getSubtitlesEnabled());
+    setRobozaoOn(voiceHost.getRobozaoEnabled());
     setPhoneSoundOn(soundEngine.isPhoneSoundEnabled());
     setRemoteModeOn(readRemoteAudioEnabled() || soundEngine.getRole() === 'remote');
   }, [open]);
@@ -104,6 +106,16 @@ export function AudioMixerPopover({
     const next = voiceHost.setSubtitlesEnabled(checked);
     setSubtitlesOn(next);
     soundEngine.playClick();
+  };
+
+  const handleRobozaoToggle = (checked) => {
+    const next = voiceHost.setRobozaoEnabled(checked);
+    setRobozaoOn(next);
+    if (next) {
+      soundEngine.playRobozaoBeep();
+    } else {
+      soundEngine.playClick();
+    }
   };
 
   const handlePhoneSoundToggle = (checked) => {
@@ -243,6 +255,24 @@ export function AudioMixerPopover({
                   </strong>
                   <small className="mt-0.5 block text-xs text-[var(--studio-muted)]">
                     {t('audio.subtitlesDesc')}
+                  </small>
+                </span>
+              </label>
+
+              <label className="flex cursor-pointer items-start gap-2.5 rounded-xl border border-[var(--studio-border)] bg-black/35 px-3 py-2.5">
+                <input
+                  type="checkbox"
+                  checked={robozaoOn}
+                  onChange={(e) => handleRobozaoToggle(e.target.checked)}
+                  className="mt-0.5 size-4 shrink-0 accent-[var(--gold-show)]"
+                />
+                <span className="min-w-0 flex-1 text-xs">
+                  <strong className="flex items-center gap-1.5 font-extrabold text-[var(--studio-text)]">
+                    <Bot size={15} className="text-[var(--gold-show)]" aria-hidden="true" />
+                    <span>Robozão lê as perguntas</span>
+                  </strong>
+                  <small className="mt-0.5 block text-xs text-[var(--studio-muted)]">
+                    Ligado: Robozão da produção lê em voz alta. Desligado: Modo Palco (leitura visual).
                   </small>
                 </span>
               </label>

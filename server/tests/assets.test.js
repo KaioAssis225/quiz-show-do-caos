@@ -101,6 +101,11 @@ test('asset-manifest.json existe e valida todos os WebPs de cartas, personagens 
       assert.strictEqual(entry.width, expectedSize, `Largura ${expectedSize} em ${rel}`);
       assert.strictEqual(entry.height, expectedSize, `Altura ${expectedSize} em ${rel}`);
     }
+
+    const portrait = manifestByPath.get(`client/public/assets/boss-portraits/${boss.id}.webp`);
+    assert.ok(portrait, `Retrato do catálogo ausente: ${boss.id}`);
+    assert.strictEqual(portrait.width, 384);
+    assert.strictEqual(portrait.height, 384);
   }
 
   // Hero do menu preservado intacto

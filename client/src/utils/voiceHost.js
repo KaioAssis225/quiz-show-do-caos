@@ -2,6 +2,7 @@ import { canPlayOnRole } from './audioMixerMath.js';
 import { soundEngine } from './soundEngine.js';
 
 const SUBTITLES_STORAGE_KEY = 'qdc.subtitles';
+const ROBOZAO_STORAGE_KEY = 'qdc.robozaoQuestionReader';
 
 // Lazy import.meta.glob ONLY (ZERO eager: true!)
 const bossVoiceLoaders = import.meta.glob(
@@ -62,6 +63,22 @@ function loadSubtitlesEnabled() {
   const raw = safeReadStorage(SUBTITLES_STORAGE_KEY);
   if (raw === null) return true;
   return raw !== 'false' && raw !== '0';
+}
+
+function loadRobozaoEnabled() {
+  const raw = safeReadStorage(ROBOZAO_STORAGE_KEY);
+  if (raw === null) return true;
+  return raw !== 'false' && raw !== '0';
+}
+
+function buildRobozaoUrl(text, lang = 'pt') {
+  const clean = String(text || '').trim();
+  if (!clean) return null;
+  const params = new URLSearchParams({
+    text: clean.slice(0, 420),
+    lang: String(lang || 'pt').toLowerCase().split(/[-_]/)[0] || 'pt'
+  });
+  return `/api/tts/question?${params.toString()}`;
 }
 
 function pickBestSpeechVoice(voices, language) {
@@ -126,6 +143,7 @@ class VoiceHost {
     this._isDucking = false;
     this._speechSafetyTimer = null;
     this._subtitlesEnabled = loadSubtitlesEnabled();
+    this._robozaoEnabled = loadRobozaoEnabled();
     this._subtitleListeners = new Set();
     this._currentSubtitle = { speaker: '', text: '', visible: false };
   }
@@ -182,6 +200,16 @@ class VoiceHost {
       this._hideSubtitle();
     }
     return this._subtitlesEnabled;
+  }
+
+  getRobozaoEnabled() {
+    return this._robozaoEnabled;
+  }
+
+  setRobozaoEnabled(enabled) {
+    this._robozaoEnabled = Boolean(enabled);
+    safeWriteStorage(ROBOZAO_STORAGE_KEY, String(this._robozaoEnabled));
+    return this._robozaoEnabled;
   }
 
   getCurrentSubtitle() {
@@ -274,7 +302,10 @@ class VoiceHost {
     }
   }
 
-  async _playAudioSrc(src, { seq, speaker, subtitleText, fallback, language, reading }) {
+  async _playAudioSrc(
+    src,
+    { seq, speaker, subtitleText, fallback, language, reading, robozao = false, waitForEnd = false }
+  ) {
     if (!this._canPlayVoice() || this.playbackSeq !== seq) return false;
     if (!src || typeof Audio === 'undefined') {
       if (fallback) {
@@ -292,7 +323,7 @@ class VoiceHost {
       // Ignore crossOrigin assignment errors
     }
 
-    const connected = soundEngine.connectVoiceElement(clip);
+    const connected = soundEngine.connectVoiceElement(clip, { robozao });
     if (!connected) {
       const mix = soundEngine.getMix();
       clip.volume = Math.max(0, Math.min(1, mix.voice * mix.master));
@@ -300,7 +331,17 @@ class VoiceHost {
 
     this.clip = clip;
 
-    const cleanup = () => {
+    let resolveEnded;
+    const endedPromise = waitForEnd
+      ? new Promise((resolve) => {
+          resolveEnded = resolve;
+        })
+      : null;
+
+    let cleaned = false;
+    const cleanup = (endedNormally = false) => {
+      if (cleaned) return;
+      cleaned = true;
       if (this.clip === clip) {
         this.clip = null;
       }
@@ -308,11 +349,12 @@ class VoiceHost {
         this._endDuck();
         this._hideSubtitle();
       }
+      if (resolveEnded) resolveEnded(endedNormally);
     };
 
-    clip.addEventListener('ended', cleanup, { once: true });
-    clip.addEventListener('pause', cleanup, { once: true });
-    clip.addEventListener('error', cleanup, { once: true });
+    clip.addEventListener('ended', () => cleanup(true), { once: true });
+    clip.addEventListener('pause', () => cleanup(false), { once: true });
+    clip.addEventListener('error', () => cleanup(false), { once: true });
 
     this._startDuck();
     if (subtitleText) {
@@ -321,9 +363,12 @@ class VoiceHost {
 
     try {
       await clip.play();
+      if (endedPromise) {
+        return await endedPromise;
+      }
       return true;
     } catch {
-      cleanup();
+      cleanup(false);
       if (this._canPlayVoice() && this.playbackSeq === seq && fallback) {
         this.speak(fallback, { language, reading, speaker, subtitleText });
       }
@@ -457,6 +502,129 @@ class VoiceHost {
       }
       return false;
     }
+  }
+
+  prefetchRobozaoQuestion(text, lang = 'pt') {
+    if (!this._robozaoEnabled || !text || typeof fetch !== 'function') return;
+    const url = buildRobozaoUrl(text, lang);
+    if (!url) return;
+    fetch(url).catch(() => {});
+  }
+
+  /**
+   * Lê uma pergunta usando o esquema "Puck chama o Robozão":
+   * - Se Robozão estiver DESATIVADO (Modo Palco): toca só a chamada do Puck (se houver) e deixa leitura visual.
+   * - Se Robozão estiver ATIVADO: pré-carrega Edge TTS em paralelo enquanto o Puck chama -> bip-bop! -> Robozão lê.
+   */
+  async playRobozaoQuestion(
+    text,
+    { lang = 'pt', speechLang = 'pt-BR', introCue = null, speaker = '🤖 Robozão' } = {}
+  ) {
+    if (!this._canPlayVoice() || !text) return false;
+
+    this.stop();
+    const seq = this.playbackSeq;
+    const resolvedSpeechLang = resolveSpeechLang(speechLang || lang);
+
+    // Se Robozão estiver desativado (Modo Palco), toca apenas o cue gravado do Puck (se houver)
+    if (!this._robozaoEnabled) {
+      if (introCue?.id) {
+        const loader = resolveDubbingLoader({ lang: 'pt', speaker: 'narrador', lineId: introCue.id });
+        if (loader) {
+          try {
+            const src = await this._loadCachedUrl(loader, this.dubbingVoiceCache, `pt:narrador:${introCue.id}`);
+            if (src && this._canPlayVoice() && this.playbackSeq === seq) {
+              return await this._playAudioSrc(src, {
+                seq,
+                speaker: 'Narrador',
+                subtitleText: introCue.text || ''
+              });
+            }
+          } catch {
+            // Silent fallback to visual reading
+          }
+        }
+      }
+      return false;
+    }
+
+    const ttsUrl = buildRobozaoUrl(text, lang);
+    // Inicia pré-carregamento do MP3 do Robozão em paralelo enquanto o Puck fala a introdução
+    let blobUrlPromise = null;
+    if (ttsUrl && typeof fetch === 'function' && typeof URL !== 'undefined' && typeof URL.createObjectURL === 'function') {
+      blobUrlPromise = fetch(ttsUrl)
+        .then((res) => (res.ok ? res.blob() : null))
+        .then((blob) => (blob && blob.size > 256 ? URL.createObjectURL(blob) : null))
+        .catch(() => null);
+    }
+
+    // 1. Puck chama o Robozão (apenas se houver WAV gravado — nunca usa voz sintética pro Puck)
+    if (introCue?.id) {
+      const loader = resolveDubbingLoader({ lang: 'pt', speaker: 'narrador', lineId: introCue.id });
+      if (loader) {
+        try {
+          const introSrc = await this._loadCachedUrl(loader, this.dubbingVoiceCache, `pt:narrador:${introCue.id}`);
+          if (introSrc && this._canPlayVoice() && this.playbackSeq === seq) {
+            await this._playAudioSrc(introSrc, {
+              seq,
+              speaker: 'Narrador',
+              subtitleText: introCue.text || '',
+              waitForEnd: true
+            });
+          }
+        } catch {
+          // Segue direto pro Robozão
+        }
+      }
+    }
+
+    if (!this._canPlayVoice() || this.playbackSeq !== seq) {
+      if (blobUrlPromise) {
+        blobUrlPromise.then((u) => { if (u) URL.revokeObjectURL(u); }).catch(() => {});
+      }
+      return false;
+    }
+
+    // 2. Bip-bop de microfone do Robozão abrindo
+    soundEngine.playRobozaoBeep();
+    await new Promise((r) => setTimeout(r, 170));
+
+    if (!this._canPlayVoice() || this.playbackSeq !== seq) {
+      if (blobUrlPromise) {
+        blobUrlPromise.then((u) => { if (u) URL.revokeObjectURL(u); }).catch(() => {});
+      }
+      return false;
+    }
+
+    // 3. Robozão lê a pergunta (Edge TTS cacheado no servidor -> filtro interfone de estúdio)
+    const blobUrl = blobUrlPromise ? await blobUrlPromise : null;
+    if (!this._canPlayVoice() || this.playbackSeq !== seq) {
+      if (blobUrl) URL.revokeObjectURL(blobUrl);
+      return false;
+    }
+
+    if (blobUrl) {
+      const ok = await this._playAudioSrc(blobUrl, {
+        seq,
+        speaker,
+        subtitleText: text,
+        fallback: text,
+        language: resolvedSpeechLang,
+        reading: true,
+        robozao: true,
+        waitForEnd: true
+      });
+      URL.revokeObjectURL(blobUrl);
+      return ok;
+    }
+
+    // Fallback offline: Web Speech API do navegador
+    return this.speak(text, {
+      language: resolvedSpeechLang,
+      reading: true,
+      speaker,
+      subtitleText: text
+    });
   }
 
   speak(

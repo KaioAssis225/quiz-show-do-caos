@@ -1,4 +1,4 @@
-import { useRef } from 'react';
+import { useEffect, useRef } from 'react';
 import { ArrowLeft, Zap } from 'lucide-react';
 import { useI18n } from '../../context/I18nContext.jsx';
 import { AuditoriumStage25D, useStageParallax } from './AuditoriumStage25D.jsx';
@@ -35,4 +35,31 @@ export function MenuBack({ onBack, children }) {
 
 export function MenuStatus({ children, ready = false }) {
   return <span className={`caos-status ${ready ? 'is-ready' : ''}`} role="status"><i aria-hidden="true" />{children}</span>;
+}
+
+export function MenuDialog({ open, onClose, labelledBy, className, children }) {
+  const dialogRef = useRef(null);
+
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    if (open && !dialog.open) dialog.showModal();
+    if (!open && dialog.open) dialog.close();
+  }, [open]);
+
+  return (
+    <dialog
+      ref={dialogRef}
+      aria-labelledby={labelledBy}
+      onCancel={(event) => {
+        event.preventDefault();
+        onClose();
+      }}
+      onClick={(event) => {
+        if (event.target === event.currentTarget) onClose();
+      }}
+      className={`caos-menu-modal ${className}`}
+    >
+      {open && children}
+    </dialog>
+  );
 }

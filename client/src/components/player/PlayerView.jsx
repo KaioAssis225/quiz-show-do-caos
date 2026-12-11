@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Award, Check, Eye, EyeOff, Sparkles } from 'lucide-react';
 import { useSocket } from '../../context/SocketContext.jsx';
 import { useI18n } from '../../context/I18nContext.jsx';
+import { useAuth } from '../../context/AuthContext.jsx';
 import { AVATARS } from '../../utils/avatars.js';
 import { triggerShake, vibrateMobile } from '../../utils/feedback.js';
 import { phaseToLighting } from '../../utils/lighting.js';
@@ -17,6 +18,7 @@ import { DifficultyBadge } from '../common/DifficultyBadge.jsx';
 import { FirstTimeTip } from '../common/FirstTimeTip.jsx';
 import { RaceBar } from '../common/RaceBar.jsx';
 import { TigrinhoPanel } from '../common/TigrinhoPanel.jsx';
+import { MerchantPurchase } from '../common/MerchantPurchase.jsx';
 import { MiniGameArena } from '../common/MiniGameArena.jsx';
 import { hasSeenTip, markTipSeen } from '../../utils/seenTips.js';
 import { MinigameInk } from './MinigameInk.jsx';
@@ -38,6 +40,7 @@ import {
 } from './cardHelpers.js';
 import { soundEngine } from '../../utils/soundEngine.js';
 import { PlayerEntry, PlayerLobby } from '../menu/PlayerMenu.jsx';
+import { isRoomCode, normalizeRoomCode } from '../../../../shared/roomCode.mjs';
 import { MenuBack, MenuFrame, MenuStatus } from '../menu/MenuFrame.jsx';
 
 const SESSION_KEY = 'quiz_caos_session_v1';
@@ -72,9 +75,17 @@ function formatAwardDesc(t, award) {
 export function PlayerView({ initialCode = '', onBack }) {
   const { socket, connected, connectionId, publicState, setPublicState, privateState, setPrivateState } = useSocket();
   const { t, tTheme, tCard, syncRoomLanguage, reduceFx, toggleReduceFx } = useI18n();
+  const { account, token: authToken } = useAuth();
 
-  const [codeInput, setCodeInput] = useState(initialCode.toUpperCase());
-  const [nameInput, setNameInput] = useState('');
+  const [codeInput, setCodeInput] = useState(() => normalizeRoomCode(initialCode));
+  const [codeTouched, setCodeTouched] = useState(false);
+  const [nameInput, setNameInput] = useState(() => account?.displayName || '');
+
+  useEffect(() => {
+    if (account?.displayName && !nameInput.trim()) {
+      setNameInput(account.displayName);
+    }
+  }, [account?.displayName]);
   const [selectedAvatar, setSelectedAvatar] = useState(AVATARS[0]);
   const [joined, setJoined] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
@@ -183,14 +194,14 @@ export function PlayerView({ initialCode = '', onBack }) {
     } catch {
       localStorage.removeItem(SESSION_KEY);
     }
-    const targetCode = initialCode.trim().toUpperCase();
-    if (!saved?.code || !saved?.token || (!currentSession.current && targetCode && saved.code !== targetCode)) {
+    const targetCode = normalizeRoomCode(initialCode);
+    if (!isRoomCode(saved?.code) || !saved?.token || (!currentSession.current && targetCode && saved.code !== targetCode)) {
       setJoined(false);
       return;
     }
 
     let active = true;
-    socket.emit('player:join', { code: saved.code, token: saved.token }, (res) => {
+    socket.emit('player:join', { code: saved.code, token: saved.token, authToken }, (res) => {
       if (!active || socket.id !== connectionId) return;
       if (res?.ok) {
         currentSession.current = saved;
@@ -205,7 +216,7 @@ export function PlayerView({ initialCode = '', onBack }) {
         setPublicState(null);
         setPrivateState(null);
         setJoined(false);
-        setErrorMsg(res?.error || t('lobby.sessionExpired'));
+        setErrorMsg(res?.errorKey ? t(res.errorKey, res.errorParams) : res?.error || t('lobby.sessionExpired'));
       }
     });
     return () => { active = false; };
@@ -435,12 +446,19 @@ export function PlayerView({ initialCode = '', onBack }) {
   const handleJoin = (e) => {
     e.preventDefault();
     setErrorMsg('');
+    setCodeTouched(true);
+    const code = normalizeRoomCode(codeInput);
+    if (!isRoomCode(code)) {
+      soundEngine.playMicroSfx('ui_denied');
+      e.currentTarget.elements.roomCode?.focus();
+      return;
+    }
     if (!socket || !connected) {
       soundEngine.playMicroSfx('ui_denied');
       setErrorMsg(t('lobby.connectionLost'));
       return;
     }
-    if (!codeInput.trim() || !nameInput.trim()) {
+    if (!nameInput.trim()) {
       soundEngine.playMicroSfx('ui_denied');
       setErrorMsg(t('lobby.fillCodeAndName'));
       return;
@@ -449,16 +467,17 @@ export function PlayerView({ initialCode = '', onBack }) {
     socket.emit(
       'player:join',
       {
-        code: codeInput.trim().toUpperCase(),
+        code,
         name: nameInput.trim(),
         avatar: selectedAvatar.id,
-        color: selectedAvatar.color
+        color: selectedAvatar.color,
+        authToken
       },
       (res) => {
         if (socket.id !== connectionId) return;
         if (res?.error) {
           soundEngine.playMicroSfx('ui_denied');
-          setErrorMsg(res.error);
+          setErrorMsg(res.errorKey ? t(res.errorKey, res.errorParams) : res.error);
           return;
         }
         currentSession.current = { code: res.code, token: res.token };
@@ -496,7 +515,10 @@ export function PlayerView({ initialCode = '', onBack }) {
 
   if (!joined || !publicState || !privateState) {
     return (
-      <PlayerEntry onBack={onBack} connected={connected} code={codeInput} setCode={setCodeInput}
+      <PlayerEntry onBack={onBack} connected={connected} code={codeInput}
+        setCode={(value) => { setCodeInput(value); setErrorMsg(''); }}
+        onCodeBlur={() => { if (codeInput) setCodeTouched(true); }}
+        codeError={codeTouched && !isRoomCode(normalizeRoomCode(codeInput)) ? t('menu.playerEntry.codeFormat') : ''}
         name={nameInput} setName={setNameInput} avatar={selectedAvatar} setAvatar={setSelectedAvatar}
         error={errorMsg} onJoin={handleJoin} />
     );
@@ -1740,7 +1762,7 @@ export function PlayerView({ initialCode = '', onBack }) {
 
             {/* O MERCADOR MISTERIOSO (+ ABA TIGRINHO) */}
             {publicState.phase === 'MERCHANT' && (
-              <div className="flex-1 flex flex-col justify-between gap-2.5 relative">
+              <div className="flex flex-col gap-3 relative">
                 {shouldShowTip('firstMerchant') && (
                   <FirstTimeTip
                     text={t('tips.firstMerchant', null, 'Dica: gaste seus pontos em cartas ou arrisque no Tigrinho — se ficar sem pontos suficientes, dá para pegar 1 carta no fiado!')}
@@ -1752,7 +1774,8 @@ export function PlayerView({ initialCode = '', onBack }) {
                   <button
                     type="button"
                     onClick={() => { soundEngine.playMicroSfx('click'); setMerchantTab('cards'); }}
-                    className={`py-2.5 rounded-2xl font-black text-xs md:text-sm border-2 transition cursor-pointer ${
+                    aria-pressed={merchantTab === 'cards'}
+                    className={`min-h-11 py-2.5 rounded-xl font-black text-sm border transition cursor-pointer ${
                       merchantTab === 'cards'
                         ? 'bg-gradient-to-r from-amber-500 to-yellow-400 text-black border-white shadow-lg'
                         : 'bg-black/45 text-amber-200 border-amber-500/40 hover:bg-black/65'
@@ -1763,7 +1786,8 @@ export function PlayerView({ initialCode = '', onBack }) {
                   <button
                     type="button"
                     onClick={() => { soundEngine.playMicroSfx('click'); setMerchantTab('tigrinho'); }}
-                    className={`py-2.5 rounded-2xl font-black text-xs md:text-sm border-2 transition cursor-pointer ${
+                    aria-pressed={merchantTab === 'tigrinho'}
+                    className={`min-h-11 py-2.5 rounded-xl font-black text-sm border transition cursor-pointer ${
                       merchantTab === 'tigrinho'
                         ? 'bg-gradient-to-r from-orange-500 via-amber-400 to-yellow-300 text-black border-white shadow-lg'
                         : 'bg-black/45 text-orange-200 border-orange-500/40 hover:bg-black/65'
@@ -1781,44 +1805,40 @@ export function PlayerView({ initialCode = '', onBack }) {
                     playerScore={privateState.score}
                     inDebt={privateState.inDebt}
                     canPlay={true}
+                    paused={publicState.paused}
                     players={publicState.players}
                   />
                 ) : (
                   <>
-                    <div className="bg-gradient-to-r from-amber-500 to-yellow-400 text-black rounded-2xl p-3 border-2 border-white text-center space-y-1.5">
-                      <div className="text-sm font-black uppercase">🏪 {t('merchant.openedTitle')}</div>
-                      <div className="text-xs font-bold">{t('merchant.openedPlayerDesc')}</div>
-
-                      {(publicState.merchantInflation === 2 ||
-                        privateState.merchantCouponActive ||
-                        privateState.underdogActive ||
-                        (privateState.midasFreeBuys || 0) > 0) && (
-                        <div className="flex flex-wrap justify-center gap-1.5 pt-1">
-                          {publicState.merchantInflation === 2 && (
-                            <span className="px-2.5 py-0.5 rounded-full bg-red-600 text-white border border-white text-xs font-black">
-                              📈 {t('merchant.inflationBanner')}
-                            </span>
-                          )}
-                          {privateState.merchantCouponActive && (
-                            <span className="px-2.5 py-0.5 rounded-full bg-emerald-600 text-white border border-white text-xs font-black">
-                              🎟️ {t('merchant.couponBadge')}
-                            </span>
-                          )}
-                          {privateState.underdogActive &&
-                            !privateState.merchantCouponActive &&
-                            !(privateState.midasFreeBuys > 0) && (
-                            <span className="px-2.5 py-0.5 rounded-full bg-sky-700 text-white border border-white text-xs font-black">
-                              🛟 {t('badges.underdogDiscount', null, '-25% Lanterna')}
-                            </span>
-                          )}
-                          {(privateState.midasFreeBuys || 0) > 0 && (
-                            <span className="px-2.5 py-0.5 rounded-full bg-black text-yellow-300 border border-white text-xs font-black">
-                              ✋ {t('effects.statusMidasFree', { count: privateState.midasFreeBuys })}
-                            </span>
-                          )}
-                        </div>
-                      )}
-                    </div>
+                    {(publicState.merchantInflation === 2 ||
+                      privateState.merchantCouponActive ||
+                      privateState.underdogActive ||
+                      (privateState.midasFreeBuys || 0) > 0) && (
+                      <div className="flex flex-wrap justify-center gap-1.5">
+                        {publicState.merchantInflation === 2 && (
+                          <span className="px-2.5 py-0.5 rounded-full bg-red-600 text-white border border-white text-xs font-black">
+                            📈 {t('merchant.inflationBanner')}
+                          </span>
+                        )}
+                        {privateState.merchantCouponActive && (
+                          <span className="px-2.5 py-0.5 rounded-full bg-emerald-600 text-white border border-white text-xs font-black">
+                            🎟️ {t('merchant.couponBadge')}
+                          </span>
+                        )}
+                        {privateState.underdogActive &&
+                          !privateState.merchantCouponActive &&
+                          !(privateState.midasFreeBuys > 0) && (
+                          <span className="px-2.5 py-0.5 rounded-full bg-sky-700 text-white border border-white text-xs font-black">
+                            🛟 {t('badges.underdogDiscount', null, '-25% Lanterna')}
+                          </span>
+                        )}
+                        {(privateState.midasFreeBuys || 0) > 0 && (
+                          <span className="px-2.5 py-0.5 rounded-full bg-black text-yellow-300 border border-white text-xs font-black">
+                            ✋ {t('effects.statusMidasFree', { count: privateState.midasFreeBuys })}
+                          </span>
+                        )}
+                      </div>
+                    )}
 
                     {/* Ativação rápida de Vale-Desconto & Mão de Midas diretamente na loja */}
                     {((merchantCouponCard && !privateState.merchantCouponActive) || midasCard) && (
@@ -1844,8 +1864,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                       </div>
                     )}
 
-                    {/* Leque horizontal da vitrine do Mercador (5:7 full-bleed sem cápsula dupla) */}
-                    <div className="flex items-end gap-3 overflow-x-auto snap-x snap-mandatory pt-6 pb-2 px-1">
+                    <div className="grid grid-cols-4 gap-1.5 sm:gap-3">
                       {publicState.merchantStock.map((item) => {
                         const card = tCard(item.card);
                         const effectiveCost = getEffectiveMerchantPrice(item, privateState);
@@ -1860,7 +1879,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                             key={item.stockId}
                             card={card}
                             disabled={Boolean(item.sold)}
-                            className="snap-center"
+                            className="min-w-0"
                           >
                             <button
                               type="button"
@@ -1870,9 +1889,9 @@ export function PlayerView({ initialCode = '', onBack }) {
                                 soundEngine.playMicroSfx('click');
                                 setFocusedMerchantStockId(item.stockId);
                               }}
-                              className="shrink-0 flex flex-col items-center gap-1.5 cursor-pointer focus-visible:outline-none"
+                              className="flex w-full min-w-0 flex-col items-center gap-1.5 rounded-lg cursor-pointer focus-visible:outline-2 focus-visible:outline-yellow-300"
                             >
-                              <div className="relative w-24 sm:w-28">
+                              <div className="relative w-full max-w-28">
                                 <CardArt
                                   card={card}
                                   flipped={Boolean(item.sold)}
@@ -1899,8 +1918,8 @@ export function PlayerView({ initialCode = '', onBack }) {
                                   {t('badges.inDebtShort')}
                                 </span>
                               ) : needsCredit ? (
-                                <span className="px-2 py-0.5 rounded-lg bg-red-600 border border-yellow-300 text-xs font-black animate-pulse tabular-nums">
-                                  💳 {t('merchant.creditWithCost', { cost: effectiveCost })}
+                                <span className="px-1 py-0.5 rounded-lg bg-red-700 border border-yellow-300 text-center text-xs font-black leading-tight tabular-nums">
+                                  💳 {t('merchant.creditWithCost', { cost: effectiveCost, fee: publicState.merchantCreditFee })}
                                 </span>
                               ) : (
                                 <div className="flex flex-col items-center gap-0.5">
@@ -1910,7 +1929,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                                     </span>
                                   )}
                                   <span
-                                    className={`px-2.5 py-0.5 rounded-lg text-xs font-black tabular-nums ${
+                                    className={`px-1.5 py-0.5 rounded-lg text-center text-xs font-black tabular-nums ${
                                       effectiveCost === 0
                                         ? 'bg-emerald-400 text-black border border-white'
                                         : 'bg-yellow-400 text-black'
@@ -1932,9 +1951,6 @@ export function PlayerView({ initialCode = '', onBack }) {
                     {focusedMerchantOffer && (() => {
                       const focusedCard = tCard(focusedMerchantOffer.card);
                       const fCost = getEffectiveMerchantPrice(focusedMerchantOffer, privateState);
-                      const fNeedsCredit = fCost > 0 && privateState.score < fCost;
-                      const fBlocked = fNeedsCredit && privateState.inDebt;
-                      const fCanBuy = !focusedMerchantOffer.sold && !fBlocked;
                       return (
                         <div className="studio-panel rounded-2xl border-2 border-yellow-400/75 p-3.5 space-y-2.5 shadow-xl">
                           <div className="flex flex-wrap items-center justify-between gap-2">
@@ -1948,26 +1964,10 @@ export function PlayerView({ initialCode = '', onBack }) {
                           <p className="text-xs md:text-sm text-white/95 leading-snug font-bold">
                             {focusedCard.description}
                           </p>
-                          <button
-                            type="button"
-                            disabled={!fCanBuy}
-                            onClick={() => fCanBuy && handleBuyCard(focusedMerchantOffer.stockId)}
-                            className={`w-full py-3 rounded-xl font-black text-sm border-2 border-white shadow-lg transition tabular-nums ${
-                              fCanBuy
-                                ? 'bg-yellow-400 hover:bg-yellow-300 text-black active:scale-95 cursor-pointer'
-                                : 'bg-slate-800 text-white/55 cursor-not-allowed'
-                            }`}
-                          >
-                            {focusedMerchantOffer.sold
-                              ? t('merchant.soldBadge')
-                              : fBlocked
-                                ? t('badges.inDebtShort')
-                                : fNeedsCredit
-                                  ? `💳 ${t('merchant.buy', null, 'Comprar')} (${t('merchant.creditWithCost', { cost: fCost })})`
-                                  : fCost === 0
-                                    ? `✋ ${t('merchant.buy', null, 'Comprar')} (${t('merchant.freeBadge')})`
-                                    : `💰 ${t('merchant.buy', null, 'Comprar')} (${fCost} ${ptsAbbr})`}
-                          </button>
+                          <MerchantPurchase cost={fCost} score={privateState.score}
+                            creditFee={publicState.merchantCreditFee} inDebt={privateState.inDebt}
+                            sold={focusedMerchantOffer.sold} paused={publicState.paused}
+                            onBuy={() => handleBuyCard(focusedMerchantOffer.stockId)} />
                         </div>
                       );
                     })()}

@@ -7,3 +7,4 @@ dist/
 !.env.example
 server/telemetry/
 server/storage/
+server/.tts-cache/

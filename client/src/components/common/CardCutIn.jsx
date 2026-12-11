@@ -109,7 +109,12 @@ export function CardCutIn({
           )}
 
           <CardArt
-            card={{ id: active.cardId, isLegendary }}
+            card={{
+              ...localizedCard,
+              type: active.type === 'shield' ? 'defense' : active.type,
+              targetType: active.targetId ? 'single' : active.targetType,
+              isLegendary
+            }}
             isLegendary={isLegendary}
             interactiveTilt={false}
             className="w-28 md:w-36 shrink-0"

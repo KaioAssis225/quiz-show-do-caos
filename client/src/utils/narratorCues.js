@@ -102,6 +102,50 @@ export const NARRATOR_CUE_GROUPS = Object.freeze({
     { id: 'group_bet-01', text: 'Apostas abertas pro minigame! Quem autorizou essa baixaria? Fui eu, claro.' },
     { id: 'group_bet-02', text: 'Minigame coletivo na tela. Apostem antes que a sorte mude.' },
     { id: 'group_bet-03', text: 'Vai todo mundo pro minigame agora. Podem apostar seus pontos.' }
+  ],
+  suspense_intro: [
+    { id: 'suspense_intro-01', text: 'Silêncio e escutem até o fim.' },
+    { id: 'suspense_intro-02', text: 'Presta atenção nessa aqui.' },
+    { id: 'suspense_intro-03', text: 'Ouçam tudo antes de sair clicando igual doido.' }
+  ],
+  robozao_intro: [
+    { id: 'robozao_intro-01', text: 'Eu jamais gastaria meus tokens... cof, cof, minha voz lendo perguntas idiotas pra vocês. Vai, Robozão.' },
+    { id: 'robozao_intro-02', text: 'EU ler as perguntas? Hahahahaha! Não me faça piadas. Solta o Robozão aí.' },
+    { id: 'robozao_intro-03', text: 'Produção, solta o Robozão pra ler as perguntas.' },
+    { id: 'robozao_intro-04', text: 'Meu cachê é caro demais pra ler enunciado. Robozão, faz o trabalho braçal aí pra mim.' },
+    { id: 'robozao_intro-05', text: 'Eu tenho cara de teleprompter agora? Lê essa tranqueira aí, lata-velha.' }
+  ],
+  mg_odd_or_even: [
+    { id: 'mg_odd_or_even-01', text: 'Ímpar ou Par no palco! Escolham o lado, joguem um número de zero a cinco e rezem pra soma ficar do lado de vocês.' },
+    { id: 'mg_odd_or_even-02', text: 'Duelo de Ímpar ou Par! Escolhe um número no celular e torce pra matemática não te humilhar hoje.' }
+  ],
+  mg_tic_tac_toe: [
+    { id: 'mg_tic_tac_toe-01', text: 'Jogo da Velha Turbo! Cinco segundos por jogada, fechou três em linha levou o duelo. Piscou, perdeu.' },
+    { id: 'mg_tic_tac_toe-02', text: 'Tabuleiro na tela! Montem uma fileira de três antes que o relógio de cinco segundos jogue por vocês.' }
+  ],
+  mg_two_or_one: [
+    { id: 'mg_two_or_one-01', text: 'É Dois ou Um! Todo mundo escolhe um ou dois dedos, e só leva o prêmio quem ficar sozinho no número diferente.' },
+    { id: 'mg_two_or_one-02', text: 'Dois ou Um valendo! Escolham um ou dois no celular — se empatar com a manada, já era.' }
+  ],
+  mg_rps_md3: [
+    { id: 'mg_rps-01', text: 'Pedra, Papel e Tesoura melhor de três! Quem vencer duas mãos primeiro leva a Carta Lendária pra casa.' },
+    { id: 'mg_rps-02', text: 'Clássico no palco! Escolham pedra, papel ou tesoura e ganhem duas rodadas pra abocanhar a Lendária.' }
+  ],
+  mg_range_ball: [
+    { id: 'mg_range_ball-01', text: 'Bola na Faixa! Chutem um número de um a cem — quem chegar mais perto do alvo secreto fatura a Lendária.' },
+    { id: 'mg_range_ball-02', text: 'Mirem no escuro! Escolham de um a cem no celular e torçam pra colar no número secreto do estúdio.' }
+  ],
+  mg_blind_clock: [
+    { id: 'mg_blind_clock-01', text: 'Relógio Cego! O cronômetro some da tela, contem o tempo na cabeça e apertem o botão no segundo exato.' },
+    { id: 'mg_blind_clock-02', text: 'Silêncio total! Sem relógio na tela, contem mentalmente e travem o botão o mais perto possível do alvo.' }
+  ],
+  mg_lowest_unique: [
+    { id: 'mg_lowest_unique-01', text: 'Menor Número Único! Escolham de um a dez — ganha quem acertar o menor número que ninguém mais repetiu.' },
+    { id: 'mg_lowest_unique-02', text: 'Pensem diferente ou percam juntos! Escolham de um a dez; o menor número sem cópia leva a Lendária.' }
+  ],
+  mg_bomb_vaults: [
+    { id: 'mg_bomb_vaults-01', text: 'Cofres da Bomba! Escolham um cofre pra abrir — um esconde a Carta Lendária e o resto é só fumaça.' },
+    { id: 'mg_bomb_vaults-02', text: 'Hora de testar a sorte nos Cofres da Bomba! Cliquem no cofre certo e rezem pra não explodir na cara.' }
   ]
 });
 

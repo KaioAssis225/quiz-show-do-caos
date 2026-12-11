@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz do Caos · Revisão das 63 cartas</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a0d20;color:#fff;font:1rem/1.5 system-ui,sans-serif}
+main{max-width:1580px;padding:clamp(1rem,3vw,3rem);margin:auto}h1{margin:0;color:#ffda50;font-size:clamp(1.8rem,4vw,3.2rem);line-height:1.15}
+h2{margin:2rem 0 .8rem}h3{font-size:1rem;margin:.5rem 0 .15rem;line-height:1.25}p{color:#c0c8e2}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:1rem}
+article{background:#151a33;padding:.65rem;border-radius:12px;border:2px solid #292e4a;min-width:0}article:has(:checked){border-color:#ffcf42}
+img{display:block;width:100%;height:auto;aspect-ratio:5/7;object-fit:contain}label{display:flex;align-items:center;gap:.45rem;cursor:pointer;min-height:44px}
+input{accent-color:#ffda50;width:1.2rem;height:1.2rem}button,textarea{font:inherit;border-radius:8px}button{padding:.6rem .9rem;color:#131629;background:#ffda50;border:0;font-weight:700;cursor:pointer}
+aside{margin-top:1.2rem;background:#151a33;padding:.8rem 1rem;border-radius:12px}textarea{display:block;width:min(100%,42rem);margin:.65rem 0;background:#0a0d20;color:white;padding:.55rem;border:1px solid #616b90}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #6fdbff;outline-offset:3px}output{margin-left:.55rem}#feedback{margin:.5rem 0 0;min-height:1.5em}
+</style></head>
+<body><main><h1>Revisão das 63 cartas</h1><p>Abra a imagem para ampliar. Marque as cartas que você quer rever e copie a lista para o chat.</p>
+<aside aria-label="Seleção"><button type="button" id="copy">Copiar lista para revisão</button><output id="count" aria-live="polite"></output>
+<textarea id="selection" rows="3" readonly aria-label="Cartas marcadas para revisão" placeholder="As cartas marcadas aparecem aqui"></textarea>
+<p id="feedback" role="status"></p></aside>
+<section><h2>Trapaça</h2><div class="cards">
+<article><a href="referencias-v2/01-squid_ink.png" target="_blank" rel="noopener"><img src="referencias-v2/01-squid_ink.png" loading="lazy" alt="Tinta de Lula" width="1024" height="1434"></a>
+          <h3>01 · Tinta de Lula</h3><label><input type="checkbox" value="01" data-title="Tinta de Lula"> Rever carta</label></article>
+<article><a href="referencias-v2/02-arctic_ice.png" target="_blank" rel="noopener"><img src="referencias-v2/02-arctic_ice.png" loading="lazy" alt="Gelo Ártico" width="1024" height="1434"></a>
+          <h3>02 · Gelo Ártico</h3><label><input type="checkbox" value="02" data-title="Gelo Ártico"> Rever carta</label></article>
+<article><a href="referencias-v2/03-shaky_buttons.png" target="_blank" rel="noopener"><img src="referencias-v2/03-shaky_buttons.png" loading="lazy" alt="Dedo Nervoso" width="1024" height="1434"></a>
+          <h3>03 · Dedo Nervoso</h3><label><input type="checkbox" value="03" data-title="Dedo Nervoso"> Rever carta</label></article>
+<article><a href="referencias-v2/04-point_thief.png" target="_blank" rel="noopener"><img src="referencias-v2/04-point_thief.png" loading="lazy" alt="Ladrão de Pontos" width="1024" height="1434"></a>
+          <h3>04 · Ladrão de Pontos</h3><label><input type="checkbox" value="04" data-title="Ladrão de Pontos"> Rever carta</label></article>
+<article><a href="referencias-v2/05-half_time.png" target="_blank" rel="noopener"><img src="referencias-v2/05-half_time.png" loading="lazy" alt="Pressão Extrema" width="1024" height="1434"></a>
+          <h3>05 · Pressão Extrema</h3><label><input type="checkbox" value="05" data-title="Pressão Extrema"> Rever carta</label></article>
+<article><a href="referencias-v2/06-babel_curse.png" target="_blank" rel="noopener"><img src="referencias-v2/06-babel_curse.png" loading="lazy" alt="Torre de Babel" width="1024" height="1434"></a>
+          <h3>06 · Torre de Babel</h3><label><input type="checkbox" value="06" data-title="Torre de Babel"> Rever carta</label></article>
+<article><a href="referencias-v2/07-runaway_button.png" target="_blank" rel="noopener"><img src="referencias-v2/07-runaway_button.png" loading="lazy" alt="Botão Fujão" width="1024" height="1434"></a>
+          <h3>07 · Botão Fujão</h3><label><input type="checkbox" value="07" data-title="Botão Fujão"> Rever carta</label></article>
+<article><a href="referencias-v2/08-cracked_screen.png" target="_blank" rel="noopener"><img src="referencias-v2/08-cracked_screen.png" loading="lazy" alt="Tela Rachada" width="1024" height="1434"></a>
+          <h3>08 · Tela Rachada</h3><label><input type="checkbox" value="08" data-title="Tela Rachada"> Rever carta</label></article>
+<article><a href="referencias-v2/09-stage_pigeon.png" target="_blank" rel="noopener"><img src="referencias-v2/09-stage_pigeon.png" loading="lazy" alt="Pombo no Telão" width="1024" height="1434"></a>
+          <h3>09 · Pombo no Telão</h3><label><input type="checkbox" value="09" data-title="Pombo no Telão"> Rever carta</label></article>
+<article><a href="referencias-v2/10-tiny_text.png" target="_blank" rel="noopener"><img src="referencias-v2/10-tiny_text.png" loading="lazy" alt="Lupa Invertida" width="1024" height="1434"></a>
+          <h3>10 · Lupa Invertida</h3><label><input type="checkbox" value="10" data-title="Lupa Invertida"> Rever carta</label></article>
+<article><a href="referencias-v2/11-tv_static.png" target="_blank" rel="noopener"><img src="referencias-v2/11-tv_static.png" loading="lazy" alt="Sinal de TV Ruim" width="1024" height="1434"></a>
+          <h3>11 · Sinal de TV Ruim</h3><label><input type="checkbox" value="11" data-title="Sinal de TV Ruim"> Rever carta</label></article>
+<article><a href="referencias-v2/12-point_tax.png" target="_blank" rel="noopener"><img src="referencias-v2/12-point_tax.png" loading="lazy" alt="Imposto de Renda" width="1024" height="1434"></a>
+          <h3>12 · Imposto de Renda</h3><label><input type="checkbox" value="12" data-title="Imposto de Renda"> Rever carta</label></article>
+<article><a href="referencias-v2/13-fake_popups.png" target="_blank" rel="noopener"><img src="referencias-v2/13-fake_popups.png" loading="lazy" alt="Pop-up de Vírus" width="1024" height="1434"></a>
+          <h3>13 · Pop-up de Vírus</h3><label><input type="checkbox" value="13" data-title="Pop-up de Vírus"> Rever carta</label></article>
+<article><a href="referencias-v2/14-butter_fingers.png" target="_blank" rel="noopener"><img src="referencias-v2/14-butter_fingers.png" loading="lazy" alt="Mão de Manteiga" width="1024" height="1434"></a>
+          <h3>14 · Mão de Manteiga</h3><label><input type="checkbox" value="14" data-title="Mão de Manteiga"> Rever carta</label></article>
+<article><a href="referencias-v2/15-blackout_flashlight.png" target="_blank" rel="noopener"><img src="referencias-v2/15-blackout_flashlight.png" loading="lazy" alt="Modo Noturno Total" width="1024" height="1434"></a>
+          <h3>15 · Modo Noturno Total</h3><label><input type="checkbox" value="15" data-title="Modo Noturno Total"> Rever carta</label></article>
+<article><a href="referencias-v2/16-slow_motion.png" target="_blank" rel="noopener"><img src="referencias-v2/16-slow_motion.png" loading="lazy" alt="Câmera Lenta" width="1024" height="1434"></a>
+          <h3>16 · Câmera Lenta</h3><label><input type="checkbox" value="16" data-title="Câmera Lenta"> Rever carta</label></article>
+<article><a href="referencias-v2/17-fake_hint.png" target="_blank" rel="noopener"><img src="referencias-v2/17-fake_hint.png" loading="lazy" alt="Palpite Falso" width="1024" height="1434"></a>
+          <h3>17 · Palpite Falso</h3><label><input type="checkbox" value="17" data-title="Palpite Falso"> Rever carta</label></article>
+<article><a href="referencias-v2/18-chaos_siren.png" target="_blank" rel="noopener"><img src="referencias-v2/18-chaos_siren.png" loading="lazy" alt="Alarme Falso" width="1024" height="1434"></a>
+          <h3>18 · Alarme Falso</h3><label><input type="checkbox" value="18" data-title="Alarme Falso"> Rever carta</label></article>
+</div></section>
+<section><h2>Conhecimento</h2><div class="cards">
+<article><a href="referencias-v2/19-oracle_5050.png" target="_blank" rel="noopener"><img src="referencias-v2/19-oracle_5050.png" loading="lazy" alt="Oráculo 50/50" width="1024" height="1434"></a>
+          <h3>19 · Oráculo 50/50</h3><label><input type="checkbox" value="19" data-title="Oráculo 50/50"> Rever carta</label></article>
+<article><a href="referencias-v2/20-double_points.png" target="_blank" rel="noopener"><img src="referencias-v2/20-double_points.png" loading="lazy" alt="Dobro ou Nada" width="1024" height="1434"></a>
+          <h3>20 · Dobro ou Nada</h3><label><input type="checkbox" value="20" data-title="Dobro ou Nada"> Rever carta</label></article>
+<article><a href="referencias-v2/21-error_insurance.png" target="_blank" rel="noopener"><img src="referencias-v2/21-error_insurance.png" loading="lazy" alt="Seguro contra Erro" width="1024" height="1434"></a>
+          <h3>21 · Seguro contra Erro</h3><label><input type="checkbox" value="21" data-title="Seguro contra Erro"> Rever carta</label></article>
+<article><a href="referencias-v2/22-quick_bonus.png" target="_blank" rel="noopener"><img src="referencias-v2/22-quick_bonus.png" loading="lazy" alt="Dedo Mais Rápido" width="1024" height="1434"></a>
+          <h3>22 · Dedo Mais Rápido</h3><label><input type="checkbox" value="22" data-title="Dedo Mais Rápido"> Rever carta</label></article>
+<article><a href="referencias-v2/23-nerd_peek.png" target="_blank" rel="noopener"><img src="referencias-v2/23-nerd_peek.png" loading="lazy" alt="Cola do Nerd" width="1024" height="1434"></a>
+          <h3>23 · Cola do Nerd</h3><label><input type="checkbox" value="23" data-title="Cola do Nerd"> Rever carta</label></article>
+<article><a href="referencias-v2/24-extra_time.png" target="_blank" rel="noopener"><img src="referencias-v2/24-extra_time.png" loading="lazy" alt="Tempo Extra" width="1024" height="1434"></a>
+          <h3>24 · Tempo Extra</h3><label><input type="checkbox" value="24" data-title="Tempo Extra"> Rever carta</label></article>
+<article><a href="referencias-v2/25-second_chance.png" target="_blank" rel="noopener"><img src="referencias-v2/25-second_chance.png" loading="lazy" alt="Segunda Chance" width="1024" height="1434"></a>
+          <h3>25 · Segunda Chance</h3><label><input type="checkbox" value="25" data-title="Segunda Chance"> Rever carta</label></article>
+<article><a href="referencias-v2/26-xray_scan.png" target="_blank" rel="noopener"><img src="referencias-v2/26-xray_scan.png" loading="lazy" alt="Raio-X" width="1024" height="1434"></a>
+          <h3>26 · Raio-X</h3><label><input type="checkbox" value="26" data-title="Raio-X"> Rever carta</label></article>
+<article><a href="referencias-v2/27-high_roller.png" target="_blank" rel="noopener"><img src="referencias-v2/27-high_roller.png" loading="lazy" alt="Aposta Alta" width="1024" height="1434"></a>
+          <h3>27 · Aposta Alta</h3><label><input type="checkbox" value="27" data-title="Aposta Alta"> Rever carta</label></article>
+<article><a href="referencias-v2/28-host_whisper.png" target="_blank" rel="noopener"><img src="referencias-v2/28-host_whisper.png" loading="lazy" alt="Sopro do Apresentador" width="1024" height="1434"></a>
+          <h3>28 · Sopro do Apresentador</h3><label><input type="checkbox" value="28" data-title="Sopro do Apresentador"> Rever carta</label></article>
+<article><a href="referencias-v2/29-hot_streak.png" target="_blank" rel="noopener"><img src="referencias-v2/29-hot_streak.png" loading="lazy" alt="Combo Quente" width="1024" height="1434"></a>
+          <h3>29 · Combo Quente</h3><label><input type="checkbox" value="29" data-title="Combo Quente"> Rever carta</label></article>
+<article><a href="referencias-v2/30-merchant_coupon.png" target="_blank" rel="noopener"><img src="referencias-v2/30-merchant_coupon.png" loading="lazy" alt="Vale-Desconto" width="1024" height="1434"></a>
+          <h3>30 · Vale-Desconto</h3><label><input type="checkbox" value="30" data-title="Vale-Desconto"> Rever carta</label></article>
+</div></section>
+<section><h2>Defesa</h2><div class="cards">
+<article><a href="referencias-v2/31-teflon_shield.png" target="_blank" rel="noopener"><img src="referencias-v2/31-teflon_shield.png" loading="lazy" alt="Escudo de Teflon" width="1024" height="1434"></a>
+          <h3>31 · Escudo de Teflon</h3><label><input type="checkbox" value="31" data-title="Escudo de Teflon"> Rever carta</label></article>
+<article><a href="referencias-v2/32-magic_mirror.png" target="_blank" rel="noopener"><img src="referencias-v2/32-magic_mirror.png" loading="lazy" alt="Espelho Mágico" width="1024" height="1434"></a>
+          <h3>32 · Espelho Mágico</h3><label><input type="checkbox" value="32" data-title="Espelho Mágico"> Rever carta</label></article>
+<article><a href="referencias-v2/33-diplomatic_immunity.png" target="_blank" rel="noopener"><img src="referencias-v2/33-diplomatic_immunity.png" loading="lazy" alt="Imunidade Diplomática" width="1024" height="1434"></a>
+          <h3>33 · Imunidade Diplomática</h3><label><input type="checkbox" value="33" data-title="Imunidade Diplomática"> Rever carta</label></article>
+<article><a href="referencias-v2/34-clean_wipe.png" target="_blank" rel="noopener"><img src="referencias-v2/34-clean_wipe.png" loading="lazy" alt="Pano de Microfibra" width="1024" height="1434"></a>
+          <h3>34 · Pano de Microfibra</h3><label><input type="checkbox" value="34" data-title="Pano de Microfibra"> Rever carta</label></article>
+<article><a href="referencias-v2/35-lightning_rod.png" target="_blank" rel="noopener"><img src="referencias-v2/35-lightning_rod.png" loading="lazy" alt="Para-Raios" width="1024" height="1434"></a>
+          <h3>35 · Para-Raios</h3><label><input type="checkbox" value="35" data-title="Para-Raios"> Rever carta</label></article>
+<article><a href="referencias-v2/36-shady_lawyer.png" target="_blank" rel="noopener"><img src="referencias-v2/36-shady_lawyer.png" loading="lazy" alt="Advogado de Porta de Cadeia" width="1024" height="1434"></a>
+          <h3>36 · Advogado de Porta de Cadeia</h3><label><input type="checkbox" value="36" data-title="Advogado de Porta de Cadeia"> Rever carta</label></article>
+<article><a href="referencias-v2/37-vip_bunker.png" target="_blank" rel="noopener"><img src="referencias-v2/37-vip_bunker.png" loading="lazy" alt="Bunker VIP" width="1024" height="1434"></a>
+          <h3>37 · Bunker VIP</h3><label><input type="checkbox" value="37" data-title="Bunker VIP"> Rever carta</label></article>
+<article><a href="referencias-v2/38-decoy_card.png" target="_blank" rel="noopener"><img src="referencias-v2/38-decoy_card.png" loading="lazy" alt="Carta-Isca" width="1024" height="1434"></a>
+          <h3>38 · Carta-Isca</h3><label><input type="checkbox" value="38" data-title="Carta-Isca"> Rever carta</label></article>
+<article><a href="referencias-v2/39-hand_lock.png" target="_blank" rel="noopener"><img src="referencias-v2/39-hand_lock.png" loading="lazy" alt="Selo Anti-Caos" width="1024" height="1434"></a>
+          <h3>39 · Selo Anti-Caos</h3><label><input type="checkbox" value="39" data-title="Selo Anti-Caos"> Rever carta</label></article>
+</div></section>
+<section><h2>Caos Global</h2><div class="cards">
+<article><a href="referencias-v2/40-sudden_death.png" target="_blank" rel="noopener"><img src="referencias-v2/40-sudden_death.png" loading="lazy" alt="Morte Súbita" width="1024" height="1434"></a>
+          <h3>40 · Morte Súbita</h3><label><input type="checkbox" value="40" data-title="Morte Súbita"> Rever carta</label></article>
+<article><a href="referencias-v2/41-robin_hood.png" target="_blank" rel="noopener"><img src="referencias-v2/41-robin_hood.png" loading="lazy" alt="Robin Hood" width="1024" height="1434"></a>
+          <h3>41 · Robin Hood</h3><label><input type="checkbox" value="41" data-title="Robin Hood"> Rever carta</label></article>
+<article><a href="referencias-v2/42-hand_swap.png" target="_blank" rel="noopener"><img src="referencias-v2/42-hand_swap.png" loading="lazy" alt="Troca-Troca" width="1024" height="1434"></a>
+          <h3>42 · Troca-Troca</h3><label><input type="checkbox" value="42" data-title="Troca-Troca"> Rever carta</label></article>
+<article><a href="referencias-v2/43-studio_blackout.png" target="_blank" rel="noopener"><img src="referencias-v2/43-studio_blackout.png" loading="lazy" alt="Apagão no Estúdio" width="1024" height="1434"></a>
+          <h3>43 · Apagão no Estúdio</h3><label><input type="checkbox" value="43" data-title="Apagão no Estúdio"> Rever carta</label></article>
+<article><a href="referencias-v2/44-money_rain.png" target="_blank" rel="noopener"><img src="referencias-v2/44-money_rain.png" loading="lazy" alt="Chuva de Dinheiro" width="1024" height="1434"></a>
+          <h3>44 · Chuva de Dinheiro</h3><label><input type="checkbox" value="44" data-title="Chuva de Dinheiro"> Rever carta</label></article>
+<article><a href="referencias-v2/45-musical_chairs.png" target="_blank" rel="noopener"><img src="referencias-v2/45-musical_chairs.png" loading="lazy" alt="Cadeira Musical" width="1024" height="1434"></a>
+          <h3>45 · Cadeira Musical</h3><label><input type="checkbox" value="45" data-title="Cadeira Musical"> Rever carta</label></article>
+<article><a href="referencias-v2/46-hyper_inflation.png" target="_blank" rel="noopener"><img src="referencias-v2/46-hyper_inflation.png" loading="lazy" alt="Inflação Galopante" width="1024" height="1434"></a>
+          <h3>46 · Inflação Galopante</h3><label><input type="checkbox" value="46" data-title="Inflação Galopante"> Rever carta</label></article>
+<article><a href="referencias-v2/47-mirror_room.png" target="_blank" rel="noopener"><img src="referencias-v2/47-mirror_room.png" loading="lazy" alt="Modo Espelho" width="1024" height="1434"></a>
+          <h3>47 · Modo Espelho</h3><label><input type="checkbox" value="47" data-title="Modo Espelho"> Rever carta</label></article>
+<article><a href="referencias-v2/48-time_bomb.png" target="_blank" rel="noopener"><img src="referencias-v2/48-time_bomb.png" loading="lazy" alt="Bomba-Relógio" width="1024" height="1434"></a>
+          <h3>48 · Bomba-Relógio</h3><label><input type="checkbox" value="48" data-title="Bomba-Relógio"> Rever carta</label></article>
+</div></section>
+<section><h2>Lendárias</h2><div class="cards">
+<article><a href="referencias-v2/49-legend_divine_armor.png" target="_blank" rel="noopener"><img src="referencias-v2/49-legend_divine_armor.png" loading="lazy" alt="Armadura Divina" width="1024" height="1434"></a>
+          <h3>49 · Armadura Divina</h3><label><input type="checkbox" value="49" data-title="Armadura Divina"> Rever carta</label></article>
+<article><a href="referencias-v2/50-legend_supreme_oracle.png" target="_blank" rel="noopener"><img src="referencias-v2/50-legend_supreme_oracle.png" loading="lazy" alt="Oráculo Supremo" width="1024" height="1434"></a>
+          <h3>50 · Oráculo Supremo</h3><label><input type="checkbox" value="50" data-title="Oráculo Supremo"> Rever carta</label></article>
+<article><a href="referencias-v2/51-legend_zeus_fury.png" target="_blank" rel="noopener"><img src="referencias-v2/51-legend_zeus_fury.png" loading="lazy" alt="Fúria de Zeus" width="1024" height="1434"></a>
+          <h3>51 · Fúria de Zeus</h3><label><input type="checkbox" value="51" data-title="Fúria de Zeus"> Rever carta</label></article>
+<article><a href="referencias-v2/52-legend_bank_heist.png" target="_blank" rel="noopener"><img src="referencias-v2/52-legend_bank_heist.png" loading="lazy" alt="Assalto ao Banco" width="1024" height="1434"></a>
+          <h3>52 · Assalto ao Banco</h3><label><input type="checkbox" value="52" data-title="Assalto ao Banco"> Rever carta</label></article>
+<article><a href="referencias-v2/53-legend_royal_leech.png" target="_blank" rel="noopener"><img src="referencias-v2/53-legend_royal_leech.png" loading="lazy" alt="Sanguessuga Real" width="1024" height="1434"></a>
+          <h3>53 · Sanguessuga Real</h3><label><input type="checkbox" value="53" data-title="Sanguessuga Real"> Rever carta</label></article>
+<article><a href="referencias-v2/54-legend_director_remote.png" target="_blank" rel="noopener"><img src="referencias-v2/54-legend_director_remote.png" loading="lazy" alt="Controle Remoto do Diretor" width="1024" height="1434"></a>
+          <h3>54 · Controle Remoto do Diretor</h3><label><input type="checkbox" value="54" data-title="Controle Remoto do Diretor"> Rever carta</label></article>
+<article><a href="referencias-v2/55-legend_triple_or_nothing.png" target="_blank" rel="noopener"><img src="referencias-v2/55-legend_triple_or_nothing.png" loading="lazy" alt="Triplo ou Nada" width="1024" height="1434"></a>
+          <h3>55 · Triplo ou Nada</h3><label><input type="checkbox" value="55" data-title="Triplo ou Nada"> Rever carta</label></article>
+<article><a href="referencias-v2/56-legend_leader_meteor.png" target="_blank" rel="noopener"><img src="referencias-v2/56-legend_leader_meteor.png" loading="lazy" alt="Meteoro no Líder" width="1024" height="1434"></a>
+          <h3>56 · Meteoro no Líder</h3><label><input type="checkbox" value="56" data-title="Meteoro no Líder"> Rever carta</label></article>
+<article><a href="referencias-v2/57-legend_midas_touch.png" target="_blank" rel="noopener"><img src="referencias-v2/57-legend_midas_touch.png" loading="lazy" alt="Mão de Midas" width="1024" height="1434"></a>
+          <h3>57 · Mão de Midas</h3><label><input type="checkbox" value="57" data-title="Mão de Midas"> Rever carta</label></article>
+<article><a href="referencias-v2/58-legend_clone_card.png" target="_blank" rel="noopener"><img src="referencias-v2/58-legend_clone_card.png" loading="lazy" alt="Clonagem" width="1024" height="1434"></a>
+          <h3>58 · Clonagem</h3><label><input type="checkbox" value="58" data-title="Clonagem"> Rever carta</label></article>
+<article><a href="referencias-v2/59-legend_rigged_judge.png" target="_blank" rel="noopener"><img src="referencias-v2/59-legend_rigged_judge.png" loading="lazy" alt="Juiz Comprado" width="1024" height="1434"></a>
+          <h3>59 · Juiz Comprado</h3><label><input type="checkbox" value="59" data-title="Juiz Comprado"> Rever carta</label></article>
+<article><a href="referencias-v2/60-legend_black_hole.png" target="_blank" rel="noopener"><img src="referencias-v2/60-legend_black_hole.png" loading="lazy" alt="Buraco Negro" width="1024" height="1434"></a>
+          <h3>60 · Buraco Negro</h3><label><input type="checkbox" value="60" data-title="Buraco Negro"> Rever carta</label></article>
+<article><a href="referencias-v2/61-legend_time_freeze.png" target="_blank" rel="noopener"><img src="referencias-v2/61-legend_time_freeze.png" loading="lazy" alt="Tempo Congelado" width="1024" height="1434"></a>
+          <h3>61 · Tempo Congelado</h3><label><input type="checkbox" value="61" data-title="Tempo Congelado"> Rever carta</label></article>
+<article><a href="referencias-v2/62-legend_private_show.png" target="_blank" rel="noopener"><img src="referencias-v2/62-legend_private_show.png" loading="lazy" alt="Show Privado" width="1024" height="1434"></a>
+          <h3>62 · Show Privado</h3><label><input type="checkbox" value="62" data-title="Show Privado"> Rever carta</label></article>
+<article><a href="referencias-v2/63-legend_chaos_button.png" target="_blank" rel="noopener"><img src="referencias-v2/63-legend_chaos_button.png" loading="lazy" alt="Botão Vermelho do Caos" width="1024" height="1434"></a>
+          <h3>63 · Botão Vermelho do Caos</h3><label><input type="checkbox" value="63" data-title="Botão Vermelho do Caos"> Rever carta</label></article>
+</div></section>
+<script>
+const key = 'quiz-do-caos-cartas-v2-revisao';
+const boxes = Array.from(document.querySelectorAll('input[type=checkbox]'));
+const field = document.querySelector('#selection');
+const count = document.querySelector('#count');
+const feedback = document.querySelector('#feedback');
+let saved = [];
+try { saved = JSON.parse(localStorage.getItem(key) || '[]'); } catch {}
+if (Array.isArray(saved)) boxes.forEach(box => { box.checked = saved.includes(box.value); });
+function update() {
+  const checked = boxes.filter(box => box.checked);
+  field.value = checked.map(box => box.value + ' — ' + box.dataset.title).join('\n');
+  count.textContent = checked.length + (checked.length === 1 ? ' carta marcada' : ' cartas marcadas');
+  document.querySelector('#copy').disabled = !checked.length;
+  try { localStorage.setItem(key, JSON.stringify(checked.map(box => box.value))); }
+  catch { feedback.textContent = 'Copie a lista antes de fechar a galeria.'; }
+}
+boxes.forEach(box => box.addEventListener('change', () => { feedback.textContent = ''; update(); }));
+document.querySelector('#copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(field.value);
+    feedback.textContent = 'Lista copiada.';
+  } catch {
+    field.focus();
+    field.select();
+    feedback.textContent = 'Pressione Ctrl+C para copiar a lista selecionada.';
+  }
+});
+update();
+</script></main></body></html>

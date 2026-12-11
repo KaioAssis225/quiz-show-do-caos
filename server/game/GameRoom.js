@@ -12,6 +12,7 @@ import { BotManager } from './BotManager.js';
 import { MiniGameEngine } from './MiniGameEngine.js';
 import { createRng, normalizeSeed, rngShuffle } from './rng.js';
 import { getLeagueStorage } from '../storage.js';
+import { getAccountService } from './AccountService.js';
 import { track } from '../telemetry.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -919,15 +920,18 @@ export class GameRoom {
     return this.questionBank.normalizeLanguage(this.settings.language);
   }
 
-  addPlayer({ socketId, name, avatar, emoji, color, token = null }) {
+  addPlayer({ socketId, name, avatar, emoji, color, token = null, accountId = null }) {
     if (token) {
       const existingId = this.tokenToPlayerId.get(token);
       const existing = this.players.get(existingId);
-      if (!existing) return { error: 'A sessão expirou. Entre na sala novamente.' };
+      if (!existing) return { error: 'A sessão expirou. Entre na sala novamente.', errorKey: 'lobby.sessionExpired' };
 
       const oldSocketId = existing.socketId;
       existing.socketId = socketId;
       existing.connected = true;
+      if (accountId && !existing.accountId) {
+        existing.accountId = accountId;
+      }
       if (oldSocketId && oldSocketId !== socketId && oldSocketId !== this.hostSocketId && this.io) {
         this.io.sockets.sockets.get(oldSocketId)?.disconnect(true);
       }
@@ -936,15 +940,15 @@ export class GameRoom {
     }
 
     if (this.phase !== 'LOBBY') {
-      return { error: 'A partida já começou! Aguarde a próxima rodada.' };
+      return { error: 'A partida já começou! Aguarde a próxima rodada.', errorKey: 'menu.playerEntry.gameStarted' };
     }
     if (this.players.size >= MAX_ROOM_PLAYERS) {
-      return { error: 'A sala está cheia! O limite é de oito participantes.' };
+      return { error: 'A sala está cheia! O limite é de oito participantes.', errorKey: 'lobby.roomFull' };
     }
 
     let picked = CHARACTERS_BY_ID.get(avatar);
     if (picked && Array.from(this.players.values()).some(p => p.avatar === picked.id)) {
-      return { error: `${picked.label} já está no palco. Escolha outro personagem.` };
+      return { error: `${picked.label} já está no palco. Escolha outro personagem.`, errorKey: 'menu.playerEntry.characterTaken', errorParams: { character: picked.label } };
     }
     if (!picked) {
       const usedAvatars = new Set(Array.from(this.players.values(), p => p.avatar));
@@ -977,6 +981,7 @@ export class GameRoom {
       merchantCouponActive: false,
       midasFreeBuys: 0,
       hand: [],
+      accountId: accountId || null,
       isBot: false,
       connected: true
     };
@@ -3424,7 +3429,7 @@ export class GameRoom {
     } else {
       player.score -= effectiveCost;
       if (needsCredit) {
-        player.score -= 25;
+        player.score -= BALANCE.merchant.creditFee;
         player.inDebt = true;
       }
     }
@@ -3500,6 +3505,32 @@ export class GameRoom {
       });
     }
     this._matchWasRematch = false;
+
+    try {
+      const leaderboardPlayers = Array.from(this.players.values()).map((p) => {
+        const s = this.seriesStats?.get?.(p.id);
+        return {
+          id: p.id,
+          isBot: Boolean(p.isBot),
+          accountId: p.accountId || null,
+          score: p.score || 0,
+          winStreak: p.winStreak || 0,
+          stats: {
+            correctAnswers: s?.correctAnswers || 0,
+            totalAnswers: s?.totalAnswers || 0,
+            cardsPlayed: s?.cardsPlayed || 0,
+            bestStreak: s?.bestStreak || p.winStreak || 0
+          }
+        };
+      });
+      getAccountService().recordMatchResults({
+        players: leaderboardPlayers,
+        winnerId: winnerPlayer?.id || null,
+        cupWinnerId: this.series?.finished ? this.series.champion : null
+      });
+    } catch {
+      // Não interrompe pódio se persistência de contas falhar
+    }
 
     this.broadcastState();
   }
@@ -3820,6 +3851,7 @@ export class GameRoom {
       },
       inflationPending: this.inflationPending,
       merchantInflation: this.phase === 'MERCHANT' ? this.merchantInflation : 1,
+      merchantCreditFee: BALANCE.merchant.creditFee,
       nextDuelMomentRound: this.nextDuelMomentRound,
       lastDuelMoment: this.lastDuelMoment,
       lastReveal: this.lastReveal,

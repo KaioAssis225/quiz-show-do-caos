@@ -9,11 +9,13 @@ import { BossRoundBanner } from '../common/BossRoundBanner.jsx';
 import { CardArt, getCardFrameMeta } from '../common/CardArt.jsx';
 import { CardBack } from '../common/CardBack.jsx';
 import { CardCutIn } from '../common/CardCutIn.jsx';
+import { StageStingerOverlay } from '../common/StageStingerOverlay.jsx';
 import { CardPreviewTrigger } from '../common/CardPreviewTrigger.jsx';
 import { CountdownBadge } from '../common/CountdownBadge.jsx';
 import { DifficultyBadge } from '../common/DifficultyBadge.jsx';
 import { RaceBar } from '../common/RaceBar.jsx';
 import { TigrinhoPanel } from '../common/TigrinhoPanel.jsx';
+import { MerchantPurchase } from '../common/MerchantPurchase.jsx';
 import { MiniGameArena } from '../common/MiniGameArena.jsx';
 import { StudioStage } from './StudioStage.jsx';
 import { MinigameIce } from '../player/MinigameIce.jsx';
@@ -604,9 +606,25 @@ export function HostView({ initialSource = 'menu', onBack }) {
         voiceHost.stop();
         soundEngine.playClick();
         if (publicState.question?.question) {
-          voiceHost.speak(publicState.question.question, {
-            language: publicState.question.langMeta?.speechLang || roomSpeechLang,
-            reading: true
+          const questionLang = publicState.question.lang || roomLang;
+          const questionSpeechLang = publicState.question.langMeta?.speechLang || roomSpeechLang;
+          let introCue = null;
+          if (roomLang === 'pt') {
+            const hasRobozaoWav = [1, 2, 3, 4, 5].some((n) =>
+              hasNarratorWav(`robozao_intro-0${n}`)
+            );
+            const isFirstRound = (publicState.round || 1) === 1;
+            if (hasRobozaoWav && (isFirstRound || Math.random() < 0.35)) {
+              introCue = pickNarratorCue('robozao_intro', hasNarratorWav);
+            } else if (isFirstRound || Math.random() < 0.4) {
+              introCue = pickNarratorCue('suspense_intro', hasNarratorWav);
+            }
+          }
+          voiceHost.playRobozaoQuestion(publicState.question.question, {
+            lang: questionLang,
+            speechLang: questionSpeechLang,
+            introCue,
+            speaker: '🤖 Robozão'
           });
         }
         break;
@@ -620,6 +638,15 @@ export function HostView({ initialSource = 'menu', onBack }) {
           voiceHost.speak(t('minigame.betPhaseSub'), { language: roomSpeechLang });
         }
         break;
+      case 'MINIGAME_PLAY': {
+        voiceHost.stop();
+        soundEngine.playCardPlay();
+        const mgType = publicState.miniGame?.type;
+        if (roomLang === 'pt' && mgType) {
+          playNarratorCueGroup(`mg_${mgType}`);
+        }
+        break;
+      }
       case 'MINIGAME_REVEAL':
         voiceHost.stop();
         soundEngine.playCorrect();
@@ -1333,6 +1360,9 @@ export function HostView({ initialSource = 'menu', onBack }) {
 
   const activeLighting = phaseToLighting(publicState.phase, publicState.isBossRound);
   const activeBossId = activeLighting === 'boss' ? publicState.currentBoss?.id : null;
+  const answering = publicState.phase === 'QUESTION';
+  const questionOnStage = answering || publicState.phase === 'QUESTION_READING' || publicState.phase === 'REVEAL';
+  const showRaceBar = !questionOnStage || publicState.phase === 'REVEAL';
   const focusedMerchantOffer =
     publicState.merchantStock?.find((item) => item.stockId === focusedMerchantStockId) ||
     publicState.merchantStock?.find((item) => !item.sold) ||
@@ -1346,16 +1376,19 @@ export function HostView({ initialSource = 'menu', onBack }) {
       isBossRound={publicState.isBossRound}
       bossId={activeBossId}
       overlaySlot={
-        <CardCutIn
-          battleFeed={publicState.battleFeed}
-          players={publicState.players}
-          onCutInStart={handleCutInStart}
-        />
+        <>
+          <StageStingerOverlay publicState={publicState} />
+          <CardCutIn
+            battleFeed={publicState.battleFeed}
+            players={publicState.players}
+            onCutInStart={handleCutInStart}
+          />
+        </>
       }
     >
       <div
         ref={stageContainerRef}
-        className={`flex-1 text-white p-4 md:p-6 flex flex-col justify-between gap-4 ${
+        className={`flex-1 text-white p-4 md:p-6 flex flex-col ${questionOnStage ? 'gap-3' : 'justify-between gap-4'} ${
           cameraPunch ? 'camera-punch' : ''
         } ${qEffects.studioBlackoutActive ? 'bg-slate-950/85' : ''}`}
       >
@@ -1402,7 +1435,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
           )}
         </div>
 
-        <div className="flex items-center gap-2.5">
+        <div className="flex flex-wrap items-center gap-2.5">
           <div className="studio-chip px-4 py-1.5 rounded-2xl border-2 border-[var(--neon-cyan)] text-sm md:text-base font-black tracking-widest text-[var(--neon-cyan)] tabular-nums">
             {publicState.langMeta?.flag} {t('badges.roomLabel')} <span className="text-[var(--gold-show)] text-lg">{code}</span>
           </div>
@@ -1485,6 +1518,19 @@ export function HostView({ initialSource = 'menu', onBack }) {
           </button>
         </div>
       </header>
+
+      {(subtitle?.visible || (voiceOn && voiceHost.getSubtitlesEnabled())) && (
+        <div role="status" aria-live="polite" className="grid min-h-10 place-items-center">
+          {subtitle?.visible && subtitle.text && (
+            <div className="studio-panel w-full max-w-5xl rounded-xl border border-[var(--studio-border)] px-3 py-1.5 text-center text-sm leading-snug font-semibold text-[var(--studio-text)]">
+              <span className="font-black text-[var(--gold-show)]">
+                {resolveSubtitleSpeaker(subtitle.speaker, publicState, t)}:{' '}
+              </span>
+              {subtitle.text}
+            </div>
+          )}
+        </div>
+      )}
 
       {/* ==================== FASE: VETO DE TEMAS ==================== */}
       {publicState.phase === 'VETO' && (() => {
@@ -1577,7 +1623,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
 
       {/* ==================== FASE: FASES EM GAME (PREP / MINIGAMES / READING / QUESTION / REVEAL / MERCHANT) ==================== */}
       {['PREPARATION', 'MINIGAME_BET', 'MINIGAME_PLAY', 'MINIGAME_REVEAL', 'QUESTION_READING', 'QUESTION', 'REVEAL', 'MERCHANT'].includes(publicState.phase) && (
-        <div className="flex flex-col gap-3 flex-1">
+        <div className={`flex flex-col gap-3 ${questionOnStage ? '' : 'flex-1'}`}>
           {/* Escaleta do Programa + Match Point + Desbloqueio de Ato */}
           {(publicState.upcomingSegments?.length > 0 ||
             publicState.players.some((p) => p.matchPoint) ||
@@ -1642,10 +1688,14 @@ export function HostView({ initialSource = 'menu', onBack }) {
             </div>
           )}
 
-        <main className="grid grid-cols-1 lg:grid-cols-12 gap-5 flex-1 items-stretch">
+        <main className={questionOnStage
+          ? 'order-first flex w-full max-w-5xl self-center flex-col-reverse gap-3'
+          : 'grid grid-cols-1 lg:grid-cols-12 gap-5 flex-1 items-stretch'}>
           {/* Placar Lateral */}
-          <aside className="lg:col-span-4 flex flex-col gap-2.5 justify-center">
-            <div className="text-xs font-black uppercase tracking-widest text-yellow-300 text-center">
+          <aside className={questionOnStage
+            ? 'grid grid-cols-2 gap-2 sm:grid-cols-4'
+            : 'lg:col-span-4 flex flex-col gap-2.5 justify-center'}>
+            <div className="col-span-full text-xs font-black uppercase tracking-widest text-yellow-300 text-center">
               🏆 {t('badges.liveScoreboard', { score: publicState.settings.targetScore })}
             </div>
 
@@ -1670,7 +1720,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                   if (el) benchRefs.current.set(p.id, el);
                   else benchRefs.current.delete(p.id);
                 }}
-                className={`studio-bench flex flex-col gap-2 rounded-2xl p-3 border-2 transition ${auraClass} ${
+                className={`studio-bench min-w-0 flex flex-col rounded-2xl border-2 transition ${questionOnStage ? 'p-2' : 'gap-2 p-3'} ${auraClass} ${
                   p.inDebt
                     ? 'bg-red-950/85 border-red-500'
                     : idx === 0
@@ -1681,7 +1731,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                 <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2.5 min-w-0">
                   <div className="relative shrink-0">
-                    <AvatarArt character={p} mood={p.mood} size="md" />
+                    <AvatarArt character={p} mood={p.mood} size={questionOnStage ? 'xs' : 'md'} />
                     {isFire && <span className="absolute -top-1.5 -right-1.5 text-sm animate-bounce" aria-hidden="true">🔥</span>}
                     {isCold && !isFire && <span className="absolute -top-1.5 -right-1.5 text-sm" aria-hidden="true">🧊</span>}
                     {isVillain && !isFire && !isCold && <span className="absolute -top-1.5 -right-1.5 text-sm" aria-hidden="true">😈</span>}
@@ -1689,18 +1739,19 @@ export function HostView({ initialSource = 'menu', onBack }) {
                   <div className="min-w-0">
                     <div className="text-sm font-black truncate flex items-center gap-1.5">
                       {idx === 0 && p.score > 0 && <span aria-hidden="true">👑</span>}
-                      <span>{p.name}</span>
-                      {p.isBot && p.botArchetype && (
+                      <span className="truncate" title={p.name}>{p.name}</span>
+                      {!questionOnStage && p.isBot && p.botArchetype && (
                         <span className="px-1.5 py-0.5 rounded bg-black/50 text-xs font-bold text-cyan-200">
                           {t(`bots.archetypes.${p.botArchetype}`, null, p.botArchetype)}
                         </span>
                       )}
                     </div>
-                    <div className="flex items-center flex-wrap gap-1.5 mt-0.5">
+                    <div className="flex min-w-0 items-center flex-wrap gap-1.5 mt-0.5">
                       <span className={`text-sm font-black tabular-nums ${displayedScore < 0 ? 'text-red-400' : 'text-yellow-300'}`}>
                         {displayedScore} {ptsAbbr}
                       </span>
-                      <span className="text-xs font-black text-cyan-300 tabular-nums">🃏{p.handCount}</span>
+                      {!questionOnStage && <span className="text-xs font-black text-cyan-300 tabular-nums">🃏{p.handCount}</span>}
+                      {!questionOnStage && <>
                       {(p.duelCount || 0) > 0 && (
                         <span className="px-1.5 py-0.5 rounded bg-rose-800/80 text-xs font-black tabular-nums">⚔️{p.duelCount}</span>
                       )}
@@ -1708,37 +1759,42 @@ export function HostView({ initialSource = 'menu', onBack }) {
                       {isCold && <span className="px-1.5 py-0.5 rounded bg-sky-600 text-xs font-black">🥶 {t('badges.coldZicado')}</span>}
                       {p.underdogActive && <span className="px-1.5 py-0.5 rounded bg-sky-700 text-xs font-black">🛟 {t('badges.underdogDiscount', null, '-25% Lanterna')}</span>}
                       {isVillain && <span className="px-1.5 py-0.5 rounded bg-fuchsia-700 text-xs font-black">😈 {t('badges.villain')}</span>}
+                      </>}
                     </div>
                   </div>
                 </div>
 
                 <div className="flex flex-col items-end gap-1">
-                  {p.inDebt && (
+                  {!questionOnStage && p.inDebt && (
                     <span className="px-2 py-0.5 rounded bg-red-600 border border-yellow-300 text-xs font-black -rotate-6">
                       {t('badges.inDebt')}
                     </span>
                   )}
                   {publicState.phase === 'QUESTION' && (
                     <span
-                      className={`px-2.5 py-0.5 rounded-full text-xs font-black border ${
+                      aria-label={p.hasAnswered ? t('a11y.answerLocked') : undefined}
+                      title={p.hasAnswered ? t('a11y.answerLocked') : undefined}
+                      className={`px-1.5 py-0.5 rounded-full text-xs font-black border ${
                         p.hasAnswered
                           ? 'bg-emerald-500 border-white text-black'
                           : 'bg-amber-500/25 border-amber-300 text-amber-200 animate-pulse'
                       }`}
                     >
-                      {p.hasAnswered ? `✓ ${t('a11y.answerLocked', null, 'Resposta travada!')}` : '...'}
+                      {p.hasAnswered ? '✓' : '…'}
                     </span>
                   )}
                 </div>
                 </div>
-                <RaceBar player={p} targetScore={publicState.settings.targetScore} compact />
+                {showRaceBar && <RaceBar player={p} targetScore={publicState.settings.targetScore} compact />}
               </div>
               );
             })}
           </aside>
 
           {/* Palco Principal Direito */}
-          <section className="lg:col-span-8 flex flex-col justify-between gap-4">
+          <section className={questionOnStage
+            ? 'min-w-0 flex flex-col gap-3'
+            : `lg:col-span-8 min-w-0 flex flex-col gap-4 ${publicState.phase === 'MERCHANT' ? 'self-start' : 'justify-between'}`}>
             {/* SUBFASE: PREPARAÇÃO / SABOTAGEM */}
             {publicState.phase === 'PREPARATION' && (
               <div className="flex-1 studio-panel-warm border-3 rounded-3xl p-6 flex flex-col justify-between shadow-2xl">
@@ -2065,8 +2121,8 @@ export function HostView({ initialSource = 'menu', onBack }) {
 
             {/* SUBFASE: LEITURA DA PERGUNTA (APRESENTADOR LENDO — ALTERNATIVAS TRANCADAS) */}
             {publicState.phase === 'QUESTION_READING' && publicState.question && (
-              <div className="flex-1 flex flex-col justify-center gap-5">
-                <BossRoundBanner state={publicState} />
+              <div className="flex flex-col gap-3">
+                <BossRoundBanner state={publicState} variant="compact" />
 
                 {globalEffectBadges.length > 0 && (
                   <div className="flex flex-wrap justify-center gap-2">
@@ -2119,7 +2175,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
               const chaosSirenActive = Boolean(inQuestion && isHostPlaying && privateState?.chaosSiren && privateState?.myAnswer === null);
 
               return (
-              <div className="flex-1 flex flex-col justify-between gap-4 relative">
+              <div className="flex flex-col gap-3 relative">
                 {inQuestion && isHostPlaying && hostCleanWipeCard && qEffects.hasActiveVisualDebuff && privateState?.myAnswer === null && (
                   <button
                     type="button"
@@ -2130,7 +2186,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                   </button>
                 )}
 
-                <BossRoundBanner state={publicState} />
+                <BossRoundBanner state={publicState} variant="compact" />
 
                 {globalEffectBadges.length > 0 && (
                   <div className="flex flex-wrap justify-center gap-2">
@@ -2187,18 +2243,18 @@ export function HostView({ initialSource = 'menu', onBack }) {
                 <div
                   onPointerDown={isHostPlaying ? qEffects.handleFlashlightPointer : undefined}
                   onPointerMove={isHostPlaying ? qEffects.handleFlashlightPointer : undefined}
-                  className="relative flex-1 flex flex-col justify-between gap-4 rounded-3xl"
+                  className="relative flex flex-col gap-3 rounded-3xl"
                 >
                   <div
-                    className={`flex-1 flex flex-col justify-between gap-4 transition-transform ${
+                    className={`flex flex-col gap-3 transition-transform ${
                       crackedActive ? 'translate-x-0.5 -translate-y-0.5 rotate-[0.35deg]' : ''
                     }`}
                   >
                     <div
                       dir={langMeta?.dir || 'ltr'}
-                      className={`relative studio-panel-focus border-4 ${publicState.isBossRound ? 'border-red-500' : 'border-yellow-400'} rounded-3xl p-6 md:p-8 shadow-2xl flex flex-col items-center justify-center text-center min-h-[180px] gap-2`}
+                      className={`relative studio-panel-focus border-3 ${publicState.isBossRound ? 'border-red-500' : 'border-yellow-400'} rounded-2xl p-3 md:px-6 md:py-4 shadow-2xl flex flex-col items-center justify-center text-center gap-2`}
                     >
-                      <div className="absolute -top-3.5 left-5 flex items-center gap-2 flex-wrap">
+                      <div className="flex items-center justify-center gap-2 flex-wrap">
                         <span className="px-3.5 py-1 rounded-full bg-yellow-400 text-black text-xs font-black uppercase shadow">
                           {tTheme(publicState.question.theme)} {publicState.question.source === 'ai' ? `• 🤖 ${t('badges.aiTag')}` : ''}
                         </span>
@@ -2209,7 +2265,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                           </span>
                         )}
                       </div>
-                      <h2 className={`question-prompt-text ${tinyActive ? 'sabotage-tiny-text' : 'text-2xl md:text-3xl leading-snug'} font-black telop-text`}>
+                      <h2 className={`question-prompt-text w-full [overflow-wrap:anywhere] ${tinyActive ? 'sabotage-tiny-text' : 'text-xl md:text-3xl leading-tight'} font-black telop-text`}>
                         {displayQuestion}
                       </h2>
                       {publicState.phase === 'REVEAL' && publicState.question.originalQuestion && (
@@ -2225,7 +2281,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                         touchAction: isHostPlaying && qEffects.flashlightActive ? 'none' : undefined,
                         transform: isHostPlaying && qEffects.shouldMirrorFlip ? 'scaleX(-1)' : undefined
                       }}
-                      className={`relative grid grid-cols-1 md:grid-cols-2 gap-3.5 overflow-hidden ${
+                      className={`relative grid grid-cols-1 min-[540px]:grid-cols-2 gap-2.5 overflow-hidden ${
                         isHostPlaying && qEffects.runawayActive ? 'p-2.5' : ''
                       }`}
                     >
@@ -2274,7 +2330,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                                 ? `translate(${runOffset.x}px, ${runOffset.y}px)`
                                 : undefined
                             }}
-                            className={`relative overflow-hidden min-h-[52px] text-left rounded-2xl p-4 flex items-center justify-between gap-3 border-3 shadow-xl transition duration-300 ${
+                            className={`relative overflow-hidden min-h-14 text-start rounded-xl px-3 py-2 flex items-center justify-between gap-2 border-3 shadow-xl transition duration-300 ${
                               isCorrect
                                 ? 'bg-gradient-to-b from-emerald-400 to-green-700 border-white ring-4 ring-emerald-300 scale-[1.03]'
                                 : isReveal && pickedByHost
@@ -2307,11 +2363,11 @@ export function HostView({ initialSource = 'menu', onBack }) {
                               />
                             )}
 
-                            <span className="relative z-10 flex items-center gap-3.5 min-w-0">
-                              <span className="w-10 h-10 rounded-xl bg-yellow-400 text-red-700 font-black text-xl flex items-center justify-center border-2 border-white shadow shrink-0 tabular-nums">
+                            <span className="relative z-10 flex items-center gap-2.5 min-w-0">
+                              <span className="size-8 rounded-lg bg-yellow-400 text-red-700 font-black text-base flex items-center justify-center border-2 border-white shadow shrink-0 tabular-nums">
                                 {visualPos + 1}
                               </span>
-                              <span className={`font-black break-words ${tinyActive ? 'sabotage-tiny-text' : 'text-lg md:text-xl'}`}>
+                              <span className={`min-w-0 font-black [overflow-wrap:anywhere] ${tinyActive ? 'sabotage-tiny-text' : 'text-base md:text-lg leading-snug'}`}>
                                 {opt}
                               </span>
                             </span>
@@ -2319,15 +2375,15 @@ export function HostView({ initialSource = 'menu', onBack }) {
                             <span className="relative z-10 flex flex-col items-end gap-1 shrink-0">
                               {isCorrect ? (
                                 <span className="px-2 py-0.5 rounded bg-emerald-200 text-slate-950 text-xs font-black">
-                                  {pickedByHost ? '✓ Correta · Sua' : '✓ Correta'}
+                                  ✓ {t('reveal.correctAnswer')}{pickedByHost && ` · ${t('reveal.yourAnswer')}`}
                                 </span>
                               ) : isReveal && pickedByHost ? (
                                 <span className="px-2 py-0.5 rounded bg-rose-300 text-slate-950 text-xs font-black">
-                                  ✗ Sua escolha
+                                  ✗ {t('reveal.yourAnswer')}
                                 </span>
                               ) : pickedByHost ? (
                                 <span className="px-2 py-0.5 rounded bg-yellow-300 text-slate-950 text-xs font-black">
-                                  ✓ Sua escolha
+                                  ✓ {t('reveal.yourAnswer')}
                                 </span>
                               ) : null}
                               {isFakeHint && (
@@ -2459,14 +2515,13 @@ export function HostView({ initialSource = 'menu', onBack }) {
 
             {/* SUBFASE: O MERCADOR MISTERIOSO (+ ABA TIGRINHO) */}
             {publicState.phase === 'MERCHANT' && (
-              <div className="flex-1 studio-panel-warm border-3 border-yellow-400 rounded-3xl p-5 flex flex-col justify-between gap-3 shadow-2xl">
+              <div className="studio-panel-warm border-2 border-yellow-400/70 rounded-2xl p-3 md:p-4 flex flex-col gap-3 shadow-2xl">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex items-center gap-3">
-                    <span className="text-5xl float-slow" aria-hidden="true">{hostMerchantTab === 'tigrinho' ? '🐯' : '🎩'}</span>
+                  {hostMerchantTab === 'cards' && <div className="flex items-center gap-3">
                     <div>
                       <div className="flex items-center gap-2 flex-wrap">
                         <h2 className="text-2xl font-black text-yellow-300 telop-text">
-                          {hostMerchantTab === 'tigrinho' ? t('tigrinho.headerTitle') : t('merchant.mysteriousTitle')}
+                          {t('merchant.mysteriousTitle')}
                         </h2>
                         {publicState.merchantInflation === 2 && (
                           <span className="px-2.5 py-0.5 rounded-full bg-red-600 border border-white text-xs font-black">
@@ -2484,18 +2539,14 @@ export function HostView({ initialSource = 'menu', onBack }) {
                           </span>
                         )}
                       </div>
-                      <p className="text-xs font-bold text-amber-200">
-                        {hostMerchantTab === 'tigrinho'
-                          ? t('merchant.tigrinhoHeaderDesc')
-                          : t('merchant.openedHostDesc')}
-                      </p>
                     </div>
-                  </div>
-                  <div className="flex gap-2">
+                  </div>}
+                  <div className="order-first flex w-full gap-2">
                     <button
                       type="button"
                       onClick={() => { soundEngine.playClick(); setHostMerchantTab('cards'); }}
-                      className={`px-3.5 py-2 rounded-xl text-xs font-black border-2 cursor-pointer transition ${
+                      aria-pressed={hostMerchantTab === 'cards'}
+                      className={`flex-1 min-h-11 px-3.5 py-2 rounded-xl text-sm font-black border cursor-pointer transition ${
                         hostMerchantTab === 'cards'
                           ? 'bg-yellow-400 text-black border-white shadow'
                           : 'bg-black/50 text-amber-200 border-amber-400/50 hover:bg-black/70'
@@ -2506,7 +2557,8 @@ export function HostView({ initialSource = 'menu', onBack }) {
                     <button
                       type="button"
                       onClick={() => { soundEngine.playClick(); setHostMerchantTab('tigrinho'); }}
-                      className={`px-3.5 py-2 rounded-xl text-xs font-black border-2 cursor-pointer transition ${
+                      aria-pressed={hostMerchantTab === 'tigrinho'}
+                      className={`flex-1 min-h-11 px-3.5 py-2 rounded-xl text-sm font-black border cursor-pointer transition ${
                         hostMerchantTab === 'tigrinho'
                           ? 'bg-gradient-to-r from-orange-500 to-yellow-400 text-black border-white shadow'
                           : 'bg-black/50 text-orange-200 border-orange-400/50 hover:bg-black/70'
@@ -2531,6 +2583,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                     playerScore={isHostPlaying ? privateState?.score || 0 : 0}
                     inDebt={isHostPlaying ? Boolean(privateState?.inDebt) : false}
                     canPlay={isHostPlaying}
+                    paused={publicState.paused}
                     players={publicState.players}
                   />
                 ) : (
@@ -2558,9 +2611,9 @@ export function HostView({ initialSource = 'menu', onBack }) {
                       </div>
                     )}
 
-                    <div className="relative space-y-3 flex-1 flex flex-col justify-center">
+                    <div className="relative flex flex-col gap-3">
                       {/* Vitrine 5:7 full-bleed com spot individual e carimbo VENDIDO! uniforme */}
-                      <div className="grid grid-cols-2 md:grid-cols-4 gap-3.5">
+                      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                         {publicState.merchantStock.map((item) => {
                           const card = tCard(item.card);
                           const effectiveCost = isHostPlaying
@@ -2568,69 +2621,59 @@ export function HostView({ initialSource = 'menu', onBack }) {
                             : item.cost;
                           const needsCredit = isHostPlaying && effectiveCost > 0 && privateState.score < effectiveCost;
                           const blocked = isHostPlaying && needsCredit && privateState.inDebt;
-                          const canBuy = isHostPlaying && !item.sold && !blocked;
                           const hasDiscount = isHostPlaying && effectiveCost < item.cost;
                           const hasInflation = publicState.merchantInflation === 2 && item.baseCost && item.cost > item.baseCost;
                           const isFocused = focusedMerchantOffer?.stockId === item.stockId;
 
                           return (
-                            <CardPreviewTrigger
+                            <button
                               key={item.stockId}
-                              card={card}
-                              disabled={Boolean(item.sold)}
+                              type="button"
+                              aria-label={`${card.name} — ${effectiveCost} ${ptsAbbr}`}
+                              aria-pressed={isFocused}
+                              onClick={() => {
+                                soundEngine.playMicroSfx('click');
+                                setFocusedMerchantStockId(item.stockId);
+                              }}
+                              className={`relative flex w-full cursor-pointer flex-col items-center gap-2 rounded-2xl p-2.5 transition hover:scale-[1.03] ${isFocused ? 'bg-amber-400/12 ring-2 ring-yellow-300/70' : 'bg-black/25'}`}
                             >
-                              <button
-                                type="button"
-                                aria-label={`${card.name} — ${effectiveCost} ${ptsAbbr}`}
-                                onMouseEnter={() => setFocusedMerchantStockId(item.stockId)}
-                                onFocus={() => setFocusedMerchantStockId(item.stockId)}
-                                onClick={() => {
-                                  setFocusedMerchantStockId(item.stockId);
-                                  if (canBuy) handleHostBuyCard(item.stockId);
-                                }}
-                                className={`relative flex w-full flex-col items-center gap-2 rounded-2xl p-2.5 transition ${
-                                  canBuy ? 'cursor-pointer hover:scale-[1.03] active:scale-95' : 'cursor-pointer'
-                                } ${isFocused ? 'bg-amber-400/12 ring-2 ring-yellow-300/70' : 'bg-black/25'}`}
-                              >
-                                <div className="relative w-28 md:w-32 mx-auto">
-                                  <CardArt
-                                    card={card}
-                                    flipped={Boolean(item.sold)}
-                                    selected={isFocused && !item.sold}
-                                    isLegendary={card.isLegendary}
-                                    alt={card.name}
-                                    className="w-full"
-                                  />
-                                  {item.sold && (
-                                    <div className="pointer-events-none absolute inset-0 z-20 flex flex-col items-center justify-center rounded-xl bg-black/55 p-2 text-center">
-                                      <div className="stamp-anim px-3 py-1 bg-red-600 border-2 border-white text-white font-black text-sm tracking-widest shadow-2xl">
-                                        {t('merchant.soldBadge')}
-                                      </div>
-                                      <div className="text-xs font-black text-yellow-300 mt-1">{t('merchant.secretBuyer')}</div>
+                              <div className="relative w-28 md:w-32 mx-auto">
+                                <CardArt
+                                  card={card}
+                                  flipped={Boolean(item.sold)}
+                                  selected={isFocused && !item.sold}
+                                  isLegendary={card.isLegendary}
+                                  alt={card.name}
+                                  className="w-full"
+                                />
+                                {item.sold && (
+                                  <div className="pointer-events-none absolute inset-0 z-20 flex flex-col items-center justify-center rounded-xl bg-black/55 p-2 text-center">
+                                    <div className="stamp-anim px-3 py-1 bg-red-600 border-2 border-white text-white font-black text-sm tracking-widest shadow-2xl">
+                                      {t('merchant.soldBadge')}
                                     </div>
-                                  )}
-                                </div>
-
-                                <div className="flex flex-col items-center gap-0.5">
-                                  {!item.sold && (hasDiscount || hasInflation) && (
-                                    <span className="text-xs font-black line-through bg-black/60 px-1.5 rounded tabular-nums text-white/75">
-                                      {hasDiscount ? item.cost : item.baseCost} {ptsAbbr}
-                                    </span>
-                                  )}
-                                  <span className="px-3 py-1 rounded-full bg-black/75 border border-yellow-400/50 text-yellow-300 text-xs font-black tabular-nums">
-                                    {item.sold
-                                      ? t('merchant.soldBadge')
-                                      : needsCredit
-                                        ? blocked
-                                          ? `🚫 ${t('badges.inDebtShort')}`
-                                          : `💳 ${t('merchant.creditWithCost', { cost: effectiveCost })}`
-                                        : effectiveCost === 0
-                                          ? `✋ ${t('merchant.freeBadge')}`
-                                          : `${effectiveCost} ${ptsAbbr}`}
+                                    <div className="text-xs font-black text-yellow-300 mt-1">{t('merchant.secretBuyer')}</div>
+                                  </div>
+                                )}
+                              </div>
+                              <div className="flex flex-col items-center gap-0.5">
+                                {!item.sold && (hasDiscount || hasInflation) && (
+                                  <span className="text-xs font-black line-through bg-black/60 px-1.5 rounded tabular-nums text-white/75">
+                                    {hasDiscount ? item.cost : item.baseCost} {ptsAbbr}
                                   </span>
-                                </div>
-                              </button>
-                            </CardPreviewTrigger>
+                                )}
+                                <span className="px-3 py-1 rounded-full bg-black/75 border border-yellow-400/50 text-yellow-300 text-xs font-black tabular-nums">
+                                  {item.sold
+                                    ? t('merchant.soldBadge')
+                                    : needsCredit
+                                      ? blocked
+                                        ? `🚫 ${t('badges.inDebtShort')}`
+                                        : `💳 ${t('merchant.creditWithCost', { cost: effectiveCost, fee: publicState.merchantCreditFee })}`
+                                      : effectiveCost === 0
+                                        ? `✋ ${t('merchant.freeBadge')}`
+                                        : `${effectiveCost} ${ptsAbbr}`}
+                                </span>
+                              </div>
+                            </button>
                           );
                         })}
                       </div>
@@ -2641,11 +2684,8 @@ export function HostView({ initialSource = 'menu', onBack }) {
                         const fCost = isHostPlaying
                           ? getEffectiveMerchantPrice(focusedMerchantOffer, privateState)
                           : focusedMerchantOffer.cost;
-                        const fNeedsCredit = isHostPlaying && fCost > 0 && privateState.score < fCost;
-                        const fBlocked = isHostPlaying && fNeedsCredit && privateState.inDebt;
-                        const fCanBuy = isHostPlaying && !focusedMerchantOffer.sold && !fBlocked;
                         return (
-                          <div className="studio-panel rounded-2xl border border-yellow-400/55 p-3.5 flex flex-wrap items-center justify-between gap-3">
+                          <div className="studio-panel rounded-2xl border border-yellow-400/55 p-3.5 grid gap-3">
                             <div className="min-w-0 flex-1 space-y-1">
                               <div className="flex flex-wrap items-center gap-2">
                                 <span className="text-sm md:text-base font-black text-yellow-300">{focusedCard.name}</span>
@@ -2657,14 +2697,11 @@ export function HostView({ initialSource = 'menu', onBack }) {
                                 {focusedCard.description}
                               </p>
                             </div>
-                            {isHostPlaying && fCanBuy && (
-                              <button
-                                type="button"
-                                onClick={() => handleHostBuyCard(focusedMerchantOffer.stockId)}
-                                className="shrink-0 rounded-xl bg-yellow-400 hover:bg-yellow-300 text-black font-black text-xs md:text-sm px-4 py-2.5 border-2 border-white shadow cursor-pointer tabular-nums"
-                              >
-                                {t('merchant.buy', null, 'Comprar')} ({fCost === 0 ? t('merchant.freeBadge') : `${fCost} ${ptsAbbr}`})
-                              </button>
+                            {isHostPlaying && (
+                              <MerchantPurchase cost={fCost} score={privateState.score}
+                                creditFee={publicState.merchantCreditFee} inDebt={privateState.inDebt}
+                                sold={focusedMerchantOffer.sold} paused={publicState.paused}
+                                onBuy={() => handleHostBuyCard(focusedMerchantOffer.stockId)} />
                             )}
                           </div>
                         );
@@ -3017,20 +3054,6 @@ export function HostView({ initialSource = 'menu', onBack }) {
           >
             <Play className="w-6 h-6 fill-current" aria-hidden="true" /> {t('pace.resumeBtn', null, 'Retomar')}
           </button>
-        </div>
-      )}
-      {subtitle?.visible && subtitle?.text && (
-        <div
-          role="status"
-          aria-live="polite"
-          className="pointer-events-none fixed inset-x-0 bottom-3 z-40 flex justify-center px-4"
-        >
-          <div className="studio-panel max-w-3xl rounded-2xl border-2 border-[var(--gold-show)] px-4 py-2 text-center text-sm md:text-base font-bold text-[var(--studio-text)] shadow-2xl">
-            <span className="font-black text-[var(--gold-show)]">
-              {resolveSubtitleSpeaker(subtitle.speaker, publicState, t)}:{' '}
-            </span>
-            <span>{subtitle.text}</span>
-          </div>
         </div>
       )}
       {import.meta.env.DEV && DevDebugDrawer && (

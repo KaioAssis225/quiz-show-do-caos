@@ -1,21 +1,38 @@
-import { ArrowRight, CircleCheck, LogOut, Users } from 'lucide-react';
+import { useState } from 'react';
+import { ArrowRight, CircleCheck, LogOut, User, Users } from 'lucide-react';
 import { useI18n } from '../../context/I18nContext.jsx';
+import { useAuth } from '../../context/AuthContext.jsx';
 import { AvatarArt } from '../common/AvatarArt.jsx';
 import { LanguageSelector } from '../common/LanguageSelector.jsx';
 import { AVATARS } from '../../utils/avatars.js';
 import { soundEngine } from '../../utils/soundEngine.js';
+import { AccountModal } from './AccountModal.jsx';
 import { MenuBack, MenuFrame, MenuStatus } from './MenuFrame.jsx';
 
 export function PlayerEntry({
-  onBack, connected, code, setCode, name, setName, avatar, setAvatar, error, onJoin
+  onBack, connected, code, setCode, onCodeBlur, codeError, name, setName, avatar, setAvatar, error, onJoin
 }) {
   const { t } = useI18n();
+  const { account } = useAuth();
+  const [accountOpen, setAccountOpen] = useState(false);
 
   return (
     <MenuFrame
+      className="caos-player-entry"
       onBack={onBack}
       actions={
         <>
+          <button
+            type="button"
+            className="caos-top-link"
+            onClick={() => {
+              soundEngine.playClick();
+              setAccountOpen(true);
+            }}
+          >
+            <User size={16} aria-hidden="true" />
+            <span>{account ? account.displayName : t('account.guest')}</span>
+          </button>
           <LanguageSelector id="player-entry-lang" />
           <MenuStatus ready={connected}>{connected ? t('lobby.connected') : t('lobby.connecting')}</MenuStatus>
         </>
@@ -28,12 +45,53 @@ export function PlayerEntry({
             <h1>{t('menu.playerEntry.title')}</h1>
             <p>{t('menu.playerEntry.subtitle')}</p>
           </header>
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-white/15 bg-black/30 px-3.5 py-2.5 text-xs">
+            {account ? (
+              <>
+                <span className="font-bold text-emerald-300">
+                  {t('account.playingSignedIn', { name: account.displayName })}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    soundEngine.playClick();
+                    setAccountOpen(true);
+                  }}
+                  className="font-extrabold text-[var(--gold-show)] underline cursor-pointer"
+                >
+                  {t('account.manage')}
+                </button>
+              </>
+            ) : (
+              <>
+                <span className="font-semibold text-white/80">
+                  {t('account.playingGuest')}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    soundEngine.playClick();
+                    setAccountOpen(true);
+                  }}
+                  className="rounded-full border border-white/25 bg-white px-3 py-1 font-extrabold text-slate-900 hover:bg-slate-100 cursor-pointer"
+                >
+                  {t('account.signInGoogle')}
+                </button>
+              </>
+            )}
+          </div>
           <div className="caos-entry-fields">
-            <label className="caos-label">
-              {t('menu.playerEntry.codeLabel')}
-              <input className="caos-input caos-code-input" autoCapitalize="characters" autoComplete="off" spellCheck={false}
-                type="text" maxLength={4} placeholder="K7P2" value={code} onChange={(event) => setCode(event.target.value.toUpperCase())} />
-            </label>
+            <div className="grid content-start gap-[7px]">
+              <label className="caos-label" htmlFor="player-room-code">{t('menu.playerEntry.codeLabel')}</label>
+              <input id="player-room-code" name="roomCode" className="caos-input caos-code-input"
+                autoCapitalize="characters" autoComplete="off" spellCheck={false} type="text"
+                placeholder="K7P2" value={code} onChange={(event) => setCode(event.target.value.toUpperCase())}
+                onBlur={onCodeBlur} aria-invalid={Boolean(codeError)} aria-describedby="player-room-code-help" />
+              <p id="player-room-code-help" role={codeError ? 'alert' : undefined}
+                className={`text-xs ${codeError ? 'font-bold text-rose-300' : 'text-[var(--caos-muted)]'}`}>
+                {t('menu.playerEntry.codeFormat')}
+              </p>
+            </div>
             <label className="caos-label">
               {t('menu.playerEntry.nicknameLabel')}
               <input className="caos-input" type="text" autoComplete="nickname" maxLength={18} placeholder={t('menu.playerEntry.nicknamePlaceholder')}
@@ -56,6 +114,7 @@ export function PlayerEntry({
           <button type="submit" className="caos-button caos-primary caos-full">{t('menu.playerEntry.submitBtn')} <ArrowRight size={19} /></button>
         </form>
       </main>
+      <AccountModal open={accountOpen} onClose={() => setAccountOpen(false)} />
     </MenuFrame>
   );
 }

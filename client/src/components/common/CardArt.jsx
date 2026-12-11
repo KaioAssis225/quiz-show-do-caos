@@ -1,8 +1,33 @@
 import { useEffect, useState } from 'react';
+import { BookOpen, Flame, Globe, Shield, Sparkles } from 'lucide-react';
+import { useI18n } from '../../context/I18nContext.jsx';
 import { CardBack } from './CardBack.jsx';
 import { isReducedMotionActive } from '../../utils/reduceFx.js';
 
 const baseUrl = import.meta.env.BASE_URL;
+
+const FAMILY_STYLES = {
+  sabotage: { key: 'sabotage', label: 'Trapaça', Icon: Flame },
+  buff: { key: 'buff', label: 'Conhecimento', Icon: BookOpen },
+  defense: { key: 'defense', label: 'Defesa', Icon: Shield },
+  global: { key: 'global', label: 'Caos Global', Icon: Globe },
+  legendary: { key: 'legendary', label: 'Lendárias', Icon: Sparkles }
+};
+
+export function resolveCardFamily(card, isLegendaryOverride) {
+  const legendary = typeof isLegendaryOverride === 'boolean' ? isLegendaryOverride : Boolean(card?.isLegendary);
+  if (legendary) return FAMILY_STYLES.legendary;
+
+  const raw = String(card?.attribute || card?.category || card?.type || '').trim().toLowerCase();
+  if (raw.includes('sabot') || raw.includes('trapac') || raw.includes('trapaç')) return FAMILY_STYLES.sabotage;
+  if (raw.includes('def')) return FAMILY_STYLES.defense;
+  if (raw.includes('glob') || raw.includes('caos') || raw.includes('chaos')) return FAMILY_STYLES.global;
+  if (raw.includes('buff') || raw.includes('conhec')) return FAMILY_STYLES.buff;
+
+  if (card?.targetType === 'single') return FAMILY_STYLES.sabotage;
+  if (card?.targetType === 'global') return FAMILY_STYLES.global;
+  return FAMILY_STYLES.buff;
+}
 
 export function getCardFrameMeta(card) {
   const targetType = card?.targetType === 'single' || card?.targetType === 'global' ? card.targetType : 'self';
@@ -12,7 +37,6 @@ export function getCardFrameMeta(card) {
     single: {
       targetType: 'single',
       seal: '🎯',
-      ringClass: 'ring-2 ring-rose-500/95 border-2 border-rose-300/75',
       selectedRingClass: 'ring-4 ring-rose-400 shadow-[0_18px_28px_rgba(244,63,94,0.5)]',
       badgeClass: 'bg-rose-600 border-rose-200 text-white',
       panelClass: 'border-rose-400/90 bg-rose-950/65 text-rose-100',
@@ -21,7 +45,6 @@ export function getCardFrameMeta(card) {
     global: {
       targetType: 'global',
       seal: '🌍',
-      ringClass: 'ring-2 ring-fuchsia-500/95 border-2 border-fuchsia-300/75',
       selectedRingClass: 'ring-4 ring-fuchsia-400 shadow-[0_18px_28px_rgba(217,70,239,0.5)]',
       badgeClass: 'bg-fuchsia-600 border-fuchsia-200 text-white',
       panelClass: 'border-fuchsia-400/90 bg-fuchsia-950/65 text-fuchsia-100',
@@ -30,7 +53,6 @@ export function getCardFrameMeta(card) {
     self: {
       targetType: 'self',
       seal: '🙋',
-      ringClass: 'ring-2 ring-emerald-400/95 border-2 border-emerald-200/75',
       selectedRingClass: 'ring-4 ring-emerald-300 shadow-[0_18px_28px_rgba(52,211,153,0.45)]',
       badgeClass: 'bg-emerald-600 border-emerald-200 text-white',
       panelClass: 'border-emerald-400/90 bg-emerald-950/65 text-emerald-100',
@@ -42,9 +64,8 @@ export function getCardFrameMeta(card) {
     return {
       ...byTarget,
       isLegendary: true,
-      ringClass: `foil ring-2 ring-amber-300 ${targetType === 'single' ? 'border-2 border-rose-400' : targetType === 'global' ? 'border-2 border-fuchsia-400' : 'border-2 border-emerald-400'}`,
-      selectedRingClass: 'ring-4 ring-yellow-300 shadow-[0_18px_30px_rgba(250,204,21,0.5)]',
-      shadowColor: '#b45309'
+      selectedRingClass: 'ring-4 ring-teal-200 shadow-[0_18px_30px_rgba(153,246,228,0.45)]',
+      shadowColor: '#164e63'
     };
   }
 
@@ -78,10 +99,22 @@ export function CardArt({
 }
 
 function CardImage({ card, className, selected, isLegendary, flipped, interactiveTilt, alt }) {
+  const { language, t, tCard } = useI18n();
   const [unavailable, setUnavailable] = useState(false);
   const [tilt, setTilt] = useState({ rx: 0, ry: 0 });
   const legendary = typeof isLegendary === 'boolean' ? isLegendary : Boolean(card?.isLegendary);
   const frame = getCardFrameMeta({ ...card, isLegendary: legendary });
+  const family = resolveCardFamily(card, legendary);
+  const FamilyIcon = family.Icon;
+  const localizedCard = tCard(card);
+  const title = localizedCard?.name !== card?.id ? localizedCard?.name : '';
+  const brand = t('common.brandTitle', null, 'Quiz do Caos').replace(/^[¡!]+|[!！]+$/g, '').trim();
+  const brandSize = Math.min(6.6, 71 / Array.from(brand).length);
+  const titleSize = Math.min(7.8, Math.max(5.5, 109 / (title?.length || 1)));
+  const translatedFamily = t(`menu.catalog.${family.key}`, null, family.label);
+  const familyLabel = language === 'pt' && (card?.attribute || legendary)
+    ? family.label
+    : (legendary ? translatedFamily : localizedCard?.attributeLabel || translatedFamily);
 
   useEffect(() => {
     if (flipped || !interactiveTilt) {
@@ -135,37 +168,51 @@ function CardImage({ card, className, selected, isLegendary, flipped, interactiv
           transform: transformValue
         }}
       >
-        {/* Front Face */}
         <div
-          className={`card-25d relative size-full overflow-hidden rounded-xl ${frame.ringClass} ${
-            selected ? frame.selectedRingClass : ''
-          }`}
+          className={`card-25d qdc-card-frame relative size-full overflow-hidden rounded-[5%] ${
+            legendary ? 'foil' : ''
+          } ${selected ? frame.selectedRingClass : ''}`}
+          data-card-family={family.key}
           style={{
             backfaceVisibility: 'hidden',
             WebkitBackfaceVisibility: 'hidden',
             boxShadow: legendary
-              ? `0 5px 0 ${frame.shadowColor}, 0 12px 24px rgba(250, 204, 21, 0.35)`
+              ? `0 5px 0 ${frame.shadowColor}, 0 12px 24px rgba(153, 246, 228, 0.3)`
               : `0 5px 0 ${frame.shadowColor}, 0 10px 20px rgba(0, 0, 0, 0.5)`
           }}
         >
           {!card?.id || unavailable ? (
             <div className="flex size-full items-center justify-center bg-[#0B1033]">
-              <span className="text-2xl" aria-hidden="true">
-                {card?.emoji || '🃏'}
-              </span>
+              <span className="text-2xl" aria-hidden="true">{card?.emoji || '🃏'}</span>
             </div>
           ) : (
             <img
               src={`${baseUrl}card-art/${encodeURIComponent(card.id)}.webp`}
-              alt={alt}
+              alt={alt || title || ''}
               width={480}
               height={672}
               loading="lazy"
               decoding="async"
               draggable={false}
-              className="block size-full object-cover"
+              className="qdc-card-art-img"
               onError={() => setUnavailable(true)}
             />
+          )}
+
+          {title && (
+            <>
+              <div className="qdc-card-brand" aria-hidden="true" style={{ fontSize: `${brandSize}cqi` }}>{brand}</div>
+              <div className="qdc-card-family">
+                <FamilyIcon className="qdc-card-family-icon" aria-hidden="true" />
+                <span className="qdc-card-family-label">{familyLabel}</span>
+              </div>
+              {Number.isFinite(card?.cost) && card.cost > 0 && (
+                <span className="qdc-card-cost-pill">{card.cost}</span>
+              )}
+              <div className="qdc-card-title" style={{ fontSize: `${titleSize}cqi` }}>
+                <span>{title}</span>
+              </div>
+            </>
           )}
         </div>
 

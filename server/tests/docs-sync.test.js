@@ -53,11 +53,11 @@ test('fontes de dados reais mantêm integridade estrutural pós-Onda 1', () => {
   assert.strictEqual(Object.keys(ui).length, languages.length, 'ui.json cobre os 11 idiomas');
   assert.strictEqual(questions.length, 4657, '4.657 perguntas base em questions.json');
   assert.strictEqual(new Set(questions.map(q => q.theme)).size, 20, '20 temas em questions.json');
-  assert.strictEqual(manifest.length, 142, '142 entradas em asset-manifest.json');
+  assert.strictEqual(manifest.length, 151, '151 entradas em asset-manifest.json');
   assert.strictEqual(
     manifest.filter(entry => entry.path.endsWith('.webp')).length,
-    141,
-    '141 arquivos WebP no asset-manifest.json'
+    150,
+    '150 arquivos WebP no asset-manifest.json'
   );
 });
 

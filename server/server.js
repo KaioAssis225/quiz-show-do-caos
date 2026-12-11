@@ -12,6 +12,14 @@ import { BOSS_MONSTERS, CARD_TIERS } from './game/GameRoom.js';
 import { getI18nBundle, getLanguagesList } from './game/QuestionBank.js';
 import { getLeagueStorage, normalizeHostHash } from './storage.js';
 import { hashDeviceId, track } from './telemetry.js';
+import { isRoomCode, normalizeRoomCode } from '../shared/roomCode.mjs';
+import { getOrCreateRobozaoAudio, sanitizeTtsText } from './game/RobozaoTts.js';
+import {
+  getAccountService,
+  signSessionToken,
+  verifyGoogleIdToken,
+  verifySessionToken
+} from './game/AccountService.js';
 
 let APP_VERSION = '1.0.0';
 try {
@@ -77,6 +85,24 @@ app.get('/api/catalog', (_req, res) => {
   res.json(cachedCatalog);
 });
 
+app.get('/api/tts/question', async (req, res) => {
+  const text = sanitizeTtsText(req.query.text);
+  const lang = typeof req.query.lang === 'string' ? req.query.lang : 'pt';
+  if (!text) {
+    return res.status(400).json({ ok: false, error: 'EMPTY_TEXT' });
+  }
+  try {
+    const { filePath, voice, cacheHit } = await getOrCreateRobozaoAudio({ text, lang });
+    res.setHeader('Content-Type', 'audio/mpeg');
+    res.setHeader('Cache-Control', 'public, max-age=86400');
+    res.setHeader('X-Robozao-Voice', voice);
+    res.setHeader('X-Robozao-Cache', cacheHit ? 'HIT' : 'MISS');
+    fs.createReadStream(filePath).pipe(res);
+  } catch {
+    res.status(503).json({ ok: false, error: 'TTS_UNAVAILABLE' });
+  }
+});
+
 app.get('/api/season', (req, res) => {
   const rawDeviceId = typeof req.query.hostDeviceId === 'string' ? req.query.hostDeviceId : '';
   const rawHash = typeof req.query.hostDeviceHash === 'string' ? req.query.hostDeviceHash : '';
@@ -86,6 +112,62 @@ app.get('/api/season', (req, res) => {
   }
   const season = getLeagueStorage().getHostSeason(hash);
   res.json({ ok: true, season });
+});
+
+function extractBearerToken(req) {
+  const header = String(req.headers.authorization || '').trim();
+  if (!header.toLowerCase().startsWith('bearer ')) return null;
+  return header.slice(7).trim() || null;
+}
+
+app.get('/api/auth/config', (_req, res) => {
+  const googleClientId = String(process.env.GOOGLE_CLIENT_ID || '').trim() || null;
+  res.json({ ok: true, googleClientId });
+});
+
+app.get('/api/auth/me', (req, res) => {
+  const token = extractBearerToken(req);
+  const accountId = verifySessionToken(token);
+  if (!accountId) {
+    return res.json({ ok: true, account: null });
+  }
+  const account = getAccountService().getAccount(accountId);
+  res.json({ ok: true, account });
+});
+
+app.post('/api/auth/google', async (req, res) => {
+  const credential = typeof req.body?.credential === 'string' ? req.body.credential : '';
+  try {
+    const profile = await verifyGoogleIdToken(credential);
+    const account = getAccountService().upsertGoogleAccount(profile);
+    const token = signSessionToken(account.id);
+    res.json({ ok: true, token, account });
+  } catch (err) {
+    const code = err?.message || 'GOOGLE_AUTH_FAILED';
+    const status = code === 'GOOGLE_NOT_CONFIGURED' ? 503 : 401;
+    res.status(status).json({ ok: false, error: code });
+  }
+});
+
+app.patch('/api/auth/profile', (req, res) => {
+  const token = extractBearerToken(req);
+  const accountId = verifySessionToken(token);
+  if (!accountId) {
+    return res.status(401).json({ ok: false, error: 'UNAUTHORIZED' });
+  }
+  const displayName = typeof req.body?.displayName === 'string' ? req.body.displayName : '';
+  const updated = getAccountService().updateDisplayName(accountId, displayName);
+  if (!updated) {
+    return res.status(404).json({ ok: false, error: 'ACCOUNT_NOT_FOUND' });
+  }
+  res.json({ ok: true, account: updated });
+});
+
+app.get('/api/leaderboard', (req, res) => {
+  const sort = typeof req.query.sort === 'string' ? req.query.sort : 'wins';
+  const limit = Number(req.query.limit) || 50;
+  const entries = getAccountService().getLeaderboard({ sort, limit });
+  res.json({ ok: true, sort, entries });
 });
 
 // Restrito apenas a salas válidas existentes (impede uso como gerador aberto de QR externo)
@@ -465,15 +547,21 @@ export function attachSocketHandlers(socket) {
   }
 
   // PLAYER: Entrar ou reconectar na sala
-  socket.on('player:join', ({ code, name, avatar, emoji, color, token }, cb) => {
-    const room = roomManager.getRoom(code);
-    if (!room) {
-      if (cb) cb({ error: 'Sala não encontrada! Confira o código de 4 letras.' });
+  socket.on('player:join', ({ code, name, avatar, emoji, color, token, authToken }, cb) => {
+    const normalizedCode = normalizeRoomCode(code);
+    if (!isRoomCode(normalizedCode)) {
+      cb?.({ error: 'Use um código com 4 letras ou números.', errorKey: 'menu.playerEntry.codeFormat' });
       return;
     }
-    const result = room.addPlayer({ socketId: socket.id, name, avatar, emoji, color, token });
+    const room = roomManager.getRoom(normalizedCode);
+    if (!room) {
+      cb?.({ error: 'Sala não encontrada.', errorKey: 'lobby.roomNotFound' });
+      return;
+    }
+    const accountId = verifySessionToken(authToken);
+    const result = room.addPlayer({ socketId: socket.id, name, avatar, emoji, color, token, accountId });
     if (result.error) {
-      if (cb) cb({ error: result.error });
+      cb?.(result);
       return;
     }
 

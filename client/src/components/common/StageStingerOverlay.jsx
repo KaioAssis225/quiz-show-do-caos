@@ -1,0 +1,273 @@
+import { useEffect, useRef, useState } from 'react';
+import { Crown, ShoppingBag, Sparkles, Swords } from 'lucide-react';
+import { useI18n } from '../../context/I18nContext.jsx';
+import { getBossVisual } from '../../utils/bossVisuals.js';
+import { isReducedMotionActive } from '../../utils/reduceFx.js';
+import { AvatarArt } from './AvatarArt.jsx';
+
+const MINIGAME_META = Object.freeze({
+  odd_or_even: {
+    title: 'ÍMPAR OU PAR',
+    subtitle: 'Duelo 1x1 de sorte pura e aposta quente na mesa!'
+  },
+  tic_tac_toe: {
+    title: 'JOGO DA VELHA TURBO',
+    subtitle: 'Duelo relâmpago 1x1 — 5 segundos por jogada!'
+  },
+  two_or_one: {
+    title: '2 OU 1',
+    subtitle: 'Todos no palco! Quem ficar diferente leva tudo!'
+  },
+  rps_md3: {
+    title: 'PEDRA, PAPEL E TESOURA',
+    subtitle: 'Duelo Lendário valendo Carta Lendária!'
+  },
+  range_ball: {
+    title: 'BOLA NA FAIXA',
+    subtitle: 'Acerte o alvo secreto e fature a Lendária!'
+  },
+  blind_clock: {
+    title: 'RELÓGIO CEGO',
+    subtitle: 'Silêncio total no estúdio — pare o relógio na mente!'
+  },
+  lowest_unique: {
+    title: 'MENOR NÚMERO ÚNICO',
+    subtitle: 'Escolha o menor número sem empatar com ninguém!'
+  },
+  bomb_vaults: {
+    title: 'COFRES DA BOMBA',
+    subtitle: 'Abra o cofre certo e fuja da explosão!'
+  }
+});
+
+/**
+ * Full-stage TV entrance stinger ("Vinheta de Palco") displayed for ~2.6s
+ * whenever a Boss, Minigame/Duel, or Merchant enters the stage so players
+ * have breathing room to contemplate the event before acting.
+ */
+export function StageStingerOverlay({ publicState }) {
+  const { t } = useI18n();
+  const [stinger, setStinger] = useState(null);
+  const lastKeyRef = useRef(null);
+
+  const phase = publicState?.phase;
+  const round = publicState?.round;
+  const code = publicState?.code;
+  const isBossRound = Boolean(publicState?.isBossRound);
+  const bossId = publicState?.currentBoss?.id || '';
+  const miniGameType = publicState?.miniGame?.type || '';
+  const miniGameLegendary = Boolean(publicState?.miniGame?.isLegendaryEvent);
+
+  useEffect(() => {
+    if (!publicState || !phase) {
+      setStinger(null);
+      return undefined;
+    }
+
+    let next = null;
+    let stingerKey = null;
+    let durationMs = 2600;
+
+    if (phase === 'PREPARATION' && isBossRound && publicState.currentBoss) {
+      stingerKey = `${code}:R${round}:BOSS:${bossId}`;
+      next = {
+        kind: 'boss',
+        boss: publicState.currentBoss
+      };
+      durationMs = 2800;
+    } else if (
+      (phase === 'MINIGAME_BET' || phase === 'MINIGAME_PLAY') &&
+      publicState.miniGame
+    ) {
+      stingerKey = `${code}:R${round}:MG:${miniGameType}`;
+      next = {
+        kind: 'minigame',
+        miniGame: publicState.miniGame,
+        players: publicState.players || []
+      };
+      durationMs = 2600;
+    } else if (phase === 'MERCHANT') {
+      stingerKey = `${code}:R${round}:MERCHANT`;
+      next = {
+        kind: 'merchant'
+      };
+      durationMs = 2000;
+    }
+
+    if (!stingerKey || !next) {
+      setStinger(null);
+      return undefined;
+    }
+
+    if (lastKeyRef.current === stingerKey) {
+      return undefined;
+    }
+    lastKeyRef.current = stingerKey;
+
+    const finalDuration = isReducedMotionActive() ? Math.min(1200, durationMs) : durationMs;
+    setStinger({ ...next, key: stingerKey, durationMs: finalDuration });
+
+    const timer = setTimeout(() => {
+      setStinger((curr) => (curr?.key === stingerKey ? null : curr));
+    }, finalDuration);
+
+    return () => clearTimeout(timer);
+  }, [
+    code,
+    round,
+    phase,
+    isBossRound,
+    bossId,
+    miniGameType,
+    miniGameLegendary,
+    publicState
+  ]);
+
+  if (!stinger) return null;
+
+  const dismiss = () => setStinger(null);
+
+  if (stinger.kind === 'boss') {
+    const boss = stinger.boss;
+    const visual = getBossVisual(boss.id);
+    const bossName = t(`bosses.${boss.id}.name`, null, boss.name);
+    const bossPowerName = t(`bosses.${boss.id}.powerName`, null, boss.powerName);
+    const bossPowerDesc = t(`bosses.${boss.id}.powerDesc`, null, boss.powerDesc);
+    const portraitUrl = `${import.meta.env.BASE_URL}assets/bosses/${encodeURIComponent(boss.id)}.webp`;
+
+    return (
+      <div
+        role="status"
+        aria-live="assertive"
+        onClick={dismiss}
+        className="fixed inset-0 z-50 flex cursor-pointer items-center justify-center bg-black/80 px-4 backdrop-blur-md animate-in fade-in duration-200"
+      >
+        <div
+          className="relative flex w-full max-w-2xl flex-col items-center gap-4 overflow-hidden rounded-3xl border-4 p-6 text-center shadow-2xl md:p-8"
+          style={{
+            background: visual.bgTint,
+            borderColor: visual.border,
+            boxShadow: `0 0 60px ${visual.border}`
+          }}
+        >
+          <div className="inline-flex items-center gap-2 rounded-full border-2 border-white/30 bg-black/50 px-4 py-1 text-xs font-black tracking-widest text-yellow-300 uppercase">
+            <Crown size={16} aria-hidden="true" />
+            <span>{t('question.bossQuestion', null, 'RODADA DE CHEFÃO')}</span>
+          </div>
+
+          <div
+            className="size-36 shrink-0 rounded-2xl border-4 border-white/40 bg-black/40 shadow-2xl md:size-44"
+            style={{
+              backgroundImage: `url("${portraitUrl}")`,
+              backgroundSize: '200% 200%',
+              backgroundPosition: '0% 0%',
+              backgroundRepeat: 'no-repeat'
+            }}
+            aria-hidden="true"
+          />
+
+          <div className="space-y-1.5">
+            <h2 className="text-3xl font-black tracking-tight text-white drop-shadow md:text-5xl">
+              {bossName}
+            </h2>
+            <p className="text-base font-black tracking-wide text-yellow-300 uppercase md:text-lg">
+              {bossPowerName}
+            </p>
+            {bossPowerDesc && (
+              <p className="mx-auto max-w-lg text-sm font-semibold text-white/90 md:text-base">
+                {bossPowerDesc}
+              </p>
+            )}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (stinger.kind === 'minigame') {
+    const mg = stinger.miniGame;
+    const isLegendary = Boolean(mg.isLegendaryEvent);
+    const meta = MINIGAME_META[mg.type] || {
+      title: String(mg.name || mg.type || 'MINIGAME').toUpperCase(),
+      subtitle: 'Preparem-se no palco!'
+    };
+    const challenger = (stinger.players || []).find((p) => p.id === mg.challengerId);
+    const target = (stinger.players || []).find((p) => p.id === mg.targetId);
+
+    return (
+      <div
+        role="status"
+        aria-live="assertive"
+        onClick={dismiss}
+        className="fixed inset-0 z-50 flex cursor-pointer items-center justify-center bg-black/80 px-4 backdrop-blur-md animate-in fade-in duration-200"
+      >
+        <div
+          className={`relative flex w-full max-w-2xl flex-col items-center gap-4 overflow-hidden rounded-3xl border-4 p-6 text-center shadow-2xl md:p-8 ${
+            isLegendary
+              ? 'border-amber-400 bg-gradient-to-b from-amber-950/95 via-purple-950/95 to-slate-950/95'
+              : 'border-cyan-400 bg-gradient-to-b from-indigo-950/95 via-purple-950/95 to-slate-950/95'
+          }`}
+        >
+          <div className="inline-flex items-center gap-2 rounded-full border-2 border-white/25 bg-black/50 px-4 py-1 text-xs font-black tracking-widest text-amber-300 uppercase">
+            {isLegendary ? (
+              <Sparkles size={16} aria-hidden="true" />
+            ) : (
+              <Swords size={16} aria-hidden="true" />
+            )}
+            <span>{isLegendary ? 'EVENTO LENDÁRIO' : 'MOMENTO DE DUELO'}</span>
+          </div>
+
+          <h2 className="text-3xl font-black tracking-tight text-white drop-shadow md:text-5xl">
+            {meta.title}
+          </h2>
+
+          {challenger && target && (
+            <div className="flex items-center justify-center gap-5 py-1">
+              <div className="flex flex-col items-center gap-1.5">
+                <AvatarArt player={challenger} mood="maldoso" size="lg" />
+                <span className="max-w-32 truncate text-sm font-black text-white">
+                  {challenger.name}
+                </span>
+              </div>
+              <span className="text-3xl font-black italic text-amber-300 drop-shadow md:text-4xl">
+                VS
+              </span>
+              <div className="flex flex-col items-center gap-1.5">
+                <AvatarArt player={target} mood="maldoso" size="lg" />
+                <span className="max-w-32 truncate text-sm font-black text-white">
+                  {target.name}
+                </span>
+              </div>
+            </div>
+          )}
+
+          <p className="max-w-lg text-sm font-semibold text-white/90 md:text-base">
+            {meta.subtitle}
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div
+      role="status"
+      aria-live="assertive"
+      onClick={dismiss}
+      className="fixed inset-0 z-50 flex cursor-pointer items-center justify-center bg-black/75 px-4 backdrop-blur-md animate-in fade-in duration-200"
+    >
+      <div className="relative flex w-full max-w-xl flex-col items-center gap-3 overflow-hidden rounded-3xl border-4 border-amber-400 bg-gradient-to-b from-amber-950/95 via-slate-900/95 to-black/95 p-6 text-center shadow-2xl md:p-8">
+        <div className="inline-flex items-center gap-2 rounded-full border-2 border-amber-300/40 bg-black/50 px-4 py-1 text-xs font-black tracking-widest text-amber-300 uppercase">
+          <ShoppingBag size={16} aria-hidden="true" />
+          <span>PAUSA COMERCIAL</span>
+        </div>
+        <h2 className="text-3xl font-black tracking-tight text-amber-300 drop-shadow md:text-5xl">
+          MERCADOR DO CAOS
+        </h2>
+        <p className="max-w-md text-sm font-semibold text-white/90 md:text-base">
+          Banca aberta! Cartas raras, descontos e Tigrinho liberados!
+        </p>
+      </div>
+    </div>
+  );
+}

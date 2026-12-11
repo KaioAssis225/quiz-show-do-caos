@@ -4,6 +4,7 @@ import { PlayerView } from './components/player/PlayerView.jsx';
 import { MainMenu } from './components/menu/MainMenu.jsx';
 import { SocketProvider } from './context/SocketContext.jsx';
 import { I18nProvider } from './context/I18nContext.jsx';
+import { AuthProvider } from './context/AuthContext.jsx';
 import { applyReduceFxAttribute, getReduceFx } from './utils/reduceFx.js';
 import { soundEngine } from './utils/soundEngine.js';
 
@@ -65,23 +66,25 @@ export default function App() {
 
   return (
     <I18nProvider>
-      {mode === 'host' ? (
-        <SocketProvider key="host">
-          <HostView
-            initialSource={hostSource}
-            onBack={() => {
-              setHostSource('menu');
-              setMode('home');
-            }}
-          />
-        </SocketProvider>
-      ) : mode === 'player' ? (
-        <SocketProvider key="player">
-          <PlayerView initialCode={urlCode} onBack={() => setMode('home')} />
-        </SocketProvider>
-      ) : (
-        <MainMenu onSelect={handleSelectMode} />
-      )}
+      <AuthProvider>
+        {mode === 'host' ? (
+          <SocketProvider key="host">
+            <HostView
+              initialSource={hostSource}
+              onBack={() => {
+                setHostSource('menu');
+                setMode('home');
+              }}
+            />
+          </SocketProvider>
+        ) : mode === 'player' ? (
+          <SocketProvider key="player">
+            <PlayerView initialCode={urlCode} onBack={() => setMode('home')} />
+          </SocketProvider>
+        ) : (
+          <MainMenu onSelect={handleSelectMode} />
+        )}
+      </AuthProvider>
     </I18nProvider>
   );
 }

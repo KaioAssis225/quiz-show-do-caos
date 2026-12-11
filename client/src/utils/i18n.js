@@ -92,6 +92,42 @@ export const DEFAULT_LANGUAGES = [
 ];
 
 export const PT_UI_FALLBACK = {
+  "account": {
+    "signIn": "Entrar",
+    "title": "Entrar no Quiz do Caos",
+    "signedInTitle": "Sua conta Google",
+    "saveError": "Não foi possível salvar o apelido.",
+    "edit": "Editar",
+    "connected": "Conta Google conectada · Partidas valem para o ranking",
+    "totalScore": "Pontos totais",
+    "nightCups": "Copas da Noite",
+    "signOut": "Sair e continuar como convidado",
+    "intro": "Entre com Google para salvar vitórias, precisão e aparecer no ranking. Você também pode jogar como convidado sem cadastro.",
+    "or": "Ou",
+    "continueGuest": "Continuar como convidado",
+    "guest": "Convidado",
+    "playingSignedIn": "Conta Google: {name} · com ranking",
+    "playingGuest": "Jogando como convidado · sem ranking",
+    "manage": "Gerenciar",
+    "signInGoogle": "Entrar com Google",
+    "googleContinue": "Continuar com Google",
+    "googleValidating": "Validando conta Google…",
+    "googleUnavailable": "O login com Google está indisponível. Você pode jogar como convidado.",
+    "googleError": "Não foi possível entrar com Google. Tente novamente."
+  },
+  "ranking": {
+    "label": "Ranking",
+    "title": "Ranking do estúdio",
+    "wins": "Vitórias",
+    "score": "Pontos",
+    "accuracy": "Precisão",
+    "cups": "Copas",
+    "loadError": "Não foi possível carregar o ranking. Feche e abra novamente para tentar de novo.",
+    "empty": "O pódio ainda está vazio",
+    "emptyHelp": "Entre com Google e jogue uma partida com pelo menos dois jogadores humanos para entrar no ranking.",
+    "you": "(Você)",
+    "games": "Partidas: {count}"
+  },
   "appTitle": "Quiz Show do Caos",
   "appSubtitle": "A mistura explosiva de Show do Milhão, Game Show Japonês e Sabotagem de Munchkin!",
   "hostScreenButton": "TELÃO DO HOST (TV/PC)",
@@ -310,6 +346,8 @@ export const PT_UI_FALLBACK = {
     "musicalChairsNote": "Cadeira Musical deslizou os placares!"
   },
   "merchant": {
+    "creditFeeLabel": "Taxa do fiado",
+    "balanceAfter": "Saldo após a compra",
     "title": "Mercador Clandestino",
     "subtitle": "Compre cartas, buffs ou arrisque a sorte no Tigrinho!",
     "buy": "Comprar",
@@ -338,7 +376,7 @@ export const PT_UI_FALLBACK = {
     "soldBadge": "VENDIDO!",
     "secretBuyer": "Comprador: ❓ SECRETO",
     "creditBadge": "FIADO (+25)",
-    "creditWithCost": "FIADO ({cost}+25)",
+    "creditWithCost": "FIADO ({cost}+{fee})",
     "freeBadge": "GRÁTIS (0 PTS)",
     "couponBadge": "VALE -50%",
     "inflationBanner": "INFLAÇÃO 2X ATIVA! Preços dobrados nesta loja!",
@@ -571,6 +609,26 @@ export const PT_UI_FALLBACK = {
     "difficultyTooltip": "Dificuldade: {label} ({level}/5 estrelas)"
   },
   "menu": {
+    "homeMenu": "Menu",
+    "studioTrack": "Fanfarras e trilhas do estúdio",
+    "mute": "Silenciar som",
+    "unmute": "Ativar som",
+    "catalog": {
+      "cards": "Cartas",
+      "bosses": "Chefões",
+      "cardsTitle": "Coleção de cartas ({count})",
+      "bossesTitle": "Os {count} chefões do Caos",
+      "close": "Fechar",
+      "loadError": "Não foi possível carregar o catálogo.",
+      "filters": "Filtrar cartas",
+      "all": "Todas",
+      "sabotage": "Sabotagem",
+      "buff": "Conhecimento",
+      "defense": "Defesa",
+      "global": "Caos global",
+      "legendary": "Lendária",
+      "voice": "Ouvir voz do chefão"
+    },
     "howToPlay": "Como jogar",
     "closeInstructions": "Fechar instruções",
     "gotIt": "Entendi",
@@ -598,6 +656,9 @@ export const PT_UI_FALLBACK = {
       "mobileDesc": "Entre pelo código ou pelo QR Code"
     },
     "playerEntry": {
+      "characterTaken": "{character} já está no palco. Escolha outro personagem.",
+      "gameStarted": "A partida já começou.",
+      "codeFormat": "Use 4 caracteres, entre letras e números.",
       "title": "Entrar na sala",
       "subtitle": "Use o código que aparece no telão do anfitrião.",
       "codeLabel": "Código da sala",

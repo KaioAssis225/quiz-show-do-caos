@@ -1,18 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Crown, Layers, Sparkles, Volume2, X } from 'lucide-react';
+import { Crown, Layers, Volume2, X } from 'lucide-react';
+import { useI18n } from '../../context/I18nContext.jsx';
 import { CardArt } from '../common/CardArt.jsx';
 import { getBossVisual } from '../../utils/bossVisuals.js';
 import { soundEngine } from '../../utils/soundEngine.js';
 import { voiceHost } from '../../utils/voiceHost.js';
 
-const CARD_FILTERS = [
-  { id: 'all', label: 'Todas' },
-  { id: 'sabotage', label: 'Sabotagem' },
-  { id: 'buff', label: 'Conhecimento' },
-  { id: 'defense', label: 'Defesa' },
-  { id: 'global', label: 'Caos Global' },
-  { id: 'legendary', label: 'Lendárias' }
-];
+const CARD_FILTERS = ['all', 'sabotage', 'buff', 'defense', 'global', 'legendary'];
 
 function getCardFilterBucket(card) {
   if (card?.isLegendary) return 'legendary';
@@ -24,6 +18,7 @@ function getCardFilterBucket(card) {
 }
 
 export function CatalogModal({ mode, onClose }) {
+  const { t, tCard, langMeta } = useI18n();
   const dialogRef = useRef(null);
   const [catalog, setCatalog] = useState(null);
   const [loading, setLoading] = useState(false);
@@ -36,6 +31,7 @@ export function CatalogModal({ mode, onClose }) {
     if (mode) {
       setFilter('all');
       if (!dlg.open) dlg.showModal();
+      dlg.scrollTop = 0;
     } else if (dlg.open) {
       dlg.close();
     }
@@ -87,13 +83,19 @@ export function CatalogModal({ mode, onClose }) {
   const handlePlayBossVoice = (boss) => {
     soundEngine.init();
     soundEngine.setRole('tv');
-    voiceHost.playBoss(boss, boss.tagline || boss.name);
+    const tagline = boss.tagline || boss.name;
+    if (langMeta?.speechLang === 'pt-BR') {
+      voiceHost.playBoss(boss, tagline);
+    } else {
+      voiceHost.speak(tagline, { language: langMeta?.speechLang, speaker: boss.name, subtitleText: tagline });
+    }
   };
 
   return (
     <dialog
       ref={dialogRef}
       className="caos-dialog caos-catalog-dialog"
+      aria-labelledby="caos-catalog-title"
       onCancel={(e) => {
         e.preventDefault();
         handleClose();
@@ -103,44 +105,43 @@ export function CatalogModal({ mode, onClose }) {
       }}
     >
       <div className="caos-dialog-head">
-        <div className="flex items-center gap-2">
+        <div className="flex min-w-0 items-center gap-2">
           {mode === 'bosses' ? (
             <Crown size={20} className="text-amber-300" aria-hidden="true" />
           ) : (
             <Layers size={20} className="text-cyan-300" aria-hidden="true" />
           )}
-          <h2>
+          <h2 id="caos-catalog-title">
             {mode === 'bosses'
-              ? `Os ${catalog?.bosses?.length || 9} Chefões do Caos`
-              : `Coleção de Cartas (${catalog?.cards?.length || 63})`}
+              ? t('menu.catalog.bossesTitle', { count: catalog?.bosses?.length ?? 9 })
+              : t('menu.catalog.cardsTitle', { count: catalog?.cards?.length ?? 63 })}
           </h2>
         </div>
-        <button type="button" className="caos-icon-button" onClick={handleClose} aria-label="Fechar">
+        <button type="button" className="caos-icon-button" onClick={handleClose} aria-label={t('menu.catalog.close')}>
           <X size={18} />
         </button>
       </div>
 
       {loading && (
-        <p className="py-10 text-center text-sm font-bold text-slate-300">Carregando coleção...</p>
+        <p role="status" className="py-10 text-center text-sm font-bold text-slate-300">{t('loading')}</p>
       )}
       {error && (
-        <p className="py-10 text-center text-sm font-bold text-rose-300">Não foi possível carregar o catálogo.</p>
+        <p role="alert" className="py-10 text-center text-sm font-bold text-rose-300">{t('menu.catalog.loadError')}</p>
       )}
 
       {!loading && !error && catalog && mode === 'cards' && (
         <div className="space-y-4">
-          <div className="flex flex-wrap gap-1.5" role="tablist" aria-label="Filtrar cartas">
-            {CARD_FILTERS.map((f) => {
-              const active = filter === f.id;
+          <div className="flex flex-wrap gap-1.5" role="group" aria-label={t('menu.catalog.filters')}>
+            {CARD_FILTERS.map((filterId) => {
+              const active = filter === filterId;
               return (
                 <button
-                  key={f.id}
+                  key={filterId}
                   type="button"
-                  role="tab"
-                  aria-selected={active}
+                  aria-pressed={active}
                   onClick={() => {
                     soundEngine.playClick();
-                    setFilter(f.id);
+                    setFilter(filterId);
                   }}
                   className={`rounded-full border px-3 py-1.5 text-xs font-extrabold transition cursor-pointer ${
                     active
@@ -148,50 +149,56 @@ export function CatalogModal({ mode, onClose }) {
                       : 'border-white/15 bg-white/5 text-slate-300 hover:bg-white/10 hover:text-white'
                   }`}
                 >
-                  {f.label}
+                  {t(`menu.catalog.${filterId}`)}
                 </button>
               );
             })}
           </div>
 
           <div className="caos-catalog-grid-cards">
-            {filteredCards.map((card) => (
-              <article
-                key={card.id}
-                className={`flex flex-col gap-2 rounded-2xl border p-2.5 transition ${
-                  card.isLegendary
-                    ? 'border-amber-400/60 bg-amber-950/25'
-                    : 'border-white/10 bg-white/[0.04]'
-                }`}
-              >
-                <div className="relative mx-auto w-full max-w-[140px]">
-                  <CardArt card={card} size="md" className="w-full" />
-                  {card.isLegendary && (
-                    <span className="absolute top-1.5 right-1.5 inline-flex items-center gap-0.5 rounded-full bg-amber-400 px-1.5 py-0.5 text-xs font-black text-slate-950 shadow">
-                      <Sparkles size={11} aria-hidden="true" /> Lendária
-                    </span>
-                  )}
-                </div>
-                <div className="min-w-0 flex-1 space-y-1">
-                  <div className="flex items-start justify-between gap-1.5">
-                    <h3 className="text-xs font-black text-white leading-tight">{card.name}</h3>
-                    {Number.isFinite(card.cost) && card.cost > 0 && (
-                      <span className="shrink-0 rounded bg-black/50 px-1.5 py-0.5 text-xs font-black text-amber-300 tabular-nums">
-                        {card.cost} PTS
-                      </span>
-                    )}
+            {filteredCards.map((rawCard) => {
+              const card = tCard(rawCard);
+              return (
+                <article
+                  key={card.id}
+                  className={`flex flex-col gap-2 rounded-2xl border p-2.5 transition ${
+                    card.isLegendary
+                      ? 'border-teal-200/50 bg-teal-950/25'
+                      : 'border-white/10 bg-white/[0.04]'
+                  }`}
+                >
+                  <div className="relative mx-auto w-full max-w-[140px]">
+                    <CardArt card={card} className="w-full" />
                   </div>
-                  <p className="text-xs leading-snug text-slate-300">{card.description}</p>
-                </div>
-              </article>
-            ))}
+                  <div className="min-w-0 flex-1 space-y-1">
+                    <div className="flex items-start justify-between gap-1.5">
+                      <h3 className="text-xs font-black text-white leading-tight">{card.name}</h3>
+                      {Number.isFinite(card.cost) && card.cost > 0 && (
+                        <span className="shrink-0 rounded bg-black/50 px-1.5 py-0.5 text-xs font-black text-amber-300 tabular-nums">
+                          {card.cost} {t('common.ptsAbbr')}
+                        </span>
+                      )}
+                    </div>
+                    <p className="text-xs leading-snug text-slate-300">{card.description}</p>
+                  </div>
+                </article>
+              );
+            })}
           </div>
         </div>
       )}
 
       {!loading && !error && catalog && mode === 'bosses' && (
         <div className="caos-catalog-grid-bosses">
-          {catalog.bosses.map((boss) => {
+          {catalog.bosses.map((rawBoss) => {
+            const prefix = `bosses.${rawBoss.id}`;
+            const boss = {
+              ...rawBoss,
+              name: t(`${prefix}.name`, null, rawBoss.name),
+              tagline: t(`${prefix}.tagline`, null, rawBoss.tagline),
+              powerName: t(`${prefix}.powerName`, null, rawBoss.powerName),
+              powerDesc: t(`${prefix}.powerDesc`, null, rawBoss.powerDesc)
+            };
             const visual = getBossVisual(boss.id);
             return (
               <article
@@ -204,15 +211,15 @@ export function CatalogModal({ mode, onClose }) {
               >
                 <div className="flex items-center gap-3">
                   <img
-                    src={`/assets/bosses/${boss.id}@627.webp`}
-                    alt={boss.name}
+                    src={`${import.meta.env.BASE_URL}assets/boss-portraits/${boss.id}.webp`}
+                    alt=""
+                    width={384}
+                    height={384}
                     loading="lazy"
-                    className="size-20 shrink-0 rounded-xl border border-white/20 bg-black/30 object-cover shadow-md"
+                    decoding="async"
+                    className="size-24 shrink-0 rounded-xl border border-white/20 bg-black/30 object-cover shadow-md"
                   />
                   <div className="min-w-0 flex-1">
-                    <span className="inline-block rounded-full bg-black/45 px-2 py-0.5 text-xs font-extrabold text-amber-200">
-                      {visual.label}
-                    </span>
                     <h3 className="mt-1 text-sm font-black text-white leading-tight">{boss.name}</h3>
                     <p className="mt-0.5 text-xs italic text-white/80">“{boss.tagline}”</p>
                   </div>
@@ -226,7 +233,7 @@ export function CatalogModal({ mode, onClose }) {
                   onClick={() => handlePlayBossVoice(boss)}
                   className="inline-flex items-center justify-center gap-1.5 self-start rounded-lg border border-white/25 bg-black/45 px-2.5 py-1.5 text-xs font-black text-white transition hover:bg-black/70 cursor-pointer"
                 >
-                  <Volume2 size={14} aria-hidden="true" /> Ouvir voz do chefão
+                  <Volume2 size={14} aria-hidden="true" /> {t('menu.catalog.voice')}
                 </button>
               </article>
             );

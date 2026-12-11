@@ -22,23 +22,26 @@ Como o jogador tem apenas **15 segundos** na fase de Preparação no celular:
 
 ---
 
-## 2. Anatomia Padrão da Carta (`2.5 : 3.5`)
+## 2. Anatomia Padrão Única — Moldura Mestre (`5 : 7`)
+
+> **Regra Rígida de Padronização:** TODAS as 63 cartas — independente da família — compartilham **exatamente a mesma geometria, posição de selo, posição de custo, janela central e placa de título**. Apenas a **paleta de cor** e o **ícone da família** mudam entre os 5 tipos.
+>
+> As versões aprovadas ficam em [referencias-v2](./referencias-v2) e podem ser vistas na [galeria de revisão](./revisao-cartas.html). O otimizador gera os WebPs do jogo com a ilustração e a moldura. O componente `CardArt.jsx` renderiza o logotipo, a família e o título no idioma da partida.
 
 ```text
 ┌═════════════════════════┐
-│ [💰120]          [🎯]   │ ← Cabeçalho: Custo (ficha) + Selo de Alvo
+│ [🔥 TRAPAÇA]     [120]  │ ← Cabeçalho fixo: Selo da Família (esq) + Custo/★ (dir)
 │  ╭───────────────────╮  │
 │  │                   │  │
-│  │   ARTE CENTRAL    │  │ ← Janela com fundo em textura + objeto 2.5D
-│  │  (efeito paralaxe │  │   (Lendárias quebram a moldura!)
+│  │   ARTE CENTRAL    │  │ ← Janela padronizada (crop limpo sem texto/moldura)
+│  │  (efeito paralaxe │  │
 │  │   + brilho foil)  │  │
 │  ╰───────────────────╯  │
-│   ╔═════════════════╗   │
-│   ║  TÍTULO TELOP!  ║   │ ← Faixa inclinada (-3°), fonte bold, contorno preto
-│   ╚═════════════════╝   │
-│ [Texto curto só no foco]│ ← Descrição completa aparece ao levantar a carta
+│  ┌───────────────────┐  │
+│  │   NOME DA CARTA   │  │ ← Placa inferior padronizada (mesma fonte nos 11 idiomas)
+│  └───────────────────┘  │
 └═════════════════════════┘
- ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀   ← Espessura física 2.5D do cartão (4–6px)
+ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀   ← Espessura física 2.5D do cartão (5px)
 ```
 
 ---

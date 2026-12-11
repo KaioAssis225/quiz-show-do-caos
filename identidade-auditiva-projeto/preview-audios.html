@@ -207,6 +207,43 @@
       <canvas id="viz" width="240" height="36"></canvas>
     </div>
 
+    <!-- 0. COMPARAÇÃO: LEITURA DAS PERGUNTAS -->
+    <section>
+      <h2>⚖️ Comparação: Como Narrar as 4.657 Perguntas (Clique para ouvir a sequência inteira!)</h2>
+      <div class="grid">
+        <button class="pad tag-cyan" onclick="demoNarrationEdge()"><span class="title">🎧 Tipo 1: Puck + Edge TTS</span><span class="desc">Puck abre → Voz neural lê a pergunta → Puck: "Valendo!"</span></button>
+        <button class="pad tag-gold" onclick="demoNarrationStage()"><span class="title">🎬 Tipo 2: Modo Palco</span><span class="desc">Puck abre → Suspense na tela (leitura visual) → Puck: "Valendo!"</span></button>
+      </div>
+    </section>
+
+    <!-- 0B. NOVOS TAKES DO PUCK (ROBOZÃO + REGRAS DOS 8 MINIGAMES) -->
+    <section>
+      <h2>🆕 Novos Takes do Puck (5 Robozão + 16 Regras dos Minigames — Gravados Agora!)</h2>
+      <div class="grid">
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/question_reading/robozao_intro-01.wav?v=1','🤖 Robozão 01')"><span class="title">🤖 Robozão 01</span><span class="desc">Eu jamais gastaria meus tokens...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/question_reading/robozao_intro-02.wav?v=1','🤖 Robozão 02')"><span class="title">🤖 Robozão 02</span><span class="desc">EU ler as perguntas? Hahaha!</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/question_reading/robozao_intro-03.wav?v=1','🤖 Robozão 03')"><span class="title">🤖 Robozão 03</span><span class="desc">Produção, solta o Robozão...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/question_reading/robozao_intro-04.wav?v=1','🤖 Robozão 04')"><span class="title">🤖 Robozão 04</span><span class="desc">Meu cachê é caro demais...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/question_reading/robozao_intro-05.wav?v=1','🤖 Robozão 05')"><span class="title">🤖 Robozão 05</span><span class="desc">Eu tenho cara de teleprompter?</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_odd_or_even-01.wav?v=1','🎲 Ímpar ou Par 01')"><span class="title">🎲 Ímpar ou Par 01</span><span class="desc">Escolham o lado, 0 a 5...</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_odd_or_even-02.wav?v=1','🎲 Ímpar ou Par 02')"><span class="title">🎲 Ímpar ou Par 02</span><span class="desc">Torce pra matemática não humilhar</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_tic_tac_toe-01.wav?v=1','❌ Jogo da Velha 01')"><span class="title">❌ Jogo da Velha 01</span><span class="desc">5s por jogada, piscou perdeu</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_tic_tac_toe-02.wav?v=1','❌ Jogo da Velha 02')"><span class="title">❌ Jogo da Velha 02</span><span class="desc">Fileira de 3 antes do relógio</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_two_or_one-01.wav?v=1','✌️ 2 ou 1 — 01')"><span class="title">✌️ 2 ou 1 — 01</span><span class="desc">Só leva quem ficar sozinho</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_two_or_one-02.wav?v=1','✌️ 2 ou 1 — 02')"><span class="title">✌️ 2 ou 1 — 02</span><span class="desc">Empatou com a manada, já era</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_rps-01.wav?v=1','✊ PPT MD3 — 01')"><span class="title">✊ PPT MD3 — 01</span><span class="desc">Melhor de 3 valendo Lendária</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_rps-02.wav?v=1','✊ PPT MD3 — 02')"><span class="title">✊ PPT MD3 — 02</span><span class="desc">Ganhem 2 rodadas pra Lendária</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_range_ball-01.wav?v=1','🎯 Bola na Faixa 01')"><span class="title">🎯 Bola na Faixa 01</span><span class="desc">Chutem de 1 a 100 pro alvo</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_range_ball-02.wav?v=1','🎯 Bola na Faixa 02')"><span class="title">🎯 Bola na Faixa 02</span><span class="desc">Mirem no escuro de 1 a 100</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_blind_clock-01.wav?v=1','⏱️ Relógio Cego 01')"><span class="title">⏱️ Relógio Cego 01</span><span class="desc">Cronômetro some, contem na cabeça</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_blind_clock-02.wav?v=1','⏱️ Relógio Cego 02')"><span class="title">⏱️ Relógio Cego 02</span><span class="desc">Silêncio total, travem no alvo</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_lowest_unique-01.wav?v=1','🔢 Menor Único 01')"><span class="title">🔢 Menor Único 01</span><span class="desc">1 a 10 sem repetir com ninguém</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_lowest_unique-02.wav?v=1','🔢 Menor Único 02')"><span class="title">🔢 Menor Único 02</span><span class="desc">Menor número sem cópia leva</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_bomb_vaults-01.wav?v=1','💣 Cofres Bomba 01')"><span class="title">💣 Cofres Bomba 01</span><span class="desc">Um esconde a Lendária, resto fumaça</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/narrador/minigame_play/mg_bomb_vaults-02.wav?v=1','💣 Cofres Bomba 02')"><span class="title">💣 Cofres Bomba 02</span><span class="desc">Rezem pra não explodir na cara</span></button>
+      </div>
+    </section>
+
     <!-- 1. TRILHA ADAPTATIVA -->
     <section>
       <h2>🎵 1. Trilha Adaptativa por Fase (BGM Procedural)</h2>
@@ -638,6 +675,148 @@
     </footer>
   </div>
 
+    <!-- 19. CHEFÃO: HIDRA DO WI-FI (42/42) -->
+    <section>
+      <h2>📶 19. Chefão: Hidra do Wi-Fi — 42/42 (100% gravado!)</h2>
+      <div class="grid">
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/defense_warning-01.wav?v=1','📶 Hidra do Wi-Fi · defense_warning-01')"><span class="title">defense_warning-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/defense_warning-02.wav?v=1','📶 Hidra do Wi-Fi · defense_warning-02')"><span class="title">defense_warning-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/defense_warning-03.wav?v=1','📶 Hidra do Wi-Fi · defense_warning-03')"><span class="title">defense_warning-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/first_entry-01.wav?v=1','📶 Hidra do Wi-Fi · first_entry-01')"><span class="title">first_entry-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/first_entry-02.wav?v=1','📶 Hidra do Wi-Fi · first_entry-02')"><span class="title">first_entry-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/first_entry-03.wav?v=1','📶 Hidra do Wi-Fi · first_entry-03')"><span class="title">first_entry-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/second_after_zero-01.wav?v=1','📶 Hidra do Wi-Fi · second_after_zero-01')"><span class="title">second_after_zero-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/second_after_zero-02.wav?v=1','📶 Hidra do Wi-Fi · second_after_zero-02')"><span class="title">second_after_zero-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/second_after_zero-03.wav?v=1','📶 Hidra do Wi-Fi · second_after_zero-03')"><span class="title">second_after_zero-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/second_entry-01.wav?v=1','📶 Hidra do Wi-Fi · second_entry-01')"><span class="title">second_entry-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/second_entry-02.wav?v=1','📶 Hidra do Wi-Fi · second_entry-02')"><span class="title">second_entry-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/second_entry-03.wav?v=1','📶 Hidra do Wi-Fi · second_entry-03')"><span class="title">second_entry-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/third_plus_after_all-01.wav?v=1','📶 Hidra do Wi-Fi · third_plus_after_all-01')"><span class="title">third_plus_after_all-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/third_plus_after_all-02.wav?v=1','📶 Hidra do Wi-Fi · third_plus_after_all-02')"><span class="title">third_plus_after_all-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/third_plus_after_all-03.wav?v=1','📶 Hidra do Wi-Fi · third_plus_after_all-03')"><span class="title">third_plus_after_all-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/third_plus_after_solo-01.wav?v=1','📶 Hidra do Wi-Fi · third_plus_after_solo-01')"><span class="title">third_plus_after_solo-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/third_plus_after_solo-02.wav?v=1','📶 Hidra do Wi-Fi · third_plus_after_solo-02')"><span class="title">third_plus_after_solo-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/third_plus_after_solo-03.wav?v=1','📶 Hidra do Wi-Fi · third_plus_after_solo-03')"><span class="title">third_plus_after_solo-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/third_plus_entry-01.wav?v=1','📶 Hidra do Wi-Fi · third_plus_entry-01')"><span class="title">third_plus_entry-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/third_plus_entry-02.wav?v=1','📶 Hidra do Wi-Fi · third_plus_entry-02')"><span class="title">third_plus_entry-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/preparation/third_plus_entry-03.wav?v=1','📶 Hidra do Wi-Fi · third_plus_entry-03')"><span class="title">third_plus_entry-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/all_correct-01.wav?v=1','📶 Hidra do Wi-Fi · all_correct-01')"><span class="title">all_correct-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/all_correct-02.wav?v=1','📶 Hidra do Wi-Fi · all_correct-02')"><span class="title">all_correct-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/all_correct-03.wav?v=1','📶 Hidra do Wi-Fi · all_correct-03')"><span class="title">all_correct-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/exit-01.wav?v=1','📶 Hidra do Wi-Fi · exit-01')"><span class="title">exit-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/exit-02.wav?v=1','📶 Hidra do Wi-Fi · exit-02')"><span class="title">exit-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/exit-03.wav?v=1','📶 Hidra do Wi-Fi · exit-03')"><span class="title">exit-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/mixed-01.wav?v=1','📶 Hidra do Wi-Fi · mixed-01')"><span class="title">mixed-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/mixed-02.wav?v=1','📶 Hidra do Wi-Fi · mixed-02')"><span class="title">mixed-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/mixed-03.wav?v=1','📶 Hidra do Wi-Fi · mixed-03')"><span class="title">mixed-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/no_answers-01.wav?v=1','📶 Hidra do Wi-Fi · no_answers-01')"><span class="title">no_answers-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/no_answers-02.wav?v=1','📶 Hidra do Wi-Fi · no_answers-02')"><span class="title">no_answers-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/no_answers-03.wav?v=1','📶 Hidra do Wi-Fi · no_answers-03')"><span class="title">no_answers-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/one_correct-01.wav?v=1','📶 Hidra do Wi-Fi · one_correct-01')"><span class="title">one_correct-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/one_correct-02.wav?v=1','📶 Hidra do Wi-Fi · one_correct-02')"><span class="title">one_correct-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/one_correct-03.wav?v=1','📶 Hidra do Wi-Fi · one_correct-03')"><span class="title">one_correct-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/special-01.wav?v=1','📶 Hidra do Wi-Fi · special-01')"><span class="title">special-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/special-02.wav?v=1','📶 Hidra do Wi-Fi · special-02')"><span class="title">special-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/special-03.wav?v=1','📶 Hidra do Wi-Fi · special-03')"><span class="title">special-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/zero_correct-01.wav?v=1','📶 Hidra do Wi-Fi · zero_correct-01')"><span class="title">zero_correct-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/zero_correct-02.wav?v=1','📶 Hidra do Wi-Fi · zero_correct-02')"><span class="title">zero_correct-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-purple" onclick="playFile('./dublagem/wifi_hydra/reveal/zero_correct-03.wav?v=1','📶 Hidra do Wi-Fi · zero_correct-03')"><span class="title">zero_correct-03</span><span class="desc">reveal</span></button>
+      </div>
+    </section>
+
+    <!-- 20. CHEFÃO: YETI DO CONGELAMENTO (42/42) -->
+    <section>
+      <h2>❄️ 20. Chefão: Yeti do Congelamento — 42/42 (100% gravado!)</h2>
+      <div class="grid">
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/defense_warning-01.wav?v=1','❄️ Yeti do Congelamento · defense_warning-01')"><span class="title">defense_warning-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/defense_warning-02.wav?v=1','❄️ Yeti do Congelamento · defense_warning-02')"><span class="title">defense_warning-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/defense_warning-03.wav?v=1','❄️ Yeti do Congelamento · defense_warning-03')"><span class="title">defense_warning-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/first_entry-01.wav?v=1','❄️ Yeti do Congelamento · first_entry-01')"><span class="title">first_entry-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/first_entry-02.wav?v=1','❄️ Yeti do Congelamento · first_entry-02')"><span class="title">first_entry-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/first_entry-03.wav?v=1','❄️ Yeti do Congelamento · first_entry-03')"><span class="title">first_entry-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/second_after_zero-01.wav?v=1','❄️ Yeti do Congelamento · second_after_zero-01')"><span class="title">second_after_zero-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/second_after_zero-02.wav?v=1','❄️ Yeti do Congelamento · second_after_zero-02')"><span class="title">second_after_zero-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/second_after_zero-03.wav?v=1','❄️ Yeti do Congelamento · second_after_zero-03')"><span class="title">second_after_zero-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/second_entry-01.wav?v=1','❄️ Yeti do Congelamento · second_entry-01')"><span class="title">second_entry-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/second_entry-02.wav?v=1','❄️ Yeti do Congelamento · second_entry-02')"><span class="title">second_entry-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/second_entry-03.wav?v=1','❄️ Yeti do Congelamento · second_entry-03')"><span class="title">second_entry-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/third_plus_after_all-01.wav?v=1','❄️ Yeti do Congelamento · third_plus_after_all-01')"><span class="title">third_plus_after_all-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/third_plus_after_all-02.wav?v=1','❄️ Yeti do Congelamento · third_plus_after_all-02')"><span class="title">third_plus_after_all-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/third_plus_after_all-03.wav?v=1','❄️ Yeti do Congelamento · third_plus_after_all-03')"><span class="title">third_plus_after_all-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/third_plus_after_solo-01.wav?v=1','❄️ Yeti do Congelamento · third_plus_after_solo-01')"><span class="title">third_plus_after_solo-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/third_plus_after_solo-02.wav?v=1','❄️ Yeti do Congelamento · third_plus_after_solo-02')"><span class="title">third_plus_after_solo-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/third_plus_after_solo-03.wav?v=1','❄️ Yeti do Congelamento · third_plus_after_solo-03')"><span class="title">third_plus_after_solo-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/third_plus_entry-01.wav?v=1','❄️ Yeti do Congelamento · third_plus_entry-01')"><span class="title">third_plus_entry-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/third_plus_entry-02.wav?v=1','❄️ Yeti do Congelamento · third_plus_entry-02')"><span class="title">third_plus_entry-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/preparation/third_plus_entry-03.wav?v=1','❄️ Yeti do Congelamento · third_plus_entry-03')"><span class="title">third_plus_entry-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/all_correct-01.wav?v=1','❄️ Yeti do Congelamento · all_correct-01')"><span class="title">all_correct-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/all_correct-02.wav?v=1','❄️ Yeti do Congelamento · all_correct-02')"><span class="title">all_correct-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/all_correct-03.wav?v=1','❄️ Yeti do Congelamento · all_correct-03')"><span class="title">all_correct-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/exit-01.wav?v=1','❄️ Yeti do Congelamento · exit-01')"><span class="title">exit-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/exit-02.wav?v=1','❄️ Yeti do Congelamento · exit-02')"><span class="title">exit-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/exit-03.wav?v=1','❄️ Yeti do Congelamento · exit-03')"><span class="title">exit-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/mixed-01.wav?v=1','❄️ Yeti do Congelamento · mixed-01')"><span class="title">mixed-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/mixed-02.wav?v=1','❄️ Yeti do Congelamento · mixed-02')"><span class="title">mixed-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/mixed-03.wav?v=1','❄️ Yeti do Congelamento · mixed-03')"><span class="title">mixed-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/no_answers-01.wav?v=1','❄️ Yeti do Congelamento · no_answers-01')"><span class="title">no_answers-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/no_answers-02.wav?v=1','❄️ Yeti do Congelamento · no_answers-02')"><span class="title">no_answers-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/no_answers-03.wav?v=1','❄️ Yeti do Congelamento · no_answers-03')"><span class="title">no_answers-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/one_correct-01.wav?v=1','❄️ Yeti do Congelamento · one_correct-01')"><span class="title">one_correct-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/one_correct-02.wav?v=1','❄️ Yeti do Congelamento · one_correct-02')"><span class="title">one_correct-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/one_correct-03.wav?v=1','❄️ Yeti do Congelamento · one_correct-03')"><span class="title">one_correct-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/special-01.wav?v=1','❄️ Yeti do Congelamento · special-01')"><span class="title">special-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/special-02.wav?v=1','❄️ Yeti do Congelamento · special-02')"><span class="title">special-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/special-03.wav?v=1','❄️ Yeti do Congelamento · special-03')"><span class="title">special-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/zero_correct-01.wav?v=1','❄️ Yeti do Congelamento · zero_correct-01')"><span class="title">zero_correct-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/zero_correct-02.wav?v=1','❄️ Yeti do Congelamento · zero_correct-02')"><span class="title">zero_correct-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-cyan" onclick="playFile('./dublagem/yeti_freeze/reveal/zero_correct-03.wav?v=1','❄️ Yeti do Congelamento · zero_correct-03')"><span class="title">zero_correct-03</span><span class="desc">reveal</span></button>
+      </div>
+    </section>
+    <!-- 21. CHEFÃO: LEÃO DA RECEITA (PARCIAL) -->
+    <section>
+      <h2>🦁 21. Chefão: Leão da Receita — 39/42 (Parcial)</h2>
+      <div class="grid">
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/first_entry-01.wav?v=1','🦁 Leão da Receita · first_entry-01')"><span class="title">first_entry-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/first_entry-02.wav?v=1','🦁 Leão da Receita · first_entry-02')"><span class="title">first_entry-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/first_entry-03.wav?v=1','🦁 Leão da Receita · first_entry-03')"><span class="title">first_entry-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/late_entry-01.wav?v=1','🦁 Leão da Receita · late_entry-01')"><span class="title">late_entry-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/late_entry-02.wav?v=1','🦁 Leão da Receita · late_entry-02')"><span class="title">late_entry-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/late_entry-03.wav?v=1','🦁 Leão da Receita · late_entry-03')"><span class="title">late_entry-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/second_after_zero-01.wav?v=1','🦁 Leão da Receita · second_after_zero-01')"><span class="title">second_after_zero-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/second_after_zero-02.wav?v=1','🦁 Leão da Receita · second_after_zero-02')"><span class="title">second_after_zero-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/second_after_zero-03.wav?v=1','🦁 Leão da Receita · second_after_zero-03')"><span class="title">second_after_zero-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/second_entry-01.wav?v=1','🦁 Leão da Receita · second_entry-01')"><span class="title">second_entry-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/second_entry-02.wav?v=1','🦁 Leão da Receita · second_entry-02')"><span class="title">second_entry-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/second_entry-03.wav?v=1','🦁 Leão da Receita · second_entry-03')"><span class="title">second_entry-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/third_plus_after_all-01.wav?v=1','🦁 Leão da Receita · third_plus_after_all-01')"><span class="title">third_plus_after_all-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/third_plus_after_all-02.wav?v=1','🦁 Leão da Receita · third_plus_after_all-02')"><span class="title">third_plus_after_all-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/third_plus_after_all-03.wav?v=1','🦁 Leão da Receita · third_plus_after_all-03')"><span class="title">third_plus_after_all-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/third_plus_after_solo-01.wav?v=1','🦁 Leão da Receita · third_plus_after_solo-01')"><span class="title">third_plus_after_solo-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/third_plus_after_solo-02.wav?v=1','🦁 Leão da Receita · third_plus_after_solo-02')"><span class="title">third_plus_after_solo-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/third_plus_after_solo-03.wav?v=1','🦁 Leão da Receita · third_plus_after_solo-03')"><span class="title">third_plus_after_solo-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/third_plus_entry-01.wav?v=1','🦁 Leão da Receita · third_plus_entry-01')"><span class="title">third_plus_entry-01</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/third_plus_entry-02.wav?v=1','🦁 Leão da Receita · third_plus_entry-02')"><span class="title">third_plus_entry-02</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/preparation/third_plus_entry-03.wav?v=1','🦁 Leão da Receita · third_plus_entry-03')"><span class="title">third_plus_entry-03</span><span class="desc">preparation</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/all_correct-01.wav?v=1','🦁 Leão da Receita · all_correct-01')"><span class="title">all_correct-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/all_correct-02.wav?v=1','🦁 Leão da Receita · all_correct-02')"><span class="title">all_correct-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/all_correct-03.wav?v=1','🦁 Leão da Receita · all_correct-03')"><span class="title">all_correct-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/mixed-01.wav?v=1','🦁 Leão da Receita · mixed-01')"><span class="title">mixed-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/mixed-02.wav?v=1','🦁 Leão da Receita · mixed-02')"><span class="title">mixed-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/mixed-03.wav?v=1','🦁 Leão da Receita · mixed-03')"><span class="title">mixed-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/no_answers-01.wav?v=1','🦁 Leão da Receita · no_answers-01')"><span class="title">no_answers-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/no_answers-02.wav?v=1','🦁 Leão da Receita · no_answers-02')"><span class="title">no_answers-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/no_answers-03.wav?v=1','🦁 Leão da Receita · no_answers-03')"><span class="title">no_answers-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/one_correct-01.wav?v=1','🦁 Leão da Receita · one_correct-01')"><span class="title">one_correct-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/one_correct-02.wav?v=1','🦁 Leão da Receita · one_correct-02')"><span class="title">one_correct-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/one_correct-03.wav?v=1','🦁 Leão da Receita · one_correct-03')"><span class="title">one_correct-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/special-01.wav?v=1','🦁 Leão da Receita · special-01')"><span class="title">special-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/special-02.wav?v=1','🦁 Leão da Receita · special-02')"><span class="title">special-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/special-03.wav?v=1','🦁 Leão da Receita · special-03')"><span class="title">special-03</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/zero_correct-01.wav?v=1','🦁 Leão da Receita · zero_correct-01')"><span class="title">zero_correct-01</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/zero_correct-02.wav?v=1','🦁 Leão da Receita · zero_correct-02')"><span class="title">zero_correct-02</span><span class="desc">reveal</span></button>
+        <button class="pad tag-gold" onclick="playFile('./dublagem/tax_lion/reveal/zero_correct-03.wav?v=1','🦁 Leão da Receita · zero_correct-03')"><span class="title">zero_correct-03</span><span class="desc">reveal</span></button>
+      </div>
+    </section>
   <script>
     // ==================== AUDIO ENGINE v2 (PROTOTYPE) ====================
     let ctx = null, masterGain, bgmGain, sfxGain, bgmFilter, compressor, analyser;
@@ -1183,6 +1362,7 @@
     }
 
     function playFile(src, label) {
+      stopDemoChain();
       initAudio();
       if (currentVoiceAudio) { currentVoiceAudio.pause(); currentVoiceAudio = null; }
       const audio = new Audio(src);
@@ -1191,6 +1371,75 @@
       audio.onended = () => { unduckBGM(); setStatus(`Fim: ${label}`); };
       audio.onerror = () => { unduckBGM(); setStatus(`⚠️ Não achei ${src}`); };
       audio.play().catch(err => setStatus(`Erro: ${err.message}`));
+    }
+
+    let demoChainTimer = null;
+    let demoChainToken = 0;
+
+    function stopDemoChain() {
+      demoChainToken++;
+      if (demoChainTimer) { clearTimeout(demoChainTimer); demoChainTimer = null; }
+    }
+
+    function playChain(steps, idx = 0, token = null) {
+      if (idx === 0) {
+        stopDemoChain();
+        token = demoChainToken;
+        initAudio();
+        if (currentVoiceAudio) { currentVoiceAudio.pause(); currentVoiceAudio = null; }
+        duckBGM(0, 0.14, 650);
+      }
+      if (token !== demoChainToken) return;
+      if (idx >= steps.length) {
+        unduckBGM();
+        setStatus("✅ Fim da demonstração!");
+        return;
+      }
+      const step = steps[idx];
+      if (step.pauseMs) {
+        setStatus(step.label);
+        if (step.pulse) {
+          for (let i = 0; i < 6; i++) {
+            const d = i * 0.5;
+            tone({ freq: i % 2 === 0 ? 110 : 146.8, dur: 0.42, type: "triangle", vol: 0.18, delay: d });
+            tone({ freq: 220, dur: 0.08, type: "sine", vol: 0.06, delay: d });
+          }
+        }
+        demoChainTimer = setTimeout(() => playChain(steps, idx + 1, token), step.pauseMs);
+        return;
+      }
+      const audio = new Audio(step.src);
+      currentVoiceAudio = audio;
+      audio.onplay = () => setStatus(step.label);
+      audio.onended = () => {
+        if (token !== demoChainToken) return;
+        demoChainTimer = setTimeout(() => playChain(steps, idx + 1, token), step.gapMs || 180);
+      };
+      audio.onerror = () => {
+        if (token !== demoChainToken) return;
+        setStatus("⚠️ Não achei " + step.src);
+        unduckBGM();
+      };
+      audio.play().catch(err => {
+        setStatus("Erro: " + err.message);
+        unduckBGM();
+      });
+    }
+
+    function demoNarrationEdge() {
+      playChain([
+        { src: "./dublagem/narrador/question_reading/robozao_intro-01.wav?v=1", label: "🎙️ [Tipo 1] Puck chama o Robozão...", gapMs: 220 },
+        { src: "./vozes-teste/exemplo-pergunta-antonio.mp3?v=1", label: "🤖 [Tipo 1] Edge TTS (AntonioNeural) lê a pergunta...", gapMs: 220 },
+        { src: "./dublagem/narrador/question/go-01.wav?v=2", label: "🎙️ [Tipo 1] Puck libera as respostas!" }
+      ]);
+    }
+
+    function demoNarrationStage() {
+      playChain([
+        { src: "./dublagem/narrador/question_reading/suspense_intro-01.wav?v=2", label: "🎙️ [Tipo 2] Puck abre a pergunta...", gapMs: 180 },
+        { pauseMs: 3000, pulse: true, label: "📺 [Tipo 2] Pergunta na TV com pulso de suspense (leitura visual — 3s)..." },
+        { src: "./dublagem/narrador/question/go-01.wav?v=2", label: "🎙️ [Tipo 2] Puck libera as respostas!" }
+      ]);
     }
 
     function playOwlReal() {

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowRight, CircleHelp, Crown, Layers, Music, Play, Smartphone, Swords, Tv, Users, Volume2, VolumeX, X } from 'lucide-react';
+import { ArrowRight, CircleHelp, Crown, Layers, Menu, Music, Play, Smartphone, Swords, Trophy, Tv, User, Users, Volume2, VolumeX, X } from 'lucide-react';
 import { useI18n } from '../../context/I18nContext.jsx';
+import { useAuth } from '../../context/AuthContext.jsx';
 import { soundEngine } from '../../utils/soundEngine.js';
 import { HOST_DEVICE_ID_KEY } from '../../utils/hostProgress.js';
 import { CHARACTERS_BY_ID } from '../../utils/avatars.js';
@@ -8,7 +9,9 @@ import { isReducedMotionActive } from '../../utils/reduceFx.js';
 import { AvatarArt } from '../common/AvatarArt.jsx';
 import { CardBack } from '../common/CardBack.jsx';
 import { LanguageSelector } from '../common/LanguageSelector.jsx';
+import { AccountModal } from './AccountModal.jsx';
 import { CatalogModal } from './CatalogModal.jsx';
+import { LeaderboardModal } from './LeaderboardModal.jsx';
 import { MenuFrame } from './MenuFrame.jsx';
 
 const STAGE_CAST_TRIOS = [
@@ -39,6 +42,10 @@ const STAGE_CAST_TRIOS = [
 ];
 const PODIUM_SIDES = ['is-left', 'is-center', 'is-right'];
 const FAN_CARDS = [0, 1, 2];
+const CATALOGS = [
+  { side: 'is-left', mode: 'cards', icon: Layers },
+  { side: 'is-right', mode: 'bosses', icon: Swords }
+];
 // Lâmpadas do letreiro: posições (%) ao redor da moldura, alternando fase A/B para o "chase".
 const MARQUEE_BULBS = [
   ...Array.from({ length: 13 }, (_, i) => ({ left: (i / 12) * 100, top: 0 })),
@@ -49,12 +56,17 @@ const MARQUEE_BULBS = [
 
 export function MainMenu({ onSelect }) {
   const guide = useRef(null);
+  const menuToggle = useRef(null);
   const { t } = useI18n();
+  const { account } = useAuth();
   const [season, setSeason] = useState(null);
   const [castIndex, setCastIndex] = useState(0);
   const [lobbyTrack, setLobbyTrack] = useState(() => soundEngine.getLobbyTrack());
   const [muted, setMuted] = useState(() => soundEngine.muted);
   const [catalogMode, setCatalogMode] = useState(null);
+  const [accountOpen, setAccountOpen] = useState(false);
+  const [leaderboardOpen, setLeaderboardOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     if (typeof window === 'undefined') return undefined;
@@ -141,31 +153,73 @@ export function MainMenu({ onSelect }) {
     soundEngine.playClick();
     onSelect(mode);
   };
+  const openCatalog = (mode) => {
+    soundEngine.playClick();
+    setCatalogMode(mode);
+  };
 
   return (
     <MenuFrame className="caos-home" actions={
-      <>
+      <div className="caos-home-tools" onKeyDown={(event) => {
+        if (event.key === 'Escape' && menuOpen) {
+          setMenuOpen(false);
+          menuToggle.current?.focus();
+        }
+      }}>
         <button
           type="button"
-          className="caos-top-link"
-          onClick={cycleLobbyTrack}
-          title="Alternar trilha do estúdio (Fanfarra / Groove)"
+          ref={menuToggle}
+          className="caos-top-link caos-home-menu-toggle"
+          aria-expanded={menuOpen}
+          aria-controls="caos-home-tools-panel"
+          onClick={() => setMenuOpen((open) => !open)}
         >
-          <Music size={17} /> {lobbyTrack === 'lobby2' ? 'Fanfarra' : 'Groove'}
+          {menuOpen ? <X size={18} aria-hidden="true" /> : <Menu size={18} aria-hidden="true" />}
+          {t('menu.homeMenu')}
         </button>
-        <button
-          type="button"
-          className="caos-top-link"
-          onClick={toggleMenuMute}
-          aria-label={muted ? 'Ativar som' : 'Silenciar som'}
-        >
-          {muted ? <VolumeX size={17} /> : <Volume2 size={17} />}
-        </button>
-        <LanguageSelector id="main-menu-lang" />
-        <button type="button" className="caos-top-link" onClick={() => guide.current.showModal()}>
-          <CircleHelp size={19} /> {t('menu.howToPlay')}
-        </button>
-      </>
+        <div className={`caos-home-tool-list ${menuOpen ? 'is-open' : ''}`} id="caos-home-tools-panel">
+          <button
+            type="button"
+            className="caos-top-link"
+            onClick={() => {
+              soundEngine.playClick();
+              setLeaderboardOpen(true);
+            }}
+          >
+            <Trophy size={17} aria-hidden="true" /> {t('ranking.label')}
+          </button>
+          <button
+            type="button"
+            className="caos-top-link"
+            onClick={() => {
+              soundEngine.playClick();
+              setAccountOpen(true);
+            }}
+          >
+            <User size={17} aria-hidden="true" /> {account ? account.displayName : t('account.signIn')}
+          </button>
+          <button
+            type="button"
+            className="caos-top-link"
+            onClick={cycleLobbyTrack}
+            title={t('menu.studioTrack')}
+          >
+            <Music size={17} /> {lobbyTrack === 'lobby2' ? 'Fanfarra' : 'Groove'}
+          </button>
+          <button
+            type="button"
+            className="caos-top-link"
+            onClick={toggleMenuMute}
+            aria-label={t(muted ? 'menu.unmute' : 'menu.mute')}
+          >
+            {muted ? <VolumeX size={17} /> : <Volume2 size={17} />}
+          </button>
+          <LanguageSelector id="main-menu-lang" />
+          <button type="button" className="caos-top-link caos-home-help" onClick={() => guide.current.showModal()}>
+            <CircleHelp size={19} /> {t('menu.howToPlay')}
+          </button>
+        </div>
+      </div>
     }>
       <main className="caos-wrap caos-home-main">
         <section className="caos-hero caos-show" aria-labelledby="menu-title">
@@ -197,30 +251,31 @@ export function MainMenu({ onSelect }) {
                 {t('menu.joinWithCodeBtn')}
               </button>
             </div>
+            <div className="caos-mobile-catalogs">
+              {CATALOGS.map(({ mode, icon: Icon }) => (
+                <button key={mode} type="button" className="caos-top-link" onClick={() => openCatalog(mode)}>
+                  <Icon size={18} aria-hidden="true" /> {t(`menu.catalog.${mode}`)}
+                </button>
+              ))}
+            </div>
           </div>
 
           <div className="caos-set">
-            {[
-              { side: 'is-left', mode: 'cards', label: 'Cartas', aria: 'Abrir coleção de cartas' },
-              { side: 'is-right', mode: 'bosses', label: 'Chefões', aria: 'Abrir coleção de chefões' }
-            ].map((fan) => (
+            {CATALOGS.map((fan) => (
               <button
                 key={fan.side}
                 type="button"
                 className={`caos-fan ${fan.side}`}
-                aria-label={fan.aria}
-                title={fan.aria}
-                onClick={() => {
-                  soundEngine.playClick();
-                  setCatalogMode(fan.mode);
-                }}
+                aria-label={t(`menu.catalog.${fan.mode}`)}
+                title={t(`menu.catalog.${fan.mode}`)}
+                onClick={() => openCatalog(fan.mode)}
               >
                 {FAN_CARDS.map((k) => (
                   <span key={k} className="caos-fan-card" style={{ '--k': k }} aria-hidden="true">
                     <CardBack prismatic={k === 2} className="size-full" />
                   </span>
                 ))}
-                <span className="caos-fan-badge">{fan.label}</span>
+                <span className="caos-fan-badge">{t(`menu.catalog.${fan.mode}`)}</span>
               </button>
             ))}
             <div key={castIndex} className="caos-podiums" aria-hidden="true">
@@ -315,6 +370,16 @@ export function MainMenu({ onSelect }) {
       </dialog>
 
       <CatalogModal mode={catalogMode} onClose={() => setCatalogMode(null)} />
+      <AccountModal
+        open={accountOpen}
+        onClose={() => setAccountOpen(false)}
+        onOpenLeaderboard={() => setLeaderboardOpen(true)}
+      />
+      <LeaderboardModal
+        open={leaderboardOpen}
+        onClose={() => setLeaderboardOpen(false)}
+        onOpenAccount={() => setAccountOpen(true)}
+      />
     </MenuFrame>
   );
 }

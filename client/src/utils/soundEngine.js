@@ -489,7 +489,7 @@ class SoundEngine {
 
   // ---- Voice Element Routing ----
 
-  connectVoiceElement(audioEl) {
+  connectVoiceElement(audioEl, { robozao = false } = {}) {
     if (!audioEl) return false;
     this.init();
     if (!this.ctx || !this.voiceGain) return false;
@@ -497,12 +497,61 @@ class SoundEngine {
     try {
       if (!this._connectedVoiceElements.has(audioEl) && typeof this.ctx.createMediaElementSource === 'function') {
         const src = this.ctx.createMediaElementSource(audioEl);
-        src.connect(this.voiceGain);
+        if (robozao && typeof this.ctx.createBiquadFilter === 'function') {
+          const hp = this.ctx.createBiquadFilter();
+          hp.type = 'highpass';
+          hp.frequency.value = 210;
+
+          const mid = this.ctx.createBiquadFilter();
+          mid.type = 'peaking';
+          mid.frequency.value = 1850;
+          mid.Q.value = 1.6;
+          mid.gain.value = 4.2;
+
+          const lp = this.ctx.createBiquadFilter();
+          lp.type = 'lowpass';
+          lp.frequency.value = 5400;
+
+          src.connect(hp);
+          hp.connect(mid);
+          mid.connect(lp);
+          lp.connect(this.voiceGain);
+        } else {
+          src.connect(this.voiceGain);
+        }
         this._connectedVoiceElements.set(audioEl, src);
       }
       return true;
     } catch {
       return false;
+    }
+  }
+
+  playRobozaoBeep() {
+    if (this.muted || !canPlayOnRole(this.role, 'sfx')) return;
+    this.init();
+    if (!this.ctx || !this.sfxGain) return;
+    const t = this.ctx.currentTime;
+    const notes = [
+      { freq: 523.25, start: 0, dur: 0.065, vol: 0.14 },
+      { freq: 880, start: 0.075, dur: 0.095, vol: 0.16 }
+    ];
+    for (const n of notes) {
+      try {
+        const osc = this.ctx.createOscillator();
+        const g = this.ctx.createGain();
+        osc.type = 'square';
+        osc.frequency.setValueAtTime(n.freq, t + n.start);
+        g.gain.setValueAtTime(0.0001, t + n.start);
+        g.gain.linearRampToValueAtTime(n.vol, t + n.start + 0.01);
+        g.gain.exponentialRampToValueAtTime(0.0008, t + n.start + n.dur);
+        osc.connect(g);
+        g.connect(this.sfxGain);
+        osc.start(t + n.start);
+        osc.stop(t + n.start + n.dur + 0.02);
+      } catch {
+        // Ignore audio scheduling errors in mock/restricted environments
+      }
     }
   }
 

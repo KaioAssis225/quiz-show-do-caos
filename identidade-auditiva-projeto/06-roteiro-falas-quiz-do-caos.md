@@ -112,6 +112,11 @@ A narração que roda hoje no telão usa `speechSynthesis`. O projeto também te
 | `suspense_intro-01` | Abertura curta de leitura decisiva | baixo, firme | “Silêncio e escutem até o fim.” |
 | `suspense_intro-02` | Abertura curta de leitura decisiva | tom baixo | “Presta atenção nessa aqui.” |
 | `suspense_intro-03` | Abertura curta de leitura decisiva | firme, rápido | “Ouçam tudo antes de sair clicando igual doido.” |
+| `robozao_intro-01` | Apresentador passa a leitura da pergunta ao Robozão | irônico, pigarro cínico | “Eu jamais gastaria meus tokens... cof, cof, minha voz lendo perguntas idiotas pra vocês. Vai, Robozão.” |
+| `robozao_intro-02` | Apresentador passa a leitura da pergunta ao Robozão | risada debochada, vaidoso | “EU ler as perguntas? Hahahahaha! Não me faça piadas. Solta o Robozão aí.” |
+| `robozao_intro-03` | Apresentador passa a leitura da pergunta ao Robozão | direto pro estúdio, preguiçoso | “Produção, solta o Robozão pra ler as perguntas.” |
+| `robozao_intro-04` | Apresentador passa a leitura da pergunta ao Robozão | esnobe, sorriso seco | “Meu cachê é caro demais pra ler enunciado. Robozão, faz o trabalho braçal aí pra mim.” |
+| `robozao_intro-05` | Apresentador passa a leitura da pergunta ao Robozão | sarcasmo seco, entediado | “Eu tenho cara de teleprompter agora? Lê essa tranqueira aí, lata-velha.” |
 
 ### Resposta e cronômetro
 
@@ -236,6 +241,22 @@ A narração que roda hoje no telão usa `speechSynthesis`. O projeto também te
 | `blind_clock-01` | Instrução antes da contagem silenciosa | tom baixo | “Silêncio agora e contem na cabeça. Quero ver esse relógio falhar.” |
 | `blind_clock-02` | Instrução antes da contagem silenciosa | baixo, provocador | “Contem em silêncio, meus anjos. Se errarem por pouco, eu vou rir.” |
 | `blind_clock-03` | Instrução antes da contagem silenciosa | seco | “Agora é só vocês e a contagem na cabeça. Boa sorte.” |
+| `mg_odd_or_even-01` | Regra do minigame Ímpar ou Par | animado, provocador | “Ímpar ou Par no palco! Escolham o lado, joguem um número de zero a cinco e rezem pra soma ficar do lado de vocês.” |
+| `mg_odd_or_even-02` | Regra do minigame Ímpar ou Par | irônico, rápido | “Duelo de Ímpar ou Par! Escolhe um número no celular e torce pra matemática não te humilhar hoje.” |
+| `mg_tic_tac_toe-01` | Regra do minigame Jogo da Velha Turbo | energético, corte seco | “Jogo da Velha Turbo! Cinco segundos por jogada, fechou três em linha levou o duelo. Piscou, perdeu.” |
+| `mg_tic_tac_toe-02` | Regra do minigame Jogo da Velha Turbo | firme, pressa leve | “Tabuleiro na tela! Montem uma fileira de três antes que o relógio de cinco segundos jogue por vocês.” |
+| `mg_two_or_one-01` | Regra do minigame 2 ou 1 | animado, claro | “É Dois ou Um! Todo mundo escolhe um ou dois dedos, e só leva o prêmio quem ficar sozinho no número diferente.” |
+| `mg_two_or_one-02` | Regra do minigame 2 ou 1 | sarcástico leve | “Dois ou Um valendo! Escolham um ou dois no celular — se empatar com a manada, já era.” |
+| `mg_rps-01` | Regra do minigame Pedra, Papel e Tesoura | grandioso, direto | “Pedra, Papel e Tesoura melhor de três! Quem vencer duas mãos primeiro leva a Carta Lendária pra casa.” |
+| `mg_rps-02` | Regra do minigame Pedra, Papel e Tesoura | animado na medida | “Clássico no palco! Escolham pedra, papel ou tesoura e ganhem duas rodadas pra abocanhar a Lendária.” |
+| `mg_range_ball-01` | Regra do minigame Bola na Faixa | misterioso leve | “Bola na Faixa! Chutem um número de um a cem — quem chegar mais perto do alvo secreto fatura a Lendária.” |
+| `mg_range_ball-02` | Regra do minigame Bola na Faixa | provocador | “Mirem no escuro! Escolham de um a cem no celular e torçam pra colar no número secreto do estúdio.” |
+| `mg_blind_clock-01` | Regra do minigame Relógio Cego | tom baixo, tenso | “Relógio Cego! O cronômetro some da tela, contem o tempo na cabeça e apertem o botão no segundo exato.” |
+| `mg_blind_clock-02` | Regra do minigame Relógio Cego | baixo, firme | “Silêncio total! Sem relógio na tela, contem mentalmente e travem o botão o mais perto possível do alvo.” |
+| `mg_lowest_unique-01` | Regra do minigame Menor Número Único | claro, malicioso | “Menor Número Único! Escolham de um a dez — ganha quem acertar o menor número que ninguém mais repetiu.” |
+| `mg_lowest_unique-02` | Regra do minigame Menor Número Único | irônico | “Pensem diferente ou percam juntos! Escolham de um a dez; o menor número sem cópia leva a Lendária.” |
+| `mg_bomb_vaults-01` | Regra do minigame Cofres da Bomba | dramático, sorriso cínico | “Cofres da Bomba! Escolham um cofre pra abrir — um esconde a Carta Lendária e o resto é só fumaça.” |
+| `mg_bomb_vaults-02` | Regra do minigame Cofres da Bomba | provocador leve | “Hora de testar a sorte nos Cofres da Bomba! Cliquem no cofre certo e rezem pra não explodir na cara.” |
 
 ### Resultado do minigame
 

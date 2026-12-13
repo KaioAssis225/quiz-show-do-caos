@@ -26,6 +26,7 @@ export function AvatarArt({
   size,
   className = '',
   lazy = false,
+  fetchPriority,
   ariaLabel
 }) {
   const { t } = useI18n();
@@ -105,6 +106,7 @@ export function AvatarArt({
             width={384}
             height={384}
             loading={lazy ? 'lazy' : 'eager'}
+            fetchPriority={fetchPriority}
             decoding="async"
             draggable={false}
             className={`relative z-10 size-full object-contain transition-opacity duration-150 ${

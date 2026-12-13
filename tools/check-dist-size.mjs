@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { brotliDecompressSync, gunzipSync } from 'node:zlib';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -66,6 +67,14 @@ const bytesByExt = new Map();
 for (const filePath of distFiles) {
   const size = fs.statSync(filePath).size;
   const ext = path.extname(filePath).toLowerCase() || '(none)';
+  // Preload rewrites must be identical for compressed and uncompressed clients.
+  if (ext === '.br' || ext === '.gz') {
+    const decompress = ext === '.br' ? brotliDecompressSync : gunzipSync;
+    const original = fs.readFileSync(filePath.slice(0, -ext.length));
+    if (!decompress(fs.readFileSync(filePath)).equals(original)) {
+      throw new Error(`Compressed asset differs from its original: ${filePath}`);
+    }
+  }
   totalBytes += size;
   bytesByExt.set(ext, (bytesByExt.get(ext) || 0) + size);
   if (LAZY_AUDIO_EXTS.has(ext)) {

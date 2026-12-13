@@ -1,18 +1,23 @@
-import { useEffect, useRef } from 'react';
+import { startTransition, useEffect, useRef, useState } from 'react';
 import { ArrowLeft, Zap } from 'lucide-react';
 import { useI18n } from '../../context/I18nContext.jsx';
-import { AuditoriumStage25D, useStageParallax } from './AuditoriumStage25D.jsx';
+import AuditoriumStage25D from './AuditoriumStage25D.jsx';
 import './menu.css';
 
 export function MenuFrame({ children, onBack, actions, className = '' }) {
   const { t } = useI18n();
   const root = useRef(null);
-  useStageParallax(root);
+  const [stageReady, setStageReady] = useState(false);
+  // Let the interactive menu paint before mounting the decorative SVG crowd.
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => startTransition(() => setStageReady(true)));
+    return () => cancelAnimationFrame(frame);
+  }, []);
   const brand = <><span className="caos-mark"><Zap size={19} fill="currentColor" /></span> {t('common.brandName')}</>;
 
   return (
     <div ref={root} className={`caos-menu ${className}`}>
-      <AuditoriumStage25D />
+      {stageReady && <AuditoriumStage25D menuRef={root} />}
       <div className="caos-menu-shell">
         <header className="caos-top">
           {onBack ? (

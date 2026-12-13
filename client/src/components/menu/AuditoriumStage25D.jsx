@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { memo, useEffect } from 'react';
 import { isReducedMotionActive } from '../../utils/reduceFx.js';
 
 /*
@@ -146,7 +146,7 @@ function Person({ p }) {
 }
 
 /** Atualiza --px/--py (−1…1) no elemento raiz via requestAnimationFrame; desligado com movimento reduzido. */
-export function useStageParallax(ref) {
+function useStageParallax(ref) {
   useEffect(() => {
     const el = ref.current;
     if (!el || typeof window === 'undefined' || isReducedMotionActive()) return undefined;
@@ -173,7 +173,8 @@ export function useStageParallax(ref) {
   }, [ref]);
 }
 
-export function AuditoriumStage25D() {
+export default memo(function AuditoriumStage25D({ menuRef }) {
+  useStageParallax(menuRef);
   return (
     <div className="caos-auditorium" aria-hidden="true">
       {/* Z-0/Z-2 — parede do fundo + telão LED + anfiteatro em degraus */}
@@ -293,4 +294,4 @@ export function AuditoriumStage25D() {
       <div className="caos-aud-vignette" />
     </div>
   );
-}
+});

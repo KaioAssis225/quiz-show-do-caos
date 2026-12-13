@@ -178,10 +178,12 @@ def collect_card_sources() -> list[tuple[str, Path]]:
     legendary_cards = load_json(PROJECT / "server" / "data" / "legendaryCards.json")
     expected_ids = sorted({c["id"] for c in (*normal_cards, *legendary_cards)})
 
-    png_by_id = {
-        png.stem.split("-", 1)[1]: png
-        for png in sorted(CARDS_ORIGINALS_DIR.glob("[0-9][0-9]-*.png"))
-    }
+    png_by_id = {}
+    for png in sorted(CARDS_ORIGINALS_DIR.glob("[0-9][0-9]-*.png")):
+        stem = png.stem.split("-", 1)[1]
+        card_id = stem.removesuffix("-sem-texto")
+        if stem != card_id or card_id not in png_by_id:
+            png_by_id[card_id] = png
 
     resolved: list[tuple[str, Path]] = []
     for card_id in expected_ids:
@@ -212,8 +214,9 @@ def _process_card(item: tuple[str, Path]) -> tuple[dict, int, int]:
     card_id, src = item
     dest = CARDS_OUT_DIR / f"{card_id}.webp"
     src_size = src.stat().st_size
+    has_blank_plaques = src.stem.endswith("-sem-texto")
     with Image.open(src) as img:
-        rgb = clean_card_labels(img)
+        rgb = img.convert("RGB") if has_blank_plaques else clean_card_labels(img)
         resized = rgb.resize((480, 672), Image.Resampling.LANCZOS)
         width, height, nbytes = encode_webp(
             resized, dest, quality=CARD_QUALITY, preserve_alpha=False
@@ -223,10 +226,11 @@ def _process_card(item: tuple[str, Path]) -> tuple[dict, int, int]:
     if old_jpg.exists() and dest.exists() and nbytes > 0:
         old_jpg.unlink()
 
+    tool = PILLOW_TOOL if has_blank_plaques else f"{PILLOW_TOOL} + clean_card_labels"
     entry = {
         "path": rel_posix(dest),
         "source": rel_posix(src),
-        "tool": f"{PILLOW_TOOL} + clean_card_labels (q={CARD_QUALITY})",
+        "tool": f"{tool} (q={CARD_QUALITY})",
         "license": LICENSE_TAG,
         "width": width,
         "height": height,

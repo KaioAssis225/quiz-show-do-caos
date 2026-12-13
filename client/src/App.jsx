@@ -1,13 +1,19 @@
 import React, { useEffect, useState } from 'react';
-import { HostView } from './components/host/HostView.jsx';
-import { PlayerView } from './components/player/PlayerView.jsx';
 import { MainMenu } from './components/menu/MainMenu.jsx';
-import { SocketProvider } from './context/SocketContext.jsx';
-import { I18nProvider } from './context/I18nContext.jsx';
+import { I18nProvider, useI18n } from './context/I18nContext.jsx';
 import { AuthProvider } from './context/AuthContext.jsx';
 import { applyReduceFxAttribute, getReduceFx } from './utils/reduceFx.js';
 import { soundEngine } from './utils/soundEngine.js';
 import { readPlayerSession } from './utils/playerSession.js';
+
+const HostView = React.lazy(() => import('./components/host/HostView.jsx').then(m => ({ default: m.HostView })));
+const PlayerView = React.lazy(() => import('./components/player/PlayerView.jsx').then(m => ({ default: m.PlayerView })));
+const SocketProvider = React.lazy(() => import('./context/SocketContext.jsx').then(m => ({ default: m.SocketProvider })));
+
+function LoadingScreen() {
+  const { t } = useI18n();
+  return <div role="status" className="grid min-h-screen place-items-center">{t('common.loading')}</div>;
+}
 
 export default function App() {
   const params = new URLSearchParams(window.location.search);
@@ -68,23 +74,25 @@ export default function App() {
   return (
     <I18nProvider>
       <AuthProvider>
-        {mode === 'host' ? (
-          <SocketProvider key="host">
-            <HostView
-              initialSource={hostSource}
-              onBack={() => {
-                setHostSource('menu');
-                setMode('home');
-              }}
-            />
-          </SocketProvider>
-        ) : mode === 'player' ? (
-          <SocketProvider key="player">
-            <PlayerView initialCode={urlCode} onBack={() => setMode('home')} />
-          </SocketProvider>
-        ) : (
-          <MainMenu onSelect={handleSelectMode} />
-        )}
+        <React.Suspense fallback={<LoadingScreen />}>
+          {mode === 'host' ? (
+            <SocketProvider key="host">
+              <HostView
+                initialSource={hostSource}
+                onBack={() => {
+                  setHostSource('menu');
+                  setMode('home');
+                }}
+              />
+            </SocketProvider>
+          ) : mode === 'player' ? (
+            <SocketProvider key="player">
+              <PlayerView initialCode={urlCode} onBack={() => setMode('home')} />
+            </SocketProvider>
+          ) : (
+            <MainMenu onSelect={handleSelectMode} />
+          )}
+        </React.Suspense>
       </AuthProvider>
     </I18nProvider>
   );

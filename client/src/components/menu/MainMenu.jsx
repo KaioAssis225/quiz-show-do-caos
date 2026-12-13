@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { ArrowRight, CircleHelp, Crown, Layers, Menu, Music, Play, Smartphone, Swords, Trophy, Tv, User, Users, Volume2, VolumeX, X } from 'lucide-react';
 import { useI18n } from '../../context/I18nContext.jsx';
 import { useAuth } from '../../context/AuthContext.jsx';
@@ -10,9 +10,10 @@ import { AvatarArt } from '../common/AvatarArt.jsx';
 import { CardBack } from '../common/CardBack.jsx';
 import { LanguageSelector } from '../common/LanguageSelector.jsx';
 import { AccountModal } from './AccountModal.jsx';
-import { CatalogModal } from './CatalogModal.jsx';
 import { LeaderboardModal } from './LeaderboardModal.jsx';
 import { MenuFrame } from './MenuFrame.jsx';
+
+const CatalogModal = lazy(() => import('./CatalogModal.jsx').then(m => ({ default: m.CatalogModal })));
 
 const STAGE_CAST_TRIOS = [
   {
@@ -266,7 +267,6 @@ export function MainMenu({ onSelect }) {
                 key={fan.side}
                 type="button"
                 className={`caos-fan ${fan.side}`}
-                aria-label={t(`menu.catalog.${fan.mode}`)}
                 title={t(`menu.catalog.${fan.mode}`)}
                 onClick={() => openCatalog(fan.mode)}
               >
@@ -291,7 +291,7 @@ export function MainMenu({ onSelect }) {
                   >
                     <span className="caos-podium-pool" />
                     <div className="caos-podium-actor">
-                      <AvatarArt character={profile} mood={entry.mood} className="caos-podium-avatar" />
+                      <AvatarArt lazy fetchPriority="low" character={profile} mood={entry.mood} className="caos-podium-avatar" />
                     </div>
                     <div className="caos-podium-desk">
                       <span className="caos-podium-top" />
@@ -369,7 +369,11 @@ export function MainMenu({ onSelect }) {
         <button type="button" className="caos-button caos-primary" onClick={() => guide.current.close()}>{t('menu.gotIt')} <ArrowRight size={18} /></button>
       </dialog>
 
-      <CatalogModal mode={catalogMode} onClose={() => setCatalogMode(null)} />
+      {catalogMode && (
+        <Suspense fallback={<span role="status">{t('common.loading')}</span>}>
+          <CatalogModal mode={catalogMode} onClose={() => setCatalogMode(null)} />
+        </Suspense>
+      )}
       <AccountModal
         open={accountOpen}
         onClose={() => setAccountOpen(false)}

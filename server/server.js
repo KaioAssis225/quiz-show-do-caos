@@ -203,7 +203,19 @@ export function registerI18nRoutes(targetApp) {
 
 registerI18nRoutes(app);
 
-app.use(express.static(fileURLToPath(new URL('../client/dist/', import.meta.url))));
+const dist = fileURLToPath(new URL('../client/dist/', import.meta.url));
+// Vite fingerprints these bundles. Keep the original for clients without compression.
+app.get(/^\/assets\/[\w.-]+-[\w-]{8}\.(?:js|css)$/, (req, res, next) => {
+  res.vary('Accept-Encoding');
+  const encoding = req.acceptsEncodings('br', 'gzip', 'identity');
+  if (encoding !== 'br' && encoding !== 'gzip') return next();
+  const file = req.path.slice(1) + (encoding === 'br' ? '.br' : '.gz');
+  if (!fs.existsSync(path.join(dist, file))) return next();
+  res.type(path.extname(req.path));
+  res.set('Content-Encoding', encoding);
+  res.sendFile(file, { root: dist, immutable: true, maxAge: '1y' });
+});
+app.use(express.static(dist));
 
 export function attachSocketHandlers(socket) {
   // Helper seguro para ações de Host

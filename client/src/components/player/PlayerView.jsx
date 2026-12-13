@@ -1035,11 +1035,11 @@ export function PlayerView({ initialCode = '', onBack }) {
 
             {/* PREPARAÇÃO / ALVOS & MÃO EM LEQUE */}
             {publicState.phase === 'PREPARATION' && (
-              <div className="flex-1 flex flex-col justify-between gap-3">
-                <div className="studio-panel-warm border-2 border-yellow-300 rounded-2xl p-3.5 text-center shadow-lg">
+              <div className="flex-1 flex flex-col sm:justify-between gap-2 sm:gap-3">
+                <div className="studio-panel-warm border-2 border-yellow-300 rounded-2xl p-2 sm:p-3.5 text-center shadow-lg">
                   <div className="flex items-center justify-center gap-2 flex-wrap">
                     <span className="text-sm font-black uppercase">⚡ {t('preparation.playerSabotageHeader')}</span>
-                    <span className="px-2 py-0.5 rounded-full bg-yellow-400 text-black text-xs font-black uppercase">
+                    <span className="hidden sm:inline px-2 py-0.5 rounded-full bg-yellow-400 text-black text-xs font-black uppercase">
                       {t('veto.winnerThemeBadge', null, 'TEMA ESCOLHIDO')}
                     </span>
                   </div>
@@ -1062,7 +1062,7 @@ export function PlayerView({ initialCode = '', onBack }) {
 
                 {/* Leque horizontal com scroll snap (5:7 full-bleed sem cápsula dupla) */}
                 {hand.length > 0 ? (
-                  <div className={`space-y-3 ${targetSaturatedShake ? 'shake-hit' : ''}`}>
+                  <div className={`space-y-1 sm:space-y-3 ${targetSaturatedShake ? 'shake-hit' : ''}`}>
                     <div className="flex flex-wrap items-center justify-between gap-2 px-1">
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="text-xs font-black text-yellow-300">
@@ -1080,7 +1080,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                       <span className="text-xs font-bold text-fuchsia-200">{t('preparation.clickToSelect')}</span>
                     </div>
 
-                    <div className="flex items-end gap-2.5 overflow-x-auto snap-x snap-mandatory pt-7 pb-2 px-2">
+                    <div className="flex items-end gap-2.5 overflow-x-auto snap-x snap-mandatory pt-4 pb-1 sm:pt-7 sm:pb-2 px-2">
                       {hand.map((rawCard) => {
                         const c = tCard(rawCard);
                         const isSelected = activeCard?.instanceId === c.instanceId;
@@ -1133,7 +1133,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                       const frame = getCardFrameMeta(localizedActive);
                       const resolvedTarget = rivals.find((r) => r.id === activeTargetId) || null;
                       return (
-                        <div className={`studio-panel rounded-2xl border-2 p-4 space-y-2.5 shadow-xl ${frame.panelClass}`}>
+                        <div className={`studio-panel rounded-2xl border-2 p-2 space-y-1 sm:p-4 sm:space-y-2.5 shadow-xl ${frame.panelClass}`}>
                           <div className="flex flex-wrap items-center justify-between gap-2">
                             <div className="text-base md:text-lg font-black text-yellow-300">
                               {frame.seal} {localizedActive.name}

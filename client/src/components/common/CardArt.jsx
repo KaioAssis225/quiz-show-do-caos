@@ -106,6 +106,7 @@ function CardImage({ card, className, selected, liftOnSelect, isLegendary, flipp
   const { language, t, tCard } = useI18n();
   const [unavailable, setUnavailable] = useState(false);
   const [tilt, setTilt] = useState({ rx: 0, ry: 0 });
+  const hasPaintedFamilyIcon = card?.id === 'squid_ink' && !unavailable;
   const legendary = typeof isLegendary === 'boolean' ? isLegendary : Boolean(card?.isLegendary);
   const frame = getCardFrameMeta({ ...card, isLegendary: legendary });
   const family = resolveCardFamily(card, legendary);
@@ -114,7 +115,8 @@ function CardImage({ card, className, selected, liftOnSelect, isLegendary, flipp
   const title = localizedCard?.name !== card?.id ? localizedCard?.name : '';
   const brand = t('common.brandTitle', null, 'Quiz do Caos').replace(/^[¡!]+|[!！]+$/g, '').trim();
   const brandSize = Math.min(6.6, 71 / Array.from(brand).length);
-  const titleSize = Math.min(7.8, Math.max(5.5, 109 / (title?.length || 1)));
+  const titleWidth = hasPaintedFamilyIcon ? 99 : 109;
+  const titleSize = Math.min(7.8, Math.max(5.5, titleWidth / (title?.length || 1)));
   const translatedFamily = t(`menu.catalog.${family.key}`, null, family.label);
   const familyLabel = language === 'pt' && (card?.attribute || legendary)
     ? family.label
@@ -175,7 +177,7 @@ function CardImage({ card, className, selected, liftOnSelect, isLegendary, flipp
         <div
           className={`card-25d qdc-card-frame relative size-full overflow-hidden rounded-[5%] ${
             legendary ? 'foil' : ''
-          } ${selected ? frame.selectedRingClass : ''}`}
+          } ${selected ? frame.selectedRingClass : ''} ${hasPaintedFamilyIcon ? 'qdc-card-frame--painted-icon' : ''}`}
           data-card-family={family.key}
           style={{
             backfaceVisibility: 'hidden',
@@ -207,7 +209,7 @@ function CardImage({ card, className, selected, liftOnSelect, isLegendary, flipp
             <>
               <div className="qdc-card-brand" aria-hidden="true" style={{ fontSize: `${brandSize}cqi` }}>{brand}</div>
               <div className="qdc-card-family">
-                <FamilyIcon className="qdc-card-family-icon" aria-hidden="true" />
+                {!hasPaintedFamilyIcon && <FamilyIcon className="qdc-card-family-icon" aria-hidden="true" />}
                 <span className="qdc-card-family-label">{familyLabel}</span>
               </div>
               {Number.isFinite(card?.cost) && card.cost > 0 && (

@@ -67,6 +67,13 @@
   opacity: 0.5;
   animation: caosEq 1.5s ease-in-out infinite alternate;
 }
+/* Keep the row movement on small screens without animating each spectator. */
+@media (max-width: 639px) {
+  .caos-aud-person.is-arms, .caos-aud-stick, .caos-aud-eq {
+    animation: none;
+  }
+}
+
 .caos-aud-neon {
   fill: none;
   stroke-width: 4;

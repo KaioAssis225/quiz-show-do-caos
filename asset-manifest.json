@@ -1131,12 +1131,12 @@
   },
   {
     "path": "client/public/card-art/squid_ink.webp",
-    "source": "identidade-visual-cartas/referencias-v2/01-squid_ink.png",
-    "tool": "Pillow 12.3.0 (WEBP, method=6) + clean_card_labels (q=66)",
+    "source": "identidade-visual-cartas/referencias-v2/01-squid_ink-sem-texto.png",
+    "tool": "Chromium Canvas (WebP, q=66)",
     "license": "proprietary-quiz-do-caos",
     "width": 480,
     "height": 672,
-    "bytes": 24682,
+    "bytes": 24960,
     "qa_status": "passed"
   },
   {

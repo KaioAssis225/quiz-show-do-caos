@@ -210,7 +210,6 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
   const myMg = privateState?.miniGame;
   const myId = privateState?.playerId || null;
 
-  const [duelBetInput, setDuelBetInput] = useState(100);
   const [oddEvenParity, setOddEvenParity] = useState('par');
   const [oddEvenNum, setOddEvenNum] = useState(2);
   const [rangeMin, setRangeMin] = useState(40);
@@ -484,7 +483,6 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                           key={val}
                           type="button"
                           onClick={() => {
-                            setDuelBetInput(val);
                             emitWithFeedback('player:miniGameBet', { amount: val });
                           }}
                           className={`flex-1 py-2 rounded-xl font-black text-xs border-2 cursor-pointer ${
@@ -493,12 +491,12 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                               : 'bg-white/15 border-white/25 text-white hover:bg-white/25'
                           }`}
                         >
-                          {val} {ptsAbbr}
+                          {t('ux.placeBet', { amount: val, pts: ptsAbbr }, 'Apostar {amount} {pts}')}
                         </button>
                       ))}
                   </div>
                   <div className="text-xs text-center text-white/80">
-                    {t('minigame.duel.betAdjustmentHint', { amount: duelBetInput })}
+                    {t('ux.duelBetHint', null, 'O valor é ajustado pelo menor saldo. Se alguém não puder apostar, o Pote de Honra vem da casa.')}
                   </div>
                 </div>
               )}

@@ -9,13 +9,14 @@ import { BossRoundBanner } from '../common/BossRoundBanner.jsx';
 import { CardArt, getCardFrameMeta } from '../common/CardArt.jsx';
 import { CardBack } from '../common/CardBack.jsx';
 import { CardCutIn } from '../common/CardCutIn.jsx';
+import { NarratorStageBadge } from '../common/NarratorStageBadge.jsx';
 import { StageStingerOverlay } from '../common/StageStingerOverlay.jsx';
 import { CardPreviewTrigger } from '../common/CardPreviewTrigger.jsx';
 import { CountdownBadge } from '../common/CountdownBadge.jsx';
 import { DifficultyBadge } from '../common/DifficultyBadge.jsx';
 import { RaceBar } from '../common/RaceBar.jsx';
 import { TigrinhoPanel } from '../common/TigrinhoPanel.jsx';
-import { MerchantPurchase } from '../common/MerchantPurchase.jsx';
+import { MerchantDiscardDialog, MerchantPurchase } from '../common/MerchantPurchase.jsx';
 import { MiniGameArena } from '../common/MiniGameArena.jsx';
 import { StudioStage } from './StudioStage.jsx';
 import { MinigameIce } from '../player/MinigameIce.jsx';
@@ -1412,7 +1413,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
       bossId={activeBossId}
       overlaySlot={
         <>
-          <StageStingerOverlay publicState={publicState} />
+          <StageStingerOverlay publicState={publicState} compact={!publicState.paused || Boolean(hostPlayerFromPublic)} />
           <CardCutIn
             battleFeed={publicState.battleFeed}
             players={publicState.players}
@@ -1555,13 +1556,16 @@ export function HostView({ initialSource = 'menu', onBack }) {
       </header>
 
       {(subtitle?.visible || (voiceOn && voiceHost.getSubtitlesEnabled())) && (
-        <div role="status" aria-live="polite" className="grid min-h-10 place-items-center">
+        <div role="status" aria-live="polite" className="grid min-h-14 place-items-center">
           {subtitle?.visible && subtitle.text && (
-            <div className="studio-panel w-full max-w-5xl rounded-xl border border-[var(--studio-border)] px-3 py-1.5 text-center text-sm leading-snug font-semibold text-[var(--studio-text)]">
-              <span className="font-black text-[var(--gold-show)]">
-                {resolveSubtitleSpeaker(subtitle.speaker, publicState, t)}:{' '}
-              </span>
-              {subtitle.text}
+            <div className="studio-panel flex w-full max-w-5xl items-center gap-3 rounded-2xl border border-[var(--studio-border)] px-3 py-1.5 text-left text-sm leading-snug font-semibold text-[var(--studio-text)] md:text-base">
+              <NarratorStageBadge speaker={subtitle.speaker} publicState={publicState} />
+              <div className="min-w-0 flex-1">
+                <span className="font-black text-[var(--gold-show)]">
+                  {resolveSubtitleSpeaker(subtitle.speaker, publicState, t)}:{' '}
+                </span>
+                {subtitle.text}
+              </div>
             </div>
           )}
         </div>
@@ -2614,6 +2618,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                   <TigrinhoPanel
                     socket={socket}
                     publicTigrinho={publicState.tigrinho}
+                    requireQuizClose={['ladder', 'classic_18'].includes(publicState.settings?.deckMode)}
                     privateTigrinho={isHostPlaying ? privateState?.tigrinho : null}
                     playerScore={isHostPlaying ? privateState?.score || 0 : 0}
                     inDebt={isHostPlaying ? Boolean(privateState?.inDebt) : false}
@@ -2746,11 +2751,12 @@ export function HostView({ initialSource = 'menu', onBack }) {
 
                       {/* Modal de descarte do Host-Jogador se mão cheia (5/5 ou 6/5) */}
                       {pendingBuyStockId && isHostPlaying && (
-                        <div
-                          role="dialog"
-                          aria-modal="true"
-                          aria-label={t('merchant.handFullTitle')}
-                          className="absolute inset-0 z-30 bg-black/95 p-5 flex flex-col justify-center gap-3 rounded-2xl border-2 border-yellow-400 overflow-y-auto"
+                        <MerchantDiscardDialog
+                          title={t('merchant.handFullTitle')}
+                          onCancel={() => {
+                            setPendingBuyStockId(null);
+                            setSelectedDiscardIds([]);
+                          }}
                         >
                           <div className="text-center">
                             <div className="text-base font-black text-yellow-300">
@@ -2768,6 +2774,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                                 <button
                                   key={c.instanceId}
                                   type="button"
+                                  aria-pressed={neededMerchantDiscards > 1 ? picked : undefined}
                                   onClick={() => handleHostToggleDiscardPick(c.instanceId)}
                                   className={`p-2.5 rounded-xl bg-gradient-to-r ${c.color} border-2 flex items-center justify-between text-xs font-black cursor-pointer ${
                                     picked ? 'ring-4 ring-yellow-300 border-white' : ''
@@ -2812,7 +2819,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                           >
                             {t('merchant.cancelBuy')}
                           </button>
-                        </div>
+                        </MerchantDiscardDialog>
                       )}
                     </div>
                   </>

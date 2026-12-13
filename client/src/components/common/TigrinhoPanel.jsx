@@ -37,6 +37,7 @@ export function TigrinhoPanel({
   playerScore,
   inDebt,
   canPlay = true,
+  requireQuizClose = false,
   paused = false,
   players = []
 }) {
@@ -191,7 +192,7 @@ export function TigrinhoPanel({
           ) : (
             <><span aria-hidden="true">✕ 💀 </span>{t('tigrinho.lostBanner', { delta: settledResult.delta })}</>
           )}
-          {settledResult.matchPoint && (
+          {settledResult.matchPoint && requireQuizClose && (
             <div className="mt-1 text-yellow-300">🔥 {t('badges.matchPointCloseQuiz')}</div>
           )}
         </div>

@@ -2,9 +2,12 @@ import React, { useEffect, useRef, useState } from 'react';
 import { useI18n } from '../../context/I18nContext.jsx';
 import { isReducedMotionActive } from '../../utils/reduceFx.js';
 
-export function MinigameInk({ onCleared }) {
+export function MinigameInk({ onCleared, onRestoreFocus }) {
   const { t } = useI18n();
   const canvasRef = useRef(null);
+  const clearButtonRef = useRef(null);
+  const restoreFocus = useRef(onRestoreFocus);
+  restoreFocus.current = onRestoreFocus;
   const [progress, setProgress] = useState(0);
   const [cleanFlash, setCleanFlash] = useState(false);
   const strokesRef = useRef(0);
@@ -34,6 +37,17 @@ export function MinigameInk({ onCleared }) {
       );
       ctx.fill();
     }
+  }, []);
+
+  useEffect(() => {
+    const button = clearButtonRef.current;
+    button?.focus({ preventScroll: true });
+    return () => {
+      if (document.activeElement !== button && document.activeElement !== document.body) return;
+      requestAnimationFrame(() => {
+        if (document.activeElement === document.body) restoreFocus.current?.();
+      });
+    };
   }, []);
 
   const scrub = (clientX, clientY) => {
@@ -142,6 +156,7 @@ export function MinigameInk({ onCleared }) {
       <div className="relative z-10 m-3 flex flex-col items-center gap-2">
         <div
           role="progressbar"
+          aria-label={t('ux.inkProgress', null, 'Progresso da limpeza da tinta')}
           aria-valuenow={progress}
           aria-valuemin={0}
           aria-valuemax={100}
@@ -154,10 +169,11 @@ export function MinigameInk({ onCleared }) {
         </div>
         <button
           type="button"
+          ref={clearButtonRef}
           onClick={scrubBurst}
           className="px-4 py-2 rounded-full bg-black/90 hover:bg-slate-900 border-2 border-yellow-400 text-xs font-black text-yellow-300 tabular-nums shadow-lg active:scale-95 cursor-pointer focus-visible:ring-2 focus-visible:ring-cyan-300"
         >
-          🧽 {t('effects.inkProgress', { pct: progress })} · Clique / Espaço
+          <span aria-hidden="true">🧽</span> {t('ux.clearInk', null, 'Limpar tinta')} · {progress}%
         </button>
       </div>
     </div>

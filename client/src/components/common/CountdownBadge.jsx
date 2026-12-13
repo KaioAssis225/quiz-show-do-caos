@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { useI18n } from '../../context/I18nContext.jsx';
 import { soundEngine } from '../../utils/soundEngine.js';
 
 export function CountdownBadge({
@@ -7,8 +8,10 @@ export function CountdownBadge({
   paused = false,
   pausedRemainingMs = 0,
   phase = '',
-  urgentSound = false
+  urgentSound = false,
+  announceUrgency = false
 }) {
+  const { t } = useI18n();
   const [secondsLeft, setSecondsLeft] = useState(0);
   const lastTickSecRef = useRef(null);
 
@@ -74,16 +77,25 @@ export function CountdownBadge({
   const urgent = !paused && secondsLeft > 0 && secondsLeft <= 5;
 
   return (
-    <div
-      className={`px-4 py-1.5 rounded-2xl border-3 font-black text-xl md:text-2xl tabular-nums telop-text transition-transform ${
-        paused
-          ? 'bg-gradient-to-b from-slate-700 to-slate-900 border-amber-300 text-amber-200'
-          : urgent
-            ? 'bg-gradient-to-b from-red-500 to-red-800 border-yellow-300 scale-110 glow-pulse'
-            : 'bg-gradient-to-b from-amber-500 to-red-700 border-yellow-300'
-      }`}
-    >
-      {paused ? '⏸' : '⏱'} {secondsLeft}s
-    </div>
+    <>
+      <div
+        role="timer"
+        aria-label={t('ux.clock', null, 'Tempo restante')}
+        className={`px-4 py-1.5 rounded-2xl border-3 font-black text-xl md:text-2xl tabular-nums telop-text transition-transform ${
+          paused
+            ? 'bg-gradient-to-b from-slate-700 to-slate-900 border-amber-300 text-amber-200'
+            : urgent
+              ? 'bg-gradient-to-b from-red-500 to-red-800 border-yellow-300 scale-110 glow-pulse'
+              : 'bg-gradient-to-b from-amber-500 to-red-700 border-yellow-300'
+        }`}
+      >
+        {paused ? '⏸' : '⏱'} {secondsLeft}s
+      </div>
+      {announceUrgency && (
+        <span role="status" className="sr-only">
+          {urgent && secondsLeft === 5 ? t('ux.fiveSeconds', null, 'Faltam cinco segundos.') : ''}
+        </span>
+      )}
+    </>
   );
 }

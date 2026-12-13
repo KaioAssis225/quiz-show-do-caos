@@ -902,3 +902,85 @@ html[data-reduce-fx="true"] .veto-receded,
 html[data-reduce-fx="true"] [data-lighting] {
   transition: none !important;
 }
+
+/* Keep the actions within reach while the preparation clock is running. */
+.player-preparation-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+  gap: 0.5rem;
+  align-items: stretch;
+}
+
+@media (max-width: 639px) {
+  [data-player-phase="PREPARATION"] {
+    margin-block-end: calc(8rem + env(safe-area-inset-bottom));
+  }
+
+  .player-preparation-actions {
+    position: fixed;
+    inset-inline-start: max(12px, env(safe-area-inset-left));
+    inset-inline-end: max(12px, env(safe-area-inset-right));
+    inset-block-end: 0;
+    z-index: 25;
+    padding-inline: 0.5rem;
+    border: 1px solid var(--studio-border);
+  }
+
+  .player-preparation-buttons > button {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 639px) and (max-height: 740px) {
+  :is([data-player-phase="QUESTION"], [data-player-phase="QUESTION_READING"]) .player-phase-header {
+    position: sticky;
+    top: 0;
+    z-index: 21;
+    padding: 0.375rem 0.625rem;
+    background: #101327;
+  }
+
+  :is([data-player-phase="QUESTION"], [data-player-phase="QUESTION_READING"]) .player-question-identity,
+  :is([data-player-phase="QUESTION"], [data-player-phase="QUESTION_READING"]) .player-race-progress {
+    display: none;
+  }
+
+  :is([data-player-phase="QUESTION"], [data-player-phase="QUESTION_READING"]) .player-race-section:not(:has(.match-point-flash)) {
+    display: none;
+  }
+
+  :is([data-player-phase="QUESTION"], [data-player-phase="QUESTION_READING"]) .player-phase-layout {
+    padding: 0.625rem;
+  }
+
+  :is([data-player-phase="QUESTION"], [data-player-phase="QUESTION_READING"]) .player-phase-main,
+  .player-question-area {
+    min-height: 0;
+  }
+
+  .player-question-prompt {
+    padding: 0.625rem;
+  }
+
+  .player-question-options {
+    gap: 0.375rem;
+  }
+
+  .player-question-option {
+    padding: 0.375rem 0.625rem;
+  }
+
+  .player-answer-choice-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .player-answer-confirmation {
+    padding-block: 0.375rem;
+  }
+}

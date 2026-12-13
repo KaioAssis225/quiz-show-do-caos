@@ -1,5 +1,22 @@
 {
   "pt": {
+    "ux": {
+      "accountSignIn": "Entrar na conta",
+      "ladderDesc": "Comece com poucas cartas e desbloqueie novos efeitos durante e entre partidas.",
+      "answerNow": "Agora responda.",
+      "currentTarget": "Alvo atual: {name}",
+      "changeTargetTip": "Escolha outro rival se quiser trocar o alvo.",
+      "fireAt": "Jogar {card} em {name}",
+      "yourChoice": "Sua escolha",
+      "clock": "Tempo restante",
+      "fiveSeconds": "Faltam cinco segundos.",
+      "inkProgress": "Progresso da limpeza da tinta",
+      "clearInk": "Limpar tinta",
+      "guideFinish": "Quem chega à meta pode vencer. Na Escada e no Clássico, se passar da meta com pontos extras, acerte uma pergunta para confirmar.",
+      "placeBet": "Apostar {amount} {pts}",
+      "duelBetHint": "O valor é ajustado pelo menor saldo. Se alguém não puder apostar, o Pote de Honra vem da casa.",
+      "skipStinger": "Pular vinheta"
+    },
     "appTitle": "Quiz Show do Caos",
     "appSubtitle": "A mistura explosiva de Show do Milhão, Game Show Japonês e Sabotagem de Munchkin!",
     "hostScreenButton": "TELÃO DO HOST (TV/PC)",
@@ -912,6 +929,23 @@
     }
   },
   "en": {
+    "ux": {
+      "accountSignIn": "Sign in to your account",
+      "ladderDesc": "Start with a small hand and unlock new effects during and between matches.",
+      "answerNow": "Answer now.",
+      "currentTarget": "Current target: {name}",
+      "changeTargetTip": "Choose another rival to change the target.",
+      "fireAt": "Play {card} on {name}",
+      "yourChoice": "Your choice",
+      "clock": "Time remaining",
+      "fiveSeconds": "Five seconds left.",
+      "inkProgress": "Ink removal progress",
+      "clearInk": "Clear ink",
+      "guideFinish": "Reach the target to win. In Ladder and Classic, answer correctly to confirm a win if bonus points took you over the target.",
+      "placeBet": "Bet {amount} {pts}",
+      "duelBetHint": "The lower balance limits the stake. If someone cannot bet, the house funds the Honor Pot.",
+      "skipStinger": "Skip intro"
+    },
     "appTitle": "Chaos Quiz Show",
     "appSubtitle": "The explosive mix of Millionaire Show, Japanese Game Show, and Munchkin Sabotage!",
     "hostScreenButton": "HOST SCREEN (TV/PC)",
@@ -1824,6 +1858,23 @@
     }
   },
   "es": {
+    "ux": {
+      "accountSignIn": "Entrar en tu cuenta",
+      "ladderDesc": "Empieza con pocas cartas y desbloquea nuevos efectos durante y entre partidas.",
+      "answerNow": "Responde ahora.",
+      "currentTarget": "Objetivo actual: {name}",
+      "changeTargetTip": "Elige otro rival para cambiar el objetivo.",
+      "fireAt": "Usar {card} contra {name}",
+      "yourChoice": "Tu elección",
+      "clock": "Tiempo restante",
+      "fiveSeconds": "Quedan cinco segundos.",
+      "inkProgress": "Progreso al limpiar la tinta",
+      "clearInk": "Limpiar tinta",
+      "guideFinish": "Alcanza la meta para ganar. En Escalera y Clásico, acierta una pregunta para confirmar la victoria si superaste la meta con puntos extra.",
+      "placeBet": "Apostar {amount} {pts}",
+      "duelBetHint": "El saldo menor limita la apuesta. Si alguien no puede apostar, la casa aporta el bote de honor.",
+      "skipStinger": "Saltar introducción"
+    },
     "appTitle": "Quiz Show del Caos",
     "appSubtitle": "¡La mezcla explosiva de Show del Millón, Game Show Japonés y Sabotaje de Munchkin!",
     "hostScreenButton": "PANTALLA DEL HOST (TV/PC)",
@@ -2700,6 +2751,23 @@
     }
   },
   "ru": {
+    "ux": {
+      "accountSignIn": "Войти в аккаунт",
+      "ladderDesc": "Начните с нескольких карт и открывайте новые эффекты во время и между матчами.",
+      "answerNow": "Отвечайте сейчас.",
+      "currentTarget": "Текущая цель: {name}",
+      "changeTargetTip": "Выберите другого соперника, чтобы сменить цель.",
+      "fireAt": "Сыграть {card} против {name}",
+      "yourChoice": "Ваш выбор",
+      "clock": "Оставшееся время",
+      "fiveSeconds": "Осталось пять секунд.",
+      "inkProgress": "Прогресс очистки чернил",
+      "clearInk": "Очистить чернила",
+      "guideFinish": "Достигните цели, чтобы победить. В режимах «Лестница» и «Классика», если порог пройден за счёт бонусов, подтвердите победу правильным ответом.",
+      "placeBet": "Поставить {amount} {pts}",
+      "duelBetHint": "Ставку ограничивает меньший баланс. Если кто-то не может поставить, призовой фонд выделяет студия.",
+      "skipStinger": "Пропустить заставку"
+    },
     "appTitle": "Шоу Хаос-Викторины",
     "appSubtitle": "Взрывная смесь Кто хочет стать миллионером, Японского телешоу и Подлянок Манчкина!",
     "hostScreenButton": "ЭКРАН ВЕДУЩЕГО (ТВ/ПК)",
@@ -3576,6 +3644,23 @@
     }
   },
   "ja": {
+    "ux": {
+      "accountSignIn": "アカウントにログイン",
+      "ladderDesc": "少ない手札で始め、試合中や試合の合間に新しい効果を解放します。",
+      "answerNow": "今すぐ回答してください。",
+      "currentTarget": "現在の対象：{name}",
+      "changeTargetTip": "別のライバルを選ぶと対象を変更できます。",
+      "fireAt": "{name} に {card} を使う",
+      "yourChoice": "あなたの選択",
+      "clock": "残り時間",
+      "fiveSeconds": "残り5秒です。",
+      "inkProgress": "インク除去の進み具合",
+      "clearInk": "インクを消す",
+      "guideFinish": "目標点に達すると勝てます。ラダーとクラシックでは、追加点で目標を超えた場合、正解して勝利を確定させます。",
+      "placeBet": "{amount} {pts} を賭ける",
+      "duelBetHint": "少ない方の残高が上限です。賭けられない人がいれば、賞金は主催者が出します。",
+      "skipStinger": "演出をスキップ"
+    },
     "appTitle": "カオスクイズショー",
     "appSubtitle": "ミリオネア、日本のバラエティ番組、マンチキンの妨害が融合した爆笑クイズ！",
     "hostScreenButton": "ホスト画面（TV/PC）",
@@ -4452,6 +4537,23 @@
     }
   },
   "ko": {
+    "ux": {
+      "accountSignIn": "계정에 로그인",
+      "ladderDesc": "적은 카드로 시작해 경기 중과 경기 사이에 새로운 효과를 해제합니다.",
+      "answerNow": "지금 답하세요.",
+      "currentTarget": "현재 대상: {name}",
+      "changeTargetTip": "다른 상대를 선택해 대상을 바꾸세요.",
+      "fireAt": "{name}에게 {card} 사용",
+      "yourChoice": "선택한 답",
+      "clock": "남은 시간",
+      "fiveSeconds": "5초 남았습니다.",
+      "inkProgress": "잉크 제거 진행률",
+      "clearInk": "잉크 지우기",
+      "guideFinish": "목표 점수에 도달하면 이길 수 있습니다. 래더와 클래식에서는 추가 점수로 목표를 넘겼다면 정답을 맞혀 승리를 확정하세요.",
+      "placeBet": "{amount} {pts} 걸기",
+      "duelBetHint": "더 적은 잔액이 판돈의 한도입니다. 베팅할 수 없는 사람이 있으면 스튜디오가 상금을 냅니다.",
+      "skipStinger": "인트로 건너뛰기"
+    },
     "appTitle": "카오스 퀴즈 쇼",
     "appSubtitle": "장학퀴즈, 일본 예능 쇼, 머치킨식 방해가 결합된 폭소 퀴즈 대전!",
     "hostScreenButton": "호스트 화면 (TV/PC)",
@@ -5328,6 +5430,23 @@
     }
   },
   "zh": {
+    "ux": {
+      "accountSignIn": "登录账户",
+      "ladderDesc": "从少量手牌开始，在对局中和对局间解锁新效果。",
+      "answerNow": "现在请作答。",
+      "currentTarget": "当前目标：{name}",
+      "changeTargetTip": "选择其他对手即可切换目标。",
+      "fireAt": "对 {name} 使用 {card}",
+      "yourChoice": "你的选择",
+      "clock": "剩余时间",
+      "fiveSeconds": "还剩五秒。",
+      "inkProgress": "清除墨汁进度",
+      "clearInk": "清除墨汁",
+      "guideFinish": "达到目标分数即可获胜。在阶梯和经典模式中，若凭额外分数超过目标，答对一道题才能确认胜利。",
+      "placeBet": "下注 {amount} {pts}",
+      "duelBetHint": "下注上限取决于较少的一方余额。如果有人无法下注，奖池由节目组提供。",
+      "skipStinger": "跳过开场"
+    },
     "appTitle": "混乱问答秀",
     "appSubtitle": "百万富翁、日本爆笑综艺与小白世纪大乱斗的究极融合！",
     "hostScreenButton": "主持人投屏（TV/PC）",
@@ -6204,6 +6323,23 @@
     }
   },
   "fr": {
+    "ux": {
+      "accountSignIn": "Se connecter à son compte",
+      "ladderDesc": "Commencez avec peu de cartes et débloquez des effets pendant et entre les parties.",
+      "answerNow": "Répondez maintenant.",
+      "currentTarget": "Cible actuelle : {name}",
+      "changeTargetTip": "Choisissez un autre adversaire pour changer de cible.",
+      "fireAt": "Jouer {card} contre {name}",
+      "yourChoice": "Votre choix",
+      "clock": "Temps restant",
+      "fiveSeconds": "Il reste cinq secondes.",
+      "inkProgress": "Progression du nettoyage de l’encre",
+      "clearInk": "Effacer l’encre",
+      "guideFinish": "Atteignez le score cible pour gagner. En modes Progressif et Classique, si des points bonus vous font dépasser la cible, donnez une bonne réponse pour confirmer la victoire.",
+      "placeBet": "Miser {amount} {pts}",
+      "duelBetHint": "Le solde le plus faible limite la mise. Si quelqu’un ne peut pas miser, la maison finance la cagnotte d’honneur.",
+      "skipStinger": "Passer l’intro"
+    },
     "appTitle": "Quiz Show du Chaos",
     "appSubtitle": "Le cocktail explosif de Qui veut gagner des millions, Game Show Japonais et Sabotage Munchkin !",
     "hostScreenButton": "ÉCRAN DU HOST (TV/PC)",
@@ -7080,6 +7216,23 @@
     }
   },
   "de": {
+    "ux": {
+      "accountSignIn": "Beim Konto anmelden",
+      "ladderDesc": "Starte mit wenigen Karten und schalte während und zwischen Partien neue Effekte frei.",
+      "answerNow": "Antworte jetzt.",
+      "currentTarget": "Aktuelles Ziel: {name}",
+      "changeTargetTip": "Wähle einen anderen Rivalen, um das Ziel zu ändern.",
+      "fireAt": "{card} gegen {name} spielen",
+      "yourChoice": "Deine Wahl",
+      "clock": "Verbleibende Zeit",
+      "fiveSeconds": "Noch fünf Sekunden.",
+      "inkProgress": "Fortschritt beim Entfernen der Tinte",
+      "clearInk": "Tinte entfernen",
+      "guideFinish": "Erreiche das Punkteziel, um zu gewinnen. Hast du es in der Leiter oder im klassischen Modus durch Bonuspunkte überschritten, bestätige den Sieg mit einer richtigen Antwort.",
+      "placeBet": "{amount} {pts} setzen",
+      "duelBetHint": "Der niedrigere Punktestand begrenzt den Einsatz. Kann jemand nicht setzen, stellt das Studio den Ehrenjackpot.",
+      "skipStinger": "Intro überspringen"
+    },
     "appTitle": "Chaos Quiz Show",
     "appSubtitle": "Die explosive Mischung aus Wer wird Millionär, Japanischer Gameshow und Munchkin-Sabotage!",
     "hostScreenButton": "HOST-BILDSCHIRM (TV/PC)",
@@ -7956,6 +8109,23 @@
     }
   },
   "tr": {
+    "ux": {
+      "accountSignIn": "Hesaba giriş yap",
+      "ladderDesc": "Az sayıda kartla başla, maçlar sırasında ve aralarında yeni etkiler aç.",
+      "answerNow": "Şimdi yanıtla.",
+      "currentTarget": "Mevcut hedef: {name}",
+      "changeTargetTip": "Hedefi değiştirmek için başka bir rakip seç.",
+      "fireAt": "{name} üzerinde {card} kullan",
+      "yourChoice": "Seçimin",
+      "clock": "Kalan süre",
+      "fiveSeconds": "Beş saniye kaldı.",
+      "inkProgress": "Mürekkep temizleme ilerlemesi",
+      "clearInk": "Mürekkebi temizle",
+      "guideFinish": "Kazanmak için hedef puana ulaş. Merdiven ve Klasik modda hedefi bonus puanlarla aştıysan galibiyeti doğru bir yanıtla onayla.",
+      "placeBet": "{amount} {pts} yatır",
+      "duelBetHint": "Bahsi düşük bakiye sınırlar. Biri bahis yapamıyorsa Onur Potu stüdyodan gelir.",
+      "skipStinger": "Girişi atla"
+    },
     "appTitle": "Kaos Bilgi Yarışması",
     "appSubtitle": "Kim Milyoner Olmak İster, Japon Yarışma Programları ve Munchkin Sabotajının patlayıcı birleşimi!",
     "hostScreenButton": "HOST EKRANI (TV/PC)",
@@ -8832,6 +9002,23 @@
     }
   },
   "ar": {
+    "ux": {
+      "accountSignIn": "تسجيل الدخول إلى حسابك",
+      "ladderDesc": "ابدأ ببطاقات قليلة وافتح تأثيرات جديدة أثناء المباريات وبينها.",
+      "answerNow": "أجب الآن.",
+      "currentTarget": "الهدف الحالي: {name}",
+      "changeTargetTip": "اختر منافسًا آخر لتغيير الهدف.",
+      "fireAt": "استخدم {card} ضد {name}",
+      "yourChoice": "اختيارك",
+      "clock": "الوقت المتبقي",
+      "fiveSeconds": "تبقت خمس ثوانٍ.",
+      "inkProgress": "تقدم تنظيف الحبر",
+      "clearInk": "امسح الحبر",
+      "guideFinish": "بلغ النقاط المطلوبة للفوز. في الوضعين التدريجي والكلاسيكي، إذا تجاوزت الهدف بنقاط إضافية فأجب إجابة صحيحة لتأكيد الفوز.",
+      "placeBet": "راهن بـ {amount} {pts}",
+      "duelBetHint": "يحدد الرصيد الأقل حد الرهان. إذا تعذر على أحدهما الرهان، يقدم الاستوديو الجائزة.",
+      "skipStinger": "تخط المقدمة"
+    },
     "appTitle": "عرض مسابقة الفوضى",
     "appSubtitle": "المزيج المتفجر بين من سيربح المليون، وبرامج الألعاب اليابانية، وتخريب مونشكين!",
     "hostScreenButton": "شاشة المضيف (TV/PC)",

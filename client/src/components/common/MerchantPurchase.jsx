@@ -1,3 +1,4 @@
+import { useLayoutEffect, useRef } from 'react';
 import { useI18n } from '../../context/I18nContext.jsx';
 
 export function MerchantPurchase({ cost, score, creditFee, inDebt, sold, paused, onBuy }) {
@@ -38,5 +39,33 @@ export function MerchantPurchase({ cost, score, creditFee, inDebt, sold, paused,
             : `${t('merchant.buy')} · ${total === 0 ? t('merchant.freeBadge') : `${total} ${points}`}`}
       </button>
     </div>
+  );
+}
+
+export function MerchantDiscardDialog({ title, onCancel, children }) {
+  const dialogRef = useRef(null);
+
+  useLayoutEffect(() => {
+    const dialog = dialogRef.current;
+    const previousFocus = document.activeElement;
+    dialog.showModal();
+    return () => {
+      dialog.close();
+      if (previousFocus?.isConnected) previousFocus.focus({ preventScroll: true });
+    };
+  }, []);
+
+  return (
+    <dialog
+      ref={dialogRef}
+      aria-label={title}
+      onCancel={(event) => {
+        event.preventDefault();
+        onCancel();
+      }}
+      className="fixed inset-0 m-auto max-h-[calc(100dvh-2rem)] w-[min(28rem,calc(100%-2rem))] overflow-y-auto rounded-2xl border-2 border-yellow-400 bg-slate-950 p-4 text-white backdrop:bg-black/75"
+    >
+      <div className="flex flex-col gap-3">{children}</div>
+    </dialog>
   );
 }

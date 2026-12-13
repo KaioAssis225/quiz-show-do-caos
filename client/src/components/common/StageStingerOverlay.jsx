@@ -41,11 +41,9 @@ const MINIGAME_META = Object.freeze({
 });
 
 /**
- * Full-stage TV entrance stinger ("Vinheta de Palco") displayed for ~2.6s
- * whenever a Boss, Minigame/Duel, or Merchant enters the stage so players
- * have breathing room to contemplate the event before acting.
+ * Stage entrance announcement for bosses, minigames and the merchant.
  */
-export function StageStingerOverlay({ publicState }) {
+export function StageStingerOverlay({ publicState, compact = false }) {
   const { t } = useI18n();
   const [stinger, setStinger] = useState(null);
   const lastKeyRef = useRef(null);
@@ -129,6 +127,21 @@ export function StageStingerOverlay({ publicState }) {
 
   const dismiss = () => setStinger(null);
 
+  if (compact) {
+    const label = stinger.kind === 'boss'
+      ? t('bosses.' + stinger.boss.id + '.name', null, stinger.boss.name)
+      : stinger.kind === 'minigame'
+        ? t('minigame.names.' + stinger.miniGame.type, null, MINIGAME_META[stinger.miniGame.type]?.title || stinger.miniGame.name)
+        : t('race.segmentMerchant', null, 'Mercador');
+    return (
+      <div className="pointer-events-none fixed inset-x-3 top-20 z-40 flex justify-end">
+        <div role="status" className="max-w-[18rem] rounded-xl border-2 border-amber-300 bg-slate-950/95 px-3 py-2 text-sm font-black text-amber-100 shadow-lg">
+          {label}
+        </div>
+      </div>
+    );
+  }
+
   if (stinger.kind === 'boss') {
     const boss = stinger.boss;
     const visual = getBossVisual(boss.id);
@@ -140,9 +153,9 @@ export function StageStingerOverlay({ publicState }) {
     return (
       <div
         role="status"
-        aria-live="assertive"
-        onClick={dismiss}
-        className="fixed inset-0 z-50 flex cursor-pointer items-center justify-center bg-black/80 px-4 backdrop-blur-md animate-in fade-in duration-200"
+        aria-live="polite"
+
+        className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 px-4 backdrop-blur-md animate-in fade-in duration-200"
       >
         <div
           className="relative flex w-full max-w-2xl flex-col items-center gap-4 overflow-hidden rounded-3xl border-4 p-6 text-center shadow-2xl md:p-8"
@@ -152,6 +165,13 @@ export function StageStingerOverlay({ publicState }) {
             boxShadow: `0 0 60px ${visual.border}`
           }}
         >
+          <button
+            type="button"
+            onClick={dismiss}
+            className="self-end rounded-lg border border-white/35 bg-slate-950 px-2.5 py-1 text-xs font-bold text-white"
+          >
+            {t('ux.skipStinger', null, 'Pular vinheta')}
+          </button>
           <div className="inline-flex items-center gap-2 rounded-full border-2 border-white/30 bg-black/50 px-4 py-1 text-xs font-black tracking-widest text-yellow-300 uppercase">
             <Crown size={16} aria-hidden="true" />
             <span>{t('question.bossQuestion', null, 'RODADA DE CHEFÃO')}</span>
@@ -201,9 +221,9 @@ export function StageStingerOverlay({ publicState }) {
     return (
       <div
         role="status"
-        aria-live="assertive"
-        onClick={dismiss}
-        className="fixed inset-0 z-50 flex cursor-pointer items-center justify-center bg-black/80 px-4 backdrop-blur-md animate-in fade-in duration-200"
+        aria-live="polite"
+
+        className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 px-4 backdrop-blur-md animate-in fade-in duration-200"
       >
         <div
           className={`relative flex w-full max-w-2xl flex-col items-center gap-4 overflow-hidden rounded-3xl border-4 p-6 text-center shadow-2xl md:p-8 ${
@@ -212,6 +232,13 @@ export function StageStingerOverlay({ publicState }) {
               : 'border-cyan-400 bg-gradient-to-b from-indigo-950/95 via-purple-950/95 to-slate-950/95'
           }`}
         >
+          <button
+            type="button"
+            onClick={dismiss}
+            className="self-end rounded-lg border border-white/35 bg-slate-950 px-2.5 py-1 text-xs font-bold text-white"
+          >
+            {t('ux.skipStinger', null, 'Pular vinheta')}
+          </button>
           <div className="inline-flex items-center gap-2 rounded-full border-2 border-white/25 bg-black/50 px-4 py-1 text-xs font-black tracking-widest text-amber-300 uppercase">
             {isLegendary ? (
               <Sparkles size={16} aria-hidden="true" />
@@ -256,11 +283,18 @@ export function StageStingerOverlay({ publicState }) {
   return (
     <div
       role="status"
-      aria-live="assertive"
-      onClick={dismiss}
-      className="fixed inset-0 z-50 flex cursor-pointer items-center justify-center bg-black/75 px-4 backdrop-blur-md animate-in fade-in duration-200"
+      aria-live="polite"
+
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 px-4 backdrop-blur-md animate-in fade-in duration-200"
     >
       <div className="relative flex w-full max-w-xl flex-col items-center gap-3 overflow-hidden rounded-3xl border-4 border-amber-400 bg-gradient-to-b from-amber-950/95 via-slate-900/95 to-black/95 p-6 text-center shadow-2xl md:p-8">
+          <button
+            type="button"
+            onClick={dismiss}
+            className="self-end rounded-lg border border-white/35 bg-slate-950 px-2.5 py-1 text-xs font-bold text-white"
+          >
+            {t('ux.skipStinger', null, 'Pular vinheta')}
+          </button>
         <div className="inline-flex items-center gap-2 rounded-full border-2 border-amber-300/40 bg-black/50 px-4 py-1 text-xs font-black tracking-widest text-amber-300 uppercase">
           <ShoppingBag size={16} aria-hidden="true" />
           <span>PAUSA COMERCIAL</span>

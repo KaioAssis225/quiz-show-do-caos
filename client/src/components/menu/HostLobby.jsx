@@ -51,9 +51,9 @@ export function HostLobby({
       icon: Layers,
       title: t('lobby.deckMode.ladder', null, 'Escada Progressiva'),
       detail: t(
-        'lobby.deckMode.ladderDesc',
+        'ux.ladderDesc',
         null,
-        'Começa leve (3 cartas no Ato 1) e libera caos avançado durante e entre partidas.'
+        'Comece com poucas cartas e desbloqueie novos efeitos durante e entre partidas.'
       )
     },
     {
@@ -151,7 +151,16 @@ export function HostLobby({
               {invite.qrUrl ? <img className="caos-qr" src={invite.qrUrl} alt={t('lobby.qrAlt')} />
                 : <div className="caos-qr-placeholder" role="img" aria-label={t('lobby.generatingQr')}><QrCode size={44} aria-hidden="true" /></div>}
             </div>
-            <a className="caos-invite-link" href={address} target="_blank" rel="noreferrer">{address}</a>
+             <a className="caos-invite-link" href={address} target="_blank" rel="noreferrer">{address}</a>
+             <div className="caos-lobby-start">
+               <div>
+                 <strong>{players.length}/8 · {t('lobby.participantsTitle')}</strong>
+                 <p role="status">{status || (canStart ? t('lobby.readyHint') : t('lobby.minPlayersHint'))}</p>
+               </div>
+               <button type="button" className="caos-button caos-primary" onClick={onStart} disabled={!canStart}>
+                 <Play size={18} fill="currentColor" /> {t('lobby.startGame')}
+               </button>
+             </div>
           </section>
 
           <section className="caos-panel caos-config" aria-labelledby="config-title">
@@ -447,13 +456,6 @@ export function HostLobby({
               </details>
             )}
           </section>
-        </div>
-        <div className="caos-panel caos-lobby-start">
-          <div>
-            <strong>{canStart ? t('lobby.readyToStart') : t('lobby.waitingParticipants')}</strong>
-            <p role="status">{status || (canStart ? t('lobby.readyHint') : t('lobby.minPlayersHint'))}</p>
-          </div>
-          <button type="button" className="caos-button caos-primary" onClick={onStart} disabled={!canStart}><Play size={18} fill="currentColor" /> {t('lobby.startGame')}</button>
         </div>
         <p className="mt-3 text-center text-xs text-[var(--caos-muted)] opacity-85">
           {t('telemetry.notice', null, 'Coletamos estatísticas anônimas de partida (sem nomes).')}

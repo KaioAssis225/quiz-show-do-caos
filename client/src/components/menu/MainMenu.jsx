@@ -146,7 +146,7 @@ export function MainMenu({ onSelect }) {
   const rules = [
     { icon: Users, title: t('menu.rules.setupTitle'), description: t('menu.rules.setupDesc') },
     { icon: Layers, title: t('menu.rules.playTitle'), description: t('menu.rules.playDesc') },
-    { icon: Swords, title: t('menu.rules.bossesTitle'), description: t('menu.rules.bossesDesc') }
+    { icon: Swords, title: t('menu.rules.bossesTitle'), description: t('ux.guideFinish', null, 'Quem chega à meta pode vencer. Na Escada e no Clássico, se passar da meta com pontos extras, acerte uma pergunta para confirmar.') }
   ];
 
   const select = (mode) => {
@@ -196,7 +196,7 @@ export function MainMenu({ onSelect }) {
               setAccountOpen(true);
             }}
           >
-            <User size={17} aria-hidden="true" /> {account ? account.displayName : t('account.signIn')}
+            <User size={17} aria-hidden="true" /> {account ? account.displayName : t('ux.accountSignIn', null, 'Entrar na conta')}
           </button>
           <button
             type="button"

@@ -19,7 +19,7 @@ import { DifficultyBadge } from '../common/DifficultyBadge.jsx';
 import { FirstTimeTip } from '../common/FirstTimeTip.jsx';
 import { RaceBar } from '../common/RaceBar.jsx';
 import { TigrinhoPanel } from '../common/TigrinhoPanel.jsx';
-import { MerchantPurchase } from '../common/MerchantPurchase.jsx';
+import { MerchantDiscardDialog, MerchantPurchase } from '../common/MerchantPurchase.jsx';
 import { MiniGameArena } from '../common/MiniGameArena.jsx';
 import { hasSeenTip, markTipSeen } from '../../utils/seenTips.js';
 import { MinigameInk } from './MinigameInk.jsx';
@@ -372,10 +372,10 @@ export function PlayerView({ initialCode = '', onBack }) {
   useEffect(() => {
     if (!joined) return undefined;
     const onKeyDown = (e) => {
-      if (e.isComposing || e.repeat) return;
+      if (e.defaultPrevented || e.isComposing || e.repeat || e.ctrlKey || e.altKey || e.metaKey) return;
       const target = e.target;
       const tag = target?.tagName?.toUpperCase();
-      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || target?.isContentEditable) return;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || target?.isContentEditable || target?.closest?.('[role="dialog"], dialog')) return;
 
       if (
         publicState?.phase === 'QUESTION' &&
@@ -553,6 +553,7 @@ export function PlayerView({ initialCode = '', onBack }) {
     rivals.find((r) => !(focusFireCap > 0 && (r.incomingSingleCount || 0) >= focusFireCap))?.id ||
     rivals[0]?.id ||
     null;
+  const currentTarget = rivals.find((rival) => rival.id === activeTargetId);
   const canPlayCardsNow = publicState.phase === 'PREPARATION';
   const inMatchPhases = ['PREPARATION', 'QUESTION_READING', 'QUESTION', 'REVEAL', 'MERCHANT'].includes(publicState.phase);
 
@@ -770,7 +771,12 @@ export function PlayerView({ initialCode = '', onBack }) {
     activeCard?.id === 'legend_director_remote' && Boolean(publicState.roundEffects?.directorRemoteUsed);
   const isBunkerTargetLocked =
     activeCard?.targetType === 'single' && Boolean(privateState.effects?.vipBunker);
-  const playBlockedInPrep = isHotStreakLocked || isDirectorLocked || isBunkerTargetLocked;
+  const playBlockedInPrep = Boolean(
+    publicState.paused || isHotStreakLocked || isDirectorLocked || isBunkerTargetLocked ||
+    (activeCard?.targetType === 'single' && (!currentTarget ||
+      (focusFireCap > 0 && (currentTarget.incomingSingleCount || 0) >= focusFireCap)))
+  );
+  const preparationCard = canPlayCardsNow && activeCard ? tCard(activeCard) : null;
 
   const secondChanceBanner =
     qEffects.secondChanceNotice ||
@@ -785,6 +791,7 @@ export function PlayerView({ initialCode = '', onBack }) {
       ref={playerRootRef}
       data-lighting={activeLighting}
       data-boss={activeBossId || undefined}
+      data-player-phase={publicState.phase}
       className="min-h-screen flex flex-col items-center p-3 md:p-5"
       style={{
         paddingTop: 'max(12px, env(safe-area-inset-top))',
@@ -793,10 +800,10 @@ export function PlayerView({ initialCode = '', onBack }) {
         paddingBottom: 'calc(12px + env(safe-area-inset-bottom))'
       }}
     >
-      <div className="w-full max-w-5xl flex-1 flex flex-col studio-panel border-3 border-[var(--gold-show)] rounded-3xl overflow-hidden shadow-2xl relative">
+      <div className="w-full max-w-5xl flex-1 flex flex-col studio-panel border-3 border-[var(--gold-show)] rounded-3xl overflow-clip shadow-2xl relative">
         {/* Header Unificado (PC & Celular) */}
-        <div className="bg-black/60 px-4 py-3 flex flex-wrap items-center justify-between gap-2 border-b border-[var(--studio-border)]">
-          <div className="flex items-center gap-2.5">
+        <div className="player-phase-header bg-black/60 px-4 py-3 flex flex-wrap items-center justify-between gap-2 border-b border-[var(--studio-border)]">
+          <div className="player-question-identity flex items-center gap-2.5">
             <AvatarArt character={me} mood={me?.mood} size="md" />
             <div>
               <div className="text-sm md:text-base font-black leading-none flex items-center gap-1.5 flex-wrap">
@@ -836,6 +843,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                 pausedRemainingMs={publicState.pausedRemainingMs}
                 phase={publicState.phase}
                 urgentSound={publicState.phase === 'QUESTION'}
+                announceUrgency={publicState.phase === 'QUESTION' && privateState.myAnswer == null}
               />
             )}
             {privateState.inDebt && (
@@ -873,8 +881,8 @@ export function PlayerView({ initialCode = '', onBack }) {
 
         {/* Barra de Corrida & Match Point */}
         {publicState.phase !== 'LOBBY' && publicState.phase !== 'GAME_OVER' && me && (
-          <div className="px-4 py-2 bg-black/35 border-b border-white/10 space-y-1.5">
-            <RaceBar player={me} targetScore={publicState.settings.targetScore} />
+          <div className="player-race-section px-4 py-2 bg-black/35 border-b border-white/10 space-y-1.5">
+            <div className="player-race-progress"><RaceBar player={me} targetScore={publicState.settings.targetScore} /></div>
             {me.matchPoint && (
               <div className="match-point-flash px-3 py-1 rounded-xl bg-gradient-to-r from-amber-500 to-red-600 border border-yellow-200 text-xs font-black text-white text-center">
                 🔥 {t('race.matchPointBanner', null, 'A 1 ACERTO DE VENCER!')}
@@ -882,6 +890,12 @@ export function PlayerView({ initialCode = '', onBack }) {
             )}
           </div>
         )}
+
+        <span className="sr-only" role="status">
+          {publicState.phase === 'QUESTION' && privateState.myAnswer == null
+            ? t('ux.answerNow', null, 'Agora responda.')
+            : ''}
+        </span>
 
         {/* Toast Desbloqueio de Ato */}
         {publicState.actUnlocked && (
@@ -935,10 +949,10 @@ export function PlayerView({ initialCode = '', onBack }) {
         )}
 
         {/* ==================== ÁREA PRINCIPAL (2 COLUNAS NO PC, EMPILHADO NO CELULAR) ==================== */}
-        <div className={`flex-1 p-4 grid gap-4 ${inMatchPhases ? 'grid-cols-1 lg:grid-cols-12' : 'grid-cols-1'}`}>
+        <div className={`player-phase-layout flex-1 p-4 grid gap-4 ${inMatchPhases ? 'grid-cols-1 lg:grid-cols-12' : 'grid-cols-1'}`}>
 
           {/* COLUNA ESQUERDA / PRINCIPAL: Ação da Fase Atual */}
-          <div className={`${inMatchPhases ? 'lg:col-span-7' : ''} flex flex-col justify-between relative min-h-[380px]`}>
+          <div className={`player-phase-main ${inMatchPhases ? 'lg:col-span-7' : ''} flex flex-col justify-between relative min-h-[380px]`}>
             {/* VETO DE TEMAS */}
             {publicState.phase === 'VETO' && (() => {
               const vetoThemesList =
@@ -1041,7 +1055,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                 <BossRoundBanner state={publicState} variant="compact" />
                 {activeCard?.targetType === 'single' && shouldShowTip('firstTargetCard') ? (
                   <FirstTimeTip
-                    text={t('tips.firstTargetCard', null, 'Dica: toque em um rival na lista de alvos antes de jogar esta carta de sabotagem!')}
+                    text={t('ux.changeTargetTip', null, 'Escolha outro rival se quiser trocar o alvo.')}
                     onDismiss={() => dismissTip('firstTargetCard')}
                   />
                 ) : publicState.isBossRound && shouldShowTip('firstBoss') ? (
@@ -1054,7 +1068,11 @@ export function PlayerView({ initialCode = '', onBack }) {
                 {/* Seletor de Alvo (visível quando há carta de alvo único ou na preparação) */}
                 {(!activeCard || activeCard.targetType === 'single') && (
                   <div className="bg-black/45 border-2 border-red-400/50 rounded-2xl p-3">
-                    <div className="text-xs font-black uppercase text-yellow-300 mb-2">🎯 {t('preparation.targetSelectorTitle')}</div>
+                    <div className="text-xs font-black text-yellow-300 mb-2">
+                      {currentTarget
+                        ? t('ux.currentTarget', { name: currentTarget.name }, 'Alvo atual: {name}')
+                        : t('preparation.selectTarget')}
+                    </div>
                     <div className="grid grid-cols-2 md:grid-cols-3 gap-2">
                       {rivals.map((r) => {
                         const incoming = r.incomingSingleCount || 0;
@@ -1171,12 +1189,6 @@ export function PlayerView({ initialCode = '', onBack }) {
                       const localizedActive = tCard(activeCard);
                       const frame = getCardFrameMeta(localizedActive);
                       const resolvedTarget = rivals.find((r) => r.id === activeTargetId) || null;
-                      const ctaTone =
-                        localizedActive.targetType === 'single'
-                          ? 'bg-rose-500 hover:bg-rose-400 text-white'
-                          : localizedActive.targetType === 'global'
-                            ? 'bg-fuchsia-500 hover:bg-fuchsia-400 text-white'
-                            : 'bg-emerald-400 hover:bg-emerald-300 text-black';
                       return (
                         <div className={`studio-panel rounded-2xl border-2 p-4 space-y-2.5 shadow-xl ${frame.panelClass}`}>
                           <div className="flex flex-wrap items-center justify-between gap-2">
@@ -1304,27 +1316,6 @@ export function PlayerView({ initialCode = '', onBack }) {
                             </div>
                           )}
 
-                          <button
-                            type="button"
-                            onClick={() => handlePlayCard(activeCard)}
-                            disabled={playBlockedInPrep}
-                            className={`w-full py-3 rounded-xl font-black text-sm md:text-base border-2 border-white shadow-lg transition ${
-                              playBlockedInPrep
-                                ? 'bg-slate-800 text-white/60 cursor-not-allowed'
-                                : `${ctaTone} active:scale-95 cursor-pointer`
-                            }`}
-                          >
-                            {playBlockedInPrep
-                              ? `🔒 ${localizedActive.name}`
-                              : localizedActive.targetType === 'single'
-                                ? `🔥 ${t('preparation.fireCardOnTarget', {
-                                    card: localizedActive.name.toUpperCase(),
-                                    target: rivals.find((r) => r.id === activeTargetId)?.name || t('preparation.defaultTarget')
-                                  })}`
-                                : localizedActive.id === 'legend_director_remote' && resolvedDirectorTheme
-                                  ? `🔥 ${localizedActive.name.toUpperCase()} (${tTheme(resolvedDirectorTheme).toUpperCase()})`
-                                  : `🔥 ${t('preparation.fireCardNow', { card: localizedActive.name.toUpperCase() })}`}
-                          </button>
                         </div>
                       );
                     })()}
@@ -1336,7 +1327,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                 )}
 
                 <div
-                  className="sticky bottom-0 z-20 space-y-1.5 rounded-t-2xl bg-slate-950/90 pt-2 backdrop-blur-md"
+                  className="player-preparation-actions z-20 space-y-1.5 rounded-t-2xl bg-slate-950/95 pt-2"
                   style={{ paddingBottom: 'calc(12px + env(safe-area-inset-bottom))' }}
                 >
                   {(publicState.readyTotal || 0) > 0 && (
@@ -1348,25 +1339,41 @@ export function PlayerView({ initialCode = '', onBack }) {
                       )}
                     </div>
                   )}
-                  <button
-                    type="button"
-                    disabled={readySent || Boolean(publicState.paused)}
-                    onClick={handleReady}
-                    className={`w-full min-h-[56px] rounded-2xl font-black text-base border-2 border-white shadow-xl flex items-center justify-center gap-2 transition ${
-                      readySent
-                        ? 'bg-emerald-700/85 text-emerald-100 cursor-default'
-                        : 'bg-gradient-to-r from-emerald-500 to-green-600 hover:brightness-110 text-black active:scale-95 cursor-pointer'
-                    }`}
-                  >
-                    <Check className="w-5 h-5" aria-hidden="true" />
-                    {readySent
-                      ? t(
-                          'pace.waitingOthers',
-                          { count: Math.max(0, (publicState.readyTotal || 0) - (publicState.readyCount || 0)) },
-                          `Pronto! Aguardando ${Math.max(0, (publicState.readyTotal || 0) - (publicState.readyCount || 0))}...`
-                        )
-                      : t('pace.readyBtn', null, 'PRONTO ✓')}
-                  </button>
+                  <div className="player-preparation-buttons">
+                    {preparationCard && (
+                       <button
+                         type="button"
+                         onClick={() => handlePlayCard(activeCard)}
+                         disabled={playBlockedInPrep || readySent}
+                         className="min-h-[48px] min-w-0 rounded-xl border-2 border-white bg-rose-600 px-2 py-1.5 text-sm font-black text-white enabled:hover:bg-rose-500 disabled:bg-slate-800 disabled:text-white/65"
+                       >
+                         {preparationCard.targetType === 'single' && currentTarget
+                           ? t('ux.fireAt', { card: preparationCard.name, name: currentTarget.name }, 'Jogar {card} em {name}')
+                           : preparationCard.id === 'legend_director_remote' && resolvedDirectorTheme
+                             ? '🔥 ' + preparationCard.name + ' (' + tTheme(resolvedDirectorTheme) + ')'
+                             : t('preparation.fireCardNow', { card: preparationCard.name })}
+                       </button>
+                    )}
+                    <button
+                      type="button"
+                      disabled={readySent || Boolean(publicState.paused)}
+                      onClick={handleReady}
+                      className={`w-full min-h-[56px] rounded-2xl font-black text-base border-2 border-white shadow-xl flex items-center justify-center gap-2 transition ${
+                        readySent
+                          ? 'bg-emerald-700/85 text-emerald-100 cursor-default'
+                          : 'bg-gradient-to-r from-emerald-500 to-green-600 hover:brightness-110 text-black active:scale-95 cursor-pointer'
+                      }`}
+                    >
+                      <Check className="w-5 h-5" aria-hidden="true" />
+                      {readySent
+                        ? t(
+                            'pace.waitingOthers',
+                            { count: Math.max(0, (publicState.readyTotal || 0) - (publicState.readyCount || 0)) },
+                            `Pronto! Aguardando ${Math.max(0, (publicState.readyTotal || 0) - (publicState.readyCount || 0))}...`
+                          )
+                        : t('pace.readyBtn', null, 'PRONTO ✓')}
+                    </button>
+                  </div>
                 </div>
               </div>
             )}
@@ -1383,7 +1390,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                 <BossRoundBanner state={publicState} variant="compact" />
                 <div
                   dir={langMeta?.dir || 'ltr'}
-                  className="studio-panel-focus border-3 border-yellow-400 rounded-2xl p-5 text-center shadow-xl"
+                  className="player-question-prompt studio-panel-focus border-3 border-yellow-400 rounded-2xl p-5 text-center shadow-xl"
                 >
                   <div className="flex items-center justify-center gap-2 mb-2 flex-wrap">
                     <span className="text-xs font-black uppercase text-yellow-300">
@@ -1535,7 +1542,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                       soundEngine.playMicroSfx('ink_scrub');
                     }
                   }}
-                  className="relative flex-1 flex flex-col justify-between gap-3 rounded-2xl min-h-[290px]"
+                  className="player-question-area relative flex-1 flex flex-col justify-between gap-3 rounded-2xl min-h-[290px]"
                 >
                   <div
                     className={`flex-1 flex flex-col justify-between gap-3 transition-transform ${
@@ -1544,7 +1551,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                   >
                     <div
                       dir={langMeta?.dir || 'ltr'}
-                      className="studio-panel-focus border-2 border-yellow-400 rounded-2xl p-4 text-center"
+                      className="player-question-prompt studio-panel-focus border-2 border-yellow-400 rounded-2xl p-4 text-center"
                     >
                       <div className="flex items-center justify-center gap-2 mb-1 flex-wrap">
                         <span className="text-xs font-black uppercase text-yellow-300">{tTheme(publicState.question.theme)}</span>
@@ -1566,7 +1573,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                         touchAction: qEffects.flashlightActive ? 'none' : undefined,
                         transform: qEffects.shouldMirrorFlip ? 'scaleX(-1)' : undefined
                       }}
-                      className={`grid grid-cols-1 md:grid-cols-2 gap-2.5 flex-1 overflow-hidden ${
+                      className={`player-question-options grid grid-cols-1 md:grid-cols-2 gap-2.5 flex-1 overflow-hidden ${
                         qEffects.runawayActive ? 'p-2.5' : ''
                       }`}
                     >
@@ -1598,7 +1605,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                                 ? `translate(${runOffset.x}px, ${runOffset.y}px)`
                                 : undefined
                             }}
-                            className={`relative overflow-hidden w-full min-h-[52px] min-w-[44px] py-3 px-4 rounded-2xl bg-gradient-to-b ${btnColors[visualPos]} border-2 font-black flex items-center justify-between gap-2 shadow-lg transition ${
+                            className={`player-question-option relative overflow-hidden w-full min-h-[52px] min-w-[44px] py-3 px-4 rounded-2xl bg-gradient-to-b ${btnColors[visualPos]} border-2 font-black flex items-center justify-between gap-2 shadow-lg transition ${
                               eliminated
                                 ? 'opacity-20 line-through cursor-not-allowed'
                                 : hasPickedAny
@@ -1640,8 +1647,8 @@ export function PlayerView({ initialCode = '', onBack }) {
                             <span className="relative z-10 flex flex-col items-end gap-1 shrink-0">
                               {picked && (
                                 <span className="px-2 py-0.5 rounded bg-yellow-300 text-slate-950 text-xs font-black shadow">
-                                  ✓ Sua escolha
-                                </span>
+                                   <span aria-hidden="true">✓</span> <span className="player-answer-choice-label">{t('ux.yourChoice', null, 'Sua escolha')}</span>
+                                 </span>
                               )}
                               {isFakeHint && (
                                 <span className="px-1.5 py-0.5 rounded bg-lime-300 text-slate-950 text-xs font-black uppercase shadow">
@@ -1675,7 +1682,12 @@ export function PlayerView({ initialCode = '', onBack }) {
                   {qEffects.showIce && (
                     <MinigameIce serverHits={privateState.effects?.iceHits || 0} onHit={handleHitIce} />
                   )}
-                  {qEffects.showInk && <MinigameInk onCleared={handleClearInk} />}
+                   {qEffects.showInk && (
+                     <MinigameInk
+                       onCleared={handleClearInk}
+                       onRestoreFocus={() => playerRootRef.current?.querySelector('.player-question-option:enabled')?.focus({ preventScroll: true })}
+                     />
+                   )}
                   {qEffects.showPigeon && (
                     <MinigamePigeon hits={privateState.pigeon?.hits || 0} onShoo={handleShooPigeon} />
                   )}
@@ -1685,7 +1697,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                 </div>
 
                 {privateState.myAnswer !== null && (
-                  <div className="py-2.5 rounded-xl bg-emerald-600/90 border border-white text-center text-xs font-black">
+                  <div role="status" className="player-answer-confirmation py-2.5 rounded-xl bg-emerald-600/90 border border-white text-center text-xs font-black">
                     ✓ {t('question.answerSentWaiting')}
                   </div>
                 )}
@@ -1843,6 +1855,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                   <TigrinhoPanel
                     socket={socket}
                     publicTigrinho={publicState.tigrinho}
+                    requireQuizClose={['ladder', 'classic_18'].includes(publicState.settings?.deckMode)}
                     privateTigrinho={privateState.tigrinho}
                     playerScore={privateState.score}
                     inDebt={privateState.inDebt}
@@ -2017,11 +2030,12 @@ export function PlayerView({ initialCode = '', onBack }) {
                     })()}
 
                     {pendingBuyStockId && (
-                      <div
-                        role="dialog"
-                        aria-modal="true"
-                        aria-label={t('merchant.handFullTitle')}
-                        className="absolute inset-0 z-30 bg-black/95 p-4 flex flex-col justify-center gap-3 rounded-2xl border-2 border-yellow-400 overflow-y-auto"
+                      <MerchantDiscardDialog
+                        title={t('merchant.handFullTitle')}
+                        onCancel={() => {
+                          setPendingBuyStockId(null);
+                          setSelectedDiscardIds([]);
+                        }}
                       >
                         <div className="text-center">
                           <div className="text-base font-black text-yellow-300">
@@ -2039,6 +2053,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                               <button
                                 key={c.instanceId}
                                 type="button"
+                                aria-pressed={neededMerchantDiscards > 1 ? picked : undefined}
                                 onClick={() => handleToggleDiscardPick(c.instanceId)}
                                 className={`w-full p-2.5 rounded-xl bg-gradient-to-r ${c.color} border-2 flex items-center justify-between text-xs font-black cursor-pointer transition ${
                                   picked ? 'ring-4 ring-yellow-300 border-white scale-[1.01]' : ''
@@ -2083,7 +2098,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                         >
                           {t('merchant.cancelBuy')}
                         </button>
-                      </div>
+                      </MerchantDiscardDialog>
                     )}
                   </>
                 )}

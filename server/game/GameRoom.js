@@ -614,6 +614,7 @@ export class GameRoom {
         eliminatedOptions: [],
         halfTime: false,
         babelLang: null,
+        babelFallback: false,
         runaway: false,
         runawayUntilMs: 0,
         cracked: false,
@@ -716,7 +717,7 @@ export class GameRoom {
     } else {
       this.pausedRemainingMs = 0;
     }
-    this.botManager.clearTimers();
+    this.botManager.pauseTimers(now);
 
     if (isTttWithTurnTimer) {
       this.pausedTttRemainingMs = Math.max(200, this.miniGame.active.turnEndTime - now);
@@ -744,6 +745,7 @@ export class GameRoom {
     const pausedDurationMs = this.pausedAt ? Math.max(0, now - this.pausedAt) : 0;
     const remainingMs = this.pausedRemainingMs > 0 ? Math.max(200, this.pausedRemainingMs) : 0;
     const savedCallback = this._activeTimerCallback;
+    const turnRemainingMs = this.pausedTttRemainingMs;
 
     if (this.prepStartAt) this.prepStartAt += pausedDurationMs;
     if (this.readingStartAt) this.readingStartAt += pausedDurationMs;
@@ -760,12 +762,15 @@ export class GameRoom {
     this.paused = false;
     this.pausedRemainingMs = 0;
     this.pausedAt = null;
+    this.pausedTttRemainingMs = 0;
     if (remainingMs > 0 && typeof savedCallback === 'function') {
       this.setPhaseTimer(remainingMs / 1000, savedCallback, { preserveReady: true });
     }
 
     // Reavalia encerramentos que foram adiados durante a pausa (ex.: desconexões)
-    if (this.phase === 'QUESTION') {
+    if (this.phase === 'VETO') {
+      this.checkVetoComplete();
+    } else if (this.phase === 'QUESTION') {
       this.finishQuestionIfEveryoneAnswered();
     } else if (this.phase === 'PREPARATION' || this.phase === 'MERCHANT') {
       this.checkAllHumansReady();
@@ -773,13 +778,10 @@ export class GameRoom {
       this.miniGame.checkDuelBetAutoAdvance();
     }
 
-    if (this.phase === 'MINIGAME_PLAY' && this.miniGame.active?.type === 'tic_tac_toe') {
-      this.miniGame.startTttTurnTimer(this.pausedTttRemainingMs || 5000);
-      this.pausedTttRemainingMs = 0;
-      this.botManager.scheduleTttMove();
-    } else if (this.phase === 'QUESTION') {
-      this.botManager.scheduleQuestionAnswers();
+    if (turnRemainingMs > 0 && this.phase === 'MINIGAME_PLAY') {
+      this.miniGame.startTttTurnTimer(turnRemainingMs);
     }
+    this.botManager.resumeTimers();
 
     this.broadcastState();
     return { ok: true, paused: false };
@@ -935,7 +937,7 @@ export class GameRoom {
       if (oldSocketId && oldSocketId !== socketId && oldSocketId !== this.hostSocketId && this.io) {
         this.io.sockets.sockets.get(oldSocketId)?.disconnect(true);
       }
-      this.broadcastState();
+      this.reconcilePlayerActivity();
       return { player: existing, reconnected: true };
     }
 
@@ -1047,35 +1049,40 @@ export class GameRoom {
   }
 
   removePlayer(playerId) {
-    const p = this.players.get(playerId);
-    if (!p) return;
-    if (this.phase === 'LOBBY' || p.isBot) {
+    const player = this.players.get(playerId);
+    if (!player) return;
+    if (player.token) this.tokenToPlayerId.delete(player.token);
+
+    if (this.phase === 'LOBBY' || player.isBot) {
       this.players.delete(playerId);
-      if (p.token) this.tokenToPlayerId.delete(p.token);
     } else {
-      p.connected = false;
+      // Preserva o histórico da partida, mas encerra a sessão do participante removido.
+      player.connected = false;
+      player.socketId = null;
+      player.token = null;
     }
-    this.broadcastState();
-    this.finishQuestionIfEveryoneAnswered();
-    this.checkAllHumansReady();
-    this.miniGame.checkDuelBetAutoAdvance();
+    this.reconcilePlayerActivity();
   }
 
   handleDisconnect(socketId) {
-    let changed = false;
-    for (const p of this.players.values()) {
-      if (p.socketId === socketId) {
-        p.connected = false;
-        changed = true;
-        break;
-      }
-    }
-    if (changed) {
-      this.broadcastState();
-      this.finishQuestionIfEveryoneAnswered();
-      this.checkAllHumansReady();
-      this.miniGame.checkDuelBetAutoAdvance();
-    }
+    const player = [...this.players.values()].find(p => p.connected && p.socketId === socketId);
+    if (!player) return;
+    player.connected = false;
+    this.reconcilePlayerActivity();
+  }
+
+  reconcilePlayerActivity() {
+    this.checkVetoComplete();
+    this.finishQuestionIfEveryoneAnswered();
+    this.checkAllHumansReady();
+    this.miniGame.checkDuelBetAutoAdvance();
+    this.broadcastState();
+  }
+
+  playerActionError(playerId) {
+    if (this.paused) return 'paused';
+    const player = this.players.get(playerId);
+    return player?.connected || player?.isBot ? null : 'Jogador indisponível.';
   }
 
   ensureSeriesPlayerStats(playerId) {
@@ -1272,17 +1279,19 @@ export class GameRoom {
   }
 
   submitVetoVote(playerId, themes = []) {
-    if (this.phase !== 'VETO') return;
-    if (!this.players.has(playerId)) return;
+    if (this.phase !== 'VETO' || this.playerActionError(playerId)) return;
     const validThemes = this.questionBank.getThemes();
     const cleaned = [...new Set(themes)].filter(t => validThemes.includes(t)).slice(0, 2);
     this.vetoVotes.set(playerId, cleaned);
-    this.broadcastState();
+    if (!this.checkVetoComplete()) this.broadcastState();
+  }
 
+  checkVetoComplete() {
+    if (this.paused || this.phase !== 'VETO') return false;
     const activePlayers = Array.from(this.players.values()).filter(p => p.connected || p.isBot);
-    if (activePlayers.length > 0 && activePlayers.every(p => this.vetoVotes.has(p.id))) {
-      this.finishVetoPhase();
-    }
+    if (activePlayers.length === 0 || !activePlayers.every(p => this.vetoVotes.has(p.id))) return false;
+    this.finishVetoPhase();
+    return true;
   }
 
   finishVetoPhase() {
@@ -1646,6 +1655,7 @@ export class GameRoom {
     fx.shaky = false;
     fx.shakyOrder = null;
     fx.babelLang = null;
+    fx.babelFallback = false;
     fx.bossLanguageCleansed = true;
     fx.runaway = false;
     fx.runawayUntilMs = 0;
@@ -1670,9 +1680,9 @@ export class GameRoom {
   }
 
   playCard(playerId, instanceId, targetId = null, meta = {}) {
-    if (this.paused) return { error: 'paused' };
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     const player = this.players.get(playerId);
-    if (!player) return { error: 'Jogador não encontrado.' };
 
     const cardIdx = player.hand.findIndex(c => c.instanceId === instanceId);
     if (cardIdx === -1) return { error: 'Carta não está na sua mão.' };
@@ -1748,7 +1758,10 @@ export class GameRoom {
       if (!targetPlayer || targetPlayer.id === player.id || (!targetPlayer.connected && !targetPlayer.isBot)) {
         return { error: 'Escolha um rival válido como alvo!' };
       }
-      const focusCap = this.settings.focusFireCap ?? BALANCE.focusFireCap.default;
+      const baseFocusCap = this.settings.focusFireCap ?? BALANCE.focusFireCap.default;
+      const bossHasBlockingDebuff =
+        this.isBossRound && (this.currentBoss?.id === 'yeti_freeze' || this.currentBoss?.id === 'wifi_hydra');
+      const focusCap = bossHasBlockingDebuff && baseFocusCap > 1 ? 1 : baseFocusCap;
       if (focusCap > 0 && (this.roundEffects.incomingSingleCount[targetPlayer.id] || 0) >= focusCap) {
         return { error: 'targetSaturated' };
       }
@@ -1965,6 +1978,13 @@ export class GameRoom {
     return { totalVotes, percentages };
   }
 
+  resolveBabelEffect(fx, excludeLang) {
+    if (fx.babelLang !== 'AUTO') return;
+    fx.babelLang = this.questionBank.pickRandomForeignLanguage(this.currentQuestion, excludeLang);
+    fx.babelFallback = fx.babelLang === null;
+    fx.shaky = true;
+  }
+
   // ==================== FASE 3A: LEITURA DA PERGUNTA ====================
   startQuestionReadingPhase() {
     if (this.phase !== 'PREPARATION' && this.phase !== 'MINIGAME_REVEAL') return;
@@ -1990,10 +2010,7 @@ export class GameRoom {
     }
     for (const p of this.players.values()) {
       const fx = this.getPlayerEffects(p.id);
-      if (fx.babelLang === 'AUTO') {
-        fx.babelLang = this.questionBank.pickRandomForeignLanguage(this.currentQuestion, excludeLang);
-        fx.shaky = true;
-      }
+      this.resolveBabelEffect(fx, excludeLang);
     }
     const words = this.currentQuestion.question.split(/\s+/).length;
     const readSeconds = Math.min(10, Math.max(5, Math.ceil(words * 0.42 + 1)));
@@ -2057,10 +2074,7 @@ export class GameRoom {
         this.ensureSeriesPlayerStats(p.id).defenses += 1;
       }
 
-      if (fx.babelLang === 'AUTO') {
-        fx.babelLang = this.questionBank.pickRandomForeignLanguage(this.currentQuestion, excludeLang);
-        fx.shaky = true;
-      }
+      this.resolveBabelEffect(fx, excludeLang);
 
       const effTime = this.getEffectiveQuestionTime(fx);
 
@@ -2172,7 +2186,7 @@ export class GameRoom {
   }
 
   updateQuestionRoomTimer() {
-    if (this.phase !== 'QUESTION' || this.destroyed) return;
+    if (this.phase !== 'QUESTION' || this.destroyed || this.paused) return;
     const activeUnanswered = Array.from(this.players.values()).filter(
       p => (p.connected || p.isBot) && !this.answers.has(p.id)
     );
@@ -2181,8 +2195,6 @@ export class GameRoom {
       this.finishQuestionPhase();
       return;
     }
-
-    if (this.paused) return;
 
     let maxAllowedSec = 0;
     for (const p of activeUnanswered) {
@@ -2201,6 +2213,8 @@ export class GameRoom {
 
   // ==================== AÇÕES SERVER-SIDE EM QUESTION ====================
   hitIce(playerId) {
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     if (this.phase !== 'QUESTION') return { error: 'Fora da fase de pergunta.' };
     const fx = this.getPlayerEffects(playerId);
     if (!fx.ice || fx.iceCleared) return { ok: true, iceHits: 5, iceCleared: true };
@@ -2217,6 +2231,8 @@ export class GameRoom {
   }
 
   clearInk(playerId) {
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     if (this.phase !== 'QUESTION') return { error: 'Fora da fase de pergunta.' };
     const fx = this.getPlayerEffects(playerId);
     if (!fx.ink || fx.inkCleared) return { ok: true, inkCleared: true };
@@ -2229,6 +2245,8 @@ export class GameRoom {
   }
 
   shooPigeon(playerId) {
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     if (this.phase !== 'QUESTION') return { error: 'Fora da fase de pergunta.' };
     const fx = this.getPlayerEffects(playerId);
     if (!fx.pigeon || fx.pigeonCleared) return { ok: true, pigeonHits: 3, pigeonCleared: true };
@@ -2245,6 +2263,8 @@ export class GameRoom {
   }
 
   closePopup(playerId) {
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     if (this.phase !== 'QUESTION') return { error: 'Fora da fase de pergunta.' };
     const fx = this.getPlayerEffects(playerId);
     if (!fx.fakePopups || fx.popupsCleared) return { ok: true, popupsClosed: 3, popupsCleared: true };
@@ -2261,12 +2281,13 @@ export class GameRoom {
   }
 
   startSlowCharge(playerId, optionIndex) {
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     if (this.phase !== 'QUESTION') return { error: 'Fora da fase de pergunta.' };
     if (this.answers.has(playerId)) return { error: 'Você já respondeu.' };
     const player = this.players.get(playerId);
-    if (!player) return { error: 'Jogador não encontrado.' };
 
-    const idx = Number(optionIndex);
+    const idx = optionIndex;
     if (!Number.isInteger(idx) || idx < 0 || idx > 3) {
       return { error: 'Alternativa inválida.' };
     }
@@ -2288,13 +2309,13 @@ export class GameRoom {
   }
 
   submitAnswer(playerId, optionIndex) {
-    if (this.paused) return { error: 'paused' };
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     if (this.phase !== 'QUESTION') return { error: 'Fase de pergunta encerrada.' };
     if (this.answers.has(playerId)) return { error: 'Você já respondeu.' };
     const player = this.players.get(playerId);
-    if (!player) return { error: 'Jogador não encontrado.' };
 
-    const idx = Number(optionIndex);
+    const idx = optionIndex;
     if (!Number.isInteger(idx) || idx < 0 || idx > 3) {
       return { error: 'Alternativa inválida.' };
     }
@@ -3351,60 +3372,70 @@ export class GameRoom {
 
   // ==================== WRAPPERS DO TIGRINHO & MINIGAMES ====================
   spinTigrinho(playerId, tierIndex, betAmount) {
-    if (this.paused) return { error: 'paused' };
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     return this.miniGame.spinTigrinho(playerId, tierIndex, betAmount);
   }
 
   placeMiniGameBet(playerId, payload) {
-    if (this.paused) return { error: 'paused' };
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     return this.miniGame.placeBet(playerId, payload);
   }
 
   submitTwoOrOne(playerId, value) {
-    if (this.paused) return { error: 'paused' };
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     return this.miniGame.submitTwoOrOne(playerId, value);
   }
 
   submitOddOrEven(playerId, payload) {
-    if (this.paused) return { error: 'paused' };
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     return this.miniGame.submitOddOrEven(playerId, payload);
   }
 
   submitTttMove(playerId, cellIndex) {
-    if (this.paused) return { error: 'paused' };
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     return this.miniGame.submitTttMove(playerId, cellIndex);
   }
 
   submitRangeBall(playerId, min, max) {
-    if (this.paused) return { error: 'paused' };
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     return this.miniGame.submitRangeBall(playerId, min, max);
   }
 
   submitRps(playerId, move) {
-    if (this.paused) return { error: 'paused' };
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     return this.miniGame.submitRps(playerId, move);
   }
 
   submitBlindClock(playerId) {
-    if (this.paused) return { error: 'paused' };
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     return this.miniGame.submitBlindClock(playerId);
   }
 
   submitLowestUnique(playerId, number) {
-    if (this.paused) return { error: 'paused' };
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     return this.miniGame.submitLowestUnique(playerId, number);
   }
 
   submitBombVault(playerId, vaultIndex) {
-    if (this.paused) return { error: 'paused' };
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     return this.miniGame.submitBombVault(playerId, vaultIndex);
   }
 
   buyMerchantCard(playerId, stockId, discardInput = null) {
-    if (this.paused) return { error: 'paused' };
+    const error = this.playerActionError(playerId);
+    if (error) return { error };
     if (this.phase !== 'MERCHANT') return { error: 'O Mercador já fechou a barraca!' };
     const player = this.players.get(playerId);
-    if (!player) return { error: 'Jogador não encontrado.' };
 
     const item = this.merchantStock.find(s => s.stockId === stockId);
     if (!item) return { error: 'Carta não encontrada no estoque.' };
@@ -3906,7 +3937,7 @@ export class GameRoom {
       readyCount,
       readyTotal,
       paused: this.paused,
-      pausedRemainingMs: this.paused ? this.pausedRemainingMs : 0,
+      pausedRemainingMs: this.paused ? (this.pausedTttRemainingMs || this.pausedRemainingMs) : 0,
       currentAct: this.currentAct,
       actUnlocked: this.actUnlocked,
       series: {

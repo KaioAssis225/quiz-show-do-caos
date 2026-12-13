@@ -3,7 +3,6 @@ import { useI18n } from '../../context/I18nContext.jsx';
 import { AvatarArt } from './AvatarArt.jsx';
 import { CardArt } from './CardArt.jsx';
 import { CardBack } from './CardBack.jsx';
-import { CountdownBadge } from './CountdownBadge.jsx';
 import { isReducedMotionActive } from '../../utils/reduceFx.js';
 import { soundEngine } from '../../utils/soundEngine.js';
 
@@ -318,11 +317,12 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
 
   return (
     <div
-      className="flex-1 bg-gradient-to-b from-[#161D52]/95 via-[#0B1033]/95 to-[#090D26]/98 border-3 border-yellow-400 rounded-3xl p-4 md:p-5 flex flex-col justify-between gap-3"
+      data-minigame={mg.type}
+      className="minigame-arena flex-1 bg-gradient-to-b from-[#161D52]/95 via-[#0B1033]/95 to-[#090D26]/98 border-3 border-yellow-400 rounded-3xl p-4 md:p-5 flex flex-col justify-between gap-3"
       style={{ boxShadow: '0 6px 0 #78350f, 0 20px 44px rgba(0, 0, 0, 0.7)' }}
     >
       {/* Cabeçalho */}
-      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/15 pb-2.5">
+      <div className="minigame-heading flex flex-wrap items-center justify-between gap-2 border-b border-white/15 pb-2.5">
         <div>
           {mg.isDuelMoment && (
             <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 mb-1 rounded-full bg-gradient-to-r from-rose-600 via-amber-500 to-rose-600 border border-yellow-200 text-xs font-black text-white uppercase tracking-wider shadow">
@@ -352,16 +352,6 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
               ✅ {committedIds.length}/{participantList.length} prontos
             </div>
           )}
-          {(phase === 'MINIGAME_BET' || phase === 'MINIGAME_PLAY') &&
-            mg.type !== 'tic_tac_toe' &&
-            publicState.phaseEndTime && (
-              <CountdownBadge
-                endTime={publicState.phaseEndTime}
-                serverNow={publicState.serverNow}
-                paused={Boolean(publicState.paused)}
-                pausedRemainingMs={publicState.pausedRemainingMs}
-              />
-            )}
           {mg.isLegendaryEvent ? (
             <div className="px-3 py-1 rounded-xl bg-gradient-to-r from-yellow-400 to-amber-500 text-black border-2 border-white text-xs font-black shadow">
               ✨ {t('minigame.legendaryEventBadge')}
@@ -628,7 +618,7 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
 
       {/* ==================== FASE: MINIGAME_PLAY ==================== */}
       {phase === 'MINIGAME_PLAY' && (
-        <div className="flex-1 flex flex-col justify-center items-center gap-4">
+        <div className="minigame-play flex-1 flex flex-col justify-center items-center gap-4">
           {/* 2 OU 1 */}
           {mg.type === 'two_or_one' && (
             <div className="w-full max-w-xl space-y-4 text-center">
@@ -822,14 +812,6 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                   <span>{mg.challenger?.name} (❌)</span>
                 </span>
 
-                {mg.turnEndTime && (
-                  <CountdownBadge
-                    endTime={mg.turnEndTime}
-                    serverNow={publicState.serverNow}
-                    paused={Boolean(publicState.paused)}
-                    pausedRemainingMs={publicState.pausedRemainingMs}
-                  />
-                )}
 
                 <span
                   className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border-2 text-xs font-black transition ${
@@ -843,7 +825,7 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                 </span>
               </div>
 
-              <div className="grid grid-cols-3 gap-2.5 w-60 h-60 md:w-72 md:h-72">
+              <div className="minigame-ttt-board grid grid-cols-3 gap-2.5 w-60 h-60 md:w-72 md:h-72">
                 {(mg.board || []).map((cell, idx) => {
                   const isMyTurn = myId && mg.currentTurnId === myId && cell === null;
                   const mySymbol = myId === mg.challenger?.id ? 'X' : 'O';
@@ -1023,6 +1005,68 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                 {t('minigame.rps.handHeader', { round: mg.rpsRound })} · Primeiro a fazer 2 pontos vence a mesa
               </div>
 
+              {/* Botões do jogador sempre visíveis enquanto sua mesa está ativa */}
+              {canPlayAsPlayer &&
+                (() => {
+                  const myAnyMatch = (mg.matches || []).find(
+                    m => m.p1?.id === myId || m.p2?.id === myId
+                  );
+                  if (!myAnyMatch) return null;
+                  if (myAnyMatch.winnerId) {
+                    return (
+                      <div className="p-3 rounded-2xl bg-black/60 border-2 border-emerald-400/80 text-center font-black text-xs sm:text-sm text-emerald-200">
+                        {myAnyMatch.winnerId === myId
+                          ? '🏆 Você venceu sua mesa! Aguardando as outras mesas terminarem...'
+                          : '⚔️ Sua mesa encerrou — acompanhando os demais duelos...'}
+                      </div>
+                    );
+                  }
+                  const chosenMove = myMg?.myChoice || null;
+                  const opponent = myAnyMatch.p1?.id === myId ? myAnyMatch.p2 : myAnyMatch.p1;
+                  const opponentDone = opponent?.id ? committedIds.includes(opponent.id) : false;
+                  return (
+                    <div className="space-y-2.5">
+                      <div className="grid grid-cols-3 gap-3">
+                        {['rock', 'paper', 'scissors'].map((mv) => {
+                          const isPicked = chosenMove === mv;
+                          const isLocked = Boolean(chosenMove);
+                          return (
+                            <button
+                              key={mv}
+                              type="button"
+                              disabled={isLocked}
+                              onClick={() => emitWithFeedback('player:miniGameRps', { move: mv })}
+                              className={`py-4 rounded-2xl border-3 font-black text-base transition flex flex-col items-center justify-center gap-1 ${
+                                isPicked
+                                  ? 'bg-yellow-400 text-black border-white scale-[1.03] ring-4 ring-yellow-200 cursor-default'
+                                  : isLocked
+                                    ? 'bg-slate-900/70 border-white/20 text-white/45 opacity-55 cursor-not-allowed'
+                                    : 'bg-gradient-to-b from-indigo-700 to-purple-900 hover:brightness-115 border-yellow-300 text-white cursor-pointer active:scale-95'
+                              }`}
+                              style={{ boxShadow: isPicked ? '0 5px 0 #a16207' : '0 5px 0 #312e81' }}
+                            >
+                              <span>{RPS_LABELS[mv]}</span>
+                              {isPicked && (
+                                <span className="px-2 py-0.5 rounded bg-black/80 text-yellow-300 text-xs font-black">
+                                  ✓ Escolhido
+                                </span>
+                              )}
+                            </button>
+                          );
+                        })}
+                      </div>
+                      {chosenMove && (
+                        <div className="p-3 rounded-2xl bg-emerald-900/75 border-2 border-emerald-300 text-center font-black text-xs sm:text-sm">
+                          ✅ {t('minigame.rps.sentWaiting', { move: RPS_LABELS[chosenMove] })} ·{' '}
+                          {opponentDone
+                            ? `${opponent?.name} também já escolheu!`
+                            : `aguardando ${opponent?.name || 'rival'}...`}
+                        </div>
+                      )}
+                    </div>
+                  );
+                })()}
+
               {/* Mesas simultâneas */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
                 {(mg.matches || []).map((m) => {
@@ -1170,68 +1214,6 @@ export function MiniGameArena({ socket, publicState, privateState, isHostScreen 
                   );
                 })}
               </div>
-
-              {/* Botões do jogador sempre visíveis enquanto sua mesa está ativa */}
-              {canPlayAsPlayer &&
-                (() => {
-                  const myAnyMatch = (mg.matches || []).find(
-                    m => m.p1?.id === myId || m.p2?.id === myId
-                  );
-                  if (!myAnyMatch) return null;
-                  if (myAnyMatch.winnerId) {
-                    return (
-                      <div className="p-3 rounded-2xl bg-black/60 border-2 border-emerald-400/80 text-center font-black text-xs sm:text-sm text-emerald-200">
-                        {myAnyMatch.winnerId === myId
-                          ? '🏆 Você venceu sua mesa! Aguardando as outras mesas terminarem...'
-                          : '⚔️ Sua mesa encerrou — acompanhando os demais duelos...'}
-                      </div>
-                    );
-                  }
-                  const chosenMove = myMg?.myChoice || null;
-                  const opponent = myAnyMatch.p1?.id === myId ? myAnyMatch.p2 : myAnyMatch.p1;
-                  const opponentDone = opponent?.id ? committedIds.includes(opponent.id) : false;
-                  return (
-                    <div className="space-y-2.5">
-                      <div className="grid grid-cols-3 gap-3">
-                        {['rock', 'paper', 'scissors'].map((mv) => {
-                          const isPicked = chosenMove === mv;
-                          const isLocked = Boolean(chosenMove);
-                          return (
-                            <button
-                              key={mv}
-                              type="button"
-                              disabled={isLocked}
-                              onClick={() => emitWithFeedback('player:miniGameRps', { move: mv })}
-                              className={`py-4 rounded-2xl border-3 font-black text-base transition flex flex-col items-center justify-center gap-1 ${
-                                isPicked
-                                  ? 'bg-yellow-400 text-black border-white scale-[1.03] ring-4 ring-yellow-200 cursor-default'
-                                  : isLocked
-                                    ? 'bg-slate-900/70 border-white/20 text-white/45 opacity-55 cursor-not-allowed'
-                                    : 'bg-gradient-to-b from-indigo-700 to-purple-900 hover:brightness-115 border-yellow-300 text-white cursor-pointer active:scale-95'
-                              }`}
-                              style={{ boxShadow: isPicked ? '0 5px 0 #a16207' : '0 5px 0 #312e81' }}
-                            >
-                              <span>{RPS_LABELS[mv]}</span>
-                              {isPicked && (
-                                <span className="px-2 py-0.5 rounded bg-black/80 text-yellow-300 text-xs font-black">
-                                  ✓ Escolhido
-                                </span>
-                              )}
-                            </button>
-                          );
-                        })}
-                      </div>
-                      {chosenMove && (
-                        <div className="p-3 rounded-2xl bg-emerald-900/75 border-2 border-emerald-300 text-center font-black text-xs sm:text-sm">
-                          ✅ {t('minigame.rps.sentWaiting', { move: RPS_LABELS[chosenMove] })} ·{' '}
-                          {opponentDone
-                            ? `${opponent?.name} também já escolheu!`
-                            : `aguardando ${opponent?.name || 'rival'}...`}
-                        </div>
-                      )}
-                    </div>
-                  );
-                })()}
             </div>
           )}
 

@@ -191,7 +191,14 @@ test('pause/resume congela timer preservando tempo e readySet, bloqueia submitAn
   assert.ok(room.pause().error);
 
   room.startVetoPhase();
-  room.finishVetoPhase();
+  p1Sock.emit('player:veto', { themes: [] });
+  hostSock.emit('host:pause');
+  p2Sock.emit('player:veto', { themes: [] });
+  assert.strictEqual(room.phase, 'VETO');
+  assert.strictEqual(room.getPublicState().paused, true);
+  assert.strictEqual(room.getPrivateState(p2.id).myVetoSubmitted, false);
+  hostSock.emit('host:resume');
+  p2Sock.emit('player:veto', { themes: [] });
   assert.strictEqual(room.phase, 'PREPARATION');
 
   // P1 marca pronto antes de pausar
@@ -247,8 +254,96 @@ test('pause/resume congela timer preservando tempo e readySet, bloqueia submitAn
   });
   room.miniGame.startPlaySubphase();
   assert.strictEqual(room.phase, 'MINIGAME_PLAY');
+  assert.strictEqual(room.getPublicState().phaseEndTime, null);
+  assert.strictEqual(room.getPublicState().miniGame.turnEndTime - Date.now(), 5000);
+  t.mock.timers.tick(1100);
+  hostSock.emit('host:pause');
+  assert.strictEqual(room.getPublicState().pausedRemainingMs, 3900);
+  hostSock.emit('host:resume');
+  assert.strictEqual(room.miniGame.active.turnEndTime - Date.now(), 3900);
   hostSock.emit('host:skipPhase');
   assert.strictEqual(room.phase, 'MINIGAME_REVEAL', 'skipPhase resolve tic_tac_toe para MINIGAME_REVEAL');
+});
+
+test('veto pausa o voto humano e preserva o voto pendente do bot', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'], now: 1_700_000_000_000 });
+  const manager = new RoomManager(null);
+  const room = manager.createRoom('host');
+  t.after(() => manager.destroyRoom(room.code));
+  room.updateSettings({ seed: 421 });
+  const human = room.addPlayer({ socketId: 's1', name: 'P1', avatar: 'supla' }).player;
+  const bot = room.addBot();
+
+  assert.ok(room.startVetoPhase().ok);
+  assert.ok(room.pause().ok);
+  room.submitVetoVote(human.id, [room.vetoThemes[0]]);
+  t.mock.timers.tick(5000);
+  assert.strictEqual(room.vetoVotes.size, 0);
+  assert.strictEqual(room.phase, 'VETO');
+
+  assert.ok(room.resume().ok);
+  t.mock.timers.tick(3700);
+  assert.ok(room.vetoVotes.has(bot.id));
+  room.submitVetoVote(human.id, []);
+  assert.strictEqual(room.phase, 'PREPARATION');
+});
+
+test('retomar preserva a jogada pendente do bot no Relógio Cego', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'], now: 1_700_000_000_000 });
+  const manager = new RoomManager(null);
+  const room = manager.createRoom('host');
+  t.after(() => manager.destroyRoom(room.code));
+  room.updateSettings({ seed: 991 });
+  const human = room.addPlayer({ socketId: 's1', name: 'P1', avatar: 'supla' }).player;
+  const bot = room.addBot();
+  room.startVetoPhase({ skipVeto: true });
+  room.miniGame.startMiniGame({ type: 'blind_clock', nextPhase: 'PREPARATION', triggeredBy: 'LEGENDARY_EVENT' });
+
+  t.mock.timers.tick(500);
+  assert.ok(room.pause().ok);
+  t.mock.timers.tick(6000);
+  assert.strictEqual(room.miniGame.active.choices[bot.id], undefined);
+  assert.ok(room.resume().ok);
+  t.mock.timers.tick(5500);
+  assert.ok(room.miniGame.active.choices[bot.id]);
+  t.mock.timers.tick(450);
+  assert.deepStrictEqual(room.submitBlindClock(human.id), { ok: true, elapsedMs: 6450 });
+  assert.strictEqual(room.phase, 'MINIGAME_REVEAL');
+  assert.strictEqual(room.miniGame.active.result.winnerId, bot.id);
+});
+
+test('pausa preserva sabotagens e a pergunta aceita apenas índices inteiros', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'], now: 1_700_000_000_000 });
+  const manager = new RoomManager(null);
+  const room = manager.createRoom('host');
+  t.after(() => manager.destroyRoom(room.code));
+  const first = room.addPlayer({ socketId: 'first' }).player;
+  room.addPlayer({ socketId: 'second' });
+  room.startVetoPhase({ skipVeto: true });
+  room.startQuestionPhase();
+  const fx = room.getPlayerEffects(first.id);
+  Object.assign(fx, { ice: true, ink: true, pigeon: true, fakePopups: true, slowMotion: true });
+
+  t.mock.timers.tick(1250);
+  assert.ok(room.pause().ok);
+  for (const event of ['hitIce', 'clearInk', 'shooPigeon', 'closePopup', 'startSlowCharge']) {
+    assert.deepEqual(room[event](first.id, 0), { error: 'paused' });
+  }
+  assert.deepEqual([fx.iceHits, fx.inkCleared, fx.pigeonHits, fx.popupsClosed, fx.slowChargeStartedAt],
+    [0, false, 0, 0, 0]);
+  assert.ok(room.resume().ok);
+  assert.equal(room.hitIce(first.id).iceHits, 1);
+  assert.ok(room.clearInk(first.id).inkCleared);
+
+  Object.assign(fx, { ice: false, pigeon: false, fakePopups: false });
+  for (const option of [null, undefined, false, '', '0', [0], 1.25, 4]) {
+    assert.equal(room.startSlowCharge(first.id, option).error, 'Alternativa inválida.');
+    assert.equal(room.submitAnswer(first.id, option).error, 'Alternativa inválida.');
+  }
+  assert.equal(room.answers.has(first.id), false);
+  assert.ok(room.startSlowCharge(first.id, 0).ok);
+  t.mock.timers.tick(1400);
+  assert.ok(room.submitAnswer(first.id, 0).ok);
 });
 
 test('nextSegments bate 100% com resolveRoundSegment em 50 rodadas por preset e respeita orçamento <= 1', (t) => {

@@ -54,7 +54,8 @@ export class RoomManager {
       }
     }
 
-    room.broadcastState();
+    if (hostPlayer) room.reconcilePlayerActivity();
+    else room.broadcastState();
     return {
       ok: true,
       room,

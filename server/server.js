@@ -221,7 +221,7 @@ export function attachSocketHandlers(socket) {
     const room = roomManager.getRoom(roomCode);
     if (!room || !playerId) return null;
     const player = room.players.get(playerId);
-    if (!player || player.socketId !== socket.id) return null;
+    if (!player?.connected || player.socketId !== socket.id) return null;
     room.touch();
     return { room, playerId };
   };
@@ -314,9 +314,9 @@ export function attachSocketHandlers(socket) {
   });
 
   // HOST: Remover jogador/bot
-  socket.on('host:removePlayer', ({ playerId }) => {
+  socket.on('host:removePlayer', ({ playerId, onlyIfDisconnected = false }) => {
     const room = getHostRoom();
-    if (!room) return;
+    if (!room || (onlyIfDisconnected && room.players.get(playerId)?.connected)) return;
     room.removePlayer(playerId);
   });
 
@@ -619,7 +619,7 @@ export function attachSocketHandlers(socket) {
   // PLAYER: Minigame Tinta (validação server-side)
   socket.on('player:clearInk', (_payload, cb) => {
     const ctx = getPlayerContext();
-    if (!ctx) return;
+    if (!ctx) return cb?.({ error: 'Jogador indisponível.' });
     const res = ctx.room.clearInk(ctx.playerId);
     if (cb) cb(res);
   });

@@ -121,6 +121,8 @@
       "inRoomBadge": "Na sala",
       "offlineBadge": "Desconectado",
       "removePlayerAria": "Remover {name}",
+      "reservedSeats": "Vagas reservadas: {count}",
+      "releaseSeat": "Liberar vaga",
       "hostPlayingAs": "Você está jogando como {name}.",
       "playOnThisScreen": "Jogar neste telão",
       "yourNickname": "Seu apelido",
@@ -177,7 +179,9 @@
       "votedTag": "✓ VOTOU",
       "vetoedStamp": "VETADO!",
       "winnerThemeBadge": "TEMA ESCOLHIDO",
-      "fastPoolHint": "Veto rápido · {count} temas em disputa"
+      "fastPoolHint": "Veto rápido · {count} temas em disputa",
+      "skipVote": "Passar sem vetar (0/2)",
+      "selectionLabel": "Selecionado"
     },
     "preparation": {
       "title": "Preparação & Sabotagem",
@@ -233,6 +237,7 @@
       "sabotagedPreAlert": "CUIDADO! VOCÊ FOI SABOTADO — PREPARE-SE PRA LIMPAR/QUEBRAR QUANDO ABRIR!",
       "suddenDeathBanner": "MORTE SÚBITA ATIVA! QUEM ERRAR PERDE 150 PONTOS!",
       "babelBanner": "TORRE DE BABEL! Pergunta traduzida para {lang} + botões embaralhados!",
+      "babelFallback": "Torre de Babel: botões embaralhados. Esta pergunta não tem tradução disponível.",
       "immunityTranslatedTag": "Traduzido p/ {lang}!",
       "immunityOwlBanner": "IMUNIDADE ATIVA! Você está vendo a pergunta da Coruja Roxa no seu idioma!",
       "originalTranslationLabel": "Tradução {lang}:",
@@ -1050,6 +1055,8 @@
       "inRoomBadge": "In room",
       "offlineBadge": "Disconnected",
       "removePlayerAria": "Remove {name}",
+      "reservedSeats": "Reserved seats: {count}",
+      "releaseSeat": "Release seat",
       "hostPlayingAs": "You are playing as {name}.",
       "playOnThisScreen": "Play on this screen",
       "yourNickname": "Your nickname",
@@ -1106,7 +1113,9 @@
       "votedTag": "✓ VOTED",
       "vetoedStamp": "VETOED!",
       "winnerThemeBadge": "SELECTED TOPIC",
-      "fastPoolHint": "Quick veto · {count} topics in play"
+      "fastPoolHint": "Quick veto · {count} topics in play",
+      "skipVote": "Skip veto (0/2)",
+      "selectionLabel": "Selected"
     },
     "preparation": {
       "title": "Preparation & Sabotage",
@@ -1162,6 +1171,7 @@
       "sabotagedPreAlert": "WATCH OUT! YOU WERE SABOTAGED — GET READY TO CLEAN/BREAK WHEN IT OPENS!",
       "suddenDeathBanner": "SUDDEN DEATH ACTIVE! ANYONE WHO MISSES LOSES 150 POINTS!",
       "babelBanner": "TOWER OF BABEL! Question translated to {lang} + buttons shuffled!",
+      "babelFallback": "Tower of Babel: buttons shuffled. This question has no translation available.",
       "immunityTranslatedTag": "Translated to {lang}!",
       "immunityOwlBanner": "IMMUNITY ACTIVE! You see the Purple Owl's question in your language!",
       "originalTranslationLabel": "{lang} Translation:",
@@ -1979,6 +1989,8 @@
       "inRoomBadge": "En sala",
       "offlineBadge": "Desconectado",
       "removePlayerAria": "Eliminar a {name}",
+      "reservedSeats": "Plazas reservadas: {count}",
+      "releaseSeat": "Liberar plaza",
       "hostPlayingAs": "Estás jugando como {name}.",
       "playOnThisScreen": "Jugar en esta pantalla",
       "yourNickname": "Tu apodo",
@@ -2035,7 +2047,9 @@
       "votedTag": "✓ VOTÓ",
       "vetoedStamp": "¡VETADO!",
       "winnerThemeBadge": "TEMA ELEGIDO",
-      "fastPoolHint": "Veto rápido · {count} temas en juego"
+      "fastPoolHint": "Veto rápido · {count} temas en juego",
+      "skipVote": "Pasar sin vetar (0/2)",
+      "selectionLabel": "Seleccionado"
     },
     "preparation": {
       "title": "Preparación y Sabotaje",
@@ -2091,6 +2105,7 @@
       "sabotagedPreAlert": "¡CUIDADO! FUISTE SABOTEADO — ¡PREPÁRATE PARA LIMPIAR/ROMPER AL ABRIR!",
       "suddenDeathBanner": "¡MUERTE SÚBITA ACTIVA! ¡QUIEN FALLE PIERDE 150 PUNTOS!",
       "babelBanner": "¡TORRE DE BABEL! ¡Pregunta traducida a {lang} + botones mezclados!",
+      "babelFallback": "Torre de Babel: botones mezclados. Esta pregunta no tiene traducción disponible.",
       "immunityTranslatedTag": "¡Traducido a {lang}!",
       "immunityOwlBanner": "¡INMUNIDAD ACTIVA! ¡Ves la pregunta del Búho Morado en tu idioma!",
       "originalTranslationLabel": "Traducción {lang}:",
@@ -2872,6 +2887,8 @@
       "inRoomBadge": "В комнате",
       "offlineBadge": "Отключен",
       "removePlayerAria": "Удалить {name}",
+      "reservedSeats": "Зарезервировано мест: {count}",
+      "releaseSeat": "Освободить место",
       "hostPlayingAs": "Вы играете как {name}.",
       "playOnThisScreen": "Играть на этом экране",
       "yourNickname": "Ваш никнейм",
@@ -2928,7 +2945,9 @@
       "votedTag": "✓ ГОЛОС",
       "vetoedStamp": "ВЕТО!",
       "winnerThemeBadge": "ВЫБРАННАЯ ТЕМА",
-      "fastPoolHint": "Быстрое вето · тем в игре: {count}"
+      "fastPoolHint": "Быстрое вето · тем в игре: {count}",
+      "skipVote": "Пропустить вето (0/2)",
+      "selectionLabel": "Выбрано"
     },
     "preparation": {
       "title": "Подготовка и саботаж",
@@ -2984,6 +3003,7 @@
       "sabotagedPreAlert": "ОСТОРОЖНО! ВАС САБОТИРОВАЛИ — ГОТОВЬТЕСЬ ЧИСТИТЬ/ЛОМАТЬ ПРИ ОТКРЫТИИ!",
       "suddenDeathBanner": "ВНЕЗАПНАЯ СМЕРТЬ! ОШИБИВШИЙСЯ ТЕРЯЕТ 150 ОЧКОВ!",
       "babelBanner": "ВАВИЛОНСКАЯ БАШНЯ! Вопрос переведен на {lang} + кнопки перемешаны!",
+      "babelFallback": "Вавилонская башня: кнопки перемешаны. Для этого вопроса нет перевода.",
       "immunityTranslatedTag": "Перевод: {lang}!",
       "immunityOwlBanner": "ИММУНИТЕТ! Вы видите вопрос Фиолетовой Совы на своем языке!",
       "originalTranslationLabel": "Перевод ({lang}):",
@@ -3765,6 +3785,8 @@
       "inRoomBadge": "参加中",
       "offlineBadge": "切断中",
       "removePlayerAria": "{name}を削除",
+      "reservedSeats": "予約枠：{count}",
+      "releaseSeat": "枠を解放",
       "hostPlayingAs": "あなたは「{name}」として参加中です。",
       "playOnThisScreen": "この画面で一緒に遊ぶ",
       "yourNickname": "ニックネーム",
@@ -3821,7 +3843,9 @@
       "votedTag": "✓ 投票済",
       "vetoedStamp": "除外！",
       "winnerThemeBadge": "選ばれたテーマ",
-      "fastPoolHint": "クイックヴェト · {count}テーマが対象"
+      "fastPoolHint": "クイックヴェト · {count}テーマが対象",
+      "skipVote": "拒否せずに進む (0/2)",
+      "selectionLabel": "選択済み"
     },
     "preparation": {
       "title": "準備＆妨害フェーズ",
@@ -3877,6 +3901,7 @@
       "sabotagedPreAlert": "注意！妨害を受けています — 開始直後に解除する準備を！",
       "suddenDeathBanner": "サドンデス発動！間違えた全員が150ポイント失点！",
       "babelBanner": "バベルの塔！問題が {lang} に翻訳＆ボタンもシャッフル！",
+      "babelFallback": "バベルの塔：ボタンの順番が変わりました。この問題の翻訳はありません。",
       "immunityTranslatedTag": "{lang} に翻訳済！",
       "immunityOwlBanner": "免疫発動！紫フクロウの問題を自分の言語で読めます！",
       "originalTranslationLabel": "{lang} 翻訳：",
@@ -4658,6 +4683,8 @@
       "inRoomBadge": "참여 중",
       "offlineBadge": "연결 끊김",
       "removePlayerAria": "{name} 제거",
+      "reservedSeats": "예약된 자리: {count}",
+      "releaseSeat": "자리 비우기",
       "hostPlayingAs": "현재 '{name}'(으)로 플레이 중입니다.",
       "playOnThisScreen": "이 화면에서 직접 플레이",
       "yourNickname": "닉네임",
@@ -4714,7 +4741,9 @@
       "votedTag": "✓ 투표함",
       "vetoedStamp": "제외됨!",
       "winnerThemeBadge": "선정된 주제",
-      "fastPoolHint": "빠른 주제 거부 · {count}개 주제 경쟁"
+      "fastPoolHint": "빠른 주제 거부 · {count}개 주제 경쟁",
+      "skipVote": "거부하지 않고 건너뛰기 (0/2)",
+      "selectionLabel": "선택됨"
     },
     "preparation": {
       "title": "준비 및 방해 공작",
@@ -4770,6 +4799,7 @@
       "sabotagedPreAlert": "주의! 방해를 받았습니다 — 열리자마자 치우거나 깰 준비를 하세요!",
       "suddenDeathBanner": "서든 데스 발동! 틀리는 사람은 모두 150점 감점!",
       "babelBanner": "바벨탑의 저주! 문제가 {lang}(으)로 번역되고 버튼이 섞였습니다!",
+      "babelFallback": "바벨탑: 버튼 순서가 바뀌었습니다. 이 질문은 번역이 제공되지 않습니다.",
       "immunityTranslatedTag": "{lang} 번역됨!",
       "immunityOwlBanner": "면역 활성! 보라 올빼미의 문제를 내 언어로 봅니다!",
       "originalTranslationLabel": "{lang} 번역:",
@@ -5551,6 +5581,8 @@
       "inRoomBadge": "在线",
       "offlineBadge": "已离线",
       "removePlayerAria": "移除 {name}",
+      "reservedSeats": "保留名额：{count}",
+      "releaseSeat": "释放名额",
       "hostPlayingAs": "你正以「{name}」的身份参与游玩。",
       "playOnThisScreen": "在此屏幕上一起游玩",
       "yourNickname": "你的昵称",
@@ -5607,7 +5639,9 @@
       "votedTag": "✓ 已投票",
       "vetoedStamp": "已否决！",
       "winnerThemeBadge": "已选定主题",
-      "fastPoolHint": "极速否决 · 共 {count} 个备选主题"
+      "fastPoolHint": "极速否决 · 共 {count} 个备选主题",
+      "skipVote": "跳过否决 (0/2)",
+      "selectionLabel": "已选择"
     },
     "preparation": {
       "title": "筹备与陷害阶段",
@@ -5663,6 +5697,7 @@
       "sabotagedPreAlert": "小心！你已被陷害 — 题目开启后准备破冰或擦拭！",
       "suddenDeathBanner": "猝死模式开启！答错者一律扣除 150 分！",
       "babelBanner": "巴别塔诅咒！题目已翻译为 {lang} 且按钮顺序被打乱！",
+      "babelFallback": "巴别塔：按钮已打乱。此题没有可用译文。",
       "immunityTranslatedTag": "已翻译为 {lang}！",
       "immunityOwlBanner": "免疫生效！你可以用自己的语言阅读紫色猫头鹰的题目！",
       "originalTranslationLabel": "{lang} 翻译：",
@@ -6444,6 +6479,8 @@
       "inRoomBadge": "Dans la salle",
       "offlineBadge": "Déconnecté",
       "removePlayerAria": "Retirer {name}",
+      "reservedSeats": "Places réservées : {count}",
+      "releaseSeat": "Libérer la place",
       "hostPlayingAs": "Vous jouez en tant que {name}.",
       "playOnThisScreen": "Jouer sur cet écran",
       "yourNickname": "Votre pseudo",
@@ -6500,7 +6537,9 @@
       "votedTag": "✓ A VOTÉ",
       "vetoedStamp": "ÉLIMINÉ !",
       "winnerThemeBadge": "THÈME CHOISI",
-      "fastPoolHint": "Veto rapide · {count} thèmes en jeu"
+      "fastPoolHint": "Veto rapide · {count} thèmes en jeu",
+      "skipVote": "Passer sans veto (0/2)",
+      "selectionLabel": "Sélectionné"
     },
     "preparation": {
       "title": "Préparation & Sabotage",
@@ -6556,6 +6595,7 @@
       "sabotagedPreAlert": "ATTENTION ! VOUS ÊTES SABOTÉ — PRÉPAREZ-VOUS À NETTOYER/BRISER À L'OUVERTURE !",
       "suddenDeathBanner": "MORT SUBITE ACTIVE ! TOUTE ERREUR COÛTE 150 POINTS !",
       "babelBanner": "TOUR DE BABEL ! Question traduite en {lang} + boutons mélangés !",
+      "babelFallback": "Tour de Babel : boutons mélangés. Cette question n’a pas de traduction disponible.",
       "immunityTranslatedTag": "Traduit en {lang} !",
       "immunityOwlBanner": "IMMUNITÉ ACTIVE ! Vous lisez la question du Hibou Violet dans votre langue !",
       "originalTranslationLabel": "Traduction {lang} :",
@@ -7337,6 +7377,8 @@
       "inRoomBadge": "Im Raum",
       "offlineBadge": "Getrennt",
       "removePlayerAria": "{name} entfernen",
+      "reservedSeats": "Reservierte Plätze: {count}",
+      "releaseSeat": "Platz freigeben",
       "hostPlayingAs": "Du spielst als {name}.",
       "playOnThisScreen": "Auf diesem Bildschirm mitspielen",
       "yourNickname": "Dein Spitzname",
@@ -7393,7 +7435,9 @@
       "votedTag": "✓ ABGESTIMMT",
       "vetoedStamp": "ABGELEHNT!",
       "winnerThemeBadge": "GEWÄHLTES THEMA",
-      "fastPoolHint": "Schnell-Veto · {count} Themen im Spiel"
+      "fastPoolHint": "Schnell-Veto · {count} Themen im Spiel",
+      "skipVote": "Veto überspringen (0/2)",
+      "selectionLabel": "Ausgewählt"
     },
     "preparation": {
       "title": "Vorbereitung & Sabotage",
@@ -7449,6 +7493,7 @@
       "sabotagedPreAlert": "ACHTUNG! DU WURDEST SABOTIERT — MACH DICH BEREIT ZUM PUTZEN/BRECHEN!",
       "suddenDeathBanner": "SUDDEN DEATH AKTIV! WER FALSCH LIEGT, VERLIERT 150 PUNKTE!",
       "babelBanner": "TURM ZU BABEL! Frage auf {lang} übersetzt + Buttons gemischt!",
+      "babelFallback": "Turm zu Babel: Schaltflächen gemischt. Für diese Frage ist keine Übersetzung verfügbar.",
       "immunityTranslatedTag": "Übersetzt in {lang}!",
       "immunityOwlBanner": "IMMUNITÄT AKTIV! Du siehst die Frage der Lila Eule in deiner Sprache!",
       "originalTranslationLabel": "Übersetzung ({lang}):",
@@ -8230,6 +8275,8 @@
       "inRoomBadge": "Odada",
       "offlineBadge": "Bağlantı koptu",
       "removePlayerAria": "{name} oyuncusunu çıkar",
+      "reservedSeats": "Ayrılan yer: {count}",
+      "releaseSeat": "Yeri boşalt",
       "hostPlayingAs": "{name} olarak oynuyorsunuz.",
       "playOnThisScreen": "Bu ekranda oyna",
       "yourNickname": "Takma adın",
@@ -8286,7 +8333,9 @@
       "votedTag": "✓ OY VERDİ",
       "vetoedStamp": "VETO EDİLDİ!",
       "winnerThemeBadge": "SEÇİLEN KONU",
-      "fastPoolHint": "Hızlı veto · {count} konu oylamada"
+      "fastPoolHint": "Hızlı veto · {count} konu oylamada",
+      "skipVote": "Veto etmeden geç (0/2)",
+      "selectionLabel": "Seçildi"
     },
     "preparation": {
       "title": "Hazırlık ve Sabotaj",
@@ -8342,6 +8391,7 @@
       "sabotagedPreAlert": "DİKKAT! SABOTE EDİLDİN — AÇILINCA TEMİZLEMEYE/KIRMAYA HAZIR OL!",
       "suddenDeathBanner": "ANİ ÖLÜM AKTİF! YANLIŞ YAPAN HERKES 150 PUAN KAYBEDER!",
       "babelBanner": "BABİL KULESİ! Soru {lang} diline çevrildi + butonlar karıştırıldı!",
+      "babelFallback": "Babil Kulesi: düğmeler karıştırıldı. Bu sorunun çevirisi yok.",
       "immunityTranslatedTag": "{lang} diline çevrildi!",
       "immunityOwlBanner": "BAĞIŞIKLIK AKTİF! Mor Baykuş sorusunu kendi dilinde görüyorsun!",
       "originalTranslationLabel": "{lang} Çevirisi:",
@@ -9123,6 +9173,8 @@
       "inRoomBadge": "في الغرفة",
       "offlineBadge": "غير متصل",
       "removePlayerAria": "إزالة {name}",
+      "reservedSeats": "المقاعد المحجوزة: {count}",
+      "releaseSeat": "تحرير المقعد",
       "hostPlayingAs": "أنت تلعب باسم {name}.",
       "playOnThisScreen": "العب على هذه الشاشة",
       "yourNickname": "لقبك",
@@ -9179,7 +9231,9 @@
       "votedTag": "✓ صوّت",
       "vetoedStamp": "مستبعد!",
       "winnerThemeBadge": "الموضوع المختار",
-      "fastPoolHint": "فيتو سريع · {count} مواضيع قيد التصويت"
+      "fastPoolHint": "فيتو سريع · {count} مواضيع قيد التصويت",
+      "skipVote": "تخطي الفيتو (0/2)",
+      "selectionLabel": "محدد"
     },
     "preparation": {
       "title": "الاستعداد والتخريب",
@@ -9235,6 +9289,7 @@
       "sabotagedPreAlert": "احذر! تم تخريبك — استعد للتنظيف أو الكسر فور الفتح!",
       "suddenDeathBanner": "الموت المفاجئ نشط! كل من يخطئ يخسر 150 نقطة!",
       "babelBanner": "برج بابل! تُرجم السؤال إلى {lang} وتبعثرت الأزرار!",
+      "babelFallback": "برج بابل: تم تبديل ترتيب الأزرار. لا تتوفر ترجمة لهذا السؤال.",
       "immunityTranslatedTag": "مترجم إلى {lang}!",
       "immunityOwlBanner": "الحصانة نشطة! ترى سؤال البومة البنفسجية بلغتك!",
       "originalTranslationLabel": "الترجمة ({lang}):",

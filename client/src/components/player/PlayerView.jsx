@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { PLAYER_SESSION_KEY, readPlayerSession } from '../../utils/playerSession.js';
 import { Award, Check, Eye, EyeOff, Sparkles, Trophy } from 'lucide-react';
 import { useSocket } from '../../context/SocketContext.jsx';
 import { useI18n } from '../../context/I18nContext.jsx';
@@ -44,7 +45,6 @@ import { PlayerEntry, PlayerLobby } from '../menu/PlayerMenu.jsx';
 import { isRoomCode, normalizeRoomCode } from '../../../../shared/roomCode.mjs';
 import { MenuBack, MenuFrame, MenuStatus } from '../menu/MenuFrame.jsx';
 
-const SESSION_KEY = 'quiz_caos_session_v1';
 
 const AWARD_ICONS = {
   top_saboteur: '😈',
@@ -204,12 +204,7 @@ export function PlayerView({ initialCode = '', onBack }) {
   // O token restaura a identidade sempre que a conexão muda.
   useEffect(() => {
     if (!socket || !connectionId) return;
-    let saved;
-    try {
-      saved = currentSession.current || JSON.parse(localStorage.getItem(SESSION_KEY) || 'null');
-    } catch {
-      localStorage.removeItem(SESSION_KEY);
-    }
+    const saved = currentSession.current || readPlayerSession();
     const targetCode = normalizeRoomCode(initialCode);
     if (!isRoomCode(saved?.code) || !saved?.token || (!currentSession.current && targetCode && saved.code !== targetCode)) {
       setJoined(false);
@@ -228,7 +223,7 @@ export function PlayerView({ initialCode = '', onBack }) {
         setErrorMsg('');
       } else {
         currentSession.current = null;
-        localStorage.removeItem(SESSION_KEY);
+        localStorage.removeItem(PLAYER_SESSION_KEY);
         setPublicState(null);
         setPrivateState(null);
         setJoined(false);
@@ -497,7 +492,7 @@ export function PlayerView({ initialCode = '', onBack }) {
           return;
         }
         currentSession.current = { code: res.code, token: res.token };
-        localStorage.setItem(SESSION_KEY, JSON.stringify(currentSession.current));
+        localStorage.setItem(PLAYER_SESSION_KEY, JSON.stringify(currentSession.current));
         setPublicState(res.publicState);
         setPrivateState(res.privateState);
         setJoined(true);
@@ -507,7 +502,7 @@ export function PlayerView({ initialCode = '', onBack }) {
 
   const leaveSession = () => {
     currentSession.current = null;
-    localStorage.removeItem(SESSION_KEY);
+    localStorage.removeItem(PLAYER_SESSION_KEY);
     syncRoomLanguage(null);
     setJoined(false);
     setPublicState(null);
@@ -580,6 +575,7 @@ export function PlayerView({ initialCode = '', onBack }) {
   };
 
   const handleToggleVeto = (theme) => {
+    if (publicState.paused) return;
     soundEngine.playMicroSfx('click');
     setVetoSelected((prev) => {
       if (prev.includes(theme)) return prev.filter((t) => t !== theme);
@@ -589,6 +585,7 @@ export function PlayerView({ initialCode = '', onBack }) {
   };
 
   const handleConfirmVeto = () => {
+    if (publicState.paused) return;
     soundEngine.playMicroSfx('card_throw');
     socket.emit('player:veto', { code, playerId: privateState.playerId, themes: vetoSelected });
   };
@@ -661,9 +658,12 @@ export function PlayerView({ initialCode = '', onBack }) {
     socket.emit('player:hitIce', { code, playerId: privateState.playerId });
   };
 
-  const handleClearInk = () => {
+  const handleClearInk = (done) => {
     soundEngine.playMicroSfx('ink_scrub');
-    socket.emit('player:clearInk', { code, playerId: privateState.playerId });
+    socket.timeout(2000).emit('player:clearInk', {}, (error, result) => {
+      done(!error && result?.ok);
+      if (result?.error) handleQuestionError(result.error);
+    });
   };
 
   const handleShooPigeon = (cb) => {
@@ -752,6 +752,7 @@ export function PlayerView({ initialCode = '', onBack }) {
     'from-emerald-500 to-green-700 border-emerald-300'
   ];
 
+  const isTttTurn = publicState.phase === 'MINIGAME_PLAY' && publicState.miniGame?.type === 'tic_tac_toe';
   const cleanWipeCard = hand.find((c) => c.id === 'clean_wipe');
   const merchantCouponCard = hand.find((c) => c.id === 'merchant_coupon');
   const midasCard = hand.find((c) => c.id === 'legend_midas_touch');
@@ -836,7 +837,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                 endTime={
                   publicState.phase === 'QUESTION' && privateState.questionEndTime
                     ? privateState.questionEndTime
-                    : publicState.phaseEndTime
+                    : isTttTurn ? publicState.miniGame.turnEndTime : publicState.phaseEndTime
                 }
                 serverNow={publicState.serverNow}
                 paused={Boolean(publicState.paused)}
@@ -898,7 +899,7 @@ export function PlayerView({ initialCode = '', onBack }) {
         </span>
 
         {/* Toast Desbloqueio de Ato */}
-        {publicState.actUnlocked && (
+        {publicState.phase === 'REVEAL' && publicState.actUnlocked && (
           <div className="mx-4 mt-3 p-3 rounded-2xl bg-gradient-to-r from-indigo-900 via-fuchsia-900 to-amber-900 border-2 border-yellow-300 shadow-lg space-y-2">
             <div className="text-xs font-black text-yellow-200 text-center">
               ✨ {t('act.newCardsToast', null, 'Novas cartas no baralho!')} ·{' '}
@@ -959,8 +960,10 @@ export function PlayerView({ initialCode = '', onBack }) {
                 Array.isArray(publicState.vetoThemes) && publicState.vetoThemes.length > 0
                   ? publicState.vetoThemes
                   : publicState.themes;
+              const vetoSubmitted = Boolean(privateState.myVetoSubmitted || privateState.myVetoVotes?.length > 0);
+              const vetoDisabled = publicState.paused || vetoSubmitted;
               return (
-              <div className="flex-1 flex flex-col justify-between gap-4 max-w-2xl mx-auto w-full">
+              <div className="player-veto-content flex-1 flex flex-col justify-between gap-4 max-w-2xl mx-auto w-full">
                 <div className="text-center space-y-1">
                   <div className="text-xl font-black text-yellow-300">🚫 {t('veto.playerHeadline')}</div>
                   <div className="text-xs text-white/80">{t('veto.playerSubheadline')}</div>
@@ -974,17 +977,16 @@ export function PlayerView({ initialCode = '', onBack }) {
                     const picked = vetoSelected.includes(theme);
                     const votes = publicState.vetoCounts?.[theme] || 0;
                     const highlighted = picked || votes > 0;
+                    const voteLabel = votes === 1 ? t('veto.voteSingular') : t('veto.votePlural');
                     const badgeLabel = picked
-                      ? votes > 0
-                        ? `Selecionado · ${votes}`
-                        : 'Selecionado'
-                      : `${votes} ${votes === 1 ? 'voto' : 'votos'}`;
+                      ? [t('veto.selectionLabel'), votes > 0 && votes].filter(Boolean).join(' · ')
+                      : `${votes} ${voteLabel}`;
                     return (
                       <button
                         type="button"
                         key={theme}
                         aria-pressed={picked}
-                        disabled={Boolean(privateState.myVetoSubmitted || privateState.myVetoVotes?.length > 0)}
+                        disabled={vetoDisabled}
                         onClick={() => handleToggleVeto(theme)}
                         className={`relative p-3 rounded-2xl border-2 text-xs md:text-sm font-black transition cursor-pointer ${
                           picked
@@ -1009,31 +1011,24 @@ export function PlayerView({ initialCode = '', onBack }) {
                   })}
                 </div>
 
-                {(() => {
-                  const vetoSubmitted = Boolean(
-                    privateState.myVetoSubmitted || privateState.myVetoVotes?.length > 0
-                  );
-                  return (
-                    <div style={{ paddingBottom: 'calc(12px + env(safe-area-inset-bottom))' }}>
-                      <button
-                        type="button"
-                        onClick={handleConfirmVeto}
-                        disabled={vetoSubmitted}
-                        className={`w-full py-4 rounded-2xl font-black text-base border-2 transition cursor-pointer ${
-                          vetoSubmitted
-                            ? 'bg-emerald-600 border-white text-white opacity-80 cursor-default'
-                            : 'bg-yellow-400 text-black border-white shadow-xl active:scale-95'
-                        }`}
-                      >
-                        {vetoSubmitted
-                          ? `✓ ${t('veto.vetoSentWaiting')}`
-                          : vetoSelected.length === 0
-                            ? 'Passar sem vetar (0/2)'
-                            : t('veto.confirmVeto', { count: vetoSelected.length })}
-                      </button>
-                    </div>
-                  );
-                })()}
+                <div className="player-veto-actions">
+                  <button
+                    type="button"
+                    onClick={handleConfirmVeto}
+                    disabled={vetoDisabled}
+                    className={`w-full py-4 rounded-2xl font-black text-base border-2 transition cursor-pointer disabled:opacity-70 disabled:cursor-default ${
+                      vetoSubmitted
+                        ? 'bg-emerald-600 border-white text-white'
+                        : 'bg-yellow-400 text-black border-white shadow-xl active:scale-95'
+                    }`}
+                  >
+                    {vetoSubmitted
+                      ? `✓ ${t('veto.vetoSentWaiting')}`
+                      : vetoSelected.length === 0
+                        ? t('veto.skipVote')
+                        : t('veto.confirmVeto', { count: vetoSelected.length })}
+                  </button>
+                </div>
               </div>
               );
             })()}
@@ -1064,58 +1059,6 @@ export function PlayerView({ initialCode = '', onBack }) {
                     onDismiss={() => dismissTip('firstBoss')}
                   />
                 ) : null}
-
-                {/* Seletor de Alvo (visível quando há carta de alvo único ou na preparação) */}
-                {(!activeCard || activeCard.targetType === 'single') && (
-                  <div className="bg-black/45 border-2 border-red-400/50 rounded-2xl p-3">
-                    <div className="text-xs font-black text-yellow-300 mb-2">
-                      {currentTarget
-                        ? t('ux.currentTarget', { name: currentTarget.name }, 'Alvo atual: {name}')
-                        : t('preparation.selectTarget')}
-                    </div>
-                    <div className="grid grid-cols-2 md:grid-cols-3 gap-2">
-                      {rivals.map((r) => {
-                        const incoming = r.incomingSingleCount || 0;
-                        const isSaturated =
-                          activeCard?.targetType === 'single' &&
-                          focusFireCap > 0 &&
-                          incoming >= focusFireCap;
-                        const showCapBadge = focusFireCap > 0 && (incoming > 0 || isSaturated);
-                        return (
-                          <button
-                            key={r.id}
-                            type="button"
-                            onClick={() => {
-                              if (isSaturated) {
-                                triggerSaturatedFeedback();
-                                return;
-                              }
-                              soundEngine.playMicroSfx('click');
-                              setSelectedTargetId(r.id);
-                            }}
-                            className={`flex items-center justify-between gap-1.5 py-1.5 px-2 rounded-xl text-xs text-left font-black border-2 transition min-w-0 cursor-pointer ${
-                              isSaturated
-                                ? 'bg-slate-800/75 border-slate-500 text-white/55 opacity-65'
-                                : activeTargetId === r.id
-                                  ? 'bg-red-600 border-yellow-300 text-white shadow-lg scale-[1.02]'
-                                  : 'bg-white/10 border-white/20 text-white/80 hover:bg-white/15'
-                            }`}
-                          >
-                            <span className="flex items-center gap-1.5 min-w-0">
-                              <AvatarArt character={r} mood={r.mood} size="xs" />
-                              <span className="truncate tabular-nums">{activeTargetId === r.id && !isSaturated ? '🎯 ' : ''}{r.name} ({r.score})</span>
-                            </span>
-                            {showCapBadge && (
-                              <span className="shrink-0 px-1.5 py-0.5 rounded bg-black/55 text-xs font-black tabular-nums">
-                                🛡 {incoming}/{focusFireCap}
-                              </span>
-                            )}
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </div>
-                )}
 
                 {/* Leque horizontal com scroll snap (5:7 full-bleed sem cápsula dupla) */}
                 {hand.length > 0 ? (
@@ -1326,6 +1269,57 @@ export function PlayerView({ initialCode = '', onBack }) {
                   </div>
                 )}
 
+                {activeCard?.targetType === 'single' && (
+                  <div className="bg-black/45 border-2 border-red-400/50 rounded-2xl p-3">
+                    <div className="text-xs font-black text-yellow-300 mb-2">
+                      {currentTarget
+                        ? t('ux.currentTarget', { name: currentTarget.name }, 'Alvo atual: {name}')
+                        : t('preparation.selectTarget')}
+                    </div>
+                    <div className="max-h-36 overflow-y-auto grid grid-cols-2 md:grid-cols-3 gap-2">
+                      {rivals.map((r) => {
+                        const incoming = r.incomingSingleCount || 0;
+                        const isSaturated =
+                          activeCard?.targetType === 'single' &&
+                          focusFireCap > 0 &&
+                          incoming >= focusFireCap;
+                        const showCapBadge = focusFireCap > 0 && (incoming > 0 || isSaturated);
+                        return (
+                          <button
+                            key={r.id}
+                            type="button"
+                            onClick={() => {
+                              if (isSaturated) {
+                                triggerSaturatedFeedback();
+                                return;
+                              }
+                              soundEngine.playMicroSfx('click');
+                              setSelectedTargetId(r.id);
+                            }}
+                            className={`flex items-center justify-between gap-1.5 py-1.5 px-2 rounded-xl text-xs text-left font-black border-2 transition min-w-0 cursor-pointer ${
+                              isSaturated
+                                ? 'bg-slate-800/75 border-slate-500 text-white/55 opacity-65'
+                                : activeTargetId === r.id
+                                  ? 'bg-red-600 border-yellow-300 text-white shadow-lg scale-[1.02]'
+                                  : 'bg-white/10 border-white/20 text-white/80 hover:bg-white/15'
+                            }`}
+                          >
+                            <span className="flex items-center gap-1.5 min-w-0">
+                              <AvatarArt character={r} mood={r.mood} size="xs" />
+                              <span className="truncate tabular-nums">{activeTargetId === r.id && !isSaturated ? '🎯 ' : ''}{r.name} ({r.score})</span>
+                            </span>
+                            {showCapBadge && (
+                              <span className="shrink-0 px-1.5 py-0.5 rounded bg-black/55 text-xs font-black tabular-nums">
+                                🛡 {incoming}/{focusFireCap}
+                              </span>
+                            )}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
+
                 <div
                   className="player-preparation-actions z-20 space-y-1.5 rounded-t-2xl bg-slate-950/95 pt-2"
                   style={{ paddingBottom: 'calc(12px + env(safe-area-inset-bottom))' }}
@@ -1402,7 +1396,13 @@ export function PlayerView({ initialCode = '', onBack }) {
                         {langMeta.flag} {langMeta.nativeName}
                       </span>
                     )}
-                    {qOver?.reason === 'immunity' && (
+                    {privateState.effects?.babelFallback && (
+                  <div className="px-3 py-1.5 rounded-xl bg-purple-700 border border-fuchsia-300 text-xs font-black text-center">
+                    🗣️ {t('question.babelFallback')}
+                  </div>
+                )}
+
+                {qOver?.reason === 'immunity' && (
                       <span className="px-2.5 py-0.5 rounded-full bg-emerald-700 border border-emerald-300 text-xs font-black">
                         🕊️ {t('question.immunityTranslatedTag', { lang: langMeta?.nativeName || 'PT-BR' })}
                       </span>
@@ -1463,6 +1463,12 @@ export function PlayerView({ initialCode = '', onBack }) {
                 {qOver?.reason === 'babel' && isForeign && (
                   <div className="px-3 py-1.5 rounded-xl bg-purple-700 border-2 border-fuchsia-300 text-xs font-black text-center animate-pulse">
                     🗣️ {t('question.babelBanner', { lang: `${langMeta.flag} ${langMeta.nativeName}` })}
+                  </div>
+                )}
+
+                {privateState.effects?.babelFallback && (
+                  <div className="px-3 py-1.5 rounded-xl bg-purple-700 border border-fuchsia-300 text-xs font-black text-center">
+                    🗣️ {t('question.babelFallback')}
                   </div>
                 )}
 
@@ -1530,6 +1536,7 @@ export function PlayerView({ initialCode = '', onBack }) {
 
                 {/* Palco da Pergunta + Opções + Overlays */}
                 <div
+                  inert={Boolean(publicState.paused)}
                   onPointerDown={qEffects.handleFlashlightPointer}
                   onPointerMove={(e) => {
                     qEffects.handleFlashlightPointer(e);
@@ -1816,13 +1823,7 @@ export function PlayerView({ initialCode = '', onBack }) {
 
             {/* O MERCADOR MISTERIOSO (+ ABA TIGRINHO) */}
             {publicState.phase === 'MERCHANT' && (
-              <div className="flex flex-col gap-3 relative">
-                {shouldShowTip('firstMerchant') && (
-                  <FirstTimeTip
-                    text={t('tips.firstMerchant', null, 'Dica: gaste seus pontos em cartas ou arrisque no Tigrinho — se ficar sem pontos suficientes, dá para pegar 1 carta no fiado!')}
-                    onDismiss={() => dismissTip('firstMerchant')}
-                  />
-                )}
+              <div className="player-merchant-content flex flex-col gap-3 relative">
                 {/* Abas Mercador vs Tigrinho */}
                 <div className="grid grid-cols-2 gap-2">
                   <button
@@ -2021,10 +2022,12 @@ export function PlayerView({ initialCode = '', onBack }) {
                           <p className="text-xs md:text-sm text-white/95 leading-snug font-bold">
                             {focusedCard.description}
                           </p>
-                          <MerchantPurchase cost={fCost} score={privateState.score}
-                            creditFee={publicState.merchantCreditFee} inDebt={privateState.inDebt}
-                            sold={focusedMerchantOffer.sold} paused={publicState.paused}
-                            onBuy={() => handleBuyCard(focusedMerchantOffer.stockId)} />
+                          <div className="player-merchant-purchase">
+                            <MerchantPurchase cost={fCost} score={privateState.score}
+                              creditFee={publicState.merchantCreditFee} inDebt={privateState.inDebt}
+                              sold={focusedMerchantOffer.sold} paused={publicState.paused}
+                              onBuy={() => handleBuyCard(focusedMerchantOffer.stockId)} />
+                          </div>
                         </div>
                       );
                     })()}
@@ -2103,6 +2106,13 @@ export function PlayerView({ initialCode = '', onBack }) {
                   </>
                 )}
 
+                {shouldShowTip('firstMerchant') && (
+                  <FirstTimeTip
+                    text={t('tips.firstMerchant', null, 'Dica: gaste seus pontos em cartas ou arrisque no Tigrinho — se ficar sem pontos suficientes, dá para pegar 1 carta no fiado!')}
+                    onDismiss={() => dismissTip('firstMerchant')}
+                  />
+                )}
+
                 <div className="space-y-1.5 pt-1" style={{ paddingBottom: 'calc(12px + env(safe-area-inset-bottom))' }}>
                   {(publicState.readyTotal || 0) > 0 && (
                     <div className="text-center text-xs font-black text-emerald-200">
@@ -2145,6 +2155,7 @@ export function PlayerView({ initialCode = '', onBack }) {
               );
               const series = publicState.series;
               const myCupWins = series?.enabled ? series.wins?.[privateState.playerId] || 0 : 0;
+              const cupChampion = series?.finished && publicState.players.find(p => p.id === series.champion);
               const isWinner = publicState.winner?.id === privateState.playerId;
 
               return (
@@ -2152,6 +2163,12 @@ export function PlayerView({ initialCode = '', onBack }) {
                 className="flex-1 flex flex-col items-center justify-center text-center gap-4 py-8"
                 style={{ paddingBottom: 'calc(12px + env(safe-area-inset-bottom))' }}
               >
+                {cupChampion && (
+                  <div role="status" className="rounded-2xl border border-yellow-300 bg-amber-950 px-4 py-3 text-sm font-black text-yellow-200">
+                    🏆 {t('cup.championStamp')} · {cupChampion.name}
+                    <p className="mt-1 text-xs">{t('cup.seriesFinished')}</p>
+                  </div>
+                )}
                 {isWinner ? (
                   <section className="match-finale match-finale--phone">
                     <div className="match-finale__lights" aria-hidden="true" />
@@ -2236,7 +2253,9 @@ export function PlayerView({ initialCode = '', onBack }) {
           {inMatchPhases && (
             <aside
               className={`lg:col-span-5 studio-panel border-2 border-[var(--studio-border)] rounded-2xl p-3.5 flex-col justify-between gap-3 ${
-                publicState.phase === 'QUESTION' ? 'hidden lg:flex' : 'flex'
+                publicState.phase === 'QUESTION' ||
+                (publicState.phase === 'PREPARATION' && !publicState.battleFeed?.length && !statusBadges.length)
+                  ? 'hidden lg:flex' : 'flex'
               }`}
             >
               {publicState.phase !== 'PREPARATION' ? (

@@ -139,6 +139,22 @@ test('mirror_room entra automaticamente em modo degradado em salas ar e ja (não
   assert.strictEqual(e2Priv.mirrorRoom.order, null);
 });
 
+test('Torre de Babel sinaliza quando só pode embaralhar as alternativas', (t) => {
+  const { room, players: [attacker, target] } = setupRoom(t, { players: 2 });
+  room.currentQuestion = { question: 'Qual é o mês?', options: ['Maio', 'Verão', 'Domingo', 'Primavera'], correctIndex: 0 };
+
+  assert.ok(giveAndPlay(room, attacker, 'babel_curse', target).ok);
+  room.startQuestionReadingPhase();
+  const reading = room.getPrivateState(target.id);
+  assert.strictEqual(reading.effects.babelFallback, true);
+  assert.strictEqual(reading.questionOverride, null);
+
+  room.startQuestionPhase();
+  assert.strictEqual(room.getPrivateState(target.id).effects.shakyOrder.length, 4);
+  assert.ok(giveAndPlay(room, target, 'clean_wipe').ok);
+  assert.strictEqual(room.getPrivateState(target.id).effects.babelFallback, false);
+});
+
 test('purple_owl e babel_curse em sala "en" nunca sorteiam "en", aceitam "pt", e imunidade/clean_wipe devolvem em "en"', (t) => {
   const bank = new QuestionBank();
   const sampleQ = bank.drawQuestion();

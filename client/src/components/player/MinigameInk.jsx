@@ -12,7 +12,7 @@ export function MinigameInk({ onCleared, onRestoreFocus }) {
   const [cleanFlash, setCleanFlash] = useState(false);
   const strokesRef = useRef(0);
   const drawingRef = useRef(false);
-  const clearedRef = useRef(false);
+  const clearPendingRef = useRef(false);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -50,8 +50,19 @@ export function MinigameInk({ onCleared, onRestoreFocus }) {
     };
   }, []);
 
+  const updateProgress = () => {
+    const pct = Math.min(100, Math.round((strokesRef.current / 36) * 100));
+    setProgress(pct);
+    if (pct < 100) return;
+    clearPendingRef.current = true;
+    onCleared((ok) => {
+      clearPendingRef.current = Boolean(ok);
+      if (ok) setCleanFlash(true);
+    });
+  };
+
   const scrub = (clientX, clientY) => {
-    if (clearedRef.current) return;
+    if (clearPendingRef.current) return;
     const canvas = canvasRef.current;
     if (!canvas) return;
     const rect = canvas.getBoundingClientRect();
@@ -65,17 +76,11 @@ export function MinigameInk({ onCleared, onRestoreFocus }) {
     ctx.fill();
 
     strokesRef.current += 1;
-    const pct = Math.min(100, Math.round((strokesRef.current / 36) * 100));
-    setProgress(pct);
-    if (pct >= 100 && !clearedRef.current) {
-      clearedRef.current = true;
-      setCleanFlash(true);
-      onCleared?.();
-    }
+    updateProgress();
   };
 
   const scrubBurst = () => {
-    if (clearedRef.current) return;
+    if (clearPendingRef.current) return;
     const canvas = canvasRef.current;
     if (canvas) {
       const ctx = canvas.getContext('2d');
@@ -93,13 +98,7 @@ export function MinigameInk({ onCleared, onRestoreFocus }) {
       }
     }
     strokesRef.current += 6;
-    const pct = Math.min(100, Math.round((strokesRef.current / 36) * 100));
-    setProgress(pct);
-    if (pct >= 100 && !clearedRef.current) {
-      clearedRef.current = true;
-      setCleanFlash(true);
-      onCleared?.();
-    }
+    updateProgress();
   };
 
   const reduceMotion = isReducedMotionActive();

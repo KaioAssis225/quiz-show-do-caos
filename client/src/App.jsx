@@ -7,6 +7,7 @@ import { I18nProvider } from './context/I18nContext.jsx';
 import { AuthProvider } from './context/AuthContext.jsx';
 import { applyReduceFxAttribute, getReduceFx } from './utils/reduceFx.js';
 import { soundEngine } from './utils/soundEngine.js';
+import { readPlayerSession } from './utils/playerSession.js';
 
 export default function App() {
   const params = new URLSearchParams(window.location.search);
@@ -17,7 +18,7 @@ export default function App() {
 
   const [mode, setMode] = useState(() => {
     if (urlMode === 'host' || urlHost === '1' || urlHost === 'true') return 'host';
-    if (urlCode) return 'player';
+    if (urlCode || readPlayerSession()) return 'player';
     return 'home';
   });
 

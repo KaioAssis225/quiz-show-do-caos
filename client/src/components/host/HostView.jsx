@@ -596,10 +596,30 @@ export function HostView({ initialSource = 'menu', onBack }) {
           const bossPowerName = boss ? t(`bosses.${boss.id}.powerName`, null, boss.powerName) : '';
           const announcement = boss
             ? roomLang === 'pt'
-              ? `Olha quem apareceu sem bater na porta: ${bossName}, com ${bossPowerName}. Joguem essas cartas logo.`
+              ? `${bossName} entrou no palco! Poder: ${bossPowerName}.`
               : `${bossName}! ${bossPowerName}!`
             : t('question.bossQuestion');
-          voiceHost.playBoss(boss, announcement, { language: roomSpeechLang });
+          if (roomLang === 'pt' && boss?.id && voiceHost.hasDubbing({ speaker: boss.id, phase: 'preparation', prefix: 'first_entry' })) {
+            const topRatio = (publicState.players || []).reduce(
+              (m, p) => Math.max(m, (Number(p.score) || 0) / Math.max(1, publicState.settings?.targetScore || 2000)),
+              0
+            );
+            const entryPrefix =
+              topRatio >= 0.7 && voiceHost.hasDubbing({ speaker: boss.id, phase: 'preparation', prefix: 'late_entry' })
+                ? 'late_entry'
+                : 'first_entry';
+            voiceHost.playDubbing({
+              speaker: boss.id,
+              phase: 'preparation',
+              prefix: entryPrefix,
+              displaySpeaker: bossName,
+              subtitleText: announcement,
+              fallbackText: announcement,
+              language: roomSpeechLang
+            });
+          } else {
+            voiceHost.playBoss(boss, announcement, { language: roomSpeechLang });
+          }
         } else {
           soundEngine.playCardPlay();
           const themeLabel = tTheme(publicState.currentTheme);
@@ -666,13 +686,33 @@ export function HostView({ initialSource = 'menu', onBack }) {
         }
         break;
       }
-      case 'MINIGAME_REVEAL':
+      case 'MINIGAME_REVEAL': {
         voiceHost.stop();
         soundEngine.playCorrect();
-        if (roomLang === 'pt' && publicState.miniGame?.result?.summary) {
-          voiceHost.speak(`${publicState.miniGame.result.summary} Que bagunça bonita de assistir.`, {
-            language: roomSpeechLang
-          });
+        if (roomLang === 'pt') {
+          const mgRes = publicState.miniGame?.result;
+          const winnerPlayer = mgRes?.winnerId
+            ? (publicState.players || []).find((p) => p.id === mgRes.winnerId)
+            : null;
+          const winnerCharId = winnerPlayer?.characterId || winnerPlayer?.avatar;
+          const summary = mgRes?.summary || '';
+          if (
+            winnerCharId &&
+            voiceHost.hasDubbing({ speaker: `personagens/${winnerCharId}`, phase: 'minigame_reveal', prefix: 'minigame_win' })
+          ) {
+            voiceHost.playDubbing({
+              speaker: `personagens/${winnerCharId}`,
+              phase: 'minigame_reveal',
+              prefix: 'minigame_win',
+              displaySpeaker: winnerPlayer.name,
+              subtitleText: summary || `${winnerPlayer.name} venceu o minigame!`,
+              language: roomSpeechLang
+            });
+          } else if (mgRes?.isDraw) {
+            playNarratorCueGroup('duel_draw', summary, summary ? `${summary} · ` : '');
+          } else {
+            playNarratorCueGroup('minigame_result', summary, summary ? `${summary} · ` : '');
+          }
         } else {
           voiceHost.speak(
             t(
@@ -684,6 +724,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
           );
         }
         break;
+      }
       case 'QUESTION':
         // Não interrompe a leitura da pergunta se o narrador ainda estiver concluindo a frase
         soundEngine.playCardPlay();
@@ -738,36 +779,42 @@ export function HostView({ initialSource = 'menu', onBack }) {
             const breakdown = reveal.breakdown || [];
             const answeredAny = breakdown.some((result) => result.answered);
             const correctCount = breakdown.filter((result) => result.isCorrect).length;
-            let revealCueGroup = null;
-            if (!publicState.isBossRound) {
-              if (correctCount === 0) {
-                revealCueGroup = answeredAny ? 'zero_correct' : 'no_answers';
-              } else if (correctCount === 1 && breakdown.length >= 2) {
-                revealCueGroup = 'one_correct';
-              } else if (correctCount === breakdown.length && breakdown.length >= 2) {
-                revealCueGroup = 'all_correct';
-              }
+            let revealCueGroup = 'mixed';
+            if (correctCount === 0) {
+              revealCueGroup = answeredAny ? 'zero_correct' : 'no_answers';
+            } else if (correctCount === 1 && breakdown.length >= 2) {
+              revealCueGroup = 'one_correct';
+            } else if (correctCount === breakdown.length && breakdown.length >= 2) {
+              revealCueGroup = 'all_correct';
             }
-            const recordedCue = revealCueGroup
-              ? pickNarratorCue(revealCueGroup, hasNarratorWav)
-              : null;
-            if (recordedCue && hasNarratorWav(recordedCue.id)) {
-              voiceHost.playCue({
-                lang: 'pt',
-                speaker: 'narrador',
-                lineId: recordedCue.id,
-                fallbackText: `Resposta: ${reveal.correctText} · ${recordedCue.text}`
-              });
-            } else {
-              let reaction = '';
-              if (!publicState.isBossRound && correctCount === 0) {
-                reaction = answeredAny
-                  ? ' Ninguém acertou porra nenhuma. Parabéns pela consistência, seus animais.'
-                  : ' Ninguém respondeu? Dormiram ou ficaram sem ar com o meu charme?';
-              }
-              voiceHost.speak(`No telão: a resposta era ${reveal.correctText}.${reaction}`, {
+
+            if (publicState.isBossRound && bossId && voiceHost.hasDubbing({ speaker: bossId, phase: 'reveal', prefix: revealCueGroup })) {
+              const bossName = publicState.currentBoss
+                ? t(`bosses.${bossId}.name`, null, publicState.currentBoss.name)
+                : 'Chefão';
+              voiceHost.playDubbing({
+                speaker: bossId,
+                phase: 'reveal',
+                prefix: revealCueGroup,
+                displaySpeaker: bossName,
+                subtitleText: `Resposta: ${reveal.correctText}`,
+                fallbackText: `No telão: a resposta era ${reveal.correctText}.`,
                 language: roomSpeechLang
               });
+            } else {
+              const recordedCue = pickNarratorCue(revealCueGroup, hasNarratorWav);
+              if (recordedCue && hasNarratorWav(recordedCue.id)) {
+                voiceHost.playCue({
+                  lang: 'pt',
+                  speaker: 'narrador',
+                  lineId: recordedCue.id,
+                  fallbackText: `Resposta: ${reveal.correctText} · ${recordedCue.text}`
+                });
+              } else {
+                voiceHost.speak(`No telão: a resposta era ${reveal.correctText}.`, {
+                  language: roomSpeechLang
+                });
+              }
             }
           } else {
             voiceHost.speak(`${t('reveal.correctAnswerPrefix')} ${reveal.correctText}`, {
@@ -803,7 +850,23 @@ export function HostView({ initialSource = 'menu', onBack }) {
             roomLang === 'pt'
               ? `${champion.name} venceu o Quiz do Caos! Palmas, seus invejosos!`
               : t('gameOver.chaosChampionTitle', { name: champion.name });
-          if (charId) {
+          if (
+            roomLang === 'pt' &&
+            charId &&
+            voiceHost.hasDubbing({ speaker: `personagens/${charId}`, phase: 'game_over', prefix: 'match_win' })
+          ) {
+            voiceHost.playDubbing({
+              speaker: `personagens/${charId}`,
+              phase: 'game_over',
+              prefix: 'match_win',
+              displaySpeaker: champion.name,
+              subtitleText: winFallback,
+              fallbackText: winFallback,
+              language: roomSpeechLang
+            });
+          } else if (roomLang === 'pt') {
+            playNarratorCueGroup('winner_intro', winFallback, `🏆 ${champion.name} · `);
+          } else if (charId) {
             voiceHost.playCharacter(charId, winFallback, { language: roomSpeechLang });
           } else {
             voiceHost.speak(winFallback, { language: roomSpeechLang });
@@ -1190,8 +1253,10 @@ export function HostView({ initialSource = 'menu', onBack }) {
     );
   };
 
+  const hostVetoSubmitted = Boolean(privateState?.myVetoSubmitted || privateState?.myVetoVotes?.length > 0);
+  const hostVetoDisabled = publicState?.paused || hostVetoSubmitted;
   const handleHostToggleVeto = (theme) => {
-    if (!isHostPlaying || privateState.myVetoVotes?.length > 0) return;
+    if (!isHostPlaying || hostVetoDisabled) return;
     soundEngine.playClick();
     setVetoSelected((prev) => {
       if (prev.includes(theme)) return prev.filter((t) => t !== theme);
@@ -1201,7 +1266,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
   };
 
   const handleHostConfirmVeto = () => {
-    if (!isHostPlaying) return;
+    if (!isHostPlaying || hostVetoDisabled) return;
     soundEngine.playCardPlay();
     socket.emit('player:veto', { code, playerId: privateState.playerId, themes: vetoSelected });
   };
@@ -1359,7 +1424,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
         hostProgress={hostProgress}
         onBack={onBack}
         onAddBot={() => { soundEngine.playClick(); socket.emit('host:addBot', { code }); }}
-        onRemovePlayer={(playerId) => socket.emit('host:removePlayer', { code, playerId })}
+        onRemovePlayer={(playerId, onlyIfDisconnected) => socket.emit('host:removePlayer', { code, playerId, onlyIfDisconnected })}
         onStart={handleStartGame}
         onSettings={updateSettings}
         onImport={handleImportJson}
@@ -1399,7 +1464,10 @@ export function HostView({ initialSource = 'menu', onBack }) {
   const activeBossId = activeLighting === 'boss' ? publicState.currentBoss?.id : null;
   const answering = publicState.phase === 'QUESTION';
   const questionOnStage = answering || publicState.phase === 'QUESTION_READING' || publicState.phase === 'REVEAL';
-  const showRaceBar = !questionOnStage || publicState.phase === 'REVEAL';
+  const minigameOnStage = publicState.phase.startsWith('MINIGAME_');
+  const compactStage = questionOnStage || minigameOnStage;
+  const isTttTurn = publicState.phase === 'MINIGAME_PLAY' && publicState.miniGame?.type === 'tic_tac_toe';
+  const showRaceBar = !compactStage || publicState.phase === 'REVEAL';
   const focusedMerchantOffer =
     publicState.merchantStock?.find((item) => item.stockId === focusedMerchantStockId) ||
     publicState.merchantStock?.[0] ||
@@ -1424,7 +1492,8 @@ export function HostView({ initialSource = 'menu', onBack }) {
     >
       <div
         ref={stageContainerRef}
-        className={`flex-1 text-white p-4 md:p-6 flex flex-col ${questionOnStage ? 'gap-3' : 'justify-between gap-4'} ${
+        data-host-phase={publicState.phase}
+        className={`flex-1 text-white p-4 md:p-6 flex flex-col ${compactStage ? 'gap-3' : 'justify-between gap-4'} ${
           cameraPunch ? 'camera-punch' : ''
         } ${qEffects.studioBlackoutActive ? 'bg-slate-950/85' : ''}`}
       >
@@ -1479,7 +1548,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
           {publicState.phase !== 'GAME_OVER' && (
             <>
               <CountdownBadge
-                endTime={publicState.phaseEndTime}
+                endTime={isTttTurn ? publicState.miniGame.turnEndTime : publicState.phaseEndTime}
                 serverNow={publicState.serverNow}
                 paused={Boolean(publicState.paused)}
                 pausedRemainingMs={publicState.pausedRemainingMs}
@@ -1606,6 +1675,8 @@ export function HostView({ initialSource = 'menu', onBack }) {
                 <button
                   type="button"
                   key={theme}
+                  aria-pressed={isHostPlaying ? pickedByHost : undefined}
+                  disabled={!isHostPlaying || hostVetoDisabled}
                   onClick={() => handleHostToggleVeto(theme)}
                   className={`relative rounded-2xl p-3.5 border-3 text-center transition shadow-xl ${
                     isHostPlaying ? 'cursor-pointer hover:scale-[1.03]' : 'cursor-default'
@@ -1635,14 +1706,14 @@ export function HostView({ initialSource = 'menu', onBack }) {
             <button
               type="button"
               onClick={handleHostConfirmVeto}
-              disabled={privateState?.myVetoVotes?.length > 0}
+              disabled={hostVetoDisabled}
               className={`px-8 py-3 rounded-2xl font-black text-base border-2 transition cursor-pointer ${
-                privateState?.myVetoVotes?.length > 0
+                hostVetoSubmitted
                   ? 'bg-emerald-600 border-white text-white opacity-80'
                   : 'bg-yellow-400 hover:bg-yellow-300 text-black border-white shadow-xl'
               }`}
             >
-              {privateState?.myVetoVotes?.length > 0
+              {hostVetoSubmitted
                 ? `✓ ${t('veto.myVetoSent')}`
                 : t('veto.confirmMyVeto', { count: vetoSelected.length })}
             </button>
@@ -1667,14 +1738,14 @@ export function HostView({ initialSource = 'menu', onBack }) {
 
       {/* ==================== FASE: FASES EM GAME (PREP / MINIGAMES / READING / QUESTION / REVEAL / MERCHANT) ==================== */}
       {['PREPARATION', 'MINIGAME_BET', 'MINIGAME_PLAY', 'MINIGAME_REVEAL', 'QUESTION_READING', 'QUESTION', 'REVEAL', 'MERCHANT'].includes(publicState.phase) && (
-        <div className={`flex flex-col gap-3 ${questionOnStage ? '' : 'flex-1'}`}>
+        <div className={`flex flex-col gap-3 ${compactStage ? '' : 'flex-1'}`}>
           {/* Escaleta do Programa + Match Point + Desbloqueio de Ato */}
           {(publicState.upcomingSegments?.length > 0 ||
             publicState.players.some((p) => p.matchPoint) ||
-            publicState.actUnlocked) && (
-            <div className="flex flex-wrap items-center justify-between gap-2 px-3 py-2 rounded-2xl bg-black/45 border border-yellow-400/35">
+            (publicState.phase === 'REVEAL' && publicState.actUnlocked)) && (
+            <div className="host-round-rundown flex flex-wrap items-center justify-between gap-2 px-3 py-2 rounded-2xl bg-black/45 border border-yellow-400/35">
               {publicState.upcomingSegments?.length > 0 && (
-                <div className="flex items-center gap-2 flex-wrap">
+                <div className="host-upcoming-segments flex items-center gap-2 flex-wrap">
                   <span className="text-xs font-black uppercase tracking-wider text-yellow-300">
                     🎬 {t('race.upcomingTitle', null, 'Escaleta')}:
                   </span>
@@ -1694,7 +1765,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                 </div>
               )}
 
-              <div className="flex items-center gap-2 flex-wrap ml-auto">
+              <div className="host-round-rundown-status flex items-center gap-2 flex-wrap ml-auto">
                 {publicState.players.some((p) => p.matchPoint) && (
                   <span className="match-point-flash px-3 py-1 rounded-full bg-gradient-to-r from-amber-400 to-red-600 border-2 border-white text-xs font-black text-white shadow">
                     🔥 {t('race.matchPointBanner', null, 'A 1 ACERTO DE VENCER!')}
@@ -1704,7 +1775,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
             </div>
           )}
 
-          {publicState.actUnlocked && (
+              {publicState.phase === 'REVEAL' && publicState.actUnlocked && (
             <div className="stamp-anim rounded-2xl border-2 border-yellow-300 bg-gradient-to-r from-indigo-900 via-fuchsia-900 to-amber-900 px-4 py-2.5 shadow-xl flex flex-wrap items-center justify-between gap-3">
               <div className="text-sm md:text-base font-black text-yellow-200">
                 ⚡{' '}
@@ -1732,12 +1803,12 @@ export function HostView({ initialSource = 'menu', onBack }) {
             </div>
           )}
 
-        <main className={questionOnStage
+        <main className={compactStage
           ? 'order-first flex w-full max-w-5xl self-center flex-col-reverse gap-3'
           : 'grid grid-cols-1 lg:grid-cols-12 gap-5 flex-1 items-stretch'}>
           {/* Placar Lateral */}
-          <aside className={questionOnStage
-            ? 'grid grid-cols-2 gap-2 sm:grid-cols-4'
+          <aside className={compactStage
+            ? 'host-question-scoreboard grid grid-cols-2 gap-2 sm:grid-cols-4'
             : 'lg:col-span-4 flex flex-col gap-2.5 justify-center'}>
             <div className="col-span-full text-xs font-black uppercase tracking-widest text-yellow-300 text-center">
               🏆 {t('badges.liveScoreboard', { score: publicState.settings.targetScore })}
@@ -1756,6 +1827,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                 revealEntry && odometerProgress < 1
                   ? Math.round(p.score - (revealEntry.delta || 0) + (revealEntry.delta || 0) * odometerProgress)
                   : p.score;
+              const revealDelta = Math.round((revealEntry?.delta || 0) * odometerProgress);
 
               return (
               <div
@@ -1764,7 +1836,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                   if (el) benchRefs.current.set(p.id, el);
                   else benchRefs.current.delete(p.id);
                 }}
-                className={`studio-bench min-w-0 flex flex-col rounded-2xl border-2 transition ${questionOnStage ? 'p-2' : 'gap-2 p-3'} ${auraClass} ${
+                className={`studio-bench min-w-0 flex flex-col rounded-2xl border-2 transition ${compactStage ? 'p-2' : 'gap-2 p-3'} ${auraClass} ${
                   p.inDebt
                     ? 'bg-red-950/85 border-red-500'
                     : idx === 0
@@ -1775,27 +1847,27 @@ export function HostView({ initialSource = 'menu', onBack }) {
                 <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2.5 min-w-0">
                   <div className="relative shrink-0">
-                    <AvatarArt character={p} mood={p.mood} size={questionOnStage ? 'xs' : 'md'} />
+                    <AvatarArt character={p} mood={p.mood} size={compactStage ? 'xs' : 'md'} />
                     {isFire && <span className="absolute -top-1.5 -right-1.5 text-sm animate-bounce" aria-hidden="true">🔥</span>}
                     {isCold && !isFire && <span className="absolute -top-1.5 -right-1.5 text-sm" aria-hidden="true">🧊</span>}
                     {isVillain && !isFire && !isCold && <span className="absolute -top-1.5 -right-1.5 text-sm" aria-hidden="true">😈</span>}
                   </div>
-                  <div className="min-w-0">
-                    <div className="text-base md:text-lg font-black truncate flex items-center gap-1.5">
+                  <div className="host-score-copy min-w-0">
+                    <div className="host-score-name text-base md:text-lg font-black truncate flex items-center gap-1.5">
                       {idx === 0 && p.score > 0 && <span aria-hidden="true">👑</span>}
                       <span className="truncate" title={p.name}>{p.name}</span>
-                      {!questionOnStage && p.isBot && p.botArchetype && (
+                      {!compactStage && p.isBot && p.botArchetype && (
                         <span className="px-1.5 py-0.5 rounded bg-black/50 text-xs font-bold text-cyan-200">
                           {t(`bots.archetypes.${p.botArchetype}`, null, p.botArchetype)}
                         </span>
                       )}
                     </div>
-                    <div className="flex min-w-0 items-center flex-wrap gap-1.5 mt-0.5">
+                    <div className="host-score-values flex min-w-0 items-center flex-wrap gap-1.5 mt-0.5">
                       <span className={`text-base md:text-xl font-black tabular-nums ${displayedScore < 0 ? 'text-red-400' : 'text-yellow-300'}`}>
                         {displayedScore} {ptsAbbr}
                       </span>
-                      {!questionOnStage && <span className="text-xs font-black text-cyan-300 tabular-nums">🃏{p.handCount}</span>}
-                      {!questionOnStage && <>
+                      {!compactStage && <span className="text-xs font-black text-cyan-300 tabular-nums">🃏{p.handCount}</span>}
+                      {!compactStage && <>
                       {(p.duelCount || 0) > 0 && (
                         <span className="px-1.5 py-0.5 rounded bg-rose-800/80 text-xs font-black tabular-nums">⚔️{p.duelCount}</span>
                       )}
@@ -1809,7 +1881,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                 </div>
 
                 <div className="flex flex-col items-end gap-1">
-                  {!questionOnStage && p.inDebt && (
+                  {!compactStage && p.inDebt && (
                     <span className="px-2 py-0.5 rounded bg-red-600 border border-yellow-300 text-xs font-black -rotate-6">
                       {t('badges.inDebt')}
                     </span>
@@ -1829,14 +1901,27 @@ export function HostView({ initialSource = 'menu', onBack }) {
                   )}
                 </div>
                 </div>
-                {showRaceBar && <RaceBar player={p} targetScore={publicState.settings.targetScore} compact />}
+                {revealEntry && revealStage !== 't0' && (
+                  <div className="host-compact-reveal-delta items-center gap-1 text-xs font-bold" title={revealEntry.notes.join(' ')}>
+                    <span className={revealDelta < 0 ? 'text-red-300' : revealDelta > 0 ? 'text-emerald-300' : 'text-white/75'}>
+                      {revealDelta >= 0 ? '+' : ''}{revealDelta} {ptsAbbr}
+                    </span>
+                    {revealEntry.riggedSaved && <span>⚖️ {t('reveal.riggedJudgeTitle')}</span>}
+                    <span className="sr-only">{revealEntry.notes.join(' ')}</span>
+                  </div>
+                )}
+                {showRaceBar && (
+                  <div className="host-score-progress">
+                    <RaceBar player={p} targetScore={publicState.settings.targetScore} compact />
+                  </div>
+                )}
               </div>
               );
             })}
           </aside>
 
           {/* Palco Principal Direito */}
-          <section className={questionOnStage
+          <section className={compactStage
             ? 'min-w-0 flex flex-col gap-3'
             : `lg:col-span-8 min-w-0 flex flex-col gap-4 ${publicState.phase === 'MERCHANT' ? 'self-start' : 'justify-between'}`}>
             {/* SUBFASE: PREPARAÇÃO / SABOTAGEM */}
@@ -2283,8 +2368,15 @@ export function HostView({ initialSource = 'menu', onBack }) {
                   </div>
                 )}
 
+                {isHostPlaying && privateState?.effects?.babelFallback && (
+                  <div className="px-3 py-1.5 rounded-xl bg-purple-700 border border-fuchsia-300 text-xs font-black text-center">
+                    🗣️ {t('question.babelFallback')}
+                  </div>
+                )}
+
                 {/* Palco da Pergunta + Opções */}
                 <div
+                  inert={Boolean(isHostPlaying && inQuestion && publicState.paused)}
                   onPointerDown={isHostPlaying ? qEffects.handleFlashlightPointer : undefined}
                   onPointerMove={isHostPlaying ? qEffects.handleFlashlightPointer : undefined}
                   className="relative flex flex-col gap-3 rounded-3xl"
@@ -2474,7 +2566,10 @@ export function HostView({ initialSource = 'menu', onBack }) {
                   )}
                   {qEffects.showInk && (
                     <MinigameInk
-                      onCleared={() => socket.emit('player:clearInk', { code, playerId: privateState.playerId })}
+                      onCleared={(done) => socket.timeout(2000).emit('player:clearInk', {}, (error, result) => {
+                        done(!error && result?.ok);
+                        if (result?.error) setPlayerActionMsg(`⚠️ ${formatServerError(result.error)}`);
+                      })}
                     />
                   )}
                   {qEffects.showPigeon && (
@@ -2498,8 +2593,8 @@ export function HostView({ initialSource = 'menu', onBack }) {
                 )}
 
                 {publicState.phase === 'REVEAL' && publicState.lastReveal && revealStage !== 't0' && (
-                  <div className="studio-panel border-2 border-yellow-400 rounded-2xl p-3.5 space-y-2.5">
-                    <div className="flex flex-wrap gap-2">
+                  <div className="host-reveal-breakdown studio-panel border-2 border-yellow-400 rounded-2xl p-3.5 space-y-2.5">
+                    <div className="host-reveal-players flex flex-wrap gap-2">
                       {publicState.lastReveal.breakdown.map((b) => {
                         const animatedDelta = Math.round((b.delta || 0) * odometerProgress);
                         const playerObj = publicState.players.find((p) => p.id === b.playerId) ?? b;
@@ -2531,7 +2626,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                     </div>
 
                     {publicState.lastReveal.stolenEvents?.length > 0 && (
-                      <div className="flex flex-wrap gap-1.5 pt-1 border-t border-white/15">
+                      <div className="host-reveal-extra flex flex-wrap gap-1.5 pt-1 border-t border-white/15">
                         {publicState.lastReveal.stolenEvents.map((ev, i) => (
                           <span key={i} className="px-2.5 py-1 rounded-lg bg-fuchsia-950/90 border border-fuchsia-300 text-xs font-black text-amber-200">
                             {ev}
@@ -2878,6 +2973,33 @@ export function HostView({ initialSource = 'menu', onBack }) {
             <h1 className="match-finale__title">
               {t('gameOver.chaosChampionTitle', { name: publicState.winner?.name })}
             </h1>
+            {showRematchActions && (
+              <div className="pop-in flex flex-wrap items-center justify-center gap-3 pt-1">
+                <button
+                  ref={rematchBtnRef}
+                  type="button"
+                  onClick={() => {
+                    soundEngine.playClick();
+                    socket.emit('host:rematch', { code }, (res) => {
+                      if (res?.error) setStatusMsg(`⚠️ ${res.error}`);
+                    });
+                  }}
+                  className="px-8 py-4 rounded-2xl gold-bevel text-red-800 font-black text-xl flex items-center gap-2 cursor-pointer hover:scale-105 transition shadow-2xl"
+                >
+                  <Play className="w-6 h-6 fill-current" aria-hidden="true" /> {t('gameOver.rematch', null, 'REVANCHE!')}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    soundEngine.playClick();
+                    socket.emit('host:resetGame', { code });
+                  }}
+                  className="px-6 py-4 rounded-2xl bg-white/10 hover:bg-white/20 border-2 border-white/30 text-white font-black text-base flex items-center gap-2 cursor-pointer transition"
+                >
+                  <RotateCcw className="w-5 h-5" aria-hidden="true" /> {t('gameOver.backToLobby', null, 'Voltar ao Lobby')}
+                </button>
+              </div>
+            )}
             <div className="match-finale__podium">
               {orderPodium(publicState.players).steps.map(({ player: p, rank, slot, enterDelayMs }) => {
                 const cupWins = series?.enabled ? series.wins?.[p.id] || 0 : 0;
@@ -3024,33 +3146,6 @@ export function HostView({ initialSource = 'menu', onBack }) {
             </div>
           )}
 
-          {showRematchActions && (
-            <div className="pop-in flex flex-wrap items-center justify-center gap-3 pt-1">
-              <button
-                ref={rematchBtnRef}
-                type="button"
-                onClick={() => {
-                  soundEngine.playClick();
-                  socket.emit('host:rematch', { code }, (res) => {
-                    if (res?.error) setStatusMsg(`⚠️ ${res.error}`);
-                  });
-                }}
-                className="px-8 py-4 rounded-2xl gold-bevel text-red-800 font-black text-xl flex items-center gap-2 cursor-pointer hover:scale-105 transition shadow-2xl"
-              >
-                <Play className="w-6 h-6 fill-current" aria-hidden="true" /> {t('gameOver.rematch', null, 'REVANCHE!')}
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  soundEngine.playClick();
-                  socket.emit('host:resetGame', { code });
-                }}
-                className="px-6 py-4 rounded-2xl bg-white/10 hover:bg-white/20 border-2 border-white/30 text-white font-black text-base flex items-center gap-2 cursor-pointer transition"
-              >
-                <RotateCcw className="w-5 h-5" aria-hidden="true" /> {t('gameOver.backToLobby', null, 'Voltar ao Lobby')}
-              </button>
-            </div>
-          )}
         </main>
         );
       })()}

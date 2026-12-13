@@ -138,6 +138,7 @@ class VoiceHost {
     this.bossVoiceCache = new Map();
     this.characterVoiceCache = new Map();
     this.dubbingVoiceCache = new Map();
+    this._lastDubbingTake = new Map();
     this.playbackSeq = 0;
 
     this._isDucking = false;
@@ -452,6 +453,58 @@ class VoiceHost {
 
   hasCue({ lang = 'pt', speaker = 'narrador', lineId } = {}) {
     return Boolean(resolveDubbingLoader({ lang, speaker, lineId }));
+  }
+
+  _findDubbingMatches({ speaker = '', phase = '', prefix = '' } = {}) {
+    if (!speaker || !phase || !prefix) return [];
+    const cleanSpeaker = String(speaker).toLowerCase().replace(/^\/+|\/+$/g, '');
+    const cleanPhase = String(phase).toLowerCase().replace(/^\/+|\/+$/g, '');
+    const cleanPrefix = String(prefix).toLowerCase();
+    const needle = `/dublagem/${cleanSpeaker}/${cleanPhase}/${cleanPrefix}-`;
+    return Object.entries(dubbingVoiceLoaders).filter(([filePath]) =>
+      filePath.toLowerCase().includes(needle) && filePath.toLowerCase().endsWith('.wav')
+    );
+  }
+
+  hasDubbing({ speaker = '', phase = '', prefix = '' } = {}) {
+    return this._findDubbingMatches({ speaker, phase, prefix }).length > 0;
+  }
+
+  async playDubbing({
+    speaker = '',
+    phase = '',
+    prefix = '',
+    displaySpeaker = '',
+    subtitleText = '',
+    fallbackText = '',
+    language = 'pt-BR'
+  } = {}) {
+    if (!this._canPlayVoice()) return false;
+    const matches = this._findDubbingMatches({ speaker, phase, prefix });
+    if (matches.length === 0) return false;
+
+    const historyKey = `${speaker}:${phase}:${prefix}`;
+    const lastPath = this._lastDubbingTake.get(historyKey);
+    const pool = matches.length > 1 ? matches.filter(([p]) => p !== lastPath) : matches;
+    const [pickedPath, loader] = pool[Math.floor(Math.random() * pool.length)] || matches[0];
+    this._lastDubbingTake.set(historyKey, pickedPath);
+
+    this.stop();
+    const seq = this.playbackSeq;
+
+    try {
+      const src = await this._loadCachedUrl(loader, this.dubbingVoiceCache, pickedPath);
+      if (!this._canPlayVoice() || this.playbackSeq !== seq || !src) return false;
+      return await this._playAudioSrc(src, {
+        seq,
+        speaker: displaySpeaker || speaker || 'Narrador',
+        subtitleText: subtitleText || fallbackText || '',
+        fallback: fallbackText || '',
+        language: resolveSpeechLang(language)
+      });
+    } catch {
+      return false;
+    }
   }
 
   async playCue({ lang = 'pt', speaker = 'narrator', lineId, fallbackText = '', reading = false } = {}) {

@@ -709,7 +709,7 @@ button.caos-brand { cursor: pointer; }
 .caos-wait-details svg { color: var(--caos-lilac); }
 
 .caos-page-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-block: 10px 20px; }
-.caos-lobby-grid { display: grid; grid-template-columns: minmax(0, .76fr) minmax(0, 1fr); grid-template-areas: 'invite config' 'roster config'; align-items: start; gap: 12px; }
+.caos-lobby-grid { display: grid; grid-template-columns: minmax(0, .76fr) minmax(0, 1fr); grid-template-areas: 'invite roster' 'config config'; align-items: start; gap: 12px; }
 .caos-lobby-grid > section { padding: clamp(13px, 2.4vw, 21px); }
 .caos-invite { grid-area: invite; }
 .caos-config { grid-area: config; }
@@ -757,7 +757,8 @@ button.caos-brand { cursor: pointer; }
 .caos-roster-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin-bottom: 12px; }
 .caos-roster-list li { display: flex; align-items: center; gap: 6px; min-width: 0; padding: 5px; border: 1px solid var(--caos-border); border-radius: 9px; background: #171020; }
 .caos-roster-list li > div { flex: 1; min-width: 0; line-height: 1.15; }
-.caos-roster-list li strong, .caos-roster-list li small { display: block; overflow-wrap: anywhere; }
+.caos-roster-list li strong, .caos-roster-list li small { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.caos-roster-list .caos-release-seat { flex: 0 0 auto; min-height: 36px; padding-inline: 7px; font-size: .75rem; }
 .caos-roster-list li strong { font-size: .82rem; }
 .caos-roster-list li small { margin-top: 3px; color: var(--caos-muted); font-size: .75rem; }
 .caos-roster-list .caos-icon-button { min-height: 32px; width: 32px; }
@@ -774,7 +775,6 @@ button.caos-brand { cursor: pointer; }
 
 @media (max-width: 900px) {
   .caos-fan { width: 64px; bottom: 60px; }
-  .caos-lobby-grid { grid-template-areas: 'invite roster' 'config config'; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-height: 820px) and (min-width: 651px) {

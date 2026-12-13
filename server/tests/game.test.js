@@ -400,6 +400,8 @@ assert.ok(availLangs.length >= 2, `Deve carregar idiomas estrangeiros dinamicame
 // 12A. Carta Torre de Babel (traduz pergunta da vítima + embaralha opções)
 room.settings.bossInterval = 99;
 room.startPreparationPhase();
+const translatableQuestion = room.questionBank.allQuestions[1];
+room.currentQuestion = translatableQuestion;
 const babelDef = room.deck.catalog.find(c => c.id === 'babel_curse');
 assert.ok(babelDef && babelDef.cost === 130 && babelDef.copies === 3, 'Torre de Babel calibrada (130 PTS, 3 cópias)');
 p2Res.player.hand = [room.deck.createInstance(babelDef)];
@@ -415,6 +417,7 @@ assert.ok(Array.isArray(p3Priv.effects.shakyOrder), 'Torre de Babel embaralha bo
 room.startPreparationPhase();
 room.isBossRound = true;
 room.currentBoss = { id: 'purple_owl', name: 'A CORUJA ROXA DO DUOLINGO', emoji: '🦉' };
+room.currentQuestion = translatableQuestion;
 room.getPlayerEffects(p2Res.player.id).diplomaticImmunity = true; // Vick vê em PT-BR
 room.startQuestionReadingPhase();
 room.startQuestionPhase();

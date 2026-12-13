@@ -469,6 +469,7 @@ export class MiniGameEngine {
       this.room.broadcastState();
       this.room.botManager.scheduleMiniGamePlay();
     } else if (mg.type === 'tic_tac_toe') {
+      this.room.phaseEndTime = null;
       mg.board = Array(9).fill(null);
       mg.currentTurnId = mg.challengerId;
       this.startTttTurnTimer();
@@ -934,7 +935,7 @@ export class MiniGameEngine {
       const perWinner =
         paidLosers.length > 0
           ? Math.min(100, Math.round(loserPot / paidWinners.length))
-          : 25; // Todos apostaram no mesmo lado: bônus simbólico da Casa
+          : 50; // Todos apostaram no mesmo lado: pagamento honesto 1:1 da Casa
       for (const [pid] of paidWinners) {
         const p = this.room.players.get(pid);
         if (!p) continue;
@@ -947,7 +948,7 @@ export class MiniGameEngine {
           role: 'spectator',
           delta: perWinner,
           newScore: p.score,
-          note: paidLosers.length > 0 ? '🏟️ Acertou na Arquibancada!' : '🏟️ Bônus da Casa (+25)',
+          note: paidLosers.length > 0 ? '🏟️ Acertou na Arquibancada!' : '🏟️ Bônus da Casa (+50)',
           matchPoint: p.score >= this.room.settings.targetScore
         });
       }

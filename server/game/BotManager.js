@@ -84,12 +84,43 @@ const CHAOS_PRIORITY_IDS = new Set([
 export class BotManager {
   constructor(room) {
     this.room = room;
-    this.timers = [];
+    this.actions = new Set();
+  }
+
+  scheduleAction(callback, delayMs) {
+    const action = { callback };
+    this.actions.add(action);
+    this.armAction(action, delayMs);
+  }
+
+  armAction(action, delayMs) {
+    const delay = Math.max(1, Math.trunc(delayMs));
+    action.dueAt = Date.now() + delay;
+    action.timer = setTimeout(() => {
+      this.actions.delete(action);
+      action.callback();
+    }, delay);
   }
 
   clearTimers() {
-    for (const t of this.timers) clearTimeout(t);
-    this.timers = [];
+    for (const action of this.actions) clearTimeout(action.timer);
+    this.actions.clear();
+  }
+
+  pauseTimers(now) {
+    for (const action of this.actions) {
+      clearTimeout(action.timer);
+      action.timer = null;
+      action.remainingMs = Math.max(1, action.dueAt - now);
+    }
+  }
+
+  resumeTimers() {
+    for (const action of this.actions) {
+      if (action.timer === null) {
+        this.armAction(action, action.remainingMs);
+      }
+    }
   }
 
   getArchetypeId(player) {
@@ -122,12 +153,11 @@ export class BotManager {
     for (const player of this.room.players.values()) {
       if (!player.isBot) continue;
       const delay = 1200 + this.room.rng() * 2500;
-      const t = setTimeout(() => {
+      this.scheduleAction(() => {
         if (this.room.phase !== 'VETO') return;
         const shuffled = rngShuffle([...themes], this.room.rng);
         this.room.submitVetoVote(player.id, shuffled.slice(0, 2));
       }, delay);
-      this.timers.push(t);
     }
   }
 
@@ -399,19 +429,18 @@ export class BotManager {
       if (!player.isBot || player.hand.length === 0) continue;
 
       const delay = 1400 + this.room.rng() * Math.min(4500, Math.max(1500, prepMs * 0.4));
-      const t = setTimeout(() => {
+      this.scheduleAction(() => {
         if (this.room.phase !== 'PREPARATION' || player.hand.length === 0) return;
         const decision = this.selectPrepCardDecision(player);
         if (decision) {
           this.room.playCard(player.id, decision.card.instanceId, decision.targetId, decision.meta);
         }
       }, delay);
-      this.timers.push(t);
 
       // Se tiver vip_bunker, joga por último na PREPARATION após possíveis cartas single
       if (player.hand.some(c => c.id === 'vip_bunker')) {
         const bunkerDelay = Math.max(delay + 1200, Math.round(prepMs * 0.68));
-        const tBunker = setTimeout(() => {
+        this.scheduleAction(() => {
           if (this.room.phase !== 'PREPARATION') return;
           const bunkerCard = player.hand.find(c => c.id === 'vip_bunker');
           if (!bunkerCard) return;
@@ -421,7 +450,6 @@ export class BotManager {
             this.room.playCard(player.id, bunkerCard.instanceId);
           }
         }, bunkerDelay);
-        this.timers.push(tBunker);
       }
     }
   }
@@ -495,29 +523,26 @@ export class BotManager {
 
     if (res?.slipped) {
       const retryDelay = 700 + this.room.rng() * 400;
-      const tRetry = setTimeout(() => {
+      this.scheduleAction(() => {
         if (this.room.phase !== 'QUESTION' || this.room.answers.has(player.id)) return;
         const retryRes = this.room.submitAnswer(player.id, choice);
         if (retryRes?.secondChanceTriggered) {
-          const tSecond = setTimeout(() => {
+          this.scheduleAction(() => {
             if (this.room.phase !== 'QUESTION' || this.room.answers.has(player.id)) return;
             const secondChoice = this.pickBotOption(player, fx, q, allowNerdPeek);
             this.room.submitAnswer(player.id, secondChoice);
           }, 800);
-          this.timers.push(tSecond);
         }
       }, retryDelay);
-      this.timers.push(tRetry);
       return;
     }
 
     if (res?.secondChanceTriggered) {
-      const tSecond = setTimeout(() => {
+      this.scheduleAction(() => {
         if (this.room.phase !== 'QUESTION' || this.room.answers.has(player.id)) return;
         const secondChoice = this.pickBotOption(player, fx, q, allowNerdPeek);
         this.room.submitAnswer(player.id, secondChoice);
       }, 800);
-      this.timers.push(tSecond);
     }
   }
 
@@ -582,14 +607,13 @@ export class BotManager {
       const hasWipeCard = player.hand.find(c => c.id === 'clean_wipe');
       if (hasWipeCard && this.hasVisualTactileOrLangDebuff(player, fx)) {
         cleanWipeScheduledAt = 1300 + this.room.rng() * 1000;
-        const tWipe = setTimeout(() => {
+        this.scheduleAction(() => {
           if (this.room.phase !== 'QUESTION') return;
           const cardInHand = player.hand.find(c => c.id === 'clean_wipe');
           if (cardInHand) {
             this.room.playCard(player.id, cardInHand.instanceId);
           }
         }, cleanWipeScheduledAt);
-        this.timers.push(tWipe);
       }
 
       const { delayMs, timedOut } = this.computeQuestionDelayMs(
@@ -600,11 +624,10 @@ export class BotManager {
       );
       if (timedOut) continue;
 
-      const t = setTimeout(() => {
+      this.scheduleAction(() => {
         if (this.room.phase !== 'QUESTION') return;
         this.submitBotAnswerWithRetries(player, fx, q, Boolean(fx.nerdPeek));
       }, delayMs);
-      this.timers.push(t);
     }
   }
 
@@ -621,7 +644,7 @@ export class BotManager {
           c.id === 'legend_midas_touch'
       );
       if (merchantCards.length > 0) {
-        const tAct = setTimeout(() => {
+        this.scheduleAction(() => {
           if (this.room.phase !== 'MERCHANT') return;
           for (const mc of merchantCards) {
             if (player.hand.some(c => c.instanceId === mc.instanceId)) {
@@ -629,13 +652,12 @@ export class BotManager {
             }
           }
         }, 500 + this.room.rng() * 700);
-        this.timers.push(tAct);
       }
 
       // Chance do arquétipo girar o Tigrinho se tiver >= 100 PTS e não estiver em dívida
       if (!player.inDebt && player.score >= 100 && this.room.rng() < arch.tigrinhoProb) {
         const spinDelay = 2000 + this.room.rng() * 6000;
-        const tSpin = setTimeout(() => {
+        this.scheduleAction(() => {
           if (this.room.phase !== 'MERCHANT') return;
           const maxBet = this.room.miniGame.getTigrinhoMaxBet(player);
           if (maxBet < 50) return;
@@ -646,7 +668,6 @@ export class BotManager {
             : Math.floor(this.room.rng() * 3);
           this.room.spinTigrinho(player.id, tierIdx, bet);
         }, spinDelay);
-        this.timers.push(tSpin);
       }
 
       const hasFreeBuy = (player.midasFreeBuys || 0) > 0 || player.hand.some(c => c.id === 'legend_midas_touch');
@@ -654,7 +675,7 @@ export class BotManager {
       if (!hasFreeBuy && this.room.rng() > buyProb) continue;
 
       const delay = 2500 + this.room.rng() * 6500;
-      const t = setTimeout(() => {
+      this.scheduleAction(() => {
         if (this.room.phase !== 'MERCHANT') return;
         let pick = null;
         if ((player.midasFreeBuys || 0) > 0) {
@@ -680,7 +701,6 @@ export class BotManager {
         const discardIds = needed > 0 ? normalCards.slice(0, needed).map(c => c.instanceId) : null;
         this.room.buyMerchantCard(player.id, pick.stockId, discardIds);
       }, delay);
-      this.timers.push(t);
     }
   }
 
@@ -693,7 +713,7 @@ export class BotManager {
       if (!player.isBot) continue;
       const arch = this.getArchetypeConfig(player);
       const delay = 1200 + this.room.rng() * 3000;
-      const t = setTimeout(() => {
+      this.scheduleAction(() => {
         if (this.room.phase !== 'MINIGAME_BET' || !this.room.miniGame.active) return;
 
         if (mg.type === 'two_or_one') {
@@ -724,7 +744,6 @@ export class BotManager {
           this.room.placeMiniGameBet(player.id, { pick });
         }
       }, delay);
-      this.timers.push(t);
     }
   }
 
@@ -738,37 +757,34 @@ export class BotManager {
         const p = this.room.players.get(id);
         if (!p || !p.isBot) continue;
         const delay = 1000 + this.room.rng() * 2500;
-        const t = setTimeout(() => {
+        this.scheduleAction(() => {
           if (this.room.phase !== 'MINIGAME_PLAY') return;
           this.room.submitTwoOrOne(p.id, this.room.rng() < 0.5 ? 1 : 2);
         }, delay);
-        this.timers.push(t);
       }
     } else if (mg.type === 'odd_or_even') {
       for (const id of [mg.challengerId, mg.defenderId]) {
         const p = this.room.players.get(id);
         if (!p || !p.isBot) continue;
         const delay = 1200 + this.room.rng() * 2800;
-        const t = setTimeout(() => {
+        this.scheduleAction(() => {
           if (this.room.phase !== 'MINIGAME_PLAY') return;
           const num = Math.floor(this.room.rng() * 6);
           const parity = this.room.rng() < 0.5 ? 'par' : 'impar';
           this.room.submitOddOrEven(p.id, { number: num, parity });
         }, delay);
-        this.timers.push(t);
       }
     } else if (mg.type === 'range_ball') {
       for (const id of mg.participants) {
         const p = this.room.players.get(id);
         if (!p || !p.isBot) continue;
         const delay = 1500 + this.room.rng() * 3500;
-        const t = setTimeout(() => {
+        this.scheduleAction(() => {
           if (this.room.phase !== 'MINIGAME_PLAY') return;
           const gap = 8 + Math.floor(this.room.rng() * 18);
           const min = Math.floor(this.room.rng() * (100 - gap));
           this.room.submitRangeBall(p.id, min, min + gap);
         }, delay);
-        this.timers.push(t);
       }
     } else if (mg.type === 'rps_md3') {
       const moves = ['rock', 'paper', 'scissors'];
@@ -778,11 +794,10 @@ export class BotManager {
           const p = this.room.players.get(id);
           if (!p || !p.isBot) continue;
           const delay = 900 + this.room.rng() * 2200;
-          const t = setTimeout(() => {
+          this.scheduleAction(() => {
             if (this.room.phase !== 'MINIGAME_PLAY') return;
             this.room.submitRps(p.id, moves[Math.floor(this.room.rng() * 3)]);
           }, delay);
-          this.timers.push(t);
         }
       }
     } else if (mg.type === 'blind_clock') {
@@ -790,34 +805,31 @@ export class BotManager {
         const p = this.room.players.get(id);
         if (!p || !p.isBot) continue;
         const delay = Math.max(2200, 5000 + Math.round((this.room.rng() - 0.5) * 1800));
-        const t = setTimeout(() => {
+        this.scheduleAction(() => {
           if (this.room.phase !== 'MINIGAME_PLAY') return;
           this.room.submitBlindClock(p.id);
         }, delay);
-        this.timers.push(t);
       }
     } else if (mg.type === 'lowest_unique') {
       for (const id of mg.participants) {
         const p = this.room.players.get(id);
         if (!p || !p.isBot) continue;
         const delay = 1200 + this.room.rng() * 3000;
-        const t = setTimeout(() => {
+        this.scheduleAction(() => {
           if (this.room.phase !== 'MINIGAME_PLAY') return;
           const num = 1 + Math.floor(this.room.rng() * 6);
           this.room.submitLowestUnique(p.id, num);
         }, delay);
-        this.timers.push(t);
       }
     } else if (mg.type === 'bomb_vaults') {
       for (const id of mg.participants) {
         const p = this.room.players.get(id);
         if (!p || !p.isBot) continue;
         const delay = 1000 + this.room.rng() * 2800;
-        const t = setTimeout(() => {
+        this.scheduleAction(() => {
           if (this.room.phase !== 'MINIGAME_PLAY') return;
           this.room.submitBombVault(p.id, Math.floor(this.room.rng() * 9));
         }, delay);
-        this.timers.push(t);
       }
     }
   }
@@ -830,7 +842,7 @@ export class BotManager {
     if (!current || !current.isBot) return;
 
     const delay = 900 + this.room.rng() * 1400;
-    const t = setTimeout(() => {
+    this.scheduleAction(() => {
       if (this.room.phase !== 'MINIGAME_PLAY' || !this.room.miniGame.active) return;
       const board = mg.board;
       const myMark = current.id === mg.challengerId ? 'X' : 'O';
@@ -865,6 +877,5 @@ export class BotManager {
       }
       this.room.submitTttMove(current.id, move);
     }, delay);
-    this.timers.push(t);
   }
 }

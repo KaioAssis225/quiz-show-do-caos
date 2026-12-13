@@ -434,7 +434,7 @@ export function TigrinhoPanel({
                     type="button"
                     disabled={paused || spinInProgress}
                     onClick={handleSpin}
-                    className="w-full py-3 rounded-xl bg-gradient-to-r from-yellow-400 via-amber-400 to-orange-500 text-black font-black text-sm border-2 border-white shadow-xl hover:brightness-110 active:scale-95 transition cursor-pointer"
+                    className="tigrinho-spin-button w-full py-3 rounded-xl bg-gradient-to-r from-yellow-400 via-amber-400 to-orange-500 text-black font-black text-sm border-2 border-white shadow-xl hover:brightness-110 active:scale-95 transition cursor-pointer"
                     style={{ boxShadow: '0 4px 0 #9a3412' }}
                   >
                     🐯 {t('tigrinho.spinBtn', { bet: betAmount, maxProfit })}

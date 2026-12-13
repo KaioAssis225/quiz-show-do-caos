@@ -32,7 +32,9 @@ export function HostLobby({
   const occupied = new Set(players.map((player) => player.characterId ?? player.avatar));
   const isOccupied = (avatar) => CHARACTERS_BY_ID.has(avatar.id) && occupied.has(avatar.id);
   const address = invite.joinUrl || `${window.location.origin}/?code=${code}`;
-  const canStart = players.filter((player) => player.connected || player.isBot).length >= 2;
+  const activeCount = players.filter((player) => player.connected || player.isBot).length;
+  const reservedCount = players.length - activeCount;
+  const canStart = activeCount >= 2;
 
   const presets = [
     {
@@ -154,13 +156,81 @@ export function HostLobby({
              <a className="caos-invite-link" href={address} target="_blank" rel="noreferrer">{address}</a>
              <div className="caos-lobby-start">
                <div>
-                 <strong>{players.length}/8 · {t('lobby.participantsTitle')}</strong>
+                 <strong>{activeCount}/8 · {t('lobby.participantsTitle')}</strong>
+                 {reservedCount > 0 && <p>{t('lobby.reservedSeats', { count: reservedCount })}</p>}
                  <p role="status">{status || (canStart ? t('lobby.readyHint') : t('lobby.minPlayersHint'))}</p>
                </div>
                <button type="button" className="caos-button caos-primary" onClick={onStart} disabled={!canStart}>
                  <Play size={18} fill="currentColor" /> {t('lobby.startGame')}
                </button>
              </div>
+          </section>
+
+          <section className="caos-panel caos-roster" aria-labelledby="roster-title">
+            <div className="caos-panel-heading">
+              <Users size={19} /><h2 id="roster-title">{t('lobby.participantsTitle')} <small>{activeCount}/8</small></h2>
+              <button type="button" className="caos-top-link" onClick={onAddBot} disabled={players.length >= 8}><Bot size={17} /> {t('lobby.addBotBtn')}</button>
+            </div>
+            {players.length === 0 ? (
+              <p className="caos-empty">{t('lobby.emptyParticipants')}</p>
+            ) : (
+              <ul className="caos-roster-list">
+                {players.map((player) => (
+                  <li key={player.id}>
+                    <AvatarArt character={player} className="caos-roster-art" />
+                    <div>
+                      <strong title={player.name}>{player.name}</strong>
+                      <small>
+                        {player.isBot
+                          ? `${t('lobby.botMemeBadge')}${
+                              player.botArchetype
+                                ? ` · ${t(`bots.archetypes.${player.botArchetype}`, null, player.botArchetype)}`
+                                : ''
+                            }`
+                          : player.connected
+                            ? t('lobby.inRoomBadge')
+                            : t('lobby.offlineBadge')}
+                      </small>
+                    </div>
+                    {!player.connected && !player.isBot ? (
+                      <button
+                        type="button"
+                        className="caos-top-link caos-release-seat"
+                        aria-label={`${t('lobby.releaseSeat')} · ${player.name}`}
+                        onClick={() => onRemovePlayer(player.id, true)}
+                      >
+                        {t('lobby.releaseSeat')}
+                      </button>
+                    ) : (
+                      <button type="button" className="caos-icon-button" aria-label={t('lobby.removePlayerAria', { name: player.name })} onClick={() => onRemovePlayer(player.id)}><X size={17} /></button>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            )}
+            {hostEntry.player ? (
+              <p className="caos-host-playing"><UserPlus size={17} /> {t('lobby.hostPlayingAs', { name: hostEntry.player.name })}</p>
+            ) : (
+              <details className="caos-options">
+                <summary><span><UserPlus size={17} /> {t('lobby.playOnThisScreen')}</span><ChevronDown size={17} /></summary>
+                <form className="caos-host-entry" onSubmit={hostEntry.onJoin}>
+                  <label className="caos-label">{t('lobby.yourNickname')}
+                    <input className="caos-input" type="text" maxLength={18} placeholder={t('lobby.hostNicknamePlaceholder')} value={hostEntry.name}
+                      onChange={(event) => hostEntry.setName(event.target.value)} />
+                  </label>
+                  <div className="caos-host-characters" role="group" aria-label={t('lobby.chooseCharacter')}>
+                    {AVATARS.map((avatar) => (
+                      <button type="button" className="caos-character" key={avatar.id} title={avatar.label}
+                        aria-label={avatar.label} aria-pressed={hostEntry.avatar.id === avatar.id} disabled={isOccupied(avatar)}
+                        onClick={() => hostEntry.setAvatar(avatar)}>
+                        <AvatarArt character={avatar} className="caos-character-art" lazy />
+                      </button>
+                    ))}
+                  </div>
+                  <button type="submit" className="caos-button caos-secondary" disabled={isOccupied(hostEntry.avatar)}>{t('lobby.joinAsHostBtn')}</button>
+                </form>
+              </details>
+            )}
           </section>
 
           <section className="caos-panel caos-config" aria-labelledby="config-title">
@@ -399,62 +469,6 @@ export function HostLobby({
                 </label>
               </div>
             </details>
-          </section>
-
-          <section className="caos-panel caos-roster" aria-labelledby="roster-title">
-            <div className="caos-panel-heading">
-              <Users size={19} /><h2 id="roster-title">{t('lobby.participantsTitle')} <small>{players.length}/8</small></h2>
-              <button type="button" className="caos-top-link" onClick={onAddBot} disabled={players.length >= 8}><Bot size={17} /> {t('lobby.addBotBtn')}</button>
-            </div>
-            {players.length === 0 ? (
-              <p className="caos-empty">{t('lobby.emptyParticipants')}</p>
-            ) : (
-              <ul className="caos-roster-list">
-                {players.map((player) => (
-                  <li key={player.id}>
-                    <AvatarArt character={player} className="caos-roster-art" />
-                    <div>
-                      <strong>{player.name}</strong>
-                      <small>
-                        {player.isBot
-                          ? `${t('lobby.botMemeBadge')}${
-                              player.botArchetype
-                                ? ` · ${t(`bots.archetypes.${player.botArchetype}`, null, player.botArchetype)}`
-                                : ''
-                            }`
-                          : player.connected
-                            ? t('lobby.inRoomBadge')
-                            : t('lobby.offlineBadge')}
-                      </small>
-                    </div>
-                    <button type="button" className="caos-icon-button" aria-label={t('lobby.removePlayerAria', { name: player.name })} onClick={() => onRemovePlayer(player.id)}><X size={17} /></button>
-                  </li>
-                ))}
-              </ul>
-            )}
-            {hostEntry.player ? (
-              <p className="caos-host-playing"><UserPlus size={17} /> {t('lobby.hostPlayingAs', { name: hostEntry.player.name })}</p>
-            ) : (
-              <details className="caos-options">
-                <summary><span><UserPlus size={17} /> {t('lobby.playOnThisScreen')}</span><ChevronDown size={17} /></summary>
-                <form className="caos-host-entry" onSubmit={hostEntry.onJoin}>
-                  <label className="caos-label">{t('lobby.yourNickname')}
-                    <input className="caos-input" type="text" maxLength={18} placeholder={t('lobby.hostNicknamePlaceholder')} value={hostEntry.name}
-                      onChange={(event) => hostEntry.setName(event.target.value)} />
-                  </label>
-                  <div className="caos-host-characters" role="group" aria-label={t('lobby.chooseCharacter')}>
-                    {AVATARS.map((avatar) => (
-                      <button type="button" className="caos-character" key={avatar.id} title={avatar.label}
-                        aria-label={avatar.label} aria-pressed={hostEntry.avatar.id === avatar.id} disabled={isOccupied(avatar)}
-                        onClick={() => hostEntry.setAvatar(avatar)}>
-                        <AvatarArt character={avatar} className="caos-character-art" lazy />
-                      </button>
-                    ))}
-                  </div>
-                  <button type="submit" className="caos-button caos-secondary" disabled={isOccupied(hostEntry.avatar)}>{t('lobby.joinAsHostBtn')}</button>
-                </form>
-              </details>
-            )}
           </section>
         </div>
         <p className="mt-3 text-center text-xs text-[var(--caos-muted)] opacity-85">

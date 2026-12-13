@@ -288,57 +288,57 @@
     "pt": {
       "name": "Torre de Babel",
       "attributeLabel": "Trapaça",
-      "description": "Traduz a pergunta e alternativas do alvo para outro idioma e embaralha os botões!"
+      "description": "Traduz a pergunta e alternativas do alvo para outro idioma e embaralha os botões! Sem tradução disponível, apenas embaralha os botões."
     },
     "en": {
       "name": "Tower of Babel",
       "attributeLabel": "Sabotage",
-      "description": "Translates the target's question and options into another language and shuffles the buttons!"
+      "description": "Translates the target's question and options into another language and shuffles the buttons! If no translation is available, only the buttons are shuffled."
     },
     "es": {
       "name": "Torre de Babel",
       "attributeLabel": "Trampa",
-      "description": "¡Traduce la pregunta y opciones del objetivo a otro idioma y mezcla los botones!"
+      "description": "¡Traduce la pregunta y opciones del objetivo a otro idioma y mezcla los botones! Si no hay una traducción disponible, solo se mezclan los botones."
     },
     "ru": {
       "name": "Вавилонская башня",
       "attributeLabel": "Диверсия",
-      "description": "Переводит вопрос и варианты цели на другой язык и перемешивает кнопки!"
+      "description": "Переводит вопрос и варианты цели на другой язык и перемешивает кнопки! Если перевод недоступен, перемешиваются только кнопки."
     },
     "ja": {
       "name": "バベルの塔",
       "attributeLabel": "妨害",
-      "description": "ターゲットの問題と選択肢を外国語に翻訳し、ボタンもシャッフルする！"
+      "description": "ターゲットの問題と選択肢を外国語に翻訳し、ボタンもシャッフルする！ 翻訳がない場合は、ボタンの順番だけが変わります。"
     },
     "ko": {
       "name": "바벨탑의 저주",
       "attributeLabel": "방해",
-      "description": "대상의 문제와 보기를 다른 언어로 번역하고 버튼 위치까지 뒤섞습니다!"
+      "description": "대상의 문제와 보기를 다른 언어로 번역하고 버튼 위치까지 뒤섞습니다! 번역이 없으면 버튼 순서만 바뀝니다."
     },
     "zh": {
       "name": "巴别塔诅咒",
       "attributeLabel": "干扰",
-      "description": "将目标的题目和选项翻译成另一门语言，并打乱按键顺序！"
+      "description": "将目标的题目和选项翻译成另一门语言，并打乱按键顺序！ 如无可用译文，则仅打乱按钮顺序。"
     },
     "fr": {
       "name": "Tour de Babel",
       "attributeLabel": "Sabotage",
-      "description": "Traduit la question et les choix de la cible dans une autre langue et mélange les boutons !"
+      "description": "Traduit la question et les choix de la cible dans une autre langue et mélange les boutons ! Sans traduction disponible, seuls les boutons sont mélangés."
     },
     "de": {
       "name": "Turm zu Babel",
       "attributeLabel": "Sabotage",
-      "description": "Übersetzt Frage und Antworten des Ziels in eine andere Sprache und mischt die Buttons!"
+      "description": "Übersetzt Frage und Antworten des Ziels in eine andere Sprache und mischt die Buttons! Ist keine Übersetzung verfügbar, werden nur die Schaltflächen gemischt."
     },
     "tr": {
       "name": "Babil Kulesi",
       "attributeLabel": "Sabotaj",
-      "description": "Hedefin sorusunu ve şıklarını başka bir dile çevirir ve butonları karıştırır!"
+      "description": "Hedefin sorusunu ve şıklarını başka bir dile çevirir ve butonları karıştırır! Çeviri yoksa yalnızca düğmeler karıştırılır."
     },
     "ar": {
       "name": "برج بابل",
       "attributeLabel": "مكيدة",
-      "description": "يترجم سؤال الخصم وخياراته إلى لغة أخرى ويبعثر الأزرار!"
+      "description": "يترجم سؤال الخصم وخياراته إلى لغة أخرى ويبعثر الأزرار! إذا لم تتوفر ترجمة، يتم تبديل ترتيب الأزرار فقط."
     }
   },
   "runaway_button": {

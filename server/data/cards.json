@@ -75,7 +75,7 @@
     "attributeLabel": "Trapaça",
     "targetType": "single",
     "color": "from-rose-600 to-red-800 border-rose-300",
-    "description": "Traduz a pergunta e alternativas do alvo para outro idioma e embaralha os botões!"
+    "description": "Traduz a pergunta e alternativas do alvo para outro idioma e embaralha os botões! Sem tradução disponível, apenas embaralha os botões."
   },
   {
     "id": "runaway_button",

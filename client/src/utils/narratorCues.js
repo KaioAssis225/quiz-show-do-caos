@@ -85,6 +85,29 @@ export const NARRATOR_CUE_GROUPS = Object.freeze({
     { id: 'all_correct-05', text: 'Gabarito completo? Sobe o nível dessas perguntas, produção.' },
     { id: 'all_correct-06', text: 'Parabéns pra sala inteira. Aproveitem enquanto tá fácil.' }
   ],
+  mixed: [
+    { id: 'mixed-01', text: 'Metade riu, metade se fodeu. Equilíbrio perfeito.' },
+    { id: 'mixed-02', text: 'Uns comemoram, outros já tão inventando desculpa.' },
+    { id: 'mixed-03', text: 'O palco rachou no meio. Adoro quem erra olhando feio pro lado.' }
+  ],
+  minigame_result: [
+    { id: 'minigame_result-01', text: 'Resultado no telão. Que bagunça bonita de assistir.' },
+    { id: 'minigame_result-02', text: 'Fechou o minigame. Olhem no telão quem se deu bem e quem se estrepou.' },
+    { id: 'minigame_result-03', text: 'Acabou a prova. Confiram o estrago no placar.' }
+  ],
+  duel_draw: [
+    { id: 'duel_draw-01', text: 'Empatou? Sério que não serviram nem pra se derrotar direito?' },
+    { id: 'duel_draw-02', text: 'Deu empate no duelo. Que desperdício de disputa.' },
+    { id: 'duel_draw-03', text: 'Empataram. Podem dividir o constrangimento pela metade.' }
+  ],
+  winner_intro: [
+    { id: 'winner_intro-01', text: 'Solta esse confete, produção! O Quiz do Caos tem campeão.' },
+    { id: 'winner_intro-02', text: 'Depois de tanta traição e chute torto, alguém sobreviveu pro troféu.' },
+    { id: 'winner_intro-03', text: 'Chegamos ao pódio. Pena que o show principal ainda seja eu.' },
+    { id: 'winner_intro-04', text: 'Chegamos ao fim. Vamos revelar logo quem levou.' },
+    { id: 'winner_intro-05', text: 'Acende o pódio, produção. Hora do nome.' },
+    { id: 'winner_intro-06', text: 'Acabaram as cartas, acabou a desculpa. Vamos entregar o troféu.' }
+  ],
   merchant_open: [
     { id: 'merchant_open-01', text: 'O Mercador abriu. Comprem logo, e se pegarem fiado a cobrança vem com juros.' },
     { id: 'merchant_open-02', text: 'Banca aberta! Gastem esses pontos antes que o vizinho leve a melhor.' },

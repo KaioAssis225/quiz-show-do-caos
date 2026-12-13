@@ -1559,7 +1559,12 @@ export function HostView({ initialSource = 'menu', onBack }) {
         <div role="status" aria-live="polite" className="grid min-h-14 place-items-center">
           {subtitle?.visible && subtitle.text && (
             <div className="studio-panel flex w-full max-w-5xl items-center gap-3 rounded-2xl border border-[var(--studio-border)] px-3 py-1.5 text-left text-sm leading-snug font-semibold text-[var(--studio-text)] md:text-base">
-              <NarratorStageBadge speaker={subtitle.speaker} publicState={publicState} />
+              <NarratorStageBadge
+                speaker={subtitle.speaker}
+                text={subtitle.text}
+                publicState={publicState}
+                speaking={Boolean(subtitle?.visible)}
+              />
               <div className="min-w-0 flex-1">
                 <span className="font-black text-[var(--gold-show)]">
                   {resolveSubtitleSpeaker(subtitle.speaker, publicState, t)}:{' '}

@@ -60,6 +60,34 @@ export function MinigameInk({ onCleared }) {
     }
   };
 
+  const scrubBurst = () => {
+    if (clearedRef.current) return;
+    const canvas = canvasRef.current;
+    if (canvas) {
+      const ctx = canvas.getContext('2d');
+      ctx.globalCompositeOperation = 'destination-out';
+      for (let i = 0; i < 3; i++) {
+        ctx.beginPath();
+        ctx.arc(
+          Math.random() * canvas.width,
+          Math.random() * canvas.height,
+          44,
+          0,
+          Math.PI * 2
+        );
+        ctx.fill();
+      }
+    }
+    strokesRef.current += 6;
+    const pct = Math.min(100, Math.round((strokesRef.current / 36) * 100));
+    setProgress(pct);
+    if (pct >= 100 && !clearedRef.current) {
+      clearedRef.current = true;
+      setCleanFlash(true);
+      onCleared?.();
+    }
+  };
+
   const reduceMotion = isReducedMotionActive();
 
   return (
@@ -111,10 +139,26 @@ export function MinigameInk({ onCleared }) {
         <div className="text-xs font-bold text-yellow-200">{t('effects.inkInstruction')}</div>
       </div>
 
-      <div className="relative z-10 m-3 flex justify-center pointer-events-none">
-        <span className="px-4 py-1.5 rounded-full bg-black/85 border-2 border-yellow-400 text-xs font-black text-yellow-300 tabular-nums">
-          {t('effects.inkProgress', { pct: progress })}
-        </span>
+      <div className="relative z-10 m-3 flex flex-col items-center gap-2">
+        <div
+          role="progressbar"
+          aria-valuenow={progress}
+          aria-valuemin={0}
+          aria-valuemax={100}
+          className="h-2.5 w-48 overflow-hidden rounded-full border border-yellow-400/70 bg-black/85 pointer-events-none"
+        >
+          <div
+            className="h-full bg-gradient-to-r from-amber-400 to-cyan-300 transition-all duration-100"
+            style={{ width: `${progress}%` }}
+          />
+        </div>
+        <button
+          type="button"
+          onClick={scrubBurst}
+          className="px-4 py-2 rounded-full bg-black/90 hover:bg-slate-900 border-2 border-yellow-400 text-xs font-black text-yellow-300 tabular-nums shadow-lg active:scale-95 cursor-pointer focus-visible:ring-2 focus-visible:ring-cyan-300"
+        >
+          🧽 {t('effects.inkProgress', { pct: progress })} · Clique / Espaço
+        </button>
       </div>
     </div>
   );

@@ -959,22 +959,34 @@ export function PlayerView({ initialCode = '', onBack }) {
                   {vetoThemesList.map((theme) => {
                     const picked = vetoSelected.includes(theme);
                     const votes = publicState.vetoCounts?.[theme] || 0;
-                    const receded = picked || votes > 0;
+                    const highlighted = picked || votes > 0;
+                    const badgeLabel = picked
+                      ? votes > 0
+                        ? `Selecionado · ${votes}`
+                        : 'Selecionado'
+                      : `${votes} ${votes === 1 ? 'voto' : 'votos'}`;
                     return (
                       <button
                         type="button"
                         key={theme}
                         aria-pressed={picked}
+                        disabled={Boolean(privateState.myVetoSubmitted || privateState.myVetoVotes?.length > 0)}
                         onClick={() => handleToggleVeto(theme)}
                         className={`relative p-3 rounded-2xl border-2 text-xs md:text-sm font-black transition cursor-pointer ${
-                          receded
-                            ? 'veto-receded bg-red-700/85 border-yellow-300 text-white shadow-lg'
-                            : 'bg-white/10 border-white/20 text-white/85 hover:bg-white/15'
+                          picked
+                            ? 'bg-red-700/85 border-yellow-300 text-white shadow-lg'
+                            : votes > 0
+                              ? 'bg-amber-900/55 border-amber-300/70 text-amber-100'
+                              : 'bg-white/10 border-white/20 text-white/85 hover:bg-white/15'
                         }`}
                       >
-                        {receded && (
-                          <span className="stamp-anim pointer-events-none absolute -top-2 right-1.5 rounded bg-red-600 border border-white px-1.5 py-0.5 text-xs font-black text-white shadow">
-                            {t('veto.vetoedStamp', null, 'VETADO!')}
+                        {highlighted && (
+                          <span
+                            className={`pointer-events-none absolute -top-2 right-1.5 rounded border border-white px-1.5 py-0.5 text-xs font-black text-white shadow ${
+                              picked ? 'bg-red-600' : 'bg-amber-600'
+                            }`}
+                          >
+                            {badgeLabel}
                           </span>
                         )}
                         {picked ? '❌ ' : ''}{tTheme(theme)}
@@ -983,20 +995,31 @@ export function PlayerView({ initialCode = '', onBack }) {
                   })}
                 </div>
 
-                <div style={{ paddingBottom: 'calc(12px + env(safe-area-inset-bottom))' }}>
-                  <button
-                    type="button"
-                    onClick={handleConfirmVeto}
-                    disabled={privateState.myVetoVotes?.length > 0}
-                    className={`w-full py-4 rounded-2xl font-black text-base border-2 transition cursor-pointer ${
-                      privateState.myVetoVotes?.length > 0
-                        ? 'bg-emerald-600 border-white text-white opacity-80'
-                        : 'bg-yellow-400 text-black border-white shadow-xl active:scale-95'
-                    }`}
-                  >
-                    {privateState.myVetoVotes?.length > 0 ? `✓ ${t('veto.vetoSentWaiting')}` : t('veto.confirmVeto', { count: vetoSelected.length })}
-                  </button>
-                </div>
+                {(() => {
+                  const vetoSubmitted = Boolean(
+                    privateState.myVetoSubmitted || privateState.myVetoVotes?.length > 0
+                  );
+                  return (
+                    <div style={{ paddingBottom: 'calc(12px + env(safe-area-inset-bottom))' }}>
+                      <button
+                        type="button"
+                        onClick={handleConfirmVeto}
+                        disabled={vetoSubmitted}
+                        className={`w-full py-4 rounded-2xl font-black text-base border-2 transition cursor-pointer ${
+                          vetoSubmitted
+                            ? 'bg-emerald-600 border-white text-white opacity-80 cursor-default'
+                            : 'bg-yellow-400 text-black border-white shadow-xl active:scale-95'
+                        }`}
+                      >
+                        {vetoSubmitted
+                          ? `✓ ${t('veto.vetoSentWaiting')}`
+                          : vetoSelected.length === 0
+                            ? 'Passar sem vetar (0/2)'
+                            : t('veto.confirmVeto', { count: vetoSelected.length })}
+                      </button>
+                    </div>
+                  );
+                })()}
               </div>
               );
             })()}

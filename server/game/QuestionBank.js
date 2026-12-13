@@ -310,6 +310,15 @@ export class QuestionBank {
       candidates = this.allQuestions.map((q, idx) => ({ q, idx }));
     }
 
+    // Em salas estrangeiras, prioriza apenas perguntas com tradução válida (4 opções distintas)
+    const reqLang = options.language ? this.normalizeLanguage(options.language) : 'pt';
+    if (reqLang !== 'pt') {
+      const validInLang = candidates.filter(({ q }) => Boolean(this.getQuestionInLanguage(q, reqLang)));
+      if (validInLang.length > 0) {
+        candidates = validInLang;
+      }
+    }
+
     // Restrição prévia pelos níveis de dificuldade permitidos na sala
     const allowedSet = Array.isArray(options.allowedDifficulties)
       ? new Set(

@@ -982,6 +982,9 @@ export class GameRoom {
       midasFreeBuys: 0,
       hand: [],
       accountId: accountId || null,
+      matchCorrect: 0,
+      matchAnswered: 0,
+      matchBestStreak: 0,
       isBot: false,
       connected: true
     };
@@ -1523,7 +1526,8 @@ export class GameRoom {
       targetDifficulty: plan.targetDifficulty,
       minDifficulty: plan.minDifficulty,
       maxDifficulty: plan.maxDifficulty,
-      allowedDifficulties: this.settings.allowedDifficulties
+      allowedDifficulties: this.settings.allowedDifficulties,
+      language: this.getRoomLanguage()
     });
   }
 
@@ -1974,14 +1978,21 @@ export class GameRoom {
 
     this.phase = 'QUESTION_READING';
     this.readingStartAt = Date.now();
+    const roomLang = this.getRoomLanguage();
+    const excludeLang = this.questionBank.getQuestionInLanguage(this.currentQuestion, roomLang)
+      ? roomLang
+      : 'pt';
     if (this.isBossRound && this.currentBoss?.id === 'purple_owl') {
-      const roomLang = this.getRoomLanguage();
-      const excludeLang = this.questionBank.getQuestionInLanguage(this.currentQuestion, roomLang)
-        ? roomLang
-        : 'pt';
       const picked = this.questionBank.pickRandomForeignLanguage(this.currentQuestion, excludeLang);
       if (picked) {
         this.roundEffects.bossLanguage = picked;
+      }
+    }
+    for (const p of this.players.values()) {
+      const fx = this.getPlayerEffects(p.id);
+      if (fx.babelLang === 'AUTO') {
+        fx.babelLang = this.questionBank.pickRandomForeignLanguage(this.currentQuestion, excludeLang);
+        fx.shaky = true;
       }
     }
     const words = this.currentQuestion.question.split(/\s+/).length;
@@ -2392,6 +2403,7 @@ export class GameRoom {
 
     // 1. Apura preLeaderId, preBossLeader, correctPlayers e fastestCorrectId
     const preSorted = Array.from(this.players.values()).sort((a, b) => b.score - a.score);
+    const preScores = new Map(preSorted.map(p => [p.id, p.score]));
     const preLeaderId =
       preSorted.length >= 2 && preSorted[0].score > preSorted[preSorted.length - 1].score
         ? preSorted[0].id
@@ -2919,9 +2931,29 @@ export class GameRoom {
     // Verifica avanço de Ato (Escada de Cartas)
     this.checkActAdvance();
 
+    // Atualiza métricas por partida (para precisão real no Leaderboard sem dupla contagem na Copa)
+    const correctIdSet = new Set(correctPlayers.map(cp => cp.id));
+    for (const p of this.players.values()) {
+      if (this.answers.has(p.id)) {
+        p.matchAnswered = (p.matchAnswered || 0) + 1;
+      }
+      if (correctIdSet.has(p.id)) {
+        p.matchCorrect = (p.matchCorrect || 0) + 1;
+        p.matchBestStreak = Math.max(p.matchBestStreak || 0, p.correctStreak || 0);
+      }
+    }
+
     // 6. Avalia Match Point / Vitória apenas no REVEAL do Quiz
+    const requireQuizClose =
+      this.settings.deckMode === 'ladder' || this.settings.deckMode === 'classic_18';
     const reachedTarget = Array.from(this.players.values())
-      .filter(p => p.score >= this.settings.targetScore)
+      .filter(p => {
+        if (p.score < this.settings.targetScore) return false;
+        if (requireQuizClose && (preScores.get(p.id) || 0) >= this.settings.targetScore) {
+          return correctIdSet.has(p.id);
+        }
+        return true;
+      })
       .sort((a, b) => b.score - a.score);
 
     const hasUniqueWinner =
@@ -3511,7 +3543,7 @@ export class GameRoom {
 
     try {
       const leaderboardPlayers = Array.from(this.players.values()).map((p) => {
-        const s = this.seriesStats?.get?.(p.id);
+        const s = this.seriesStats?.[p.id];
         return {
           id: p.id,
           isBot: Boolean(p.isBot),
@@ -3519,10 +3551,10 @@ export class GameRoom {
           score: p.score || 0,
           winStreak: p.winStreak || 0,
           stats: {
-            correctAnswers: s?.correctAnswers || 0,
-            totalAnswers: s?.totalAnswers || 0,
+            correctAnswers: p.matchCorrect || 0,
+            totalAnswers: p.matchAnswered || 0,
             cardsPlayed: s?.cardsPlayed || 0,
-            bestStreak: s?.bestStreak || p.winStreak || 0
+            bestStreak: p.matchBestStreak || p.winStreak || 0
           }
         };
       });
@@ -3604,6 +3636,9 @@ export class GameRoom {
       p.merchantCouponActive = false;
       p.midasFreeBuys = 0;
       p.hand = [];
+      p.matchCorrect = 0;
+      p.matchAnswered = 0;
+      p.matchBestStreak = 0;
       delete p._lastUnderdogCardRound;
     }
   }
@@ -3924,6 +3959,7 @@ export class GameRoom {
           : null,
       myAnswer: this.answers.get(playerId)?.optionIndex ?? null,
       myVetoVotes: this.vetoVotes.get(playerId) || [],
+      myVetoSubmitted: this.vetoVotes.has(playerId),
       cleanWipe: {
         pending: fx.cleanWipePending,
         used: fx.cleanWipeUsed

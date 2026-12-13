@@ -79,9 +79,11 @@ export function CardArt({
   card,
   className = '',
   selected = false,
+  liftOnSelect = true,
   isLegendary,
   flipped = false,
   interactiveTilt = true,
+  loading = 'lazy',
   alt = ''
 }) {
   return (
@@ -90,15 +92,17 @@ export function CardArt({
       card={card}
       className={className}
       selected={selected}
+      liftOnSelect={liftOnSelect}
       isLegendary={isLegendary}
       flipped={flipped}
       interactiveTilt={interactiveTilt}
+      loading={loading}
       alt={alt}
     />
   );
 }
 
-function CardImage({ card, className, selected, isLegendary, flipped, interactiveTilt, alt }) {
+function CardImage({ card, className, selected, liftOnSelect, isLegendary, flipped, interactiveTilt, loading, alt }) {
   const { language, t, tCard } = useI18n();
   const [unavailable, setUnavailable] = useState(false);
   const [tilt, setTilt] = useState({ rx: 0, ry: 0 });
@@ -155,7 +159,7 @@ function CardImage({ card, className, selected, isLegendary, flipped, interactiv
       onPointerMove={handlePointerMove}
       onPointerLeave={resetTilt}
       className={`relative aspect-[5/7] select-none ${
-        selected ? '-translate-y-7 scale-105 z-20' : ''
+        selected && liftOnSelect ? '-translate-y-7 scale-105 z-20' : ''
       } ${reduceMotion ? '' : 'transition-transform duration-200 ease-out'} ${className}`}
       style={{ perspective: '900px' }}
     >
@@ -191,7 +195,7 @@ function CardImage({ card, className, selected, isLegendary, flipped, interactiv
               alt={alt || title || ''}
               width={480}
               height={672}
-              loading="lazy"
+              loading={loading}
               decoding="async"
               draggable={false}
               className="qdc-card-art-img"

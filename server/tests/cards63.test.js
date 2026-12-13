@@ -630,7 +630,7 @@ test('Momento de Duelo: cadência nos presets, anti-colisão, seleção justa e 
   room.updateSettings({ preset: 'standard', deckMode: 'chaos_total_63' });
   room.startVetoPhase();
   room.finishVetoPhase();
-  assert.strictEqual(room.nextDuelMomentRound, 2);
+  assert.strictEqual(room.nextDuelMomentRound, 3);
   room.round = 4;
   room.nextDuelMomentRound = 4;
   room.isBossRound = false;

@@ -15,10 +15,10 @@
       "targetScore": 2000,
       "questionTime": 20,
       "prepTime": 15,
-      "merchantInterval": 3,
+      "merchantInterval": 4,
       "bossInterval": 5,
-      "duelInitial": 2,
-      "duelInterval": 3
+      "duelInitial": 3,
+      "duelInterval": 4
     },
     "marathon": {
       "name": "Maratona Caótica",

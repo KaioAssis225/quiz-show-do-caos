@@ -592,15 +592,6 @@ html[data-device="tv"] body {
   transition: transform 350ms ease, opacity 350ms ease;
 }
 
-.golden-beam {
-  background: linear-gradient(
-    180deg,
-    rgba(253, 224, 71, 0.42) 0%,
-    rgba(250, 204, 21, 0.16) 58%,
-    transparent 100%
-  );
-}
-
 @keyframes fireAura {
   0%, 100% { box-shadow: 0 0 14px rgba(249, 115, 22, 0.8), 0 0 26px rgba(234, 179, 8, 0.55); }
   50% { box-shadow: 0 0 26px rgba(239, 68, 68, 1), 0 0 40px rgba(250, 204, 21, 0.85); }

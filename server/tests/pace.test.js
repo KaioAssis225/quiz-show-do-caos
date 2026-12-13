@@ -131,10 +131,10 @@ test('MINIGAME_BET em duelos 1v1 encerra imediatamente ao duelBetLocked + todos 
   const d = room.addPlayer({ socketId: 's2', name: 'D', avatar: 'xuxu' }).player;
   const spec = room.addPlayer({ socketId: 's3', name: 'Spec', avatar: 'samurai' }).player;
 
-  // Caso A: 0 espectadores elegíveis -> encerra assim que desafiante trava aposta
+  // Caso A: espectador com 0 PTS (Torcida Grátis) também é aguardado até votar
   c.score = 300;
   d.score = 300;
-  spec.score = 0; // < 50 -> inelegível
+  spec.score = 0; // elegível para Torcida Grátis
   room.miniGame.startMiniGame({
     type: 'odd_or_even',
     challengerId: c.id,
@@ -144,7 +144,9 @@ test('MINIGAME_BET em duelos 1v1 encerra imediatamente ao duelBetLocked + todos 
   });
   assert.strictEqual(room.phase, 'MINIGAME_BET');
   assert.strictEqual(room.placeMiniGameBet(c.id, { amount: 100 }).ok, true);
-  assert.strictEqual(room.phase, 'MINIGAME_PLAY', 'Encerra imediatamente com 0 espectadores elegíveis');
+  assert.strictEqual(room.phase, 'MINIGAME_BET', 'Aguarda espectador da Torcida Grátis');
+  assert.strictEqual(room.placeMiniGameBet(spec.id, { pick: c.id, free: true }).ok, true);
+  assert.strictEqual(room.phase, 'MINIGAME_PLAY', 'Encerra imediatamente assim que Torcida Grátis vota');
 
   // Caso B: 1 espectador elegível -> aguarda ele apostar
   spec.score = 200;

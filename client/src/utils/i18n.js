@@ -709,7 +709,7 @@ export const PT_UI_FALLBACK = {
     "winChance": "GANHAR: {pct}%",
     "loseChance": "PERDER: {pct}%",
     "chanceShort": "{pct}% chance",
-    "wonBanner": "CARTA LIBERADA! +{delta} PTS ({mult}x)!",
+    "wonTitle": "VOCÊ GANHOU!",
     "lostBanner": "O TIGRINHO COMEU! {delta} PTS",
     "betLabel": "VALOR DA APOSTA:",
     "maxPreset": "MAX ({amount})",

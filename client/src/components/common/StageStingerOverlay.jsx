@@ -76,7 +76,8 @@ export function StageStingerOverlay({ publicState }) {
       };
       durationMs = 2800;
     } else if (
-      (phase === 'MINIGAME_BET' || phase === 'MINIGAME_PLAY') &&
+      (phase === 'MINIGAME_BET' ||
+        (phase === 'MINIGAME_PLAY' && miniGameType !== 'blind_clock')) &&
       publicState.miniGame
     ) {
       stingerKey = `${code}:R${round}:MG:${miniGameType}`;
@@ -85,7 +86,7 @@ export function StageStingerOverlay({ publicState }) {
         miniGame: publicState.miniGame,
         players: publicState.players || []
       };
-      durationMs = 2600;
+      durationMs = phase === 'MINIGAME_BET' ? 2400 : 1800;
     } else if (phase === 'MERCHANT') {
       stingerKey = `${code}:R${round}:MERCHANT`;
       next = {
@@ -106,12 +107,6 @@ export function StageStingerOverlay({ publicState }) {
 
     const finalDuration = isReducedMotionActive() ? Math.min(1200, durationMs) : durationMs;
     setStinger({ ...next, key: stingerKey, durationMs: finalDuration });
-
-    const timer = setTimeout(() => {
-      setStinger((curr) => (curr?.key === stingerKey ? null : curr));
-    }, finalDuration);
-
-    return () => clearTimeout(timer);
   }, [
     code,
     round,
@@ -122,6 +117,13 @@ export function StageStingerOverlay({ publicState }) {
     miniGameLegendary,
     publicState
   ]);
+
+  useEffect(() => {
+    if (!stinger) return undefined;
+
+    const timer = setTimeout(() => setStinger(null), stinger.durationMs);
+    return () => clearTimeout(timer);
+  }, [stinger]);
 
   if (!stinger) return null;
 
@@ -191,8 +193,10 @@ export function StageStingerOverlay({ publicState }) {
       title: String(mg.name || mg.type || 'MINIGAME').toUpperCase(),
       subtitle: 'Preparem-se no palco!'
     };
-    const challenger = (stinger.players || []).find((p) => p.id === mg.challengerId);
-    const target = (stinger.players || []).find((p) => p.id === mg.targetId);
+    const challengerId = mg.challenger?.id || mg.challengerId;
+    const defenderId = mg.defender?.id || mg.targetId;
+    const challenger = (stinger.players || []).find((p) => p.id === challengerId) || mg.challenger || null;
+    const target = (stinger.players || []).find((p) => p.id === defenderId) || mg.defender || null;
 
     return (
       <div
@@ -224,7 +228,7 @@ export function StageStingerOverlay({ publicState }) {
           {challenger && target && (
             <div className="flex items-center justify-center gap-5 py-1">
               <div className="flex flex-col items-center gap-1.5">
-                <AvatarArt player={challenger} mood="maldoso" size="lg" />
+                <AvatarArt character={challenger} mood="maldoso" className="size-20 md:size-24" />
                 <span className="max-w-32 truncate text-sm font-black text-white">
                   {challenger.name}
                 </span>
@@ -233,7 +237,7 @@ export function StageStingerOverlay({ publicState }) {
                 VS
               </span>
               <div className="flex flex-col items-center gap-1.5">
-                <AvatarArt player={target} mood="maldoso" size="lg" />
+                <AvatarArt character={target} mood="maldoso" className="size-20 md:size-24" />
                 <span className="max-w-32 truncate text-sm font-black text-white">
                   {target.name}
                 </span>

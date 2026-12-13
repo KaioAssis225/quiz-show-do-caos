@@ -99,6 +99,14 @@ test('modo ladder: Ato 1 (1 -> 2 -> 3 -> 4 cartas grátis por rodada, 5ª só no
   assert.strictEqual(buyRes.ok, true);
   assert.strictEqual(p1.hand.filter(c => !c.isLegendary).length, 5, 'Mercador libera a 5ª vaga comprada');
   assert.strictEqual(room.getPrivateState(p1.id).neededMerchantDiscards, 1, 'Com 5 cartas na mão, nova compra exige descarte de 1');
+  const rivalScore = p2.score;
+  const rivalHand = [...p2.hand];
+  const rivalDebt = p2.inDebt;
+  const retry = room.buyMerchantCard(p2.id, offer.stockId, [p2.hand[0].instanceId]);
+  assert.match(retry.error, /já levou essa carta/);
+  assert.strictEqual(p2.score, rivalScore);
+  assert.strictEqual(p2.inDebt, rivalDebt);
+  assert.deepStrictEqual(p2.hand, rivalHand);
 });
 
 test('transições de Ato 2 e Ato 3 por round/score/matchPoint, filtro de pacotes, partyModeUnlockAll e classic_18', (t) => {

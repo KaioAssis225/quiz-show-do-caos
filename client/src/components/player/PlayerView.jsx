@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { Award, Check, Eye, EyeOff, Sparkles } from 'lucide-react';
+import { Award, Check, Eye, EyeOff, Sparkles, Trophy } from 'lucide-react';
 import { useSocket } from '../../context/SocketContext.jsx';
 import { useI18n } from '../../context/I18nContext.jsx';
 import { useAuth } from '../../context/AuthContext.jsx';
@@ -8,6 +8,7 @@ import { triggerShake, vibrateMobile } from '../../utils/feedback.js';
 import { phaseToLighting } from '../../utils/lighting.js';
 import { isReducedMotionActive } from '../../utils/reduceFx.js';
 import { AvatarArt } from '../common/AvatarArt.jsx';
+import '../common/matchFinale.css';
 import { AudioMixerPopover, readRemoteAudioEnabled } from '../common/AudioMixerPopover.jsx';
 import { BossRoundBanner } from '../common/BossRoundBanner.jsx';
 import { CardArt, getCardFrameMeta } from '../common/CardArt.jsx';
@@ -105,12 +106,27 @@ export function PlayerView({ initialCode = '', onBack }) {
   const [selectedCloneSourceId, setSelectedCloneSourceId] = useState('');
   const [pendingBuyStockId, setPendingBuyStockId] = useState(null);
   const [selectedDiscardIds, setSelectedDiscardIds] = useState([]);
+  const pendingOfferSold = publicState?.merchantStock?.some(
+    (offer) => offer.stockId === pendingBuyStockId && offer.sold
+  );
+  useEffect(() => {
+    if (pendingOfferSold) {
+      setPendingBuyStockId(null);
+      setSelectedDiscardIds([]);
+    }
+  }, [pendingOfferSold]);
   const [merchantTab, setMerchantTab] = useState('cards'); // 'cards' | 'tigrinho'
   const [focusedMerchantStockId, setFocusedMerchantStockId] = useState(null);
   const [flipInCardIds, setFlipInCardIds] = useState([]);
   const [readySent, setReadySent] = useState(false);
   const [targetSaturatedShake, setTargetSaturatedShake] = useState(false);
   const [dismissedTips, setDismissedTips] = useState({});
+
+  useEffect(() => {
+    if (publicState?.phase === 'MERCHANT' || publicState?.phase === 'GAME_OVER') {
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+  }, [publicState?.phase]);
 
   const shouldShowTip = useCallback(
     (tipId) => Boolean(tipId && !dismissedTips[tipId] && !hasSeenTip(tipId)),
@@ -669,6 +685,7 @@ export function PlayerView({ initialCode = '', onBack }) {
     privateState.neededMerchantDiscards ?? Math.max(0, normalHand.length - 4);
 
   const handleBuyCard = (stockId, discardIdsInput = null) => {
+    setFocusedMerchantStockId(stockId);
     setErrorMsg('');
     const discardIds = Array.isArray(discardIdsInput)
       ? discardIdsInput
@@ -744,7 +761,6 @@ export function PlayerView({ initialCode = '', onBack }) {
   const activeBossId = activeLighting === 'boss' ? publicState.currentBoss?.id : null;
   const focusedMerchantOffer =
     publicState.merchantStock?.find((item) => item.stockId === focusedMerchantStockId) ||
-    publicState.merchantStock?.find((item) => !item.sold) ||
     publicState.merchantStock?.[0] ||
     null;
 
@@ -1296,7 +1312,10 @@ export function PlayerView({ initialCode = '', onBack }) {
                   </div>
                 )}
 
-                <div className="space-y-1.5" style={{ paddingBottom: 'calc(12px + env(safe-area-inset-bottom))' }}>
+                <div
+                  className="sticky bottom-0 z-20 space-y-1.5 rounded-t-2xl bg-slate-950/90 pt-2 backdrop-blur-md"
+                  style={{ paddingBottom: 'calc(12px + env(safe-area-inset-bottom))' }}
+                >
                   {(publicState.readyTotal || 0) > 0 && (
                     <div className="text-center text-xs font-black text-emerald-200 tabular-nums">
                       {t(
@@ -1896,6 +1915,8 @@ export function PlayerView({ initialCode = '', onBack }) {
                                   card={card}
                                   flipped={Boolean(item.sold)}
                                   selected={isFocused && !item.sold}
+                                  liftOnSelect={false}
+                                  loading="eager"
                                   isLegendary={card.isLegendary}
                                   alt={card.name}
                                   className="w-full"
@@ -2086,30 +2107,33 @@ export function PlayerView({ initialCode = '', onBack }) {
               );
               const series = publicState.series;
               const myCupWins = series?.enabled ? series.wins?.[privateState.playerId] || 0 : 0;
+              const isWinner = publicState.winner?.id === privateState.playerId;
 
               return (
               <div
                 className="flex-1 flex flex-col items-center justify-center text-center gap-4 py-8"
                 style={{ paddingBottom: 'calc(12px + env(safe-area-inset-bottom))' }}
               >
-                <div className="relative flex flex-col items-center">
-                  {publicState.winner?.id === privateState.playerId && (
-                    <div
-                      aria-hidden="true"
-                      className="golden-beam pointer-events-none absolute -top-12 left-1/2 -translate-x-1/2 w-36 h-24 blur-xl -z-10"
-                    />
-                  )}
-                  <AvatarArt
-                    character={me}
-                    mood={publicState.winner?.id === privateState.playerId ? 'feliz' : me?.mood}
-                    size="xl"
-                  />
-                </div>
-                <h2 className="text-3xl font-black text-yellow-300 telop-text">
-                  {publicState.winner?.id === privateState.playerId
-                    ? `🏆 ${t('gameOver.youAreChampion')}`
-                    : t('gameOver.championBanner', { name: publicState.winner?.name })}
-                </h2>
+                {isWinner ? (
+                  <section className="match-finale match-finale--phone">
+                    <div className="match-finale__lights" aria-hidden="true" />
+                    <div className="match-finale__portrait">
+                      <Trophy className="match-finale__trophy" aria-hidden="true" />
+                      <AvatarArt character={me} mood="feliz" className="match-finale__avatar" />
+                    </div>
+                    <h2 className="match-finale__title">{t('gameOver.youAreChampion')}</h2>
+                    <div className="match-finale__score tabular-nums">
+                      {t('gameOver.yourFinalScore', { score: privateState.score })}
+                    </div>
+                  </section>
+                ) : (
+                  <>
+                    <AvatarArt character={me} mood={me?.mood} size="xl" />
+                    <h2 className="text-3xl font-black text-yellow-300 telop-text">
+                      {t('gameOver.championBanner', { name: publicState.winner?.name })}
+                    </h2>
+                  </>
+                )}
 
                 <div className="flex flex-wrap items-center justify-center gap-2">
                   <span className="px-4 py-1.5 rounded-full bg-indigo-800 border border-cyan-300 text-sm font-black text-white tabular-nums">
@@ -2123,7 +2147,9 @@ export function PlayerView({ initialCode = '', onBack }) {
                   )}
                 </div>
 
-                <div className="text-xl font-black tabular-nums">{t('gameOver.yourFinalScore', { score: privateState.score })}</div>
+                {!isWinner && (
+                  <div className="text-xl font-black tabular-nums">{t('gameOver.yourFinalScore', { score: privateState.score })}</div>
+                )}
 
                 {myAwards.length > 0 && (
                   <div className="w-full max-w-md space-y-2">
@@ -2170,7 +2196,11 @@ export function PlayerView({ initialCode = '', onBack }) {
 
           {/* COLUNA DIREITA / PAINEL VISUAL PERMANENTE DAS CARTAS & STATUS (PC + CELULAR) */}
           {inMatchPhases && (
-            <aside className="lg:col-span-5 studio-panel border-2 border-[var(--studio-border)] rounded-2xl p-3.5 flex flex-col justify-between gap-3">
+            <aside
+              className={`lg:col-span-5 studio-panel border-2 border-[var(--studio-border)] rounded-2xl p-3.5 flex-col justify-between gap-3 ${
+                publicState.phase === 'QUESTION' ? 'hidden lg:flex' : 'flex'
+              }`}
+            >
               {publicState.phase !== 'PREPARATION' ? (
                 <>
                   <div className="flex items-center justify-between border-b border-white/15 pb-2">

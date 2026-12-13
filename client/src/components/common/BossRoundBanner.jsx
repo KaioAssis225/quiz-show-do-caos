@@ -51,7 +51,13 @@ export function BossRoundBanner({ state, variant = 'stage' }) {
   if (!state?.isBossRound || !boss) return null;
 
   const revealed = state.phase === 'REVEAL';
-  const defeated = revealed && Boolean(state.lastReveal?.breakdown?.some(result => result.isCorrect));
+  const defeated =
+    revealed &&
+    Boolean(
+      typeof state.lastReveal?.bossDefeated === 'boolean'
+        ? state.lastReveal.bossDefeated
+        : state.lastReveal?.breakdown?.some(result => result.isCorrect)
+    );
   const column = state.phase === 'QUESTION' || (revealed && !defeated) ? 1 : 0;
   const row = revealed ? 1 : 0;
 

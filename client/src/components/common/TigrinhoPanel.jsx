@@ -1,8 +1,15 @@
 import React, { useEffect, useId, useRef, useState } from 'react';
+import { Trophy } from 'lucide-react';
 import { useI18n } from '../../context/I18nContext.jsx';
 import { AvatarArt } from './AvatarArt.jsx';
 import { isReducedMotionActive } from '../../utils/reduceFx.js';
 import { soundEngine } from '../../utils/soundEngine.js';
+import './tigrinhoVictory.css';
+
+const VICTORY_SPARKS = [
+  [-108, -32], [-148, 10], [-102, 38], [-68, -47],
+  [108, -32], [148, 10], [102, 38], [68, -47]
+];
 
 function polarToCartesian(cx, cy, r, angleDeg) {
   const rad = ((angleDeg - 90) * Math.PI) / 180;
@@ -38,6 +45,7 @@ export function TigrinhoPanel({
   const [selectedTierIdx, setSelectedTierIdx] = useState(1); // Padrão: Clássico Tigrinho
   const [betAmount, setBetAmount] = useState(50);
   const [spinning, setSpinning] = useState(false);
+  const [requestPending, setRequestPending] = useState(false);
   const [wheelRotation, setWheelRotation] = useState(0);
   const [displayResult, setDisplayResult] = useState(null);
   const [errorMsg, setErrorMsg] = useState('');
@@ -52,22 +60,19 @@ export function TigrinhoPanel({
   }, []);
 
   const tiers = publicTigrinho?.tiers || [];
-  const activeTier = tiers[selectedTierIdx] || tiers[0];
   const maxBet = privateTigrinho?.maxBet || 0;
   const hasSpun = Boolean(privateTigrinho?.hasSpun);
-  const serverResult = privateTigrinho?.myResult || null;
+  const spinInProgress = requestPending || spinning;
+  const settledResult = spinInProgress ? null : displayResult || privateTigrinho?.myResult;
+  const wheelResult = canPlay ? settledResult : publicTigrinho?.recentSpins?.[0];
+  const activeTier = tiers.find((tier) => tier.id === wheelResult?.tierId) || tiers[selectedTierIdx] || tiers[0];
+  const visibleRotation = wheelResult ? 360 - wheelResult.finalAngle : wheelRotation;
 
   useEffect(() => {
     if (maxBet >= 50 && betAmount > maxBet) {
       setBetAmount(maxBet);
     }
   }, [maxBet, betAmount]);
-
-  useEffect(() => {
-    if (serverResult && !spinning && !displayResult) {
-      setDisplayResult(serverResult);
-    }
-  }, [serverResult, spinning, displayResult]);
 
   if (!publicTigrinho || !activeTier) return null;
 
@@ -79,8 +84,6 @@ export function TigrinhoPanel({
   const loseLabelPos = polarToCartesian(110, 110, 62, loseMidDeg);
   const winBoundaryEnd = polarToCartesian(110, 110, 96, winDeg);
 
-  const winLabel = t('tigrinho.winLabel', null, 'GANHA');
-  const loseLabel = t('tigrinho.loseLabel', null, 'PERDE');
   const winPatternId = `tigrinho-win-${uid}`;
   const losePatternId = `tigrinho-lose-${uid}`;
 
@@ -95,15 +98,17 @@ export function TigrinhoPanel({
           : null;
 
   const handleSpin = () => {
-    if (!socket || !canPlay || paused || spinning || blockedReason) return;
+    if (!socket || !canPlay || paused || spinInProgress || blockedReason) return;
     setErrorMsg('');
+    setRequestPending(true);
     soundEngine.playClick();
-    socket.emit(
+    socket.timeout(5000).emit(
       'player:spinTigrinho',
       { tierIndex: selectedTierIdx, betAmount },
-      (res) => {
-        if (res?.error) {
-          setErrorMsg(res.error);
+      (error, res) => {
+        setRequestPending(false);
+        if (error || res?.error) {
+          setErrorMsg(res?.error === 'paused' ? t('errors.paused') : res?.error || t('error'));
           return;
         }
         if (res?.result) {
@@ -154,6 +159,44 @@ export function TigrinhoPanel({
         </div>
       )}
 
+      {settledResult && (
+        <div
+          role="status"
+          className={
+            settledResult.won
+              ? `tigrinho-victory${displayResult?.id === settledResult.id ? ' tigrinho-victory--reveal' : ''}`
+              : 'w-full rounded-xl border-2 border-red-300 bg-red-800/95 px-3 py-2 text-center text-xs font-black text-white'
+          }
+        >
+          {settledResult.won ? (
+            <>
+              <div className="tigrinho-victory__sparks" aria-hidden="true">
+                {VICTORY_SPARKS.map(([x, y]) => (
+                  <span key={x} style={{ '--spark-x': `${x}px`, '--spark-y': `${y}px` }} />
+                ))}
+              </div>
+              <div className="tigrinho-victory__reward">
+                <span className="tigrinho-victory__medal" aria-hidden="true">
+                  <Trophy size={26} strokeWidth={2.4} />
+                </span>
+                <div className="tigrinho-victory__copy">
+                  <div className="tigrinho-victory__title">{t('tigrinho.wonTitle')}</div>
+                  <div className="tigrinho-victory__payout">
+                    <strong><bdi>+{settledResult.delta}</bdi> <span>{ptsAbbr}</span></strong>
+                    <bdi className="tigrinho-victory__multiplier">{settledResult.multiplier}×</bdi>
+                  </div>
+                </div>
+              </div>
+            </>
+          ) : (
+            <><span aria-hidden="true">✕ 💀 </span>{t('tigrinho.lostBanner', { delta: settledResult.delta })}</>
+          )}
+          {settledResult.matchPoint && (
+            <div className="mt-1 text-yellow-300">🔥 {t('badges.matchPointCloseQuiz')}</div>
+          )}
+        </div>
+      )}
+
       <div className="grid grid-cols-1 md:grid-cols-12 gap-3 items-start">
         {/* Coluna da Roleta 2.5D Acessível */}
         <div className="md:col-span-5 flex flex-col items-center justify-center gap-3 bg-[#0B1033]/85 border-2 border-yellow-400/75 rounded-2xl p-4 shadow-xl">
@@ -195,7 +238,7 @@ export function TigrinhoPanel({
               <div
                 className="relative w-44 h-44 md:w-52 md:h-52 rounded-full border-3 border-black/80 bg-[#090D26] overflow-hidden flex items-center justify-center shadow-inner"
                 style={{
-                  transform: `rotate(${wheelRotation}deg)`,
+                  transform: `rotate(${visibleRotation}deg)`,
                   transition: spinning
                     ? reduceMotion
                       ? 'transform 0.35s ease-out'
@@ -294,7 +337,7 @@ export function TigrinhoPanel({
               }}
             >
               <span aria-hidden="true">✓</span>
-              <span>{winLabel}: {t('tigrinho.winChance', { pct: activeTier.winChance })}</span>
+              <span>{t('tigrinho.winChance', { pct: activeTier.winChance })}</span>
             </span>
             <span
               className="inline-flex items-center gap-1.5 rounded-lg border border-red-300 px-2.5 py-1 text-red-100 shadow"
@@ -304,40 +347,23 @@ export function TigrinhoPanel({
               }}
             >
               <span aria-hidden="true">✕</span>
-              <span>{loseLabel}: {t('tigrinho.loseChance', { pct: activeTier.loseChance })}</span>
+              <span>{t('tigrinho.loseChance', { pct: activeTier.loseChance })}</span>
             </span>
           </div>
 
-          {displayResult && !spinning && (
-            <div
-              role="status"
-              className={`w-full text-center px-3 py-2 rounded-xl border-2 text-xs font-black ${
-                displayResult.won
-                  ? 'bg-emerald-700/95 border-emerald-200 text-white'
-                  : 'bg-red-800/95 border-red-300 text-white'
-              }`}
-            >
-              <span aria-hidden="true">{displayResult.won ? '✓ ' : '✕ '}</span>
-              {displayResult.won
-                ? `🎉 ${t('tigrinho.wonBanner', { delta: displayResult.delta, mult: displayResult.multiplier })}`
-                : `💀 ${t('tigrinho.lostBanner', { delta: displayResult.delta })}`}
-              {displayResult.matchPoint && (
-                <div className="mt-1 text-yellow-300">🔥 {t('badges.matchPointCloseQuiz')}</div>
-              )}
-            </div>
-          )}
+
         </div>
 
         {/* Coluna de Controles / Níveis */}
         <div className="order-first md:order-none md:col-span-7 min-w-0 flex flex-col gap-2.5">
           <div className="grid grid-cols-3 gap-2">
             {tiers.map((tier, idx) => {
-              const isSelected = idx === selectedTierIdx;
+              const isSelected = tier.id === activeTier.id;
               return (
                 <button
                   key={tier.id}
                   type="button"
-                  disabled={paused || spinning || hasSpun}
+                  disabled={paused || spinInProgress || hasSpun || Boolean(wheelResult)}
                   aria-pressed={isSelected}
                   onClick={() => {
                     soundEngine.playClick();
@@ -363,7 +389,9 @@ export function TigrinhoPanel({
           {canPlay && (
             <div className="bg-black/55 border border-white/20 rounded-xl p-3 space-y-2.5">
               <p className="text-sm font-black tabular-nums text-yellow-200">{t('tigrinho.balance', { score: playerScore })}</p>
-              {blockedReason ? (
+              {spinInProgress ? (
+                <p role="status" className="text-center text-sm font-black text-yellow-200">{t('tigrinho.spinningBtn')}</p>
+              ) : blockedReason ? (
                 <div className="text-center text-xs font-black text-amber-300 py-2">{blockedReason}</div>
               ) : (
                 <>
@@ -371,45 +399,44 @@ export function TigrinhoPanel({
                     <span className="text-yellow-300">💰 {t('tigrinho.betLabel')}</span>
                     <span className="text-white text-sm tabular-nums">{betAmount} {ptsAbbr}</span>
                   </div>
-                  <input
-                    type="range"
-                    aria-label={t('tigrinho.betLabel')}
-                    min={50}
-                    max={Math.max(50, maxBet)}
-                    step={1}
-                    value={Math.min(betAmount, Math.max(50, maxBet))}
-                    onChange={(e) => setBetAmount(Number(e.target.value))}
-                    disabled={paused || spinning}
-                    className="w-full accent-yellow-400 cursor-pointer"
-                  />
-                  <div className="flex gap-1.5">
-                    {[50, 100, maxBet]
-                      .filter((v, i, arr) => v >= 50 && v <= maxBet && arr.indexOf(v) === i)
-                      .map((preset) => (
-                        <button
-                          key={preset}
-                          type="button"
-                          disabled={paused || spinning}
-                          onClick={() => setBetAmount(preset)}
-                          className="flex-1 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-xs font-black cursor-pointer"
-                        >
-                          {preset === maxBet ? t('tigrinho.maxPreset', { amount: preset }) : `${preset} ${ptsAbbr}`}
-                        </button>
-                      ))}
-                  </div>
+                  {maxBet > 50 && (
+                    <>
+                      <input
+                        type="range"
+                        aria-label={t('tigrinho.betLabel')}
+                        min={50}
+                        max={Math.max(50, maxBet)}
+                        step={1}
+                        value={Math.min(betAmount, Math.max(50, maxBet))}
+                        onChange={(e) => setBetAmount(Number(e.target.value))}
+                        disabled={paused || spinning}
+                        className="w-full accent-yellow-400 cursor-pointer"
+                      />
+                      <div className="flex gap-1.5">
+                        {[50, 100, maxBet]
+                          .filter((v, i, arr) => v >= 50 && v <= maxBet && arr.indexOf(v) === i)
+                          .map((preset) => (
+                            <button
+                              key={preset}
+                              type="button"
+                              disabled={paused || spinning}
+                              onClick={() => setBetAmount(preset)}
+                              className="flex-1 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-xs font-black cursor-pointer"
+                            >
+                              {preset === maxBet ? t('tigrinho.maxPreset', { amount: preset }) : `${preset} ${ptsAbbr}`}
+                            </button>
+                          ))}
+                      </div>
+                    </>
+                  )}
                   <button
                     type="button"
-                    disabled={paused || spinning}
+                    disabled={paused || spinInProgress}
                     onClick={handleSpin}
                     className="w-full py-3 rounded-xl bg-gradient-to-r from-yellow-400 via-amber-400 to-orange-500 text-black font-black text-sm border-2 border-white shadow-xl hover:brightness-110 active:scale-95 transition cursor-pointer"
                     style={{ boxShadow: '0 4px 0 #9a3412' }}
                   >
-                    {spinning
-                      ? `🌀 ${t('tigrinho.spinningBtn')}`
-                      : `🐯 ${t('tigrinho.spinBtn', {
-                          bet: betAmount,
-                          maxProfit
-                        })}`}
+                    🐯 {t('tigrinho.spinBtn', { bet: betAmount, maxProfit })}
                   </button>
                 </>
               )}

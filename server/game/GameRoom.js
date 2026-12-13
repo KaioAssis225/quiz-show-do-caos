@@ -1377,7 +1377,8 @@ export class GameRoom {
 
     const activeHumans = Array.from(this.players.values()).filter(p => !p.isBot && p.connected);
     const anyHumanHasPlayable = activeHumans.some(p => this.hasPlayableCardInPrep(p));
-    const effectivePrepTime = anyHumanHasPlayable ? this.settings.prepTime : BALANCE.prepTime.emptyHandSeconds;
+    const basePrepTime = anyHumanHasPlayable ? this.settings.prepTime : BALANCE.prepTime.emptyHandSeconds;
+    const effectivePrepTime = this.isBossRound ? Math.max(8, basePrepTime) : basePrepTime;
 
     this.setPhaseTimer(effectivePrepTime, () => this.finishPreparationPhase());
     this.broadcastState();
@@ -2883,7 +2884,9 @@ export class GameRoom {
       correctText: roomResolved?.options?.[q.correctIndex] ?? q.options[q.correctIndex],
       breakdown,
       stolenEvents,
-      bossLeaderId
+      bossLeaderId,
+      bossDefeated: Boolean(this.isBossRound && bossDefeated),
+      bossQuorum: this.isBossRound ? bossQuorum : 0
     };
 
     // Progressão de mão por rodada (até freeHandCap; 5ª vaga fica exclusiva do Mercador) e recarga de emergência em chaos_total_63

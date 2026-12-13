@@ -50,6 +50,7 @@ import { MenuFrame, MenuStatus } from '../menu/MenuFrame.jsx';
 import { soundEngine } from '../../utils/soundEngine.js';
 import { voiceHost } from '../../utils/voiceHost.js';
 import { pickNarratorCue, resolvePreparationCueGroup } from '../../utils/narratorCues.js';
+import '../common/matchFinale.css';
 
 const HOST_SESSION_KEY = 'quiz_caos_host_session_v1';
 
@@ -233,6 +234,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
   const seenTigrinhoSpinIdsRef = useRef(new Set());
   const tigrinhoSpinInitRef = useRef(false);
   const tigrinhoSpinTimersRef = useRef([]);
+  const revealAudioTimerRef = useRef(null);
 
   // Progresso persistente do Host (W1-T06) & Revanche / Ritmo
   const [hostProgress, setHostProgress] = useState(() => loadHostProgress());
@@ -245,14 +247,13 @@ export function HostView({ initialSource = 'menu', onBack }) {
   const seenCardIdsRef = useRef(new Set());
   const matchResultRecordedRef = useRef(false);
 
-  // Refs & estados de coreografia 2.5D (Stage shake, FLIP, REVEAL 3 tempos, Pódio sequencial)
+  // Refs & estados de coreografia 2.5D (Stage shake, FLIP, REVEAL 3 tempos)
   const stageContainerRef = useRef(null);
   const benchRefs = useRef(new Map());
   const prevBenchTops = useRef(new Map());
   const [revealStage, setRevealStage] = useState('t2'); // 't0' | 't1' | 't2'
   const [cameraPunch, setCameraPunch] = useState(false);
   const [odometerProgress, setOdometerProgress] = useState(1);
-  const [podiumVisibleStep, setPodiumVisibleStep] = useState(3);
   const [focusedMerchantStockId, setFocusedMerchantStockId] = useState(null);
 
   // Estado para o próprio Host entrar como jogador NA MESMA TELA!
@@ -265,6 +266,15 @@ export function HostView({ initialSource = 'menu', onBack }) {
   const [selectedCloneSourceId, setSelectedCloneSourceId] = useState('');
   const [pendingBuyStockId, setPendingBuyStockId] = useState(null);
   const [selectedDiscardIds, setSelectedDiscardIds] = useState([]);
+  const pendingOfferSold = publicState?.merchantStock?.some(
+    (offer) => offer.stockId === pendingBuyStockId && offer.sold
+  );
+  useEffect(() => {
+    if (pendingOfferSold) {
+      setPendingBuyStockId(null);
+      setSelectedDiscardIds([]);
+    }
+  }, [pendingOfferSold]);
   const [playerActionMsg, setPlayerActionMsg] = useState('');
   const [hostMerchantTab, setHostMerchantTab] = useState('cards'); // 'cards' | 'tigrinho'
 
@@ -517,6 +527,10 @@ export function HostView({ initialSource = 'menu', onBack }) {
   // Sons e narração do apresentador em transições de fase
   useEffect(() => {
     if (!publicState) {
+      if (revealAudioTimerRef.current) {
+        clearTimeout(revealAudioTimerRef.current);
+        revealAudioTimerRef.current = null;
+      }
       voiceHost.stop();
       return;
     }
@@ -524,6 +538,10 @@ export function HostView({ initialSource = 'menu', onBack }) {
     const phaseKey = `${publicState.code}:${publicState.round}:${publicState.phase}`;
     if (prevKey === phaseKey) return;
     prevPhaseRef.current = phaseKey;
+    if (revealAudioTimerRef.current) {
+      clearTimeout(revealAudioTimerRef.current);
+      revealAudioTimerRef.current = null;
+    }
 
     const roomLang = publicState.language || 'pt';
     const roomSpeechLang =
@@ -671,6 +689,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
         break;
       case 'REVEAL': {
         voiceHost.stop();
+        soundEngine.playClick();
         const reveal = publicState.lastReveal;
         const someoneCorrect = Boolean(reveal?.breakdown?.some((r) => r.isCorrect));
         const maxStreak = (publicState.players || []).reduce(
@@ -678,21 +697,10 @@ export function HostView({ initialSource = 'menu', onBack }) {
           0
         );
         const bossId = publicState.currentBoss?.id;
-        const isBossDefeated = Boolean(publicState.isBossRound && someoneCorrect);
-
-        if (someoneCorrect) {
-          soundEngine.playCorrect(maxStreak);
-          soundEngine.playCrowd(isBossDefeated ? 'boss_defeated' : 'correct');
-          if (publicState.isBossRound && bossId) {
-            soundEngine.playBossEvent(bossId, 'derrotado');
-          }
-        } else {
-          soundEngine.playWrong();
-          soundEngine.playCrowd('all_wrong');
-          if (publicState.isBossRound && bossId) {
-            soundEngine.playBossEvent(bossId, 'vitoria');
-          }
-        }
+        const isBossDefeated = Boolean(
+          publicState.isBossRound &&
+            (typeof reveal?.bossDefeated === 'boolean' ? reveal.bossDefeated : someoneCorrect)
+        );
 
         const currentMatchPointIds = (publicState.players || [])
           .filter((p) => p.matchPoint)
@@ -700,52 +708,77 @@ export function HostView({ initialSource = 'menu', onBack }) {
         const newlyReachedMatchPoint = currentMatchPointIds.some(
           (id) => !prevMatchPointIdsRef.current.has(id)
         );
-        if (newlyReachedMatchPoint) {
-          soundEngine.playMatchPoint();
-        }
         prevMatchPointIdsRef.current = new Set(currentMatchPointIds);
 
-        if (!reveal?.correctText) break;
-
-        if (roomLang === 'pt') {
-          const breakdown = reveal.breakdown || [];
-          const answeredAny = breakdown.some((result) => result.answered);
-          const correctCount = breakdown.filter((result) => result.isCorrect).length;
-          let revealCueGroup = null;
-          if (!publicState.isBossRound) {
-            if (correctCount === 0) {
-              revealCueGroup = answeredAny ? 'zero_correct' : 'no_answers';
-            } else if (correctCount === 1 && breakdown.length >= 2) {
-              revealCueGroup = 'one_correct';
-            } else if (correctCount === breakdown.length && breakdown.length >= 2) {
-              revealCueGroup = 'all_correct';
+        const revealDelayMs = isReducedMotionActive() ? 0 : 500;
+        const fireRevealAudio = () => {
+          revealAudioTimerRef.current = null;
+          if (someoneCorrect) {
+            soundEngine.playCorrect(maxStreak);
+            soundEngine.playCrowd(isBossDefeated ? 'boss_defeated' : 'correct');
+            if (publicState.isBossRound && bossId) {
+              soundEngine.playBossEvent(bossId, isBossDefeated ? 'derrotado' : 'vitoria');
+            }
+          } else {
+            soundEngine.playWrong();
+            soundEngine.playCrowd('all_wrong');
+            if (publicState.isBossRound && bossId) {
+              soundEngine.playBossEvent(bossId, 'vitoria');
             }
           }
-          const recordedCue = revealCueGroup
-            ? pickNarratorCue(revealCueGroup, hasNarratorWav)
-            : null;
-          if (recordedCue && hasNarratorWav(recordedCue.id)) {
-            voiceHost.playCue({
-              lang: 'pt',
-              speaker: 'narrador',
-              lineId: recordedCue.id,
-              fallbackText: `Resposta: ${reveal.correctText} · ${recordedCue.text}`
-            });
-          } else {
-            let reaction = '';
-            if (!publicState.isBossRound && correctCount === 0) {
-              reaction = answeredAny
-                ? ' Ninguém acertou porra nenhuma. Parabéns pela consistência, seus animais.'
-                : ' Ninguém respondeu? Dormiram ou ficaram sem ar com o meu charme?';
+
+          if (newlyReachedMatchPoint) {
+            soundEngine.playMatchPoint();
+          }
+
+          if (!reveal?.correctText) return;
+
+          if (roomLang === 'pt') {
+            const breakdown = reveal.breakdown || [];
+            const answeredAny = breakdown.some((result) => result.answered);
+            const correctCount = breakdown.filter((result) => result.isCorrect).length;
+            let revealCueGroup = null;
+            if (!publicState.isBossRound) {
+              if (correctCount === 0) {
+                revealCueGroup = answeredAny ? 'zero_correct' : 'no_answers';
+              } else if (correctCount === 1 && breakdown.length >= 2) {
+                revealCueGroup = 'one_correct';
+              } else if (correctCount === breakdown.length && breakdown.length >= 2) {
+                revealCueGroup = 'all_correct';
+              }
             }
-            voiceHost.speak(`No telão: a resposta era ${reveal.correctText}.${reaction}`, {
+            const recordedCue = revealCueGroup
+              ? pickNarratorCue(revealCueGroup, hasNarratorWav)
+              : null;
+            if (recordedCue && hasNarratorWav(recordedCue.id)) {
+              voiceHost.playCue({
+                lang: 'pt',
+                speaker: 'narrador',
+                lineId: recordedCue.id,
+                fallbackText: `Resposta: ${reveal.correctText} · ${recordedCue.text}`
+              });
+            } else {
+              let reaction = '';
+              if (!publicState.isBossRound && correctCount === 0) {
+                reaction = answeredAny
+                  ? ' Ninguém acertou porra nenhuma. Parabéns pela consistência, seus animais.'
+                  : ' Ninguém respondeu? Dormiram ou ficaram sem ar com o meu charme?';
+              }
+              voiceHost.speak(`No telão: a resposta era ${reveal.correctText}.${reaction}`, {
+                language: roomSpeechLang
+              });
+            }
+          } else {
+            voiceHost.speak(`${t('reveal.correctAnswerPrefix')} ${reveal.correctText}`, {
               language: roomSpeechLang
             });
           }
+        };
+
+        if (revealDelayMs > 0) {
+          revealAudioTimerRef.current = setTimeout(fireRevealAudio, revealDelayMs);
         } else {
-          voiceHost.speak(`${t('reveal.correctAnswerPrefix')} ${reveal.correctText}`, {
-            language: roomSpeechLang
-          });
+          fireRevealAudio();
         }
         break;
       }
@@ -762,15 +795,6 @@ export function HostView({ initialSource = 'menu', onBack }) {
         voiceHost.stop();
         soundEngine.playVictory();
         soundEngine.playCrowd('podium');
-        if (!isReducedMotionActive()) {
-          confetti({ particleCount: 160, spread: 100, origin: { y: 0.6 } });
-          if (publicState.series?.finished && publicState.series?.champion) {
-            setTimeout(() => {
-              confetti({ particleCount: 95, angle: 60, spread: 70, origin: { x: 0.15, y: 0.6 } });
-              confetti({ particleCount: 95, angle: 120, spread: 70, origin: { x: 0.85, y: 0.6 } });
-            }, 350);
-          }
-        }
         const champion = publicState.winner;
         if (champion) {
           const charId = champion.characterId || champion.avatar;
@@ -815,7 +839,11 @@ export function HostView({ initialSource = 'menu', onBack }) {
 
     const bossDefeated =
       Boolean(publicState.isBossRound) &&
-      Boolean(publicState.lastReveal?.breakdown?.some((r) => r.isCorrect));
+      Boolean(
+        typeof publicState.lastReveal?.bossDefeated === 'boolean'
+          ? publicState.lastReveal.bossDefeated
+          : publicState.lastReveal?.breakdown?.some((r) => r.isCorrect)
+      );
 
     if (isReducedMotionActive()) {
       setRevealStage('t2');
@@ -864,24 +892,28 @@ export function HostView({ initialSource = 'menu', onBack }) {
     };
   }, [publicState?.phase, publicState?.round, publicState?.isBossRound, publicState?.lastReveal]);
 
-  // Pódio sequencial 2-1-3 no GAME_OVER (3º = 0ms, 2º = 400ms, 1º = 800ms)
+  const isFinale = publicState?.phase === 'GAME_OVER';
+  const isCupFinale = Boolean(publicState?.series?.finished && publicState.series.champion);
+
   useEffect(() => {
-    if (publicState?.phase !== 'GAME_OVER') {
-      setPodiumVisibleStep(3);
-      return undefined;
-    }
-    if (isReducedMotionActive()) {
-      setPodiumVisibleStep(1);
-      return undefined;
-    }
-    setPodiumVisibleStep(3);
-    const t2 = setTimeout(() => setPodiumVisibleStep(2), 400);
-    const t1 = setTimeout(() => setPodiumVisibleStep(1), 800);
-    return () => {
-      clearTimeout(t2);
-      clearTimeout(t1);
-    };
-  }, [publicState?.phase]);
+    if (!isFinale || isReducedMotionActive()) return undefined;
+
+    const timer = setTimeout(() => {
+      if (isReducedMotionActive()) return;
+
+      const burst = {
+        particleCount: isCupFinale ? 92 : 68,
+        spread: 64,
+        startVelocity: 38,
+        colors: ['#ffd369', '#fff0b4', '#ff7846', '#b99aff', '#73dfff'],
+        disableForReducedMotion: true
+      };
+      confetti({ ...burst, angle: 65, origin: { x: 0.12, y: 0.64 } });
+      confetti({ ...burst, angle: 115, origin: { x: 0.88, y: 0.64 } });
+    }, 800);
+
+    return () => clearTimeout(timer);
+  }, [isFinale, isCupFinale]);
 
   // Rastreia chefões derrotados / cartas vistas e salva resultado da partida no GAME_OVER
   useEffect(() => {
@@ -898,7 +930,9 @@ export function HostView({ initialSource = 'menu', onBack }) {
       publicState.phase === 'REVEAL' &&
       publicState.isBossRound &&
       publicState.currentBoss?.id &&
-      publicState.lastReveal?.breakdown?.some((r) => r.isCorrect)
+      (typeof publicState.lastReveal?.bossDefeated === 'boolean'
+        ? publicState.lastReveal.bossDefeated
+        : publicState.lastReveal?.breakdown?.some((r) => r.isCorrect))
     ) {
       defeatedBossIdsRef.current.add(publicState.currentBoss.id);
     }
@@ -941,6 +975,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
       setShowRematchActions(false);
       return undefined;
     }
+    window.scrollTo({ top: 0, behavior: 'instant' });
     setShowRematchActions(false);
     const timer = setTimeout(() => setShowRematchActions(true), 1500);
     return () => clearTimeout(timer);
@@ -948,7 +983,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
 
   useEffect(() => {
     if (showRematchActions && rematchBtnRef.current) {
-      rematchBtnRef.current.focus();
+      rematchBtnRef.current.focus({ preventScroll: true });
     }
   }, [showRematchActions]);
 
@@ -1225,6 +1260,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
 
   const handleHostBuyCard = (stockId, discardIdsInput = null) => {
     if (!isHostPlaying) return;
+    setFocusedMerchantStockId(stockId);
     setPlayerActionMsg('');
     const discardIds = Array.isArray(discardIdsInput)
       ? discardIdsInput
@@ -1365,7 +1401,6 @@ export function HostView({ initialSource = 'menu', onBack }) {
   const showRaceBar = !questionOnStage || publicState.phase === 'REVEAL';
   const focusedMerchantOffer =
     publicState.merchantStock?.find((item) => item.stockId === focusedMerchantStockId) ||
-    publicState.merchantStock?.find((item) => !item.sold) ||
     publicState.merchantStock?.[0] ||
     null;
 
@@ -1737,7 +1772,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                     {isVillain && !isFire && !isCold && <span className="absolute -top-1.5 -right-1.5 text-sm" aria-hidden="true">😈</span>}
                   </div>
                   <div className="min-w-0">
-                    <div className="text-sm font-black truncate flex items-center gap-1.5">
+                    <div className="text-base md:text-lg font-black truncate flex items-center gap-1.5">
                       {idx === 0 && p.score > 0 && <span aria-hidden="true">👑</span>}
                       <span className="truncate" title={p.name}>{p.name}</span>
                       {!questionOnStage && p.isBot && p.botArchetype && (
@@ -1747,7 +1782,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                       )}
                     </div>
                     <div className="flex min-w-0 items-center flex-wrap gap-1.5 mt-0.5">
-                      <span className={`text-sm font-black tabular-nums ${displayedScore < 0 ? 'text-red-400' : 'text-yellow-300'}`}>
+                      <span className={`text-base md:text-xl font-black tabular-nums ${displayedScore < 0 ? 'text-red-400' : 'text-yellow-300'}`}>
                         {displayedScore} {ptsAbbr}
                       </span>
                       {!questionOnStage && <span className="text-xs font-black text-cyan-300 tabular-nums">🃏{p.handCount}</span>}
@@ -2642,6 +2677,8 @@ export function HostView({ initialSource = 'menu', onBack }) {
                                   card={card}
                                   flipped={Boolean(item.sold)}
                                   selected={isFocused && !item.sold}
+                                  liftOnSelect={false}
+                                  loading="eager"
                                   isLegendary={card.isLegendary}
                                   alt={card.name}
                                   className="w-full"
@@ -2824,14 +2861,43 @@ export function HostView({ initialSource = 'menu', onBack }) {
 
         return (
         <main className="flex-1 flex flex-col items-center justify-center gap-5 text-center py-4">
-          <div>
-            <div className="inline-block px-4 py-1 rounded-full bg-yellow-400 text-black text-xs font-black uppercase mb-2">
-              🎉 {t('gameOver.grandFinale')}
-            </div>
-            <h1 className="text-4xl md:text-6xl font-black text-yellow-300 telop-text">
-              🏆 {t('gameOver.chaosChampionTitle', { name: publicState.winner?.name })} 🏆
+          <section className="match-finale">
+            <div className="match-finale__lights" aria-hidden="true" />
+            <h1 className="match-finale__title">
+              {t('gameOver.chaosChampionTitle', { name: publicState.winner?.name })}
             </h1>
-          </div>
+            <div className="match-finale__podium">
+              {orderPodium(publicState.players).steps.map(({ player: p, rank, slot, enterDelayMs }) => {
+                const cupWins = series?.enabled ? series.wins?.[p.id] || 0 : 0;
+                const isWinner = p.id === publicState.winner?.id;
+
+                return (
+                  <div
+                    key={p.id}
+                    className="match-finale__step"
+                    data-slot={slot}
+                    data-winner={isWinner}
+                    style={{ '--finale-delay': `${enterDelayMs}ms` }}
+                  >
+                    <div className="match-finale__portrait">
+                      {isWinner && <Trophy className="match-finale__trophy" aria-hidden="true" />}
+                      <AvatarArt character={p} mood={isWinner ? 'feliz' : p.mood} className="match-finale__avatar" />
+                    </div>
+                    <div className="match-finale__plinth">
+                      <div className="match-finale__rank tabular-nums">{rank}º</div>
+                      <div className="match-finale__name" dir="auto">{p.name}</div>
+                      <div className="match-finale__score tabular-nums">{p.score} {ptsAbbr}</div>
+                      {cupWins > 0 && (
+                        <div className="mt-1 text-xs font-bold tabular-nums">
+                          {t('cup.standLabel', { wins: cupWins }, `${cupWins}🏆`)}
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
 
           {newlyUnlockedPackages.length > 0 && (
             <div className="flex flex-wrap justify-center gap-2">
@@ -2897,56 +2963,6 @@ export function HostView({ initialSource = 'menu', onBack }) {
             </div>
           )}
 
-          {/* Pódio físico 2-1-3 escalonado com entrada sequencial e feixe dourado */}
-          {(() => {
-            const { steps: podiumSteps } = orderPodium(publicState.players);
-            return (
-              <div className="flex flex-wrap items-end justify-center gap-4 w-full max-w-4xl pt-6">
-                {podiumSteps.map((step) => {
-                  const p = step.player;
-                  const cupWins = series?.enabled ? series.wins?.[p.id] || 0 : 0;
-                  const isVisible = podiumVisibleStep <= step.slot;
-                  const isFirst = step.slot === 1;
-                  const isSecond = step.slot === 2;
-                  return (
-                    <div
-                      key={p.id}
-                      className={`relative rounded-3xl p-5 border-4 shadow-2xl flex flex-col items-center justify-end w-56 transition-all duration-500 ${step.heightClass} ${
-                        isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-                      } ${
-                        isFirst
-                          ? 'bg-gradient-to-b from-yellow-400 to-amber-600 border-white text-black'
-                          : isSecond
-                            ? 'bg-gradient-to-b from-slate-300 to-slate-500 border-white text-black'
-                            : 'bg-gradient-to-b from-amber-700 to-orange-900 border-amber-300 text-white'
-                      }`}
-                    >
-                      {isFirst && (
-                        <div
-                          aria-hidden="true"
-                          className="golden-beam pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-44 h-28 blur-xl -z-10"
-                        />
-                      )}
-                      <AvatarArt
-                        character={p}
-                        mood={isFirst ? 'feliz' : p.mood}
-                        size="xl"
-                        className="mb-2"
-                      />
-                      <div className="text-lg font-black">{step.rank}º {p.name}</div>
-                      <div className="text-2xl font-black mt-1 tabular-nums">{p.score} {ptsAbbr}</div>
-                      {cupWins > 0 && (
-                        <div className="mt-1 px-2.5 py-0.5 rounded-full bg-black/25 text-xs font-black tabular-nums">
-                          {t('cup.standLabel', { wins: cupWins }, `${cupWins}🏆`)}
-                        </div>
-                      )}
-                    </div>
-                  );
-                })}
-              </div>
-            );
-          })()}
-
           {Array.isArray(publicState.nightAwards) && publicState.nightAwards.length > 0 && (
             <section className="w-full max-w-4xl space-y-2.5" aria-label={t('awards.sectionTitle', null, 'Prêmios da Noite')}>
               <div className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-widest text-yellow-300">
@@ -3000,7 +3016,6 @@ export function HostView({ initialSource = 'menu', onBack }) {
             <div className="pop-in flex flex-wrap items-center justify-center gap-3 pt-1">
               <button
                 ref={rematchBtnRef}
-                autoFocus
                 type="button"
                 onClick={() => {
                   soundEngine.playClick();

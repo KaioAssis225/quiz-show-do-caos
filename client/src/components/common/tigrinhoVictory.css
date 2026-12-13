@@ -1,0 +1,135 @@
+.tigrinho-victory {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 0.85rem 1rem;
+  border: 1px solid #e9c566;
+  border-radius: 1rem;
+  background:
+    radial-gradient(ellipse at 50% 0%, #38694a 0%, transparent 64%),
+    linear-gradient(110deg, #101a2c, #153528 52%, #101a2c);
+  text-align: center;
+}
+
+.tigrinho-victory::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  content: '';
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 12% 27%, #ffefac 1px, transparent 2.4px),
+    radial-gradient(circle at 17% 72%, #8be5b8 1px, transparent 2.4px),
+    radial-gradient(circle at 84% 24%, #8be5b8 1px, transparent 2.4px),
+    radial-gradient(circle at 89% 69%, #ffefac 1px, transparent 2.4px),
+    linear-gradient(122deg, transparent 38%, #fce6a924 50%, transparent 62%);
+}
+
+.tigrinho-victory__reward {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.65rem, 3vw, 1rem);
+}
+
+.tigrinho-victory__medal {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: clamp(2.75rem, 12vw, 3.5rem);
+  aspect-ratio: 1;
+  border: 2px solid #fff0ae;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 25%, #fff3b0, #f3b737 64%, #bb6617);
+  color: #482604;
+  box-shadow: 0 4px 9px #040a0c80, inset 0 0 0 3px #90510940;
+}
+
+.tigrinho-victory__copy {
+  min-width: 0;
+  text-align: start;
+}
+
+.tigrinho-victory__title {
+  color: #c7fce0;
+  font-size: 0.83rem;
+  font-weight: 900;
+  overflow-wrap: anywhere;
+}
+
+.tigrinho-victory__payout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.65rem;
+  color: #fff1ac;
+  font-weight: 950;
+  font-variant-numeric: tabular-nums;
+}
+
+.tigrinho-victory__payout strong {
+  font-size: clamp(1.75rem, 6vw, 2.7rem);
+  font-weight: inherit;
+  line-height: 1.14;
+  letter-spacing: -0.025em;
+}
+
+.tigrinho-victory__payout strong span {
+  font-size: 0.78rem;
+  letter-spacing: 0;
+}
+
+.tigrinho-victory__multiplier {
+  padding: 0.13rem 0.44rem;
+  border-radius: 1rem;
+  background: #0c211bdd;
+  color: #d5f9e4;
+  font-size: 0.78rem;
+}
+
+.tigrinho-victory__sparks {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.tigrinho-victory__sparks span {
+  position: absolute;
+  top: 54%;
+  left: 50%;
+  width: 5px;
+  height: 9px;
+  border-radius: 2px;
+  background: #ffe28c;
+  opacity: 0;
+}
+
+.tigrinho-victory__sparks span:nth-child(even) {
+  background: #a0f1c1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-reduce-fx='true']) .tigrinho-victory--reveal .tigrinho-victory__medal {
+    animation: tigrinho-medal-arrival 620ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  html:not([data-reduce-fx='true']) .tigrinho-victory--reveal .tigrinho-victory__sparks span {
+    animation: tigrinho-spark-burst 760ms cubic-bezier(0.18, 0.74, 0.25, 1) 100ms both;
+  }
+}
+
+@keyframes tigrinho-medal-arrival {
+  from { transform: translateY(9px) scale(0.72) rotate(-16deg); }
+  62% { transform: translateY(-2px) scale(1.1) rotate(5deg); }
+  to { transform: none; }
+}
+
+@keyframes tigrinho-spark-burst {
+  from { transform: scale(0.3); opacity: 0; }
+  22% { opacity: 1; }
+  to {
+    transform: translate(var(--spark-x), var(--spark-y)) rotate(160deg);
+    opacity: 0;
+  }
+}

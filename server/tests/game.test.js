@@ -181,10 +181,10 @@ assert.strictEqual(
 );
 
 room.settings.bossInterval = 5;
-room.settings.merchantInterval = 3;
-room.round = 2;
+room.settings.merchantInterval = 4;
+room.round = 3;
 room.isBossRound = false;
-assert.strictEqual(room.shouldTriggerDuelMoment(), true, 'Preset standard dispara Momento de Duelo na R2');
+assert.strictEqual(room.shouldTriggerDuelMoment(), true, 'Preset standard dispara Momento de Duelo na R3');
 
 p2Res.player.score = 400; // Vick
 p3Res.player.score = 280; // Carlos
@@ -195,7 +195,8 @@ for (const p of room.players.values()) p.duelCount = 0;
 room.startDuelMoment('odd_or_even');
 assert.strictEqual(room.phase, 'MINIGAME_BET');
 assert.strictEqual(room.getPublicState().miniGame.isDuelMoment, true, 'publicState.miniGame expõe isDuelMoment: true');
-assert.strictEqual(room.nextDuelMomentRound, 5, 'Próximo Momento de Duelo agendado para R2 + 3 = R5');
+assert.strictEqual(room.nextDuelMomentRound, 7, 'Próximo Momento de Duelo agendado para R3 + 4 = R7');
+room.round = 2;
 
 // 9C. Jogo da Velha Relâmpago no Momento de Duelo (Deu Velha + Arquibancada 2.5x)
 room.miniGame.startMiniGame({
@@ -247,7 +248,7 @@ room.submitTwoOrOne(p3Res.player.id, 2);
 room.submitTwoOrOne(p4Res.player.id, 2);
 assert.strictEqual(room.phase, 'MINIGAME_REVEAL');
 assert.strictEqual(room.miniGame.active.result.winnerId, p2Res.player.id, 'Vick ficou sozinha no 1 e venceu');
-assert.strictEqual(p2Res.player.score, 400, 'Vick levou 200 PTS dos dois perdedores');
+assert.strictEqual(p2Res.player.score, 450, 'Vick levou 200 PTS dos dois perdedores + 50 PTS bônus da Casa');
 assert.strictEqual(p3Res.player.score, 100);
 assert.strictEqual(p4Res.player.score, 100);
 

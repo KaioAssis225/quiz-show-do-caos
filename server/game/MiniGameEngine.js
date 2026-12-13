@@ -320,9 +320,7 @@ export class MiniGameEngine {
         !p.isBot &&
         p.connected &&
         p.id !== mg.challengerId &&
-        p.id !== mg.defenderId &&
-        !p.inDebt &&
-        p.score >= 50
+        p.id !== mg.defenderId
     );
     if (eligibleHumanSpectators.every(p => Boolean(mg.spectatorBets[p.id]))) {
       this.startPlaySubphase();
@@ -538,8 +536,9 @@ export class MiniGameEngine {
     if (winnerId) {
       let totalPot = 0;
       if (mg.honorPot) {
-        totalPot = 100;
+        totalPot = 50;
       } else {
+        totalPot = 50; // Bônus da Casa quando >= 3 jogadores entram apostando!
         for (const id of mg.participants) {
           if (id !== winnerId) {
             const p = this.room.players.get(id);
@@ -1531,12 +1530,12 @@ export class MiniGameEngine {
       .filter(e => e.kind !== 'bomb')
       .sort((a, b) => a.submittedAt - b.submittedAt);
 
-    // Quem achar o Baú leva Lendária; se ninguém achar, sobrevivente mais rápido leva a Lendária!
+    // Quem achar o Baú leva Lendária; se ninguém achar, sorteio justo (PRNG) entre os sobreviventes!
     const winnerId =
       treasureFinders.length > 0
         ? treasureFinders[0].id
         : survivors.length > 0
-          ? survivors[0].id
+          ? survivors[rngInt(rng, 0, survivors.length - 1)].id
           : null;
 
     const award = winnerId ? this.room.awardLegendaryCard(winnerId) : null;

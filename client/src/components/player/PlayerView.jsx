@@ -606,9 +606,13 @@ export function PlayerView({ demo = false, initialCode = '', onBack }) {
     if (publicState.paused) return;
     soundEngine.playMicroSfx('click');
     setVetoSelected((prev) => {
-      if (prev.includes(theme)) return prev.filter((t) => t !== theme);
-      if (prev.length >= 2) return [prev[1], theme];
-      return [...prev, theme];
+      const next = prev.includes(theme)
+        ? prev.filter((t) => t !== theme)
+        : prev.length >= 2
+          ? [prev[1], theme]
+          : [...prev, theme];
+      socket?.emit('player:vetoDraft', { themes: next });
+      return next;
     });
   };
 

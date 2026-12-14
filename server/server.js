@@ -619,6 +619,21 @@ export function attachSocketHandlers(socket) {
     }
   });
 
+  // HOST: Leitura da pergunta concluída no telão (avança imediatamente para QUESTION sem cortar fala)
+  socket.on('host:readingComplete', ({ round } = {}) => {
+    const room = getHostRoom();
+    if (!room || room.paused || room.phase !== 'QUESTION_READING') return;
+    if (round != null && room.round !== round) return;
+    room.startQuestionPhase();
+  });
+
+  // PLAYER: Rascunho de veto (garante que temas marcados contem se o tempo acabar antes de clicar Confirmar)
+  socket.on('player:vetoDraft', ({ themes } = {}) => {
+    const ctx = getPlayerContext();
+    if (!ctx) return;
+    ctx.room.setVetoDraft(ctx.playerId, themes);
+  });
+
   // PLAYER: Votar nos temas para vetar
   socket.on('player:veto', ({ themes }) => {
     const ctx = getPlayerContext();

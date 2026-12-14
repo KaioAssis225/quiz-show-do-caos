@@ -2,6 +2,11 @@ import React, { useEffect, useRef, useState } from 'react';
 import { useI18n } from '../../context/I18nContext.jsx';
 import { isReducedMotionActive } from '../../utils/reduceFx.js';
 
+const GRID_COLS = 8;
+const GRID_ROWS = 10;
+const TOTAL_CELLS = GRID_COLS * GRID_ROWS;
+const TARGET_CELLS = Math.ceil(TOTAL_CELLS * 0.62); // ~62% de área real limpa
+
 export function MinigameInk({ onCleared, onRestoreFocus }) {
   const { t } = useI18n();
   const canvasRef = useRef(null);
@@ -10,7 +15,7 @@ export function MinigameInk({ onCleared, onRestoreFocus }) {
   restoreFocus.current = onRestoreFocus;
   const [progress, setProgress] = useState(0);
   const [cleanFlash, setCleanFlash] = useState(false);
-  const strokesRef = useRef(0);
+  const clearedCellsRef = useRef(new Set());
   const drawingRef = useRef(false);
   const clearPendingRef = useRef(false);
 
@@ -51,7 +56,7 @@ export function MinigameInk({ onCleared, onRestoreFocus }) {
   }, []);
 
   const updateProgress = () => {
-    const pct = Math.min(100, Math.round((strokesRef.current / 36) * 100));
+    const pct = Math.min(100, Math.round((clearedCellsRef.current.size / TARGET_CELLS) * 100));
     setProgress(pct);
     if (pct < 100) return;
     clearPendingRef.current = true;
@@ -59,6 +64,27 @@ export function MinigameInk({ onCleared, onRestoreFocus }) {
       clearPendingRef.current = Boolean(ok);
       if (ok) setCleanFlash(true);
     });
+  };
+
+  const markCoveredCells = (canvas, cx, cy, radius) => {
+    const cellW = canvas.width / GRID_COLS;
+    const cellH = canvas.height / GRID_ROWS;
+    const r2 = radius * radius;
+    const minCol = Math.max(0, Math.floor((cx - radius) / cellW));
+    const maxCol = Math.min(GRID_COLS - 1, Math.floor((cx + radius) / cellW));
+    const minRow = Math.max(0, Math.floor((cy - radius) / cellH));
+    const maxRow = Math.min(GRID_ROWS - 1, Math.floor((cy + radius) / cellH));
+    for (let row = minRow; row <= maxRow; row += 1) {
+      const centerY = (row + 0.5) * cellH;
+      const dy = centerY - cy;
+      for (let col = minCol; col <= maxCol; col += 1) {
+        const centerX = (col + 0.5) * cellW;
+        const dx = centerX - cx;
+        if (dx * dx + dy * dy <= r2) {
+          clearedCellsRef.current.add(row * GRID_COLS + col);
+        }
+      }
+    }
   };
 
   const scrub = (clientX, clientY) => {
@@ -69,13 +95,14 @@ export function MinigameInk({ onCleared, onRestoreFocus }) {
     const x = clientX - rect.left;
     const y = clientY - rect.top;
     const ctx = canvas.getContext('2d');
+    const radius = 34;
 
     ctx.globalCompositeOperation = 'destination-out';
     ctx.beginPath();
-    ctx.arc(x, y, 36, 0, Math.PI * 2);
+    ctx.arc(x, y, radius, 0, Math.PI * 2);
     ctx.fill();
 
-    strokesRef.current += 1;
+    markCoveredCells(canvas, x, y, radius);
     updateProgress();
   };
 
@@ -85,19 +112,30 @@ export function MinigameInk({ onCleared, onRestoreFocus }) {
     if (canvas) {
       const ctx = canvas.getContext('2d');
       ctx.globalCompositeOperation = 'destination-out';
-      for (let i = 0; i < 3; i++) {
+      const remaining = [];
+      for (let idx = 0; idx < TOTAL_CELLS; idx += 1) {
+        if (!clearedCellsRef.current.has(idx)) remaining.push(idx);
+      }
+      const cellW = canvas.width / GRID_COLS;
+      const cellH = canvas.height / GRID_ROWS;
+      const picks = Math.min(9, remaining.length);
+      for (let i = 0; i < picks; i += 1) {
+        const pickPos = Math.floor(Math.random() * remaining.length);
+        const cellIdx = remaining.splice(pickPos, 1)[0];
+        const col = cellIdx % GRID_COLS;
+        const row = Math.floor(cellIdx / GRID_COLS);
+        const cx = (col + 0.5) * cellW;
+        const cy = (row + 0.5) * cellH;
         ctx.beginPath();
-        ctx.arc(
-          Math.random() * canvas.width,
-          Math.random() * canvas.height,
-          44,
-          0,
-          Math.PI * 2
-        );
+        ctx.arc(cx, cy, 42, 0, Math.PI * 2);
         ctx.fill();
+        clearedCellsRef.current.add(cellIdx);
+      }
+    } else {
+      for (let i = 0; i < 9; i += 1) {
+        clearedCellsRef.current.add(clearedCellsRef.current.size);
       }
     }
-    strokesRef.current += 6;
     updateProgress();
   };
 

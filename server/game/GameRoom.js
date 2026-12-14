@@ -1318,6 +1318,7 @@ export class GameRoom {
     this.vetoThemes = rngShuffle([...allThemes], this.rng).slice(0, poolCount);
 
     this.phase = 'VETO';
+    this.vetoDrafts = new Map();
     this.questionBank.setBannedThemes([]);
     this.setPhaseTimer(BALANCE.veto.durationSeconds, () => this.finishVetoPhase());
     this.broadcastState();
@@ -1325,10 +1326,21 @@ export class GameRoom {
     return { ok: true };
   }
 
+  setVetoDraft(playerId, themes = []) {
+    if (this.phase !== 'VETO' || this.playerActionError(playerId) || this.vetoVotes.has(playerId)) return;
+    if (!this.vetoDrafts) this.vetoDrafts = new Map();
+    const validThemes = this.questionBank.getThemes();
+    const cleaned = [...new Set(Array.isArray(themes) ? themes : [])]
+      .filter(t => validThemes.includes(t))
+      .slice(0, 2);
+    this.vetoDrafts.set(playerId, cleaned);
+  }
+
   submitVetoVote(playerId, themes = []) {
     if (this.phase !== 'VETO' || this.playerActionError(playerId)) return;
     const validThemes = this.questionBank.getThemes();
     const cleaned = [...new Set(themes)].filter(t => validThemes.includes(t)).slice(0, 2);
+    this.vetoDrafts?.delete(playerId);
     this.vetoVotes.set(playerId, cleaned);
     if (!this.checkVetoComplete()) this.broadcastState();
   }
@@ -1351,6 +1363,17 @@ export class GameRoom {
       for (const theme of votes) {
         tally.set(theme, (tally.get(theme) || 0) + 1);
       }
+    }
+    if (this.vetoDrafts?.size) {
+      for (const [playerId, draftThemes] of this.vetoDrafts.entries()) {
+        if (this.vetoVotes.has(playerId)) continue;
+        const p = this.players.get(playerId);
+        if (!p || (!p.connected && !p.isBot)) continue;
+        for (const theme of draftThemes) {
+          tally.set(theme, (tally.get(theme) || 0) + 1);
+        }
+      }
+      this.vetoDrafts.clear();
     }
 
     const sorted = [...tally.entries()].sort((a, b) => b[1] - a[1]);
@@ -2068,7 +2091,7 @@ export class GameRoom {
       this.resolveBabelEffect(fx, excludeLang);
     }
     const words = this.currentQuestion.question.split(/\s+/).length;
-    const readSeconds = Math.min(10, Math.max(5, Math.ceil(words * 0.42 + 1)));
+    const readSeconds = Math.min(18, Math.max(8, Math.ceil(words * 0.55 + 5)));
 
     this.setPhaseTimer(readSeconds, () => this.startQuestionPhase());
     this.broadcastState();

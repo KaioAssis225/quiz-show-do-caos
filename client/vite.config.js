@@ -34,7 +34,7 @@ export default defineConfig({
         searchForWorkspaceRoot(process.cwd()),
         fileURLToPath(new URL('../shared', import.meta.url)),
         fileURLToPath(new URL('../identidade-visual-chefoes', import.meta.url)),
-        fileURLToPath(new URL('../identidade-auditiva-projeto/chefoes-vozes', import.meta.url))
+        fileURLToPath(new URL('../identidade-auditiva-projeto', import.meta.url))
       ]
     },
     proxy: {

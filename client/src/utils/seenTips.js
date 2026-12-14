@@ -4,6 +4,8 @@ export const TIP_IDS = Object.freeze([
   'firstMerchant',
   'firstBoss',
   'firstTargetCard',
+  'guideQUESTION_READING',
+  'guideREVEAL',
   'firstDuel'
 ]);
 

@@ -1,3 +1,5 @@
+import { ShowPanel, highlight } from '../common/ShowPanel.jsx';
+import { MatchRecap } from '../common/MatchRecap.jsx';
 import React, { Suspense, lazy, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import confetti from 'canvas-confetti';
 import { Award, Check, Eye, EyeOff, Pause, Play, Volume2, VolumeX, Mic, MicOff, Sparkles, SkipForward, RotateCcw, Trophy, Zap } from 'lucide-react';
@@ -344,6 +346,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
         {
           hostDeviceId,
           source: initialSourceRef.current,
+          settings: { streamer: localStorage.getItem('qdc.streamer') === 'true' },
           uiLang,
           unlockedPackages
         },
@@ -642,6 +645,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
         }
         break;
       case 'QUESTION_READING':
+        if (publicState.final) soundEngine.playMatchPoint();
         voiceHost.stop();
         soundEngine.playClick();
         if (publicState.question?.question) {
@@ -774,6 +778,10 @@ export function HostView({ initialSource = 'menu', onBack }) {
           }
 
           if (!reveal?.correctText) return;
+          if (publicState.spotlight?.round === publicState.round) {
+            voiceHost.speak(highlight(publicState, publicState.spotlight, t), { language: roomSpeechLang });
+            return;
+          }
 
           if (roomLang === 'pt') {
             const breakdown = reveal.breakdown || [];
@@ -1102,6 +1110,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
 
       if (
         publicState?.phase === 'QUESTION' &&
+        (!publicState.final || publicState.final.includes(privateState?.playerId)) &&
         !qEffects.isBlockedByOverlay &&
         privateState?.myAnswer === null &&
         ['1', '2', '3', '4'].includes(e.key)
@@ -1205,10 +1214,10 @@ export function HostView({ initialSource = 'menu', onBack }) {
   const code = publicState.code;
   const sortedPlayers = [...publicState.players].sort((a, b) => b.score - a.score);
   const hostPlayer = hostPlayerFromPublic;
-  const isHostPlaying = Boolean(hostPlayer);
+  const isHostPlaying = Boolean(hostPlayer && (!publicState.final || publicState.final.includes(hostPlayer.id)));
   const myHand = privateState?.hand || [];
   const normalHand = getNormalHandCards(myHand);
-  const rivals = isHostPlaying ? publicState.players.filter((p) => p.id !== privateState.playerId) : [];
+  const rivals = isHostPlaying ? publicState.players.filter((p) => p.id !== privateState.playerId && (!hostPlayer.team || p.team !== hostPlayer.team)) : [];
   const focusFireCap = publicState.settings?.focusFireCap ?? 2;
   const activeCard = myHand.find((c) => c.instanceId === selectedCardId) || myHand[0] || null;
   const activeTargetId =
@@ -1467,7 +1476,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
   const minigameOnStage = publicState.phase.startsWith('MINIGAME_');
   const compactStage = questionOnStage || minigameOnStage;
   const isTttTurn = publicState.phase === 'MINIGAME_PLAY' && publicState.miniGame?.type === 'tic_tac_toe';
-  const showRaceBar = !compactStage || publicState.phase === 'REVEAL';
+  const showRaceBar = !publicState.settings.teams && !publicState.final && (!compactStage || publicState.phase === 'REVEAL');
   const focusedMerchantOffer =
     publicState.merchantStock?.find((item) => item.stockId === focusedMerchantStockId) ||
     publicState.merchantStock?.[0] ||
@@ -1492,6 +1501,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
     >
       <div
         ref={stageContainerRef}
+        data-show-final={publicState.final && !isFinale ? "true" : undefined}
         data-host-phase={publicState.phase}
         className={`flex-1 text-white p-4 md:p-6 flex flex-col ${compactStage ? 'gap-3' : 'justify-between gap-4'} ${
           cameraPunch ? 'camera-punch' : ''
@@ -1510,7 +1520,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
               <Zap size={19} fill="currentColor" aria-hidden="true" />
             </span>
             <span className="font-display font-black text-lg md:text-2xl tracking-wider uppercase text-[var(--caos-text)]">
-              {t('common.brandName')}
+              {publicState.settings.showName || t('common.brandName')}
             </span>
           </button>
 
@@ -1542,7 +1552,9 @@ export function HostView({ initialSource = 'menu', onBack }) {
 
         <div className="flex flex-wrap items-center gap-2.5">
           <div className="studio-chip px-4 py-1.5 rounded-2xl border-2 border-[var(--neon-cyan)] text-sm md:text-base font-black tracking-widest text-[var(--neon-cyan)] tabular-nums">
-            {publicState.langMeta?.flag} {t('badges.roomLabel')} <span className="text-[var(--gold-show)] text-lg">{code}</span>
+            {publicState.settings.streamer ? t('party.stream') : <>
+              {publicState.langMeta?.flag} {t('badges.roomLabel')} <span className="text-[var(--gold-show)] text-lg">{code}</span>
+            </>}
           </div>
 
           {publicState.phase !== 'GAME_OVER' && (
@@ -1623,6 +1635,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
           </button>
         </div>
       </header>
+      <ShowPanel room={publicState} me={hostPlayer} host ready={hostReadySent} />
 
       {(subtitle?.visible || (voiceOn && voiceHost.getSubtitlesEnabled())) && (
         <div role="status" aria-live="polite" className="grid min-h-14 place-items-center">
@@ -3000,7 +3013,16 @@ export function HostView({ initialSource = 'menu', onBack }) {
                 </button>
               </div>
             )}
-            <div className="match-finale__podium">
+            <MatchRecap host room={publicState} playerId={hostPlayer?.id} />
+            {publicState.winner?.team ? <div className="show-champions">
+              {publicState.teams.map(team => <section key={team.id} data-team={team.id}>
+                <strong>{team.id === publicState.winner.team ? '🏆 ' : ''}{team.id} · {team.score} {ptsAbbr}</strong>
+                {team.members.map(id => {
+                  const player = publicState.players.find(p => p.id === id);
+                  return <div key={id}><AvatarArt character={player} size="sm" />{player?.name} · {player?.score}</div>;
+                })}
+              </section>)}
+            </div> : <div className="match-finale__podium">
               {orderPodium(publicState.players).steps.map(({ player: p, rank, slot, enterDelayMs }) => {
                 const cupWins = series?.enabled ? series.wins?.[p.id] || 0 : 0;
                 const isWinner = p.id === publicState.winner?.id;
@@ -3030,7 +3052,7 @@ export function HostView({ initialSource = 'menu', onBack }) {
                   </div>
                 );
               })}
-            </div>
+            </div>}
           </section>
 
           {newlyUnlockedPackages.length > 0 && (

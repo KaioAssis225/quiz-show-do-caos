@@ -194,7 +194,7 @@ export class BotManager {
     const rivals = Array.from(this.room.players.values())
       .filter(
         p =>
-          p.id !== player.id &&
+          p.id !== player.id && (!player.team || p.team !== player.team) &&
           (p.connected || p.isBot) &&
           (cap <= 0 || (incoming[p.id] || 0) < cap)
       )

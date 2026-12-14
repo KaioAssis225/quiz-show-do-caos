@@ -3,6 +3,13 @@
 
 Party Game multiplayer em tempo real (2 a 8 jogadores + Bots de Memes Brasileiros) jogável na **TV/PC (Telão do Host)** e no **Celular ou PC (Controles individuais)** — incluindo **Modo Host + Jogador na mesma aba** e suporte completo a **11 idiomas** (com **RTL automático para Árabe**).
 
+## Novidades da mesa
+
+- **Experimentar agora** abre um treino de três perguntas com dois bots. A primeira carta é Tinta de Lula. O treino é temporário, sem ranking ou telemetria, e recomeça se a conexão cair.
+- **Primeira carta** garantida de sabotagem para cada participante em qualquer baralho, inclusive na revanche. O servidor reserva essas cartas antes de completar as mãos.
+- **Sala** permite nomear o programa, escolher um pacote temático, convidar por WhatsApp e ocultar código, QR e link no telão com o modo streamer. A opção é visual e mantém o acesso de quem já tem o convite.
+- **Retrospectiva** mostra destaques da partida, salva um PNG e permite compartilhar o resultado. Desafios de revanche aparecem no telão. O anfitrião inicia a próxima partida com a mesa inteira.
+
 ---
 
 ## 🚀 Como Rodar Agora
@@ -20,7 +27,7 @@ npm run dev
 
 ### Testes, Build & Pipeline de Assets
 ```bash
-npm test                        # 21 suítes (game, characters, room-recovery, cards63, i18n, telemetry, rematch, pace, ladder, focusfire, assets, a11y-css, wave2-backend, wave2-visual, audio-v2, card-handlers-property, determinism, bots, leagues, debug-and-onboarding, docs-sync)
+npm test                        # 22 suítes (game, characters, room-recovery, cards63, i18n, telemetry, rematch, pace, ladder, focusfire, assets, a11y-css, wave2-backend, wave2-visual, audio-v2, card-handlers-property, determinism, bots, leagues, debug-and-onboarding, docs-sync)
 npm run build                   # Build de produção do frontend React/Vite em client/dist/
 node tools/optimize-assets.mjs  # Otimiza sprites/cartas/chefões para WebP, registra áudios (e transcodifica se ffmpeg estiver no PATH) e regenera asset-manifest.json
 node tools/check-dist-size.mjs  # Valida client/dist não-áudio < 12 MB e zero import.meta.glob eager
@@ -50,7 +57,7 @@ Quando `PUBLIC_ORIGIN` está definido, o QR Code usa a origem configurada; sem e
 - **Onda 2 — Palco 2.5D, Game-Feel & Acessibilidade Completa:** Design System unificado (`--studio-*` / `--caos-*` e 9 modos `data-lighting`), `StudioStage` em 6 camadas, `CardArt` `5:7` full-bleed com `.foil` + `CardBack` (`#0B1033`), `CardCutIn` FIFO, `REVEAL` em 3 tempos (*suspense → camera punch/shake → odometer*), `BossRoundBanner` Mega-Chefão com **9 climas** (`bossVisuals.js`), pódio físico **2-1-3** (`orderPodium`), Tigrinho daltônico-safe (hachuras + `✓`/`✕`), atalhos `1–4` / `Espaço` / `Enter`, toggle **Reduzir efeitos** (`qdc.reduceFx`) e piso tipográfico `>= 12px` no celular (`0` `text-[9px]`/`text-[10px]`, `0` `.emoji` de jogador).
 - **Onda 3 — Audio Engine v2, Plateia Real & Dublagem Lazy:** grafo Web Audio (`audioMixerMath.js` + `soundEngine.js`) com **5 buses** (`master`, `bgm`, `sfx`, `crowd`, `voice`), compressor e *ducking* `-9 dB` + lowpass, **5 sons reais de plateia** (`plateia-real/` com cooldown `2s`), BGM adaptativa nas **11 fases** (aceleração nos últimos `5s` e silêncio em `blind_clock`), separação Dual-Screen **`tv` / `phone` / `remote`** (`AudioMixerPopover.jsx` com 5 sliders, Som Tátil e Modo Remoto Discord), micro-SFX táteis no celular e `voiceHost.js` v2 conectando em lazy load os **9 chefões**, **12 personagens** e sistema de **legendas no Telão** (`qdc.subtitles`). Transcodificação Opus 48k (`ffmpeg`) e geração adicional de falas (`GEMINI_API_KEY`) ficam prontas via `tools/optimize-assets.mjs` e `identidade-auditiva-projeto/gerar-dublagem-gemini.mjs`.
 - **Onda 4 — Motor Declarativo, PRNG Determinístico, Arquétipos de Bots, Ligas Semanais & Onboarding:** todos os **63 handlers declarativos** isolados em `server/game/cards/handlers.js` com zona `limbo` antes do descarte (`CardDeck.js`), PRNG Mulberry32 com seed por partida (`server/game/rng.js`, `Math.random` em `server/game/` restrito a `RoomManager.js`) + constantes centralizadas em `server/data/balance.json`, **4 arquétipos de bots** (`Caótico`, `Crânio`, `Apostador`, `Defensor`) sem `safeCap` artificial + **Ajuda ao Lanterna** (`-25%` no Mercador + 1 carta grátis sem mão), **Temporada da Mesa & Ligas Semanais** (`node:sqlite` + fallback JSON em `server/storage.js`) pareadas por engajamento (`<= 20` mesas) + **dificuldade adaptativa**, **Veto rápido** (`vetoPoolSize = 8`) + dicas de primeira vez (`qdc.seenTips.v1` + `docs/PLAYTEST_PROTOCOLO.md`), e **Dev Debug Drawer** exclusivo de `import.meta.env.DEV` + `DEBUG=1` (ausente do build de produção).
-- **11 Idiomas de Ponta a Ponta (`pt`, `en`, `es`, `ru`, `ja`, `ko`, `zh`, `fr`, `de`, `tr`, `ar`):** **786 chaves de UI**, 63 cartas, 20 temas e **4.657 perguntas base × 11 idiomas (51.227 perguntas localizadas)** + leitura por voz no `speechLang` da sala, layout **RTL** para Árabe, **Modo Espelho** adaptativo para escritas não-latinas e modo opcional com **IA (Gemini)**.
+- **11 Idiomas de Ponta a Ponta (`pt`, `en`, `es`, `ru`, `ja`, `ko`, `zh`, `fr`, `de`, `tr`, `ar`):** **841 chaves de UI**, 63 cartas, 20 temas e **4.657 perguntas base × 11 idiomas (51.227 perguntas localizadas)** + leitura por voz no `speechLang` da sala, layout **RTL** para Árabe, **Modo Espelho** adaptativo para escritas não-latinas e modo opcional com **IA (Gemini)**.
 - **Pipeline WebP & Telemetria Opt-Out:** `tools/optimize-assets.mjs` converte personagens, cartas e chefões em **150 WebPs** indexados em `asset-manifest.json` (151 entradas), mantendo o payload não-áudio de `client/dist/` abaixo de **12 MB** (validado por `tools/check-dist-size.mjs`) e `prefers-reduced-motion` + `safe-area-inset` para acessibilidade móvel.
 
 ---

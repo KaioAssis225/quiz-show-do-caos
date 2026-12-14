@@ -12,7 +12,7 @@ const SocketProvider = React.lazy(() => import('./context/SocketContext.jsx').th
 
 function LoadingScreen() {
   const { t } = useI18n();
-  return <div role="status" className="grid min-h-screen place-items-center">{t('common.loading')}</div>;
+  return <div role="status" className="grid min-h-screen place-items-center">{t('loading')}</div>;
 }
 
 export default function App() {
@@ -85,9 +85,9 @@ export default function App() {
                 }}
               />
             </SocketProvider>
-          ) : mode === 'player' ? (
+          ) : mode === 'player' || mode === 'demo' ? (
             <SocketProvider key="player">
-              <PlayerView initialCode={urlCode} onBack={() => setMode('home')} />
+              <PlayerView demo={mode === 'demo'} initialCode={urlCode} onBack={() => setMode('home')} />
             </SocketProvider>
           ) : (
             <MainMenu onSelect={handleSelectMode} />

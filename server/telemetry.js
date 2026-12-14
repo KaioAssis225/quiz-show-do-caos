@@ -34,7 +34,7 @@ export function track(event, payload = {}) {
   const ts = new Date().toISOString();
   const dir = customDir || process.env.TELEMETRY_DIR || DEFAULT_DIR;
   const file = path.join(dir, `events-${ts.slice(0, 10)}.jsonl`);
-  const line = JSON.stringify({ ts, event, ...sanitizeTelemetry(payload) }) + '\n';
+  const line = JSON.stringify({ ts, event, ...sanitizeTelemetry(payload), environment: process.env.NODE_ENV === 'production' ? 'production' : 'local' }) + '\n';
   writeQueue = writeQueue
     .then(() => fs.promises.mkdir(dir, { recursive: true }))
     .then(() => fs.promises.appendFile(file, line, 'utf8'))

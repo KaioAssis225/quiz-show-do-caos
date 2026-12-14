@@ -148,6 +148,19 @@ export class CardDeck {
     return rngShuffle(arr, this._rng);
   }
 
+  // Reserve every opening sabotage before drawing any additional cards.
+  dealOpeningHands(count, handSize, demo = false) {
+    const hands = Array.from({ length: count }, (_, i) => {
+      const index = this.drawPile.findLastIndex(card =>
+        card.type === 'sabotage' && (demo && i === 0 ? card.id === 'squid_ink' : card.id !== 'point_thief')
+      );
+      if (index < 0) throw new Error('Missing opening sabotage in active deck');
+      return this.drawPile.splice(index, 1);
+    });
+    for (const hand of hands) hand.push(...this.draw(handSize - 1));
+    return hands;
+  }
+
   draw(count = 1) {
     const drawn = [];
     for (let i = 0; i < count; i++) {

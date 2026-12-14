@@ -1,3 +1,4 @@
+import { newShow, recordAttack, recordRound, teamTable, assignTeams, winningTeam, startFinal, settleFinal } from './Show.js';
 import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
@@ -431,6 +432,10 @@ export class GameRoom {
 
     this.settings = {
       ...PRESETS.standard,
+      history: false, teams: false, grandFinal: false, reactions: true, intensity: 'normal',
+      showName: '',
+      streamer: false,
+      pack: 'all',
       preset: 'standard',
       language: 'pt',
       geminiApiKey: '',
@@ -535,6 +540,8 @@ export class GameRoom {
     this.phaseTimer = null;
     this.questionStartTime = null;
     this.winner = null;
+    this.show = newShow();
+    this.challenges = new Map();
   }
 
   createEmptyRoundEffects() {
@@ -658,7 +665,7 @@ export class GameRoom {
     this.clearPhaseTimer();
     this.botManager.clearTimers();
     this.miniGame.reset();
-    track('room_closed', {
+    if (!this.demo) track('room_closed', {
       room_id: this.roomId,
       reason: reason || 'manual',
       matches_played: this.completedMatches,
@@ -748,6 +755,7 @@ export class GameRoom {
     const turnRemainingMs = this.pausedTttRemainingMs;
 
     if (this.prepStartAt) this.prepStartAt += pausedDurationMs;
+    if (this.show.revealAt) this.show.revealAt += pausedDurationMs;
     if (this.readingStartAt) this.readingStartAt += pausedDurationMs;
     if (this.questionStartTime) {
       this.questionStartTime += pausedDurationMs;
@@ -814,6 +822,10 @@ export class GameRoom {
       return { error: 'Apenas jogadores humanos conectados podem marcar pronto.' };
     }
 
+    if (this.phase === 'PREPARATION' && !this.readySet.has(playerId)) {
+      this.show.stats.readyMs += Math.max(0, Date.now() - this.prepStartAt);
+      this.show.stats.readyCount++;
+    }
     this.readySet.add(playerId);
     const activeHumans = Array.from(this.players.values()).filter(p => !p.isBot && p.connected);
     const readyCount = activeHumans.filter(p => this.readySet.has(p.id)).length;
@@ -839,6 +851,11 @@ export class GameRoom {
 
   updateSettings(newSettings = {}) {
     if (this.phase !== 'LOBBY') return;
+    if (typeof newSettings.showName === 'string') {
+      this.settings.showName = Array.from(newSettings.showName.replace(/[\u0000-\u001f\u007f]/g, '').trim()).slice(0, 32).join('');
+    }
+    if (typeof newSettings.streamer === 'boolean') this.settings.streamer = newSettings.streamer;
+    if (typeof newSettings.pack === 'string') this.settings.pack = this.questionBank.setPack(newSettings.pack);
     if (newSettings.preset && PRESETS[newSettings.preset]) {
       this.settings = {
         ...this.settings,
@@ -913,6 +930,15 @@ export class GameRoom {
       this.deck.setRng(this.rng);
       this.questionBank.setRng(this.rng);
       this.difficultyDirector.setRng(this.rng);
+    }
+    if (typeof newSettings.history === 'boolean') this.settings.history = newSettings.history;
+    if (typeof newSettings.teams === 'boolean') this.settings.teams = newSettings.teams;
+    if (typeof newSettings.reactions === 'boolean') this.settings.reactions = newSettings.reactions;
+    if (typeof newSettings.grandFinal === 'boolean') this.settings.grandFinal = newSettings.grandFinal;
+    if (this.settings.teams) this.settings.grandFinal = false;
+    if (['low', 'normal', 'high'].includes(newSettings.intensity)) {
+      this.settings.intensity = newSettings.intensity;
+      this.settings.focusFireCap = { low: 1, normal: 2, high: 4 }[newSettings.intensity];
     }
     this.configureDeckForMatch();
     this.broadcastState();
@@ -994,7 +1020,7 @@ export class GameRoom {
     this.players.set(playerId, player);
     this.tokenToPlayerId.set(reconnectToken, playerId);
     const humansInRoom = Array.from(this.players.values()).filter(p => !p.isBot && p.connected).length;
-    track('player_joined', {
+    if (!this.demo) track('player_joined', {
       room_id: this.roomId,
       is_bot: false,
       is_host_player: Boolean(socketId && socketId === this.hostSocketId),
@@ -1037,7 +1063,7 @@ export class GameRoom {
     };
     this.players.set(botId, bot);
     const humansInRoom = Array.from(this.players.values()).filter(p => !p.isBot && p.connected).length;
-    track('player_joined', {
+    if (!this.demo) track('player_joined', {
       room_id: this.roomId,
       is_bot: true,
       is_host_player: false,
@@ -1053,7 +1079,7 @@ export class GameRoom {
     if (!player) return;
     if (player.token) this.tokenToPlayerId.delete(player.token);
 
-    if (this.phase === 'LOBBY' || player.isBot) {
+    if (this.phase === 'LOBBY' || (player.isBot && !this.show.final?.includes(playerId))) {
       this.players.delete(playerId);
     } else {
       // Preserva o histórico da partida, mas encerra a sessão do participante removido.
@@ -1114,7 +1140,7 @@ export class GameRoom {
         if (cap > 0) {
           const hasOpenTarget = Array.from(this.players.values()).some(
             p =>
-              p.id !== player.id &&
+              p.id !== player.id && (!player.team || player.team !== p.team) &&
               (p.connected || p.isBot) &&
               (this.roundEffects.incomingSingleCount?.[p.id] || 0) < cap
           );
@@ -1144,6 +1170,17 @@ export class GameRoom {
   }
 
   // ==================== FASE 1: VETO DE TEMAS ====================
+  startDemo(socketId, language) {
+    this.demo = true;
+    this.updateSettings({ preset: 'fast', language, nightCup: false, bossInterval: 0,
+      merchantInterval: 0, prepTime: 15, questionTime: 15, allowedDifficulties: [1, 2] });
+    const { player } = this.addPlayer({ socketId, name: 'Player 1', avatar: 'supla' });
+    this.addBot();
+    this.addBot();
+    this.startVetoPhase({ skipVeto: true });
+    return player;
+  }
+
   startVetoPhase({ skipVeto = false, lastThemes = [] } = {}) {
     if (this.phase !== 'LOBBY') {
       return { error: 'A partida já está em andamento!' };
@@ -1153,6 +1190,10 @@ export class GameRoom {
       return { error: 'Adicione pelo menos 2 jogadores (ou 1 Bot Meme) para iniciar!' };
     }
 
+    if (this.settings.teams && (activePlayers.length < 4 || activePlayers.length % 2)) {
+      return { error: 'Equipes precisam de 4, 6 ou 8 participantes.' };
+    }
+    assignTeams(this);
     if (this.series.finished) {
       this.series = {
         id: crypto.randomUUID(),
@@ -1169,7 +1210,7 @@ export class GameRoom {
     this.matchIndex += 1;
     this.matchStartAt = Date.now();
     this.gameOverAt = null;
-    this.series.enabled = this.settings.nightCup !== false;
+    this.series.enabled = !this.settings.teams && this.settings.nightCup !== false;
     this.series.matchIndex += 1;
 
     this.vetoVotes.clear();
@@ -1178,6 +1219,8 @@ export class GameRoom {
     this.recentRoundAccuracies = [];
     this.round = 0;
     this.winner = null;
+    this.show = newShow();
+    this.challenges = new Map();
     this._chaosJokerSwappedRound = 0;
     this.usedBossIds = [];
     this.inflationPending = false;
@@ -1217,7 +1260,9 @@ export class GameRoom {
     this.miniGame.reset();
 
     this.configureDeckForMatch();
-    const initialHandSize = this.getHandProgressionConfig().initialHandSize;
+    const initialHandSize = this.demo ? 1 : this.getHandProgressionConfig().initialHandSize;
+    const openingHands = this.deck.dealOpeningHands(this.players.size, initialHandSize, this.demo);
+    let seat = 0;
     for (const p of this.players.values()) {
       p.score = 0;
       p.inDebt = false;
@@ -1226,10 +1271,11 @@ export class GameRoom {
       p.targetCardRounds = [];
       p.missStreak = 0;
       p.sabotageCount = 0;
+      p.matchTargets = {};
       p.duelCount = 0;
       p.merchantCouponActive = false;
       p.midasFreeBuys = 0;
-      p.hand = this.deck.draw(initialHandSize);
+      p.hand = openingHands[seat++];
       this.ensureSeriesPlayerStats(p.id);
     }
 
@@ -1237,11 +1283,12 @@ export class GameRoom {
     const bots = activePlayers.filter(p => p.isBot).length;
     this.humansAtMatchStart = humans;
 
-    track('match_started', {
+    if (!this.demo) track('match_started', {
       room_id: this.roomId,
       match_index: this.matchIndex,
       series_id: this.series?.enabled ? this.series.id : null,
       preset: this.settings.preset,
+      rematch: Boolean(this._matchWasRematch),
       deck_mode: this.settings.deckMode,
       party_mode_unlock_all: Boolean(this.settings.partyModeUnlockAll),
       seed: this.matchSeed,
@@ -1469,6 +1516,7 @@ export class GameRoom {
   }
 
   getEffectiveQuestionTime(playerFx = null) {
+    if (this.show.final) return 12;
     let base = this.settings.questionTime;
     const isOctopus = this.isBossRound && this.currentBoss?.id === 'deadline_octopus';
     if (isOctopus) {
@@ -1684,6 +1732,7 @@ export class GameRoom {
     if (error) return { error };
     const player = this.players.get(playerId);
 
+    if (this.show.final) return { error: 'Final' };
     const cardIdx = player.hand.findIndex(c => c.instanceId === instanceId);
     if (cardIdx === -1) return { error: 'Carta não está na sua mão.' };
 
@@ -1755,7 +1804,7 @@ export class GameRoom {
         return { error: 'São necessários pelo menos 2 jogadores ativos para jogar carta de alvo!' };
       }
       targetPlayer = this.players.get(targetId);
-      if (!targetPlayer || targetPlayer.id === player.id || (!targetPlayer.connected && !targetPlayer.isBot)) {
+      if (!targetPlayer || (player.team && targetPlayer.team === player.team) || targetPlayer.id === player.id || (!targetPlayer.connected && !targetPlayer.isBot)) {
         return { error: 'Escolha um rival válido como alvo!' };
       }
       const baseFocusCap = this.settings.focusFireCap ?? BALANCE.focusFireCap.default;
@@ -1798,9 +1847,15 @@ export class GameRoom {
 
     try {
       handler({ room: this, player, target: targetPlayer, card, fx: myFx, meta });
+      if (targetPlayer && card.type === 'sabotage' && targetPlayer.id !== player.id) {
+        player.matchTargets ??= {};
+        player.matchTargets[targetPlayer.id] = (player.matchTargets[targetPlayer.id] || 0) + 1;
+        recordAttack(this, player, targetPlayer);
+      }
     } finally {
       this.deck.releaseFromLimbo(card);
     }
+    if (!player.isBot) this.show.stats.cards++;
 
     this.broadcastState();
     return { ok: true };
@@ -1987,7 +2042,7 @@ export class GameRoom {
 
   // ==================== FASE 3A: LEITURA DA PERGUNTA ====================
   startQuestionReadingPhase() {
-    if (this.phase !== 'PREPARATION' && this.phase !== 'MINIGAME_REVEAL') return;
+    if (this.phase !== 'PREPARATION' && this.phase !== 'MINIGAME_REVEAL' && !(this.phase === 'REVEAL' && this.show.final)) return;
     this.clearPhaseTimer();
     this.botManager.clearTimers();
 
@@ -2188,7 +2243,7 @@ export class GameRoom {
   updateQuestionRoomTimer() {
     if (this.phase !== 'QUESTION' || this.destroyed || this.paused) return;
     const activeUnanswered = Array.from(this.players.values()).filter(
-      p => (p.connected || p.isBot) && !this.answers.has(p.id)
+      p => (p.connected || p.isBot) && (!this.show.final || this.show.final.includes(p.id)) && !this.answers.has(p.id)
     );
 
     if (activeUnanswered.length === 0) {
@@ -2309,6 +2364,7 @@ export class GameRoom {
   }
 
   submitAnswer(playerId, optionIndex) {
+    if (this.show.final && !this.show.final.includes(playerId)) return { error: 'Final' };
     const error = this.playerActionError(playerId);
     if (error) return { error };
     if (this.phase !== 'QUESTION') return { error: 'Fase de pergunta encerrada.' };
@@ -2419,6 +2475,8 @@ export class GameRoom {
     }
 
     this.phase = 'REVEAL';
+    if (this.show.final) return settleFinal(this);
+    this.show.revealAt = Date.now();
     const q = this.currentQuestion;
     const bossId = this.isBossRound ? this.currentBoss?.id : null;
 
@@ -2950,7 +3008,7 @@ export class GameRoom {
     }
 
     // Verifica avanço de Ato (Escada de Cartas)
-    this.checkActAdvance();
+    if (!this.demo) this.checkActAdvance();
 
     // Atualiza métricas por partida (para precisão real no Leaderboard sem dupla contagem na Copa)
     const correctIdSet = new Set(correctPlayers.map(cp => cp.id));
@@ -2981,7 +3039,9 @@ export class GameRoom {
       reachedTarget.length === 1 ||
       (reachedTarget.length > 1 && reachedTarget[0].score > reachedTarget[1].score);
 
-    const resolvedSegment = hasUniqueWinner ? 'none' : this.resolveRoundSegment(this.round);
+    recordRound(this, preScores, correctPlayers);
+    const winner = this.settings.teams ? winningTeam(this) : (hasUniqueWinner ? reachedTarget[0] : null);
+    const resolvedSegment = this.demo || winner ? 'none' : this.resolveRoundSegment(this.round);
     this.roundResolvedForSegment = this.round;
 
     const activePlayersForTelemetry = Array.from(this.players.values()).filter(
@@ -3010,7 +3070,7 @@ export class GameRoom {
       isBoss: Boolean(this.isBossRound)
     });
 
-    track('round_completed', {
+    if (!this.demo) track('round_completed', {
       room_id: this.roomId,
       match_index: this.matchIndex,
       round: this.round,
@@ -3027,8 +3087,23 @@ export class GameRoom {
     this.revealContinuation = () => {
       if (this.destroyed || this.phase !== 'REVEAL') return;
       this.revealContinuation = null;
-      if (hasUniqueWinner) {
-        this.finishGame(reachedTarget[0]);
+      this.show.stats.revealMs += Math.max(0, Date.now() - this.show.revealAt);
+      this.show.stats.reveals++;
+      if (this.demo) {
+        if (this.round < 3) return this.startPreparationPhase();
+        const best = Math.max(...Array.from(this.players.values(), p => p.score));
+        const leaders = [...this.players.values()].filter(p => p.score === best);
+        return this.finishGame(leaders.length === 1 ? leaders[0] : { id: null, score: best, tied: true });
+      }
+      if (winner) {
+        if (this.settings.grandFinal && !this.settings.teams) {
+          const leaders = [...this.players.values()].filter(p => p.connected || p.isBot)
+            .sort((a,b) => b.score - a.score);
+          if (leaders[0]?.id === winner.id && leaders[1]?.score >= this.settings.targetScore * 0.9) {
+            return startFinal(this, leaders.slice(0, 2));
+          }
+        }
+        this.finishGame(winner);
       } else if (resolvedSegment === 'merchant') {
         this.startMerchantPhase();
       } else if (resolvedSegment === 'legendary') {
@@ -3046,7 +3121,7 @@ export class GameRoom {
       }
     };
 
-    this.setPhaseTimer(8, this.revealContinuation);
+    this.setPhaseTimer(this.demo ? 4 : 8, this.revealContinuation);
     this.broadcastState();
   }
 
@@ -3507,6 +3582,17 @@ export class GameRoom {
   }
 
   // ==================== FASE 6: FIM DE JOGO / PÓDIO ====================
+  challenge(from, to) {
+    const rival = this.players.get(to);
+    if (this.phase !== 'GAME_OVER' || this.demo || this.playerActionError(from) ||
+        from === to || !rival?.connected || rival.isBot) return { error: 'unavailable' };
+    if (this.challenges.get(from) !== to) {
+      this.challenges.set(from, to);
+      this.broadcastState();
+    }
+    return { ok: true };
+  }
+
   finishGame(winnerPlayer) {
     this.clearPhaseTimer();
     this.botManager.clearTimers();
@@ -3524,7 +3610,9 @@ export class GameRoom {
       id: winnerPlayer.id,
       name: winnerPlayer.name,
       emoji: winnerPlayer.emoji,
-      score: winnerPlayer.score
+      score: winnerPlayer.score,
+      ...(winnerPlayer.team && this.settings.teams ? { team: winnerPlayer.team, members: winnerPlayer.members } : {}),
+      ...(winnerPlayer.tied ? { tied: true } : {})
     };
 
     if (this.series?.enabled && winnerPlayer) {
@@ -3548,7 +3636,7 @@ export class GameRoom {
       p => !p.isBot && p.connected
     ).length;
 
-    track('match_over', {
+    if (!this.demo) track('match_over', {
       room_id: this.roomId,
       match_index: this.matchIndex,
       series_id: this.series?.enabled ? this.series.id : null,
@@ -3560,9 +3648,15 @@ export class GameRoom {
       max_act_reached: this.maxActReached,
       bosses_defeated: this.bossesDefeatedCount,
       deck_mode: this.settings.deckMode,
+      experience: { ...this.show.stats, teams: this.settings.teams, final: Boolean(this.show.final),
+        intensity: this.settings.intensity, highlights: this.show.moments.length },
       awards_given: this.nightAwards.map(a => a.awardId)
     });
 
+    if (this.demo) {
+      this.broadcastState();
+      return;
+    }
     if (this.hostDeviceHash) {
       getLeagueStorage().recordMatchResult({
         hostDeviceHash: this.hostDeviceHash,
@@ -3592,6 +3686,7 @@ export class GameRoom {
       getAccountService().recordMatchResults({
         players: leaderboardPlayers,
         winnerId: winnerPlayer?.id || null,
+        winnerIds: winnerPlayer?.members,
         cupWinnerId: this.series?.finished ? this.series.champion : null
       });
     } catch {
@@ -3608,6 +3703,8 @@ export class GameRoom {
     this.questionFetchSeq += 1;
     this.round = 0;
     this.winner = null;
+    this.show = newShow();
+    this.challenges = new Map();
     this.currentTheme = null;
     this.currentQuestion = null;
     this.isBossRound = false;
@@ -3683,6 +3780,9 @@ export class GameRoom {
       return { error: 'São necessários pelo menos 2 participantes para iniciar a revanche!' };
     }
 
+    if (this.settings.teams && (retainedPlayers.length < 4 || retainedPlayers.length % 2)) {
+      return { error: 'Volte à sala para completar as equipes.' };
+    }
     const savedThemes =
       this.lastThemes.length > 0 ? [...this.lastThemes] : [...this.bannedThemes];
     const secondsSinceGameOver = this.gameOverAt
@@ -3711,7 +3811,7 @@ export class GameRoom {
       p => !p.isBot && p.connected
     ).length;
 
-    track('rematch_started', {
+    if (!this.demo) track('rematch_started', {
       room_id: this.roomId,
       match_index: this.matchIndex + 1,
       series_id: this.series?.enabled ? this.series.id : null,
@@ -3811,7 +3911,9 @@ export class GameRoom {
     const readyCount = inReadyPhase ? activeHumans.filter(p => this.readySet.has(p.id)).length : 0;
     const readyTotal = inReadyPhase ? activeHumans.length : 0;
 
+    if (this.phase === 'LOBBY') assignTeams(this);
     const playersPublic = Array.from(this.players.values()).map(p => ({
+      team: p.team, shieldUsed: this.show.shields.has(p.id),
       id: p.id,
       name: p.name,
       avatar: p.avatar,
@@ -3834,11 +3936,11 @@ export class GameRoom {
       connected: p.connected,
       hasVotedVeto: this.vetoVotes.has(p.id),
       hasAnswered: this.answers.has(p.id),
-      matchPoint: p.score >= this.settings.targetScore
+      matchPoint: !this.settings.teams && !this.show.final && p.score >= this.settings.targetScore
     }));
 
     const upcomingSegments = (() => {
-      if (this.phase === 'GAME_OVER') return [];
+      if (this.demo || this.show.final || this.phase === 'GAME_OVER') return [];
       let simState = this.getSegmentSimState(false);
       if (
         this.round >= 1 &&
@@ -3945,6 +4047,21 @@ export class GameRoom {
         wins: { ...this.series.wins }
       },
       nightAwards: this.nightAwards || [],
+      demo: Boolean(this.demo),
+      matchNumber: this.matchIndex,
+      teams: teamTable(this),
+      spotlight: this.show.moments.at(-1) || null,
+      final: this.show.final,
+      cheers: Object.fromEntries(this.show.cheers),
+      ...(this.phase === 'GAME_OVER' ? {
+        finishedAt: this.gameOverAt,
+        moments: this.show.moments, bestRound: this.show.bestRound,
+        challenges: Object.fromEntries(this.challenges),
+        recap: Array.from(this.players.values(), p => ({
+          id: p.id, comeback: this.show.recoveries.get(p.id) || 0, correct: p.matchCorrect || 0, answered: p.matchAnswered || 0,
+          targets: p.matchTargets || {}, sabotages: p.sabotageCount || 0
+        }))
+      } : {}),
       phaseEndTime: this.phaseEndTime,
       serverNow: Date.now(),
       winner: this.winner

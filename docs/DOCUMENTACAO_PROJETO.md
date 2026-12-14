@@ -1,7 +1,7 @@
 # 🎪 Documentação Mestre do Projeto — QUIZ DO CAOS!
 
 > **Show do Milhão × Game Show Japonês × Munchkin**  
-> Documento vivo consolidado com a arquitetura real do repositório pós-Ondas 1, 2 e 3: máquina de estados (11 fases), Modos de Baralho (Escada Progressiva / Clássico 18 / Caos Total 63), Copa da Noite Melhor de 3 & Revanche em 1 clique, Ritmo/Pausar/Escaleta, Anti-Focus-Fire & Torcida Grátis, elenco de **12 personagens** & **5 humores**, catálogo de **63 cartas** (48 normais / 110 cópias + 15 lendárias), Momento de Duelo automático, **9 chefões** com artes 2×2 & vozes lazy, Palco 2.5D + Game-Feel + A11y completa (Onda 2), Audio Engine v2 Web Audio + Plateia Real + Dual-Screen + Legendas (Onda 3), **11 idiomas** (i18n com **684 chaves** + RTL), pipeline WebP `< 12 MB`, Telemetria anônima opt-out (`TELEMETRY=off`), deploy único e **21 suítes de teste**.
+> Documento vivo consolidado com a arquitetura real do repositório pós-Ondas 1, 2 e 3: máquina de estados (11 fases), Modos de Baralho (Escada Progressiva / Clássico 18 / Caos Total 63), Copa da Noite Melhor de 3 & Revanche em 1 clique, Ritmo/Pausar/Escaleta, Anti-Focus-Fire & Torcida Grátis, elenco de **12 personagens** & **5 humores**, catálogo de **63 cartas** (48 normais / 110 cópias + 15 lendárias), Momento de Duelo automático, **9 chefões** com artes 2×2 & vozes lazy, Palco 2.5D + Game-Feel + A11y completa (Onda 2), Audio Engine v2 Web Audio + Plateia Real + Dual-Screen + Legendas (Onda 3), **11 idiomas** (i18n com **684 chaves** + RTL), pipeline WebP `< 12 MB`, Telemetria anônima opt-out (`TELEMETRY=off`), deploy único e **22 suítes de teste**.
 
 ---
 
@@ -263,7 +263,7 @@ Todos os 9 chefões possuem sprites em grade `2×2` otimizados em WebP (`client/
 | `ar` | العربية | `rtl` | `ar-SA` |
 
 ### Integração i18n Ponta a Ponta (Servidor + Cliente)
-- **Pacotes em Memória (`server/data/i18n/`):** `languages.json`, `ui.json` (**786 chaves** × 11 idiomas), `themes.json` (**20 temas** × 11 idiomas), `cards.json` (**63 cartas** × 11 idiomas) e `questions.<lang>.json`.
+- **Pacotes em Memória (`server/data/i18n/`):** `languages.json`, `ui.json` (**841 chaves** × 11 idiomas), `themes.json` (**20 temas** × 11 idiomas), `cards.json` (**63 cartas** × 11 idiomas) e `questions.<lang>.json`.
 - **Rotas HTTP (`server/server.js`):**
   - `GET /api/i18n/languages` → retorna os metadados dos 11 idiomas.
   - `GET /api/i18n/:lang` → retorna `{ langMeta, ui, themes, cards }` para o código pedido (com fallback `'pt'`).
@@ -374,7 +374,7 @@ VIckKaio/
 │  ├─ storage.js                  # Temporada da Mesa / Ligas Semanais (node:sqlite + fallback JSON, sem PII)
 │  ├─ game/                       # GameRoom, QuestionBank, CardDeck, cards/handlers.js, rng.js, MiniGameEngine, BotManager, RoomManager, AIQuestionService
 │  ├─ data/                       # questions.json (4.657), cards.json (48), legendaryCards.json (15), cardTiers.json (63), balance.json, bosses.json (9), i18n/ (11 idiomas)
-│  └─ tests/                      # 21 suítes automatizadas (node --test)
+│  └─ tests/                      # 22 suítes automatizadas (node --test)
 ├─ shared/
 │  └─ characters.mjs              # Fonte única dos 12 personagens
 ├─ client/
@@ -406,7 +406,7 @@ node tools/check-dist-size.mjs
 # 5. Servir em produção (Express serve client/dist/ + API + Socket.IO na porta 3001 ou PORT)
 npm start
 
-# 6. Rodar todas as 21 suítes de teste (TELEMETRY=off automático)
+# 6. Rodar todas as 22 suítes de teste (TELEMETRY=off automático)
 npm test
 ```
 
@@ -437,7 +437,8 @@ Para hospedagem em domínio HTTPS ou proxy reverso:
 18. `server/tests/bots.test.js` — Precisão (`±5%`) e distribuições distintas dos `4` arquétipos de bots, timeout real sem `safeCap` (`>= 30%` sob `4` sabotagens), simulação calibrada de `200` partidas, e **Ajuda ao Lanterna** (`-25%` + carta grátis sem mão + toggle).
 19. `server/tests/leagues.test.js` — Virada semanal ISO UTC, persistência `node:sqlite` + fallback JSON sem PII, pareamento de `100` Hosts em ligas `<= 20` (Top 5 sobem / Bottom 5 descem), dificuldade adaptativa limitada por preset e endpoints `host:getSeason` / `/api/season`.
 20. `server/tests/debug-and-onboarding.test.js` — Isolamento estrito de `debug:*` sem `DEBUG=1` (e autorização exclusiva do Host com `DEBUG=1`) e Veto rápido (`vetoPoolSize = 8` temas distintos e `0` para pular).
-21. `server/tests/docs-sync.test.js` — Valida sincronização contínua de contagens reais (`48`, `15`, `63`, `110`, `9 chefões`, `12 personagens`, `11 idiomas`, `4.657`, `20 temas`, `786 chaves`, `141`/`142`, `21 suítes`) e tópicos/suítes entre o código/JSONs e `README.md` / `docs/DOCUMENTACAO_PROJETO.md`.
+21. `server/tests/docs-sync.test.js` — Valida sincronização contínua de contagens reais (`48`, `15`, `63`, `110`, `9 chefões`, `12 personagens`, `11 idiomas`, `4.657`, `20 temas`, `841 chaves`, `141`/`142`, `22 suítes`) e tópicos/suítes entre o código/JSONs e `README.md` / `docs/DOCUMENTACAO_PROJETO.md`.
+22. `server/tests/show.test.js` - Verifica equipes, reações, final, rivalidade e métricas de ritmo.
 
 ---
 
@@ -447,12 +448,12 @@ Para hospedagem em domínio HTTPS ou proxy reverso:
 - Elenco unificado de **12 personagens** com **5 humores** (`neutro`, `feliz`, `triste`, `maldoso`, `implacavel`).
 - **9 Chefões** com artes `2×2`, 9 climas em `bossVisuals.js` e vozes dubladas em lazy load (incluindo **A Coruja Roxa**).
 - **63 cartas oficiais** (48 normais / 110 cópias + 15 lendárias) e promoção dos **Duelos** para **Momento Especial** automático fora do baralho.
-- **11 idiomas** conectados ponta a ponta no servidor, API `/api/i18n/*`, React UI (**786 chaves**), cartas, temas, perguntas (`51.227`), TTS e layout **RTL** em Árabe.
+- **11 idiomas** conectados ponta a ponta no servidor, API `/api/i18n/*`, React UI (**841 chaves**), cartas, temas, perguntas (`51.227`), TTS e layout **RTL** em Árabe.
 - **Onda 1 completa:** Telemetria JSONL de 7 eventos com `TELEMETRY=off`, Revanche Expressa + Copa da Noite Melhor de 3 + Prêmios da Noite + CTA convidado → Host, pipeline WebP `< 12 MB` com `asset-manifest.json`, `RaceBar` + Escaleta + `correctStreak`, Botão Pronto + `prepTime 3s` sem cartas + Pausar + orçamento de 1 segmento/rodada, Escada Progressiva (`ladder` / `classic_18` / `chaos_total_63`, `cardTiers.json`, `hostProgress.js`, Modo Festa), `focusFireCap = 2` + Torcida Grátis (`+30 PTS`), e A11y crítica (`prefers-reduced-motion` + `safe-area-inset` + `viewport-fit=cover`).
 - **Onda 2 completa:** Tokens unificados Menu ↔ Partida (`--studio-*` / `--caos-*`, 9 modos `data-lighting`), `StudioStage` 6 camadas, `CardArt` 5:7 full-bleed + `CardBack`, `CardCutIn` FIFO, `REVEAL` em 3 tempos, Mega-Chefões `192–256px` + 9 climas, pódio físico `2-1-3` + 7 Prêmios (com Prêmios de Auditório), Tigrinho daltônico-safe, atalhos `1–4`/`Espaço`/`Enter`, toggle `Reduzir efeitos` (`qdc.reduceFx`) e piso tipográfico `>= 12px` (`0` `text-[9px]`/`text-[10px]` e `0` `.emoji` legados).
 - **Onda 3 completa:** Audio Engine v2 Web Audio (`audioMixerMath.js`, `soundEngine.js` com 5 buses + compressor + *ducking* `-9 dB`), `plateia-real/` lazy (5 sons, cooldown 2s), BGM adaptativa nas 11 fases + silêncio no `blind_clock`, matriz dual-screen `tv`/`phone`/`remote`, `AudioMixerPopover.jsx`, micro-SFX táteis no celular, `voiceHost.js` v2 conectando lazy os 9 chefes + 12 personagens + sistema de legendas no Telão (`qdc.subtitles`).
 - **Onda 4 completa:** motor declarativo (`CARD_HANDLERS` 63/63 + zona `limbo`), PRNG Mulberry32 com seed por partida (`rng.js` + `balance.json`, zero `Math.random` em gameplay), `DebugDrawer` restrito a `import.meta.env.DEV` + `DEBUG=1`, 4 arquétipos de bots sem `safeCap` + Ajuda ao Lanterna (`-25%` + carta grátis), Temporada da Mesa / Ligas Semanais (`storage.js`, `node:sqlite` + fallback JSON) + dificuldade adaptativa, e Veto rápido (`vetoPoolSize = 8`) + `FirstTimeTip` (`qdc.seenTips.v1`) + `docs/PLAYTEST_PROTOCOLO.md`.
-- Deploy unificado via `npm run build` + `npm start` + `PUBLIC_ORIGIN` e **21 suítes de testes** automatizadas.
+- Deploy unificado via `npm run build` + `npm start` + `PUBLIC_ORIGIN` e **22 suítes de testes** automatizadas.
 
 ### 🧭 Próximos Passos Operacionais (Pós-Ondas 1–4)
 - Executar sessão presencial de playtest silencioso com novatos seguindo [`docs/PLAYTEST_PROTOCOLO.md`](./PLAYTEST_PROTOCOLO.md) e registrar os Top 5 atritos observados.

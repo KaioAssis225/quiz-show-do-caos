@@ -154,6 +154,13 @@ const DEFAULT_QUESTIONS = rawDefaultQuestions.map((q, idx) => ({
   difficulty: normalizeDifficulty(q.difficulty)
 }));
 
+const PACKS = new Map([
+  ['pop', new Set(['Cinema', 'Música', 'Cultura Pop & TV', 'Animes & Mangás', 'Games & Mundo Geek'])],
+  ['world', new Set(['Geografia', 'História', 'História do Brasil', 'Mitologia & Religião', 'Literatura & Arte'])],
+  ['science', new Set(['Ciência & Tecnologia', 'Biologia & Natureza', 'Física & Astronomia', 'Matemática & Lógica', 'Invenções & Negócios'])],
+  ['weekend', new Set(['Futebol', 'Esportes', 'Gastronomia & Culinária', 'Curiosidades'])]
+]);
+
 export class QuestionBank {
   constructor(rng = null) {
     this.allQuestions = [...DEFAULT_QUESTIONS];
@@ -166,8 +173,14 @@ export class QuestionBank {
     this._rng = typeof rng === 'function' ? rng : createRng();
   }
 
+  setPack(id) {
+    this.pack = PACKS.get(id);
+    return this.pack ? id : 'all';
+  }
+
   getThemes() {
-    return [...new Set(this.allQuestions.map(q => q.theme))];
+    const themes = [...new Set(this.allQuestions.map(q => q.theme))];
+    return this.pack ? themes.filter(theme => this.pack.has(theme)) : themes;
   }
 
   getAllowedThemes() {
@@ -297,17 +310,17 @@ export class QuestionBank {
   drawQuestion(preferredTheme = null, options = {}) {
     let candidates = this.allQuestions
       .map((q, idx) => ({ q, idx }))
-      .filter(({ q, idx }) => !this.bannedThemes.has(q.theme) && !this.usedIndices.has(idx));
+      .filter(({ q, idx }) => (!this.pack || this.pack.has(q.theme)) && !this.bannedThemes.has(q.theme) && !this.usedIndices.has(idx));
 
     if (candidates.length === 0) {
       this.usedIndices.clear();
       candidates = this.allQuestions
         .map((q, idx) => ({ q, idx }))
-        .filter(({ q }) => !this.bannedThemes.has(q.theme));
+        .filter(({ q }) => (!this.pack || this.pack.has(q.theme)) && !this.bannedThemes.has(q.theme));
     }
 
     if (candidates.length === 0) {
-      candidates = this.allQuestions.map((q, idx) => ({ q, idx }));
+      candidates = this.allQuestions.map((q, idx) => ({ q, idx })).filter(({ q }) => !this.pack || this.pack.has(q.theme));
     }
 
     // Em salas estrangeiras, prioriza apenas perguntas com tradução válida (4 opções distintas)

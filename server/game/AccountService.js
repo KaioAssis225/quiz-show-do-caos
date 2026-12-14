@@ -299,7 +299,7 @@ export class AccountService {
    * Records match results for authenticated players.
    * Anti-farm rule: requires at least 2 human players in the match (unless DEBUG=1).
    */
-  recordMatchResults({ players = [], winnerId = null, cupWinnerId = null } = {}) {
+  recordMatchResults({ players = [], winnerId = null, winnerIds = [], cupWinnerId = null } = {}) {
     const humans = players.filter((p) => p && !p.isBot);
     const allowSoloDebug = process.env.DEBUG === '1';
     if (humans.length < 2 && !allowSoloDebug) return false;
@@ -311,7 +311,7 @@ export class AccountService {
       this.store.applyStats(
         p.accountId,
         {
-          win: p.id === winnerId,
+          win: p.id === winnerId || winnerIds.includes(p.id),
           score: p.score || 0,
           correctAnswers: p.stats?.correctAnswers || 0,
           totalAnswers: p.stats?.totalAnswers || 0,

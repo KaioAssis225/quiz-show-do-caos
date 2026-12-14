@@ -1,3 +1,4 @@
+import { ShowOptions } from '../common/ShowPanel.jsx';
 import { useEffect, useState } from 'react';
 import { BookOpen, Bot, ChevronDown, CircleGauge, Copy, EyeOff, Flame, KeyRound, Layers, Mic, MicOff, Play, QrCode, SlidersHorizontal, Sparkles, Trophy, Upload, UserPlus, Users, Volume2, VolumeX, X, Zap } from 'lucide-react';
 import { useI18n } from '../../context/I18nContext.jsx';
@@ -17,10 +18,21 @@ import { MenuBack, MenuFrame, MenuStatus } from './MenuFrame.jsx';
 export function HostLobby({
   room, invite, hostEntry, audio, status, hostProgress: hostProgressProp, onBack, onAddBot, onRemovePlayer, onStart, onSettings, onImport, onGeminiSave
 }) {
-  const { t, setLanguage, reduceFx, setReduceFx } = useI18n();
+  const { tTheme, t, setLanguage, reduceFx, setReduceFx } = useI18n();
   const [copied, setCopied] = useState('');
   const [geminiKey, setGeminiKey] = useState('');
   const { code, players, settings } = room;
+  const [title, setTitle] = useState(settings.showName || '');
+  const toggleStream = () => {
+    setCopied('');
+    const streamer = !settings.streamer;
+    try { localStorage.setItem('qdc.streamer', String(streamer)); } catch {}
+    onSettings({ streamer });
+  };
+  const sendInvite = () => {
+    const message = [settings.showName || t('common.brandName'), t('lobby.roomInvite'), address].join(' · ');
+    window.open('https://wa.me/?text=' + encodeURIComponent(message), '_blank', 'noopener,noreferrer');
+  };
   const hostProgress = hostProgressProp || loadHostProgress();
   const unlockedPackages = computeUnlockedPackages(hostProgress);
   const nextPendingPkg = getNextPendingPackage(hostProgress);
@@ -34,7 +46,7 @@ export function HostLobby({
   const address = invite.joinUrl || `${window.location.origin}/?code=${code}`;
   const activeCount = players.filter((player) => player.connected || player.isBot).length;
   const reservedCount = players.length - activeCount;
-  const canStart = activeCount >= 2;
+  const canStart = settings.teams ? [4, 6, 8].includes(activeCount) : activeCount >= 2;
 
   const presets = [
     {
@@ -115,7 +127,7 @@ export function HostLobby({
       await navigator.clipboard.writeText(code);
       setCopied(t('lobby.codeCopied'));
     } catch {
-      setCopied(t('lobby.roomCodeAria', { code }));
+      setCopied(settings.streamer ? t('error') : t('lobby.roomCodeAria', { code }));
     }
   };
 
@@ -137,12 +149,24 @@ export function HostLobby({
       <main className="caos-wrap caos-host">
         <MenuBack onBack={onBack} />
         <div className="caos-page-heading">
-          <div className="caos-section-heading"><h1>{t('lobby.waitingTitle')}</h1><p>{t('lobby.waitingSubtitle')}</p></div>
+          <div className="caos-section-heading"><h1>{settings.showName || t('lobby.waitingTitle')}</h1><p>{t('lobby.waitingSubtitle')}</p></div>
           <MenuStatus ready>{t('lobby.roomOpen')}</MenuStatus>
         </div>
         <div className="caos-lobby-grid">
           <section className="caos-panel caos-invite" aria-labelledby="invite-title">
             <div className="caos-panel-heading"><KeyRound size={19} /><h2 id="invite-title">{t('lobby.roomInvite')}</h2></div>
+            <div className="party-controls">
+              <button type="button" className="caos-top-link" aria-pressed={settings.streamer} onClick={toggleStream}>
+                <EyeOff size={17} /> {t('party.stream')} {settings.streamer && '✓'}
+              </button>
+              <button type="button" className="caos-top-link" onClick={sendInvite}>WhatsApp ↗</button>
+            </div>
+            {settings.streamer ? (
+              <div className="party-controls">
+                <strong>{t('party.hidden')}</strong>
+                <button type="button" className="caos-top-link" onClick={copyCode}>{copied || t('lobby.copyCode')}</button>
+              </div>
+            ) : <>
             <div className="caos-invite-grid">
               <div className="caos-invite-code">
                 <span>{t('lobby.roomCode')}</span>
@@ -154,11 +178,12 @@ export function HostLobby({
                 : <div className="caos-qr-placeholder" role="img" aria-label={t('lobby.generatingQr')}><QrCode size={44} aria-hidden="true" /></div>}
             </div>
              <a className="caos-invite-link" href={address} target="_blank" rel="noreferrer">{address}</a>
+            </>}
              <div className="caos-lobby-start">
                <div>
                  <strong>{activeCount}/8 · {t('lobby.participantsTitle')}</strong>
                  {reservedCount > 0 && <p>{t('lobby.reservedSeats', { count: reservedCount })}</p>}
-                 <p role="status">{status || (canStart ? t('lobby.readyHint') : t('lobby.minPlayersHint'))}</p>
+                 <p role="status">{status || (settings.teams && !canStart ? t('show.rules') : canStart ? t('lobby.readyHint') : t('lobby.minPlayersHint'))}</p>
                </div>
                <button type="button" className="caos-button caos-primary" onClick={onStart} disabled={!canStart}>
                  <Play size={18} fill="currentColor" /> {t('lobby.startGame')}
@@ -179,7 +204,7 @@ export function HostLobby({
                   <li key={player.id}>
                     <AvatarArt character={player} className="caos-roster-art" />
                     <div>
-                      <strong title={player.name}>{player.name}</strong>
+                      <strong title={player.name}>{player.team && <span className="team-tag" data-team={player.team}>{player.team}</span>}{player.name}</strong>
                       <small>
                         {player.isBot
                           ? `${t('lobby.botMemeBadge')}${
@@ -235,6 +260,22 @@ export function HostLobby({
 
           <section className="caos-panel caos-config" aria-labelledby="config-title">
             <div className="caos-panel-heading"><SlidersHorizontal size={19} /><h2 id="config-title">{t('lobby.matchConfig')}</h2></div>
+            <ShowOptions room={room} change={onSettings} />
+            <div className="party-settings">
+              <label className="caos-label">{t('party.title')}
+                <input className="caos-input" maxLength={32} placeholder={t('common.brandName')}
+                  value={title} onChange={e => setTitle(e.target.value)}
+                  onBlur={() => { if (title.trim() !== settings.showName) onSettings({ showName: title }); }}
+                  onKeyDown={e => { if (e.key === 'Enter') e.currentTarget.blur(); }} />
+              </label>
+              <label className="caos-label">{t('party.pack')}
+                <select className="caos-input" value={settings.pack || 'all'} onChange={e => onSettings({ pack: e.target.value })}>
+                  {['all', 'pop', 'world', 'science', 'weekend'].map(id =>
+                    <option key={id} value={id}>{t('party.' + id)}</option>)}
+                </select>
+              </label>
+            </div>
+            {settings.pack !== 'all' && <p className="caos-lang-hint">{room.themes.map(tTheme).join(' · ')}</p>}
             <LanguageSelector
               id="host-room-lang"
               variant="panel"
@@ -341,7 +382,8 @@ export function HostLobby({
               <input
                 type="checkbox"
                 className="mt-1 size-4 accent-[var(--caos-gold)]"
-                checked={nightCupEnabled}
+                disabled={settings.teams}
+                checked={!settings.teams && nightCupEnabled}
                 onChange={(event) => onSettings({ nightCup: event.target.checked })}
               />
               <span className="flex-1 text-xs">

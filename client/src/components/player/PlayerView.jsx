@@ -1,3 +1,6 @@
+import { ShowPanel } from '../common/ShowPanel.jsx';
+import { usePhone, useIceTilt } from './usePhone.js';
+import { MatchRecap } from '../common/MatchRecap.jsx';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { PLAYER_SESSION_KEY, readPlayerSession } from '../../utils/playerSession.js';
 import { Award, Check, Eye, EyeOff, Sparkles, Trophy } from 'lucide-react';
@@ -73,9 +76,9 @@ function formatAwardDesc(t, award) {
   return raw.replace(/\s*[(\uFF08][^)\uFF09]*\{count\}[^)\uFF09]*[)\uFF09]/g, '').trim();
 }
 
-export function PlayerView({ initialCode = '', onBack }) {
+export function PlayerView({ demo = false, initialCode = '', onBack }) {
   const { socket, connected, connectionId, publicState, setPublicState, privateState, setPrivateState } = useSocket();
-  const { t, tTheme, tCard, syncRoomLanguage, reduceFx, toggleReduceFx } = useI18n();
+  const { language, t, tTheme, tCard, syncRoomLanguage, reduceFx, toggleReduceFx } = useI18n();
   const { account, token: authToken } = useAuth();
 
   const [codeInput, setCodeInput] = useState(() => normalizeRoomCode(initialCode));
@@ -89,6 +92,8 @@ export function PlayerView({ initialCode = '', onBack }) {
   }, [account?.displayName]);
   const [selectedAvatar, setSelectedAvatar] = useState(AVATARS[0]);
   const [joined, setJoined] = useState(false);
+  const phone = usePhone(publicState, privateState, joined);
+  const watching = Boolean(publicState?.final && !publicState.final.includes(privateState?.playerId));
   const [errorMsg, setErrorMsg] = useState('');
   const currentSession = useRef(null);
   const playerRootRef = useRef(null);
@@ -201,9 +206,25 @@ export function PlayerView({ initialCode = '', onBack }) {
     return undefined;
   }, [joined, publicState?.phase, publicState?.isBossRound, publicState?.miniGame?.type]);
 
+  const demoConnection = useRef(null);
+  useEffect(() => {
+    if (!demo || !socket || !connectionId || demoConnection.current === connectionId) return;
+    demoConnection.current = connectionId;
+    socket.timeout(8000).emit('player:demo', { language }, (err, res) => {
+      if (socket.id !== connectionId) return;
+      if (err || !res?.ok) {
+        setErrorMsg(t('error'));
+        return;
+      }
+      setPublicState(res.publicState);
+      setPrivateState(res.privateState);
+      setJoined(true);
+    });
+  }, [demo, socket, connectionId, language, t, setPublicState, setPrivateState]);
+
   // O token restaura a identidade sempre que a conexão muda.
   useEffect(() => {
-    if (!socket || !connectionId) return;
+    if (demo || !socket || !connectionId) return;
     const saved = currentSession.current || readPlayerSession();
     const targetCode = normalizeRoomCode(initialCode);
     if (!isRoomCode(saved?.code) || !saved?.token || (!currentSession.current && targetCode && saved.code !== targetCode)) {
@@ -231,7 +252,7 @@ export function PlayerView({ initialCode = '', onBack }) {
       }
     });
     return () => { active = false; };
-  }, [socket, connectionId, initialCode, setPublicState, setPrivateState, t]);
+  }, [demo, socket, connectionId, initialCode, setPublicState, setPrivateState, t]);
 
   // Sincroniza idioma exibido com o idioma da sala quando conectado
   useEffect(() => {
@@ -374,7 +395,7 @@ export function PlayerView({ initialCode = '', onBack }) {
 
       if (
         publicState?.phase === 'QUESTION' &&
-        !qEffects.isBlockedByOverlay &&
+        !watching && !qEffects.isBlockedByOverlay &&
         privateState?.myAnswer === null &&
         ['1', '2', '3', '4'].includes(e.key)
       ) {
@@ -510,6 +531,13 @@ export function PlayerView({ initialCode = '', onBack }) {
     onBack();
   };
 
+  useIceTilt(phone.ice && phone.tilt, () => socket.emit('player:hitIce', {}));
+
+  if (demo && (!joined || !connected || !privateState || !publicState)) {
+    return <MenuFrame><main className="caos-wrap"><MenuBack onBack={onBack} />
+      <p role="status">{errorMsg || t('loading')}</p></main></MenuFrame>;
+  }
+
   if (joined && (!connected || !publicState || !privateState)) {
     return (
       <MenuFrame>
@@ -537,14 +565,14 @@ export function PlayerView({ initialCode = '', onBack }) {
 
   const code = publicState.code;
   const me = publicState.players.find((p) => p.id === privateState.playerId);
-  const rivals = publicState.players.filter((p) => p.id !== privateState.playerId);
+  const rivals = publicState.players.filter((p) => p.id !== privateState.playerId && (!me?.team || p.team !== me.team));
   const hand = privateState.hand || [];
   const normalHand = getNormalHandCards(hand);
   const legendaryCount = hand.length - normalHand.length;
   const focusFireCap = publicState.settings?.focusFireCap ?? 2;
   const activeCard = hand.find((c) => c.instanceId === selectedCardId) || hand[0] || null;
   const activeTargetId =
-    selectedTargetId ||
+    rivals.find(r => r.id === selectedTargetId)?.id ||
     rivals.find((r) => !(focusFireCap > 0 && (r.incomingSingleCount || 0) >= focusFireCap))?.id ||
     rivals[0]?.id ||
     null;
@@ -792,6 +820,7 @@ export function PlayerView({ initialCode = '', onBack }) {
       ref={playerRootRef}
       data-lighting={activeLighting}
       data-boss={activeBossId || undefined}
+      data-show-final={publicState.final && publicState.phase !== 'GAME_OVER' ? 'true' : undefined}
       data-player-phase={publicState.phase}
       className="min-h-screen flex flex-col items-center p-3 md:p-5"
       style={{
@@ -802,6 +831,12 @@ export function PlayerView({ initialCode = '', onBack }) {
       }}
     >
       <div className="w-full max-w-5xl flex-1 flex flex-col studio-panel border-3 border-[var(--gold-show)] rounded-3xl overflow-clip shadow-2xl relative">
+        {demo && (
+          <div className="flex items-center justify-between px-3 py-1 text-sm font-black text-yellow-200">
+            <span>{t('party.practice')} · {publicState.round}/3</span>
+            <button type="button" className="caos-top-link" onClick={onBack}>{t('common.menuInitial')}</button>
+          </div>
+        )}
         {/* Header Unificado (PC & Celular) */}
         <div className="player-phase-header bg-black/60 px-4 py-3 flex flex-wrap items-center justify-between gap-2 border-b border-[var(--studio-border)]">
           <div className="player-question-identity flex items-center gap-2.5">
@@ -821,8 +856,8 @@ export function PlayerView({ initialCode = '', onBack }) {
                 )}
               </div>
               <div className="text-xs font-bold text-cyan-300 flex items-center gap-1.5 flex-wrap mt-0.5 tabular-nums">
-                <span>{publicState.langMeta?.flag} {t('badges.roomGoal', { code, score: publicState.settings.targetScore })}</span>
-                {publicState.settings?.deckMode === 'ladder' && publicState.round > 0 && (
+                {!demo && <span>{publicState.settings.showName || publicState.langMeta?.flag} {t('badges.roomGoal', { code, score: publicState.settings.targetScore })}</span>}
+                {!demo && publicState.settings?.deckMode === 'ladder' && publicState.round > 0 && (
                   <span className="px-2 py-0.5 rounded-full bg-indigo-700 border border-cyan-300 text-xs font-black text-cyan-100">
                     🎭 {t('act.badge', { act: publicState.currentAct || 1 }, `Ato ${publicState.currentAct || 1}/3`)}
                   </span>
@@ -880,8 +915,19 @@ export function PlayerView({ initialCode = '', onBack }) {
           </div>
         </div>
 
+        {publicState.round === 1 && ['QUESTION_READING', 'REVEAL'].includes(publicState.phase) &&
+          shouldShowTip('guide' + publicState.phase) && (
+            <FirstTimeTip className="mx-3 mt-2" text={t(publicState.phase === 'REVEAL' ? 'party.guideScore' : 'party.guideQuiz')}
+              onDismiss={() => dismissTip('guide' + publicState.phase)} />
+          )}
+        <ShowPanel room={publicState} me={me} ready={readySent} />
+        {phone.ice && !phone.denied && window.DeviceOrientationEvent && (
+          <button type="button" className="show-notice" disabled={phone.tilt} onClick={phone.enableTilt}>
+            {t(phone.tilt ? 'show.tiltHelp' : 'show.tilt')}
+          </button>
+        )}
         {/* Barra de Corrida & Match Point */}
-        {publicState.phase !== 'LOBBY' && publicState.phase !== 'GAME_OVER' && me && (
+        {!demo && !me?.team && !publicState.final && publicState.phase !== 'LOBBY' && publicState.phase !== 'GAME_OVER' && me && (
           <div className="player-race-section px-4 py-2 bg-black/35 border-b border-white/10 space-y-1.5">
             <div className="player-race-progress"><RaceBar player={me} targetScore={publicState.settings.targetScore} /></div>
             {me.matchPoint && (
@@ -1050,7 +1096,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                 <BossRoundBanner state={publicState} variant="compact" />
                 {activeCard?.targetType === 'single' && shouldShowTip('firstTargetCard') ? (
                   <FirstTimeTip
-                    text={t('ux.changeTargetTip', null, 'Escolha outro rival se quiser trocar o alvo.')}
+                    text={t('party.guideCard')}
                     onDismiss={() => dismissTip('firstTargetCard')}
                   />
                 ) : publicState.isBossRound && shouldShowTip('firstBoss') ? (
@@ -1077,7 +1123,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                           </span>
                         )}
                       </div>
-                      <span className="text-xs font-bold text-fuchsia-200">{t('preparation.clickToSelect')}</span>
+                      <span className="text-xs font-bold text-fuchsia-200">{selectedCardId ? t('show.swipe') : t('preparation.clickToSelect')}</span>
                     </div>
 
                     <div className="flex items-end gap-2.5 overflow-x-auto snap-x snap-mandatory pt-4 pb-1 sm:pt-7 sm:pb-2 px-2">
@@ -1101,6 +1147,9 @@ export function PlayerView({ initialCode = '', onBack }) {
                               type="button"
                               aria-label={c.name}
                               aria-pressed={isSelected}
+                              style={{ touchAction: selectedCardId === c.instanceId ? 'pan-x' : 'auto' }}
+                              {...(selectedCardId === c.instanceId && !playBlockedInPrep && !readySent
+                                ? phone.swipe(() => handlePlayCard(c)) : {})}
                               onClick={() => {
                                 soundEngine.playMicroSfx('click');
                                 setSelectedCardId(c.instanceId);
@@ -1605,7 +1654,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                           <button
                             key={origIdx}
                             type="button"
-                            disabled={eliminated || hasPickedAny}
+                            disabled={watching || eliminated || hasPickedAny}
                             onClick={() => qEffects.handleOptionClick(origIdx)}
                             style={{
                               transform: qEffects.runawayActive
@@ -1731,7 +1780,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                         <AvatarArt character={me} mood={reactionMood} size="xl" />
                       </div>
                       <h2 className="text-3xl font-black text-yellow-300 telop-text">
-                        {myRes?.isCorrect
+                        {watching ? t('show.grandFinal') : myRes?.isCorrect
                           ? t('reveal.youGotIt')
                           : myRes?.riggedSaved
                             ? t('reveal.riggedJudgeTitle')
@@ -2148,15 +2197,15 @@ export function PlayerView({ initialCode = '', onBack }) {
 
             {/* GAME OVER */}
             {publicState.phase === 'GAME_OVER' && (() => {
-              const sortedFinal = [...publicState.players].sort((a, b) => b.score - a.score);
-              const myRank = Math.max(1, sortedFinal.findIndex((p) => p.id === privateState.playerId) + 1);
+              const myRank = me?.team ? publicState.teams.findIndex(team => team.id === me.team) + 1
+                : 1 + publicState.players.filter(p => p.score > privateState.score).length;
               const myAwards = (publicState.nightAwards || []).filter(
                 (a) => a.playerId === privateState.playerId
               );
               const series = publicState.series;
               const myCupWins = series?.enabled ? series.wins?.[privateState.playerId] || 0 : 0;
               const cupChampion = series?.finished && publicState.players.find(p => p.id === series.champion);
-              const isWinner = publicState.winner?.id === privateState.playerId;
+              const isWinner = publicState.winner?.members?.includes(privateState.playerId) || publicState.winner?.id === privateState.playerId;
 
               return (
               <div
@@ -2185,7 +2234,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                   <>
                     <AvatarArt character={me} mood={me?.mood} size="xl" />
                     <h2 className="text-3xl font-black text-yellow-300 telop-text">
-                      {t('gameOver.championBanner', { name: publicState.winner?.name })}
+                      {publicState.winner?.tied ? t('party.tie') : t('gameOver.championBanner', { name: publicState.winner?.name })}
                     </h2>
                   </>
                 )}
@@ -2206,6 +2255,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                   <div className="text-xl font-black tabular-nums">{t('gameOver.yourFinalScore', { score: privateState.score })}</div>
                 )}
 
+                <MatchRecap room={publicState} playerId={privateState.playerId} />
                 {myAwards.length > 0 && (
                   <div className="w-full max-w-md space-y-2">
                     {myAwards.map((award) => {
@@ -2228,7 +2278,7 @@ export function PlayerView({ initialCode = '', onBack }) {
                   </div>
                 )}
 
-                <p className="text-xs text-white/75">{t('gameOver.waitHostRestart')}</p>
+                {!demo && <p className="text-xs text-white/75">{t('gameOver.waitHostRestart')}</p>}
 
                 <a
                   href="/?mode=host&host=1&source=guest_cta"

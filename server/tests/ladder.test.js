@@ -230,3 +230,87 @@ test('adaptação da progressão de mão por tipo de jogo (deckMode x preset)', 
     }
   }
 });
+
+test('abertura e revanche dão a todos uma sabotagem real, sem duplicar cartas', t => {
+  const manager = new RoomManager(null);
+  for (const deckMode of ['ladder', 'classic_18', 'chaos_total_63']) {
+    for (const preset of ['fast', 'standard', 'marathon']) {
+      const room = manager.createRoom('host');
+      t.after(() => manager.destroyRoom(room.code));
+      room.updateSettings({ deckMode, preset, seed: 42 });
+      const a = room.addPlayer({ socketId: 'a', name: 'Ana' }).player;
+      const b = room.addPlayer({ socketId: 'b', name: 'Bia' }).player;
+      for (let i = 0; i < 6; i++) room.addBot();
+      assert.equal(room.startVetoPhase().ok, true);
+      const check = () => {
+        assert.equal(room.players.size, 8);
+        const cards = [...room.deck.drawPile];
+        for (const p of room.players.values()) {
+          assert.equal(p.hand[0].type, 'sabotage');
+          assert.equal(p.hand.length, room.getHandProgressionConfig().initialHandSize);
+          cards.push(...p.hand);
+        }
+        assert.equal(new Set(cards.map(c => c.instanceId)).size, cards.length);
+        assert.equal(cards.length, room.deck.getActiveCatalog().reduce((sum, c) => sum + c.copies, 0));
+      };
+      check();
+      assert.ok(room.challenge(a.id, b.id).error);
+      room.finishVetoPhase();
+      assert.equal(room.playCard(a.id, a.hand[0].instanceId, b.id).ok, true);
+      room.finishGame(a);
+      assert.equal(room.getPublicState().recap.find(row => row.id === a.id).targets[b.id], 1);
+      assert.ok(room.challenge(a.id, a.id).error);
+      assert.equal(room.challenge(a.id, b.id).ok, true);
+      assert.equal(room.challenge(b.id, a.id).ok, true);
+      assert.equal(room.getPublicState().challenges[b.id], a.id);
+      assert.equal(room.startRematch().ok, true);
+      check();
+      assert.equal(room.challenges.size, 0);
+      assert.equal(room.getPublicState().recap, undefined);
+      room.destroy();
+    }
+  }
+});
+
+test('treino começa com tinta, dois bots e termina na terceira pergunta mesmo em empate', t => {
+  const manager = new RoomManager(null);
+  const room = manager.createRoom(null);
+  t.after(() => manager.destroyRoom(room.code));
+  const player = room.startDemo('guest', 'pt');
+  assert.equal(player.hand[0].id, 'squid_ink');
+  assert.equal([...room.players.values()].filter(p => p.isBot).length, 2);
+  for (let i = 1; i <= 3; i++) {
+    assert.equal(room.phase, 'PREPARATION');
+    assert.equal(room.round, i);
+    room.finishPreparationPhase();
+    room.startQuestionPhase();
+    room.finishQuestionPhase();
+    for (const p of room.players.values()) p.score = 0;
+    room.revealContinuation();
+  }
+  assert.equal(room.phase, 'GAME_OVER');
+  assert.equal(room.getPublicState().winner.tied, true);
+  assert.equal(room.series.enabled, false);
+});
+
+test('pacotes limitam veto e perguntas até com dificuldade filtrada', t => {
+  const manager = new RoomManager(null);
+  const room = manager.createRoom('host');
+  t.after(() => manager.destroyRoom(room.code));
+  const bank = room.questionBank;
+  const all = bank.getThemes();
+  for (const pack of ['pop', 'science', 'weekend', 'world']) {
+    room.updateSettings({ pack, showName: ' Festa ', streamer: true });
+    const themes = bank.getThemes();
+    assert.ok(themes.length >= 4 && themes.length < all.length);
+    bank.setBannedThemes(themes.slice(0, 2));
+    for (let i = 0; i < 10; i++) {
+      const q = bank.drawQuestion(null, { allowedDifficulties: [5] });
+      assert.ok(bank.getAllowedThemes().includes(q.theme));
+    }
+    assert.equal(room.settings.showName, 'Festa');
+    assert.equal(room.settings.streamer, true);
+  }
+  room.updateSettings({ pack: 'invalid' });
+  assert.deepEqual(bank.getThemes(), all);
+});

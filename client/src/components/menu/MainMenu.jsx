@@ -252,6 +252,9 @@ export function MainMenu({ onSelect }) {
                 {t('menu.joinWithCodeBtn')}
               </button>
             </div>
+            <button type="button" className="caos-top-link demo-start" onClick={() => select('demo')}>
+              <Play size={16} aria-hidden="true" /> {t('party.demo', null, 'Experimentar agora · 3 perguntas com bots')}
+            </button>
             <div className="caos-mobile-catalogs">
               {CATALOGS.map(({ mode, icon: Icon }) => (
                 <button key={mode} type="button" className="caos-top-link" onClick={() => openCatalog(mode)}>
@@ -370,7 +373,7 @@ export function MainMenu({ onSelect }) {
       </dialog>
 
       {catalogMode && (
-        <Suspense fallback={<span role="status">{t('common.loading')}</span>}>
+        <Suspense fallback={<span role="status">{t('loading')}</span>}>
           <CatalogModal mode={catalogMode} onClose={() => setCatalogMode(null)} />
         </Suspense>
       )}

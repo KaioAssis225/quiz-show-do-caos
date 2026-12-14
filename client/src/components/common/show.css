@@ -1,0 +1,60 @@
+.show-options {
+  display:grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 20px;
+  padding:14px; margin-block:12px; background:linear-gradient(115deg,#101638,#23173c);
+  border:1px solid #645079; border-radius:16px;
+}
+.show-options fieldset { min-width:0 }
+.show-options legend,.show-options label,.show-wait button,.show-shields,.show-notice,.show-final strong {
+  display:flex; align-items:center; gap:6px; font-weight:800;
+}
+.show-options p,.show-history { grid-column:1/-1; color:#ddd6fe; font-size:.875rem; }
+.show-switches,.show-wait,.show-reactions,.show-shields,.show-final {
+  display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:6px;
+}
+.show-switches { margin-block:8px; }
+.show-switches button { flex:1; }
+.show-toggles {display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:6px;}
+.show-options label { cursor:pointer; font-size:.9rem; min-height:42px; }
+.show-options label:has(:disabled) { opacity:.6; cursor:default }
+.show-options input { width:18px; height:18px; flex:none; accent-color:#facc15; }
+.show-options button,.show-wait button,.show-shields button,.show-final button,.show-history button,.show-replay-btn {
+  min-height:42px; padding:6px 10px; background:#151734; border:1px solid #747598;
+  border-radius:12px; color:#faf5ff; font-size:.86rem; font-weight:800; cursor:pointer;
+  overflow-wrap:anywhere;
+}
+.show-options button[aria-pressed=true],.show-final button[aria-pressed=true],.show-replay-btn {
+  color:#171028; background:#facc15; border-color:#fef3c7;
+}
+.show-history { text-align:start; padding:8px; }
+.show-history summary { cursor:pointer; color:#67e8f9; font-weight:800; }
+.show-history div {border-top:1px solid #ffffff30; margin-top:8px; padding-block:6px;}
+.show-wait,.show-shields { padding:6px; font-size:.83rem; }
+.show-reactions { gap:4px; }
+.show-reactions button { font-size:1.25rem; width:44px; padding:4px; justify-content:center; }
+.show-wait button:disabled,.show-shields button:disabled { cursor:default; opacity:.55; }
+.show-toast { position:fixed; inset-block-start:14%; inset-inline-end:4%; z-index:48; pointer-events:none;
+  display:flex; align-items:center; gap:10px; border-radius:24px; border:2px solid #fde047;
+  background:#110d2c; padding:6px 16px; font-weight:900; color:white; box-shadow:0 8px 36px #0009; }
+.show-toast span { font-size:2rem }
+.show-notice { text-align:center; justify-content:center; font-size:.9rem; color:#fef08a; padding:6px; background:#201840; overflow-wrap:anywhere; }
+button.show-notice { border:1px solid #fef08a; min-height:44px; }
+.show-teams,.show-champions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; padding:6px; text-align:center; }
+.show-teams>div,.show-champions section,.team-tag { padding:5px 8px; color:white; border-radius:12px; overflow-wrap:anywhere }
+[data-team=A] {background:#174689; border:1px solid #60ccff;}
+[data-team=B] {background:#881651; border:1px solid #f9a8d4;}
+.team-tag {display:inline-block; padding:1px 4px; margin-inline-end:4px;}
+.show-teams small,.show-teams b { display:block; font-size:.78rem; }
+.show-champions section div {display:flex; align-items:center; gap:8px; margin:10px; font-size:.9rem;}
+.show-final { color:#fef3c7; padding:8px; background:linear-gradient(100deg,#581c87,#881337); border-radius:14px; border:1px solid #fcd34d; }
+[data-show-final=true] { box-shadow:inset 0 0 90px #db277744; }
+.show-replay { padding:18px 10px; margin-top:12px; border-radius:16px; display:grid; place-items:center;
+  gap:10px; background:radial-gradient(ellipse at top,#7c3aed77,#151734); color:white; font-size:1.12rem;}
+@keyframes showRise {from {opacity:0; transform:translateY(14px) scale(.97)} to {opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference) {
+  html:not([data-reduce-fx=true]) :is(.show-toast,.show-replay,.show-final) { animation:showRise .3s ease-out; }
+}
+@media (max-width:760px) {
+  .show-options {grid-template-columns:1fr;}
+  .show-teams {font-size:.8rem;}
+  .show-champions section div {margin:4px;flex-wrap:wrap;}
+}

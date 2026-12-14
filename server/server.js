@@ -1,3 +1,4 @@
+import { handleSocial } from './game/Show.js';
 import express from 'express';
 import http from 'http';
 import os from 'os';
@@ -558,6 +559,28 @@ export function attachSocketHandlers(socket) {
     });
   }
 
+  socket.on('player:demo', ({ language } = {}, cb) => {
+    if (socket.data.hostRoomCode || socket.data.roomCode) return cb?.({ error: 'busy' });
+    const room = roomManager.createRoom(null);
+    const player = room.startDemo(socket.id, language);
+    socket.data.demoCode = room.code;
+    socket.data.roomCode = room.code;
+    socket.data.playerId = player.id;
+    cb?.({ ok: true, publicState: room.getPublicState(), privateState: room.getPrivateState(player.id) });
+  });
+
+  socket.on('party:action', (payload, cb) => {
+    const ctx = getPlayerContext();
+    const ok = Boolean(ctx && handleSocial(ctx.room, ctx.playerId, payload?.action, payload?.value));
+    if (typeof cb === 'function') cb({ ok });
+  });
+  socket.on('party:ping', cb => { if (typeof cb === 'function') cb(); });
+
+  socket.on('player:challenge', ({ targetId } = {}, cb) => {
+    const ctx = getPlayerContext();
+    cb?.(ctx ? ctx.room.challenge(ctx.playerId, targetId) : { error: 'unavailable' });
+  });
+
   // PLAYER: Entrar ou reconectar na sala
   socket.on('player:join', ({ code, name, avatar, emoji, color, token, authToken }, cb) => {
     const normalizedCode = normalizeRoomCode(code);
@@ -566,7 +589,7 @@ export function attachSocketHandlers(socket) {
       return;
     }
     const room = roomManager.getRoom(normalizedCode);
-    if (!room) {
+    if (!room || room.demo || socket.data.demoCode) {
       cb?.({ error: 'Sala não encontrada.', errorKey: 'lobby.roomNotFound' });
       return;
     }
@@ -763,6 +786,7 @@ export function attachSocketHandlers(socket) {
   });
 
   socket.on('disconnect', () => {
+    if (socket.data.demoCode) roomManager.destroyRoom(socket.data.demoCode);
     roomManager.handleDisconnect(socket.id);
   });
 }

@@ -634,7 +634,12 @@ export function HostView({ initialSource = 'menu', onBack }) {
             if (prepSecs <= 4) {
               voiceHost.speak(`Tema ${themeLabel}! Vai logo.`, { language: roomSpeechLang });
             } else {
-              const prepGroup = resolvePreparationCueGroup(publicState);
+              const prepGroup =
+                (publicState.round || 1) === 1 &&
+                publicState.settings?.teams &&
+                hasNarratorWav('teams_start-01')
+                  ? 'teams_start'
+                  : resolvePreparationCueGroup(publicState);
               playNarratorCueGroup(prepGroup, '', `Tema: ${themeLabel} · `);
             }
           } else {
@@ -653,14 +658,18 @@ export function HostView({ initialSource = 'menu', onBack }) {
           const questionSpeechLang = publicState.question.langMeta?.speechLang || roomSpeechLang;
           let introCue = null;
           if (roomLang === 'pt') {
-            const hasRobozaoWav = [1, 2, 3, 4, 5].some((n) =>
-              hasNarratorWav(`robozao_intro-0${n}`)
-            );
-            const isFirstRound = (publicState.round || 1) === 1;
-            if (hasRobozaoWav && (isFirstRound || Math.random() < 0.35)) {
-              introCue = pickNarratorCue('robozao_intro', hasNarratorWav);
-            } else if (isFirstRound || Math.random() < 0.4) {
-              introCue = pickNarratorCue('suspense_intro', hasNarratorWav);
+            if (publicState.final && hasNarratorWav('final_open-01')) {
+              introCue = pickNarratorCue('final_open', hasNarratorWav);
+            } else {
+              const hasRobozaoWav = [1, 2, 3, 4, 5].some((n) =>
+                hasNarratorWav(`robozao_intro-0${n}`)
+              );
+              const isFirstRound = (publicState.round || 1) === 1;
+              if (hasRobozaoWav && (isFirstRound || Math.random() < 0.35)) {
+                introCue = pickNarratorCue('robozao_intro', hasNarratorWav);
+              } else if (isFirstRound || Math.random() < 0.4) {
+                introCue = pickNarratorCue('suspense_intro', hasNarratorWav);
+              }
             }
           }
           voiceHost.playRobozaoQuestion(publicState.question.question, {
@@ -779,7 +788,31 @@ export function HostView({ initialSource = 'menu', onBack }) {
 
           if (!reveal?.correctText) return;
           if (publicState.spotlight?.round === publicState.round) {
-            voiceHost.speak(highlight(publicState, publicState.spotlight, t), { language: roomSpeechLang });
+            const spotText = highlight(publicState, publicState.spotlight, t);
+            const spotCueMap = {
+              rivals: 'show_rivals',
+              revenge: 'show_rivals',
+              duel: 'show_rivals',
+              comeback: 'show_comeback',
+              last: 'show_last_sec',
+              hot: 'show_hot_streak',
+              cold: 'show_cold_streak',
+              ally: 'ally_shield'
+            };
+            const spotGroup = spotCueMap[publicState.spotlight.kind];
+            if (roomLang === 'pt' && spotGroup) {
+              const spotCue = pickNarratorCue(spotGroup, hasNarratorWav);
+              if (spotCue && hasNarratorWav(spotCue.id)) {
+                voiceHost.playCue({
+                  lang: 'pt',
+                  speaker: 'narrador',
+                  lineId: spotCue.id,
+                  fallbackText: `${spotText} · ${spotCue.text}`
+                });
+                return;
+              }
+            }
+            voiceHost.speak(spotText, { language: roomSpeechLang });
             return;
           }
 
@@ -859,6 +892,21 @@ export function HostView({ initialSource = 'menu', onBack }) {
               ? `${champion.name} venceu o Quiz do Caos! Palmas, seus invejosos!`
               : t('gameOver.chaosChampionTitle', { name: champion.name });
           if (
+            roomLang === 'pt' &&
+            publicState.settings?.teams &&
+            champion.team &&
+            hasNarratorWav('teams_win-01')
+          ) {
+            playNarratorCueGroup('teams_win', winFallback, `🏆 ${champion.name} · `);
+          } else if (
+            roomLang === 'pt' &&
+            publicState.final &&
+            (hasNarratorWav('final_upset-01') || hasNarratorWav('final_hold-01'))
+          ) {
+            const isUpset = publicState.final[1] && champion.id === publicState.final[1];
+            const finalGroup = isUpset && hasNarratorWav('final_upset-01') ? 'final_upset' : 'final_hold';
+            playNarratorCueGroup(finalGroup, winFallback, `🏆 ${champion.name} · `);
+          } else if (
             roomLang === 'pt' &&
             charId &&
             voiceHost.hasDubbing({ speaker: `personagens/${charId}`, phase: 'game_over', prefix: 'match_win' })

@@ -199,12 +199,15 @@ test('W3-T02/T05: cobertura em disco dos 9 chefões, 12 personagens, 5 plateia-r
 
   const ids06 = parseScriptLineIds(script06);
   const uniqueIds06 = parseScriptLineIds(script06, { unique: true });
-  assert.equal(ids06.length, 585, 'Roteiro 06 tem 585 takes');
-  assert.equal(uniqueIds06.length, 237, 'Roteiro 06 tem 237 IDs únicos');
+  assert.equal(ids06.length, 609, 'Roteiro 06 tem 609 takes');
+  assert.equal(uniqueIds06.length, 261, 'Roteiro 06 tem 261 IDs únicos');
   assert.ok(ids06.includes('welcome-01'));
   assert.ok(ids06.includes('robozao_intro-01'));
   assert.ok(ids06.includes('mg_odd_or_even-01'));
   assert.ok(ids06.includes('mg_bomb_vaults-02'));
+  assert.ok(ids06.includes('final_open-01'));
+  assert.ok(ids06.includes('teams_win-02'));
+  assert.ok(ids06.includes('recap_open-01'));
   assert.ok(ids06.includes('go-01'));
   assert.ok(ids06.includes('one_correct-01'));
 

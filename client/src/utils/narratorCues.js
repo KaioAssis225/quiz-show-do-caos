@@ -169,6 +169,54 @@ export const NARRATOR_CUE_GROUPS = Object.freeze({
   mg_bomb_vaults: [
     { id: 'mg_bomb_vaults-01', text: 'Cofres da Bomba! Escolham um cofre pra abrir — um esconde a Carta Lendária e o resto é só fumaça.' },
     { id: 'mg_bomb_vaults-02', text: 'Hora de testar a sorte nos Cofres da Bomba! Cliquem no cofre certo e rezem pra não explodir na cara.' }
+  ],
+  teams_start: [
+    { id: 'teams_start-01', text: 'Batalha de equipes no palco! Time A contra Time B — e lembrem que cada um tem um escudo de aliado pra salvar o colega.' },
+    { id: 'teams_start-02', text: 'Hoje o caos é em dupla e trio! Escolham bem quem proteger, porque se um afundar, leva o time inteiro junto.' }
+  ],
+  ally_shield: [
+    { id: 'ally_shield-01', text: 'Olha que bonito, jogou escudo pro colega de time! Quero ver se a amizade dura até o fim da rodada.' },
+    { id: 'ally_shield-02', text: 'Escudo de aliado na mesa! Um salvando a pele do outro — fofo, quase me emocionei.' }
+  ],
+  final_open: [
+    { id: 'final_open-01', text: 'Tudo ou Nada no palco! Dois finalistas, doze segundos, zero cartas. Quem acertar primeiro leva o troféu!' },
+    { id: 'final_open-02', text: 'Empate na boca do gol! Apaguem as luzes, produção — doze segundos no relógio, sem carta e sem perdão!' }
+  ],
+  show_rivals: [
+    { id: 'show_rivals-01', text: 'Isso aí já virou perseguição pessoal no palco! Produção, traz a pipoca que o clima azedou.' },
+    { id: 'show_rivals-02', text: 'Que troca de carinho maravilhosa! Adoro quando a rivalidade sai do controle.' }
+  ],
+  show_comeback: [
+    { id: 'show_comeback-01', text: 'Do último lugar direto pro topo! Que virada absurda, produção — o líder antigo tá em choque.' },
+    { id: 'show_comeback-02', text: 'Saiu da lanterna pra liderança numa tacada só! Agora sim o palco pegou fogo.' }
+  ],
+  show_last_sec: [
+    { id: 'show_last_sec-01', text: 'No apagar das luzes! Acertou no último segundo com o cronômetro gritando.' },
+    { id: 'show_last_sec-02', text: 'Que sangue frio! Salvou a resposta faltando menos de um segundo no relógio.' }
+  ],
+  show_hot_streak: [
+    { id: 'show_hot_streak-01', text: 'Cinco acertos seguidos! Alguém taca uma sabotagem nesse ser humano antes que ele ganhe sozinho.' },
+    { id: 'show_hot_streak-02', text: 'Pegou fogo no estúdio! Cinco em sequência sem errar uma — a mesa tá assistindo de camarote?' }
+  ],
+  show_cold_streak: [
+    { id: 'show_cold_streak-01', text: 'Três erros seguidos! Alguém verifica se esse celular ainda tá ligado.' },
+    { id: 'show_cold_streak-02', text: 'A zica bateu forte! Três rodadas errando tudo — nem chutando de olho fechado dava tão ruim.' }
+  ],
+  final_upset: [
+    { id: 'final_upset-01', text: 'VIRADA HISTÓRICA NO TUDO OU NADA! O vice-líder roubou o troféu no último suspiro!' },
+    { id: 'final_upset-02', text: 'Inacreditável! O líder dormiu no ponto e perdeu o título na pergunta decisiva!' }
+  ],
+  final_hold: [
+    { id: 'final_hold-01', text: 'Sobreviveu ao Tudo ou Nada! O líder segurou a coroa na marra até o último segundo.' },
+    { id: 'final_hold-02', text: 'Ninguém tirou o troféu da mão do líder! Final dramática e título confirmado no telão.' }
+  ],
+  teams_win: [
+    { id: 'teams_win-01', text: 'Vitória de equipe no Quiz do Caos! Trabalho em grupo e traição sincronizada deram resultado!' },
+    { id: 'teams_win-02', text: 'O time campeão fechou o placar! Podem comemorar juntos, que o outro lado já tá se culpando.' }
+  ],
+  recap_open: [
+    { id: 'recap_open-01', text: 'Solta o replay, produção! Hora de rever os maiores absurdos dessa partida.' },
+    { id: 'recap_open-02', text: 'Luzes nos melhores momentos! Vamos passar a limpo cada humilhação da noite.' }
   ]
 });
 

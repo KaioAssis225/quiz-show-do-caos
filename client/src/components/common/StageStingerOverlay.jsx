@@ -91,6 +91,14 @@ export function StageStingerOverlay({ publicState, compact = false }) {
         kind: 'merchant'
       };
       durationMs = 2000;
+    } else if (phase === 'QUESTION_READING' && Array.isArray(publicState.final) && publicState.final.length === 2) {
+      stingerKey = `${code}:R${round}:GRAND_FINAL`;
+      next = {
+        kind: 'grand_final',
+        finalists: publicState.final,
+        players: publicState.players || []
+      };
+      durationMs = 2400;
     }
 
     if (!stingerKey || !next) {
@@ -132,7 +140,9 @@ export function StageStingerOverlay({ publicState, compact = false }) {
       ? t('bosses.' + stinger.boss.id + '.name', null, stinger.boss.name)
       : stinger.kind === 'minigame'
         ? t('minigame.names.' + stinger.miniGame.type, null, MINIGAME_META[stinger.miniGame.type]?.title || stinger.miniGame.name)
-        : t('race.segmentMerchant', null, 'Mercador');
+        : stinger.kind === 'grand_final'
+          ? t('show.grandFinal', null, 'Tudo ou Nada')
+          : t('race.segmentMerchant', null, 'Mercador');
     return (
       <div className="pointer-events-none fixed inset-x-3 top-20 z-40 flex justify-end">
         <div role="status" className="max-w-[18rem] rounded-xl border-2 border-amber-300 bg-slate-950/95 px-3 py-2 text-sm font-black text-amber-100 shadow-lg">
@@ -274,6 +284,59 @@ export function StageStingerOverlay({ publicState, compact = false }) {
 
           <p className="max-w-lg text-sm font-semibold text-white/90 md:text-base">
             {meta.subtitle}
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  if (stinger.kind === 'grand_final') {
+    const [p1, p2] = (stinger.finalists || []).map((id) =>
+      stinger.players.find((p) => p.id === id)
+    );
+    return (
+      <div
+        role="status"
+        aria-live="polite"
+        className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 px-4 backdrop-blur-md animate-in fade-in duration-200"
+      >
+        <div
+          className="relative flex w-full max-w-2xl flex-col items-center gap-4 overflow-hidden rounded-3xl border-4 border-amber-300 bg-gradient-to-b from-fuchsia-950/95 via-purple-950/95 to-slate-950/95 p-6 text-center shadow-2xl md:p-8"
+          style={{ boxShadow: '0 0 70px rgba(251, 191, 36, 0.55)' }}
+        >
+          <button
+            type="button"
+            onClick={dismiss}
+            className="self-end rounded-lg border border-white/35 bg-slate-950 px-2.5 py-1 text-xs font-bold text-white"
+          >
+            {t('ux.skipStinger', null, 'Pular vinheta')}
+          </button>
+          <div className="inline-flex items-center gap-2 rounded-full border-2 border-amber-300/60 bg-black/50 px-4 py-1 text-xs font-black tracking-widest text-amber-300 uppercase">
+            <Sparkles size={16} aria-hidden="true" />
+            <span>{t('show.grandFinal', null, 'TUDO OU NADA')}</span>
+          </div>
+          <h2 className="text-3xl font-black tracking-tight text-amber-200 drop-shadow md:text-5xl">
+            {t('show.grandFinal', null, 'TUDO OU NADA')}
+          </h2>
+          {p1 && p2 && (
+            <div className="flex items-center justify-center gap-5 py-1">
+              <div className="flex flex-col items-center gap-1.5">
+                <AvatarArt character={p1} mood="maldoso" className="size-20 md:size-24" />
+                <span className="max-w-32 truncate text-sm font-black text-white">{p1.name}</span>
+                <span className="text-xs font-extrabold text-amber-300 tabular-nums">{p1.score} pts</span>
+              </div>
+              <span className="text-3xl font-black italic text-amber-300 drop-shadow md:text-4xl">
+                VS
+              </span>
+              <div className="flex flex-col items-center gap-1.5">
+                <AvatarArt character={p2} mood="maldoso" className="size-20 md:size-24" />
+                <span className="max-w-32 truncate text-sm font-black text-white">{p2.name}</span>
+                <span className="text-xs font-extrabold text-amber-300 tabular-nums">{p2.score} pts</span>
+              </div>
+            </div>
+          )}
+          <p className="max-w-lg text-sm font-semibold text-amber-100/95 md:text-base">
+            {t('show.finalRules', null, '12 segundos · Sem cartas · Quem acertar primeiro leva o troféu!')}
           </p>
         </div>
       </div>

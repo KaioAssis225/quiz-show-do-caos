@@ -101,6 +101,12 @@ A narração que roda hoje no telão usa `speechSynthesis`. O projeto também te
 | `normal_after_boss-01` | Primeira rodada normal após o chefão | aliviado falso | “Pronto, o bicho foi embora. Agora quem volta a mandar sou eu.” |
 | `normal_after_boss-02` | Primeira rodada normal após o chefão | irônico | “Sobreviveram ao chefão? Milagre. Pena que o resto do jogo continua.” |
 | `normal_after_boss-03` | Primeira rodada normal após o chefão | sorriso cínico | “Passou o susto. Podem voltar pras cartas agora.” |
+| `teams_start-01` | Abertura de partida no Modo Equipes | grandioso, provocador | “Batalha de equipes no palco! Time A contra Time B — e lembrem que cada um tem um escudo de aliado pra salvar o colega.” |
+| `teams_start-02` | Abertura de partida no Modo Equipes | irônico, animado | “Hoje o caos é em dupla e trio! Escolham bem quem proteger, porque se um afundar, leva o time inteiro junto.” |
+| `ally_shield-01` | Escudo de Aliado ativado na preparação | admirado, sarcástico | “Olha que bonito, jogou escudo pro colega de time! Quero ver se a amizade dura até o fim da rodada.” |
+| `ally_shield-02` | Escudo de Aliado ativado na preparação | sorriso cínico | “Escudo de aliado na mesa! Um salvando a pele do outro — fofo, quase me emocionei.” |
+| `final_open-01` | Abertura da final súbita Tudo ou Nada | tenso, teatral | “Tudo ou Nada no palco! Dois finalistas, doze segundos, zero cartas. Quem acertar primeiro leva o troféu!” |
+| `final_open-02` | Abertura da final súbita Tudo ou Nada | grave, suspense | “Empate na boca do gol! Apaguem as luzes, produção — doze segundos no relógio, sem carta e sem perdão!” |
 
 ### Leitura da pergunta
 
@@ -190,6 +196,16 @@ A narração que roda hoje no telão usa `speechSynthesis`. O projeto também te
 | `winner_pending-01` | Vitória confirmada antes do pódio | suspense suave | “O placar fechou. Segura o nome só mais um segundo.” |
 | `winner_pending-02` | Vitória confirmada antes do pódio | grave, teatral | “Temos um vencedor, mas eu gosto de fazer suspense antes de contar.” |
 | `winner_pending-03` | Vitória confirmada antes do pódio | solene irônico | “Acabou a disputa. Vamos pro pódio.” |
+| `show_rivals-01` | Destaque de rivalidade ou vingança no palco | malicioso, divertido | “Isso aí já virou perseguição pessoal no palco! Produção, traz a pipoca que o clima azedou.” |
+| `show_rivals-02` | Destaque de rivalidade ou vingança no palco | irônico, venenoso | “Que troca de carinho maravilhosa! Adoro quando a rivalidade sai do controle.” |
+| `show_comeback-01` | Destaque de virada saindo da lanterna pro topo | surpresa teatral | “Do último lugar direto pro topo! Que virada absurda, produção — o líder antigo tá em choque.” |
+| `show_comeback-02` | Destaque de virada saindo da lanterna pro topo | animado, impactado | “Saiu da lanterna pra liderança numa tacada só! Agora sim o palco pegou fogo.” |
+| `show_last_sec-01` | Destaque de acerto no último segundo | tenso, admirado | “No apagar das luzes! Acertou no último segundo com o cronômetro gritando.” |
+| `show_last_sec-02` | Destaque de acerto no último segundo | energético leve | “Que sangue frio! Salvou a resposta faltando menos de um segundo no relógio.” |
+| `show_hot_streak-01` | Destaque de cinco acertos seguidos | provocador, animado | “Cinco acertos seguidos! Alguém taca uma sabotagem nesse ser humano antes que ele ganhe sozinho.” |
+| `show_hot_streak-02` | Destaque de cinco acertos seguidos | irônico, agitado | “Pegou fogo no estúdio! Cinco em sequência sem errar uma — a mesa tá assistindo de camarote?” |
+| `show_cold_streak-01` | Destaque de três erros seguidos | deboche seco | “Três erros seguidos! Alguém verifica se esse celular ainda tá ligado.” |
+| `show_cold_streak-02` | Destaque de três erros seguidos | zombaria leve | “A zica bateu forte! Três rodadas errando tudo — nem chutando de olho fechado dava tão ruim.” |
 
 ### Mercador e Tigrinho
 
@@ -288,6 +304,14 @@ A narração que roda hoje no telão usa `speechSynthesis`. O projeto também te
 | `podium-01` | Encerramento no pódio | beijo irônico, leve | “Sobreviveram ao palco de hoje. Agora podem ir até a próxima.” |
 | `podium-02` | Encerramento no pódio | encerramento animado | “Obrigado pela audiência e pelas humilhações. Até o próximo Quiz do Caos.” |
 | `podium-03` | Encerramento no pódio | riso curto final | “Palmas pro campeão! Os derrotados ganham um abraço e a porta da rua. Tchauzinho.” |
+| `final_upset-01` | Virada do vice-líder no Tudo ou Nada | espanto grandioso | “VIRADA HISTÓRICA NO TUDO OU NADA! O vice-líder roubou o troféu no último suspiro!” |
+| `final_upset-02` | Virada do vice-líder no Tudo ou Nada | teatral, elétrico | “Inacreditável! O líder dormiu no ponto e perdeu o título na pergunta decisiva!” |
+| `final_hold-01` | Líder manteve o título no Tudo ou Nada | firme, solene | “Sobreviveu ao Tudo ou Nada! O líder segurou a coroa na marra até o último segundo.” |
+| `final_hold-02` | Líder manteve o título no Tudo ou Nada | irônico, grandioso | “Ninguém tirou o troféu da mão do líder! Final dramática e título confirmado no telão.” |
+| `teams_win-01` | Vitória de equipe confirmada no pódio | celebração animada | “Vitória de equipe no Quiz do Caos! Trabalho em grupo e traição sincronizada deram resultado!” |
+| `teams_win-02` | Vitória de equipe confirmada no pódio | sarcasmo festivo | “O time campeão fechou o placar! Podem comemorar juntos, que o outro lado já tá se culpando.” |
+| `recap_open-01` | Abertura dos Melhores Momentos de doze segundos | apresentador de TV, animado | “Solta o replay, produção! Hora de rever os maiores absurdos dessa partida.” |
+| `recap_open-02` | Abertura dos Melhores Momentos de doze segundos | malicioso, teatral | “Luzes nos melhores momentos! Vamos passar a limpo cada humilhação da noite.” |
 
 ## Chefões
 

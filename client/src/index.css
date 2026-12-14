@@ -1203,3 +1203,47 @@ html[data-reduce-fx="true"] .narrator-anim-evil,
 html[data-reduce-fx="true"] .narrator-anim-robot {
   animation: none !important;
 }
+
+@keyframes narratorFinal {
+  0%, 100% { transform: scale(1) translateY(0); box-shadow: 0 0 14px rgba(251, 191, 36, 0.55); }
+  50% { transform: scale(1.07) translateY(-3px); box-shadow: 0 0 26px rgba(250, 204, 21, 0.9); }
+}
+
+@keyframes narratorTeams {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  25% { transform: scale(1.04) rotate(-2deg); }
+  75% { transform: scale(1.04) rotate(2deg); }
+}
+
+@keyframes narratorComeback {
+  0% { transform: scale(0.84) translateY(5px) rotate(-3deg); }
+  40% { transform: scale(1.14) translateY(-6px) rotate(2deg); }
+  70% { transform: scale(0.98) translateY(0) rotate(-1deg); }
+  100% { transform: scale(1.03) translateY(-1px) rotate(0deg); }
+}
+
+@keyframes narratorRecap {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-3px) rotate(-2deg) scale(1.04); }
+}
+
+.narrator-anim-final    { animation: narratorFinal 0.95s ease-in-out infinite; }
+.narrator-anim-teams    { animation: narratorTeams 1.5s ease-in-out infinite; }
+.narrator-anim-comeback { animation: narratorComeback 0.6s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.narrator-anim-recap    { animation: narratorRecap 1.25s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .narrator-anim-final,
+  .narrator-anim-teams,
+  .narrator-anim-comeback,
+  .narrator-anim-recap {
+    animation: none !important;
+  }
+}
+
+html[data-reduce-fx="true"] .narrator-anim-final,
+html[data-reduce-fx="true"] .narrator-anim-teams,
+html[data-reduce-fx="true"] .narrator-anim-comeback,
+html[data-reduce-fx="true"] .narrator-anim-recap {
+  animation: none !important;
+}

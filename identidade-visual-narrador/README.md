@@ -15,3 +15,11 @@ Identidade visual oficial do apresentador **O Ringmaster Caótico (Puck)** e de 
 - **Visual oficial:** Robô de estúdio retrô prateado e azul-real com visor LED ciano entediado (`-_-`), antena dourada torta com luz vermelha no topo, headset de estúdio, gravatinha borboleta vermelha e ficha branca de teleprompter nas garras.
 - **Asset de produção:** `client/public/assets/narrator/robozao.webp` (`512×512`).
 - **Quando entra:** Automaticamente em `QUESTION_READING` (quando o Robozão assume a leitura do enunciado após a deixa sarcástica do Puck).
+
+## 3. Folha 3 — Poses Especiais P0–P2 (`narrador-sheet-3.webp`)
+- **Asset de produção:** `client/public/assets/narrator/narrador-sheet-3.webp` (`1024×1024`, grade 2×2).
+- **Mapeamento da Grade 2×2:**
+  - **Superior Esquerdo (`0% 0%`) — `final_tudo_ou_nada`:** Final súbita *Tudo ou Nada* (microfone ao alto com raios dourados).
+  - **Superior Direito (`100% 0%`) — `equipes_versus`:** Abertura do *Modo Equipes* (Time A × Time B com brilho coral/ciano).
+  - **Inferior Esquerdo (`0% 100%`) — `comeback_surpresa`:** Virada da lanterna (`comeback`) e acerto no último segundo (`last`).
+  - **Inferior Direito (`100% 100%`) — `claquete_recap`:** Retrospectiva *Melhores Momentos* de 12s (piscadinha + claquete + confete).

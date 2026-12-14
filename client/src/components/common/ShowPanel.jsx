@@ -5,6 +5,7 @@ import { useI18n } from '../../context/I18nContext.jsx';
 import { soundEngine } from '../../utils/soundEngine.js';
 import { AvatarArt } from './AvatarArt.jsx';
 import { GroupHistory } from './GroupHistory.jsx';
+import { NarratorStageBadge } from './NarratorStageBadge.jsx';
 import './show.css';
 
 const emotes = ['😂','😭','🤡','😎','👀','😡','🧠','👏'];
@@ -139,7 +140,7 @@ export function ShowPanel({ room, me, host = false, ready = false }) {
         {byId(room,id)?.name} · ♥ {Object.values(room.cheers).filter(v => v === id).length}
       </button>)}
     </div>}
-    {displayEvent && <div className="show-notice" role="status">★ {highlight(room,event,t)}</div>}
+    {displayEvent && <div className="show-notice" data-spotlight-kind={event.kind} role="status">★ {highlight(room,event,t)}</div>}
     {isWaiting && phase === 'QUESTION' && <div className="show-notice">
       <Users size={16}/> {eligible.filter(id => byId(room,id)?.hasAnswered).length}/{eligible.length} · {t('show.answers')}
     </div>}
@@ -173,7 +174,10 @@ export function Replay({ room }) {
       {index < 0 ? '▶ ' + t('show.replay') : '■ ' + t('close')}
     </button>
     {index >= 0 && <div key={index} className="show-replay" role="status">
-      <small>{index + 1}/{total} · {clip ? t('round') + ' ' + clip.round : t('gameOver.title')}</small>
+      <div className="flex items-center gap-2">
+        <NarratorStageBadge forcedMood="claquete_recap" speaking className="size-11" />
+        <small>{index + 1}/{total} · {clip ? t('round') + ' ' + clip.round : t('gameOver.title')}</small>
+      </div>
       {actor && <AvatarArt character={actor} mood="feliz" size="lg" />}
       <strong>{clip ? highlight(room,clip,t) : room.winner.tied ? t('party.tie') :
         t('gameOver.championBanner',{ name: room.winner.name })}</strong>

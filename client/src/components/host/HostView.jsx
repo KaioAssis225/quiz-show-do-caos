@@ -233,6 +233,9 @@ export function HostView({ initialSource = 'menu', onBack }) {
   const initialSourceRef = useRef(initialSource || 'menu');
   const seenAudioFeedIdsRef = useRef(new Set());
   const feedAudioInitRef = useRef(false);
+  const seenLobbyPlayerIdsRef = useRef(new Set());
+  const lobbyAudioInitRef = useRef(false);
+  const lastCharVoiceAtRef = useRef(0);
   const prevMatchPointIdsRef = useRef(new Set());
   const seenTigrinhoSpinIdsRef = useRef(new Set());
   const tigrinhoSpinInitRef = useRef(false);
@@ -496,7 +499,95 @@ export function HostView({ initialSource = 'menu', onBack }) {
         soundEngine.playCrowd('sabotage_heavy');
       }
     }
-  }, [publicState?.battleFeed]);
+
+    // Dublagem dos 12 personagens em sabotagens e defesas (PT, com cooldown e sem atropelar fala ativa)
+    if (
+      (publicState?.language || 'pt') === 'pt' &&
+      !publicState?.paused &&
+      !voiceHost.clip &&
+      newItems.length > 0 &&
+      Date.now() - lastCharVoiceAtRef.current >= 3800
+    ) {
+      const players = publicState?.players || [];
+      const findChar = (pid) => {
+        const pl = players.find((p) => p.id === pid);
+        const cid = pl?.characterId || pl?.avatar;
+        return pl && cid ? { pl, cid } : null;
+      };
+      const latest = newItems[newItems.length - 1];
+      const family = resolveCardFamily(latest);
+      let pick = null;
+      if (latest.type === 'reflect' || latest.type === 'block' || family === 'defense') {
+        const defTarget = findChar(latest.type === 'reflect' || latest.type === 'block' ? latest.targetId : latest.authorId);
+        if (defTarget) pick = { ...defTarget, prefix: 'defense_success' };
+      } else if (family === 'sabotage') {
+        const victim = latest.targetId ? findChar(latest.targetId) : null;
+        const attacker = latest.authorId ? findChar(latest.authorId) : null;
+        if (victim && attacker) {
+          pick = Math.random() < 0.5
+            ? { ...victim, prefix: 'sabotage_received' }
+            : { ...attacker, prefix: 'sabotage_applied' };
+        } else if (victim) {
+          pick = { ...victim, prefix: 'sabotage_received' };
+        } else if (attacker) {
+          pick = { ...attacker, prefix: 'sabotage_applied' };
+        }
+      }
+      if (
+        pick &&
+        voiceHost.hasDubbing({ speaker: `personagens/${pick.cid}`, phase: 'intervention', prefix: pick.prefix })
+      ) {
+        lastCharVoiceAtRef.current = Date.now();
+        voiceHost.playDubbing({
+          speaker: `personagens/${pick.cid}`,
+          phase: 'intervention',
+          prefix: pick.prefix,
+          displaySpeaker: pick.pl.name,
+          subtitleText: '',
+          language: 'pt-BR'
+        });
+      }
+    }
+  }, [publicState?.battleFeed, publicState?.language, publicState?.paused, publicState?.players]);
+
+  // Dublagem de entrada no Lobby (lobby_join) quando um novo personagem entra na sala
+  useEffect(() => {
+    const players = publicState?.players;
+    if (!Array.isArray(players)) return;
+    if (publicState?.phase !== 'LOBBY') {
+      lobbyAudioInitRef.current = false;
+      seenLobbyPlayerIdsRef.current = new Set(players.map((p) => p.id));
+      return;
+    }
+    if (!lobbyAudioInitRef.current) {
+      lobbyAudioInitRef.current = true;
+      seenLobbyPlayerIdsRef.current = new Set(players.map((p) => p.id));
+      return;
+    }
+    const newlyJoined = players.filter((p) => p?.id && !seenLobbyPlayerIdsRef.current.has(p.id));
+    for (const p of newlyJoined) seenLobbyPlayerIdsRef.current.add(p.id);
+    if (
+      newlyJoined.length === 0 ||
+      (publicState?.language || 'pt') !== 'pt' ||
+      voiceHost.clip ||
+      Date.now() - lastCharVoiceAtRef.current < 2800
+    ) {
+      return;
+    }
+    const joined = newlyJoined[newlyJoined.length - 1];
+    const cid = joined.characterId || joined.avatar;
+    if (cid && voiceHost.hasDubbing({ speaker: `personagens/${cid}`, phase: 'lobby', prefix: 'lobby_join' })) {
+      lastCharVoiceAtRef.current = Date.now();
+      voiceHost.playDubbing({
+        speaker: `personagens/${cid}`,
+        phase: 'lobby',
+        prefix: 'lobby_join',
+        displaySpeaker: joined.name,
+        subtitleText: '',
+        language: 'pt-BR'
+      });
+    }
+  }, [publicState?.phase, publicState?.players, publicState?.language]);
 
   // Crowd reaction on Telão for remote Tigrinho spins (players on mobile / bots)
   useEffect(() => {
@@ -852,18 +943,46 @@ export function HostView({ initialSource = 'menu', onBack }) {
                 language: roomSpeechLang
               });
             } else {
-              const recordedCue = pickNarratorCue(revealCueGroup, hasNarratorWav);
-              if (recordedCue && hasNarratorWav(recordedCue.id)) {
-                voiceHost.playCue({
-                  lang: 'pt',
-                  speaker: 'narrador',
-                  lineId: recordedCue.id,
-                  fallbackText: `Resposta: ${reveal.correctText} · ${recordedCue.text}`
-                });
-              } else {
-                voiceHost.speak(`No telão: a resposta era ${reveal.correctText}.`, {
+              const soloWinner =
+                correctCount === 1 && breakdown.length >= 2
+                  ? publicState.players?.find((p) => p.id === breakdown.find((r) => r.isCorrect)?.playerId)
+                  : null;
+              const streakHero =
+                !soloWinner && correctCount >= 1
+                  ? publicState.players?.find((p) => p.correctStreak === 3 && breakdown.some((r) => r.playerId === p.id && r.isCorrect))
+                  : null;
+              const charHero = soloWinner || (streakHero && Math.random() < 0.5 ? streakHero : null);
+              const charHeroId = charHero?.characterId || charHero?.avatar;
+              const charPrefix = soloWinner ? 'solo_correct' : 'streak_three';
+
+              if (
+                charHero &&
+                charHeroId &&
+                voiceHost.hasDubbing({ speaker: `personagens/${charHeroId}`, phase: 'reveal', prefix: charPrefix })
+              ) {
+                voiceHost.playDubbing({
+                  speaker: `personagens/${charHeroId}`,
+                  phase: 'reveal',
+                  prefix: charPrefix,
+                  displaySpeaker: charHero.name,
+                  subtitleText: `Resposta: ${reveal.correctText}`,
+                  fallbackText: `No telão: a resposta era ${reveal.correctText}.`,
                   language: roomSpeechLang
                 });
+              } else {
+                const recordedCue = pickNarratorCue(revealCueGroup, hasNarratorWav);
+                if (recordedCue && hasNarratorWav(recordedCue.id)) {
+                  voiceHost.playCue({
+                    lang: 'pt',
+                    speaker: 'narrador',
+                    lineId: recordedCue.id,
+                    fallbackText: `Resposta: ${reveal.correctText} · ${recordedCue.text}`
+                  });
+                } else {
+                  voiceHost.speak(`No telão: a resposta era ${reveal.correctText}.`, {
+                    language: roomSpeechLang
+                  });
+                }
               }
             }
           } else {
